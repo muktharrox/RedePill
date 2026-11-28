@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>RedePill · Briefing de fundação</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,700;9..144,900&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 0; }
+  :root{
+    --paper:#F2ECE1; --paper2:#E8DFD0; --ink:#1C1A17; --ink2:#4A453E; --mute:#857C70;
+    --clay:#B5482A; --olive:#5E6B3B; --mustard:#C99A2E; --line:#CFC4B2;
+  }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  html,body{ background:var(--paper); color:var(--ink); }
+  body{ font-family:'IBM Plex Sans', 'Segoe UI', sans-serif; font-size:10pt; line-height:1.5; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  .page{ width:210mm; height:297mm; position:relative; overflow:hidden; page-break-after:always; padding:20mm 18mm 18mm; }
+  .page:last-child{ page-break-after:auto; }
+  h1,h2,h3{ font-family:'Fraunces', Georgia, serif; font-weight:700; letter-spacing:-.01em; line-height:1.05; }
+  h2{ font-size:30pt; margin-bottom:6mm; }
+  h3{ font-size:13pt; margin:5mm 0 2mm; }
+  p{ margin-bottom:2.5mm; }
+  .kicker{ font-family:'IBM Plex Mono', monospace; font-size:8pt; letter-spacing:.14em; text-transform:uppercase; color:var(--clay); margin-bottom:3mm; display:flex; gap:3mm; align-items:center; }
+  .kicker b{ color:var(--ink); font-weight:500; }
+  .folio{ position:absolute; bottom:9mm; left:18mm; right:18mm; display:flex; justify-content:space-between; font-family:'IBM Plex Mono', monospace; font-size:7pt; color:var(--mute); letter-spacing:.1em; text-transform:uppercase; border-top:.3mm solid var(--line); padding-top:2.5mm; }
+  .lead{ font-family:'Fraunces', Georgia, serif; font-size:14pt; font-weight:300; line-height:1.35; color:var(--ink2); margin-bottom:6mm; }
+  .photo{ width:100%; object-fit:cover; display:block; filter:saturate(.92) contrast(1.02); }
+  .cap{ font-family:'IBM Plex Mono', monospace; font-size:6.5pt; color:var(--mute); margin-top:1.5mm; letter-spacing:.05em; }
+  table{ width:100%; border-collapse:collapse; font-size:8.8pt; }
+  th{ text-align:left; font-family:'IBM Plex Mono', monospace; font-weight:500; font-size:7pt; letter-spacing:.1em; text-transform:uppercase; color:var(--mute); padding:2mm 2mm 1.5mm 0; border-bottom:.5mm solid var(--ink); }
+  td{ padding:2.2mm 3mm 2.2mm 0; border-bottom:.3mm solid var(--line); vertical-align:top; }
+  td:first-child{ font-weight:600; }
+  .grid2{ display:grid; grid-template-columns:1fr 1fr; gap:8mm; }
+  .grid3{ display:grid; grid-template-columns:repeat(3,1fr); gap:5mm; }
+  .tag{ display:inline-block; font-family:'IBM Plex Mono', monospace; font-size:6.8pt; letter-spacing:.08em; text-transform:uppercase; padding:.6mm 2mm; border:.3mm solid currentColor; border-radius:1mm; }
+  .clay{ color:var(--clay); } .olive{ color:var(--olive); } .mustard{ color:#9A7418; }
+  ul.clean{ list-style:none; } ul.clean li{ padding:1.6mm 0 1.6mm 5mm; position:relative; border-bottom:.3mm solid var(--line); }
+  ul.clean li::before{ content:''; position:absolute; left:0; top:3.3mm; width:2mm; height:2mm; background:var(--clay); }
+
+  /* COVER */
+  .cover{ padding:0; background:#D9D5CC; }
+  .cover img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center top; }
+  .cover{ color:var(--ink); }
+  .cover .shade{ position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,0) 78%, rgba(28,26,23,.75) 100%); }
+  .cover .top{ position:absolute; top:14mm; left:18mm; right:18mm; display:flex; justify-content:space-between; font-family:'IBM Plex Mono', monospace; font-size:7.5pt; letter-spacing:.16em; text-transform:uppercase; border-bottom:.3mm solid rgba(28,26,23,.35); padding-bottom:3mm; }
+  .cover .title{ position:absolute; left:18mm; right:18mm; top:28mm; }
+  .cover h1{ font-size:60pt; font-weight:900; line-height:.92; letter-spacing:-.03em; }
+  .cover h1 em{ font-style:italic; font-weight:300; color:var(--clay); }
+  .cover .sub{ font-family:'Fraunces', serif; font-weight:300; font-size:14pt; margin-top:5mm; max-width:125mm; line-height:1.3; color:var(--ink2); }
+  .cover .meta{ position:absolute; left:0; right:0; bottom:0; display:flex; gap:10mm; padding:5mm 18mm 7mm; background:var(--ink); color:var(--paper); font-family:'IBM Plex Mono', monospace; font-size:7pt; letter-spacing:.12em; text-transform:uppercase; }
+  .cover .meta span b{ display:block; font-family:'IBM Plex Sans'; font-size:9pt; letter-spacing:0; text-transform:none; font-weight:500; margin-top:1mm; }
+
+  /* summary list */
+  .five{ counter-reset:n; }
+  .five li{ list-style:none; display:grid; grid-template-columns:16mm 1fr; padding:4mm 0; border-bottom:.3mm solid var(--line); }
+  .five li::before{ counter-increment:n; content:counter(n, decimal-leading-zero); font-family:'Fraunces', serif; font-size:22pt; font-weight:300; color:var(--clay); line-height:1; }
+  .five li b{ font-family:'Fraunces', serif; font-size:12pt; display:block; margin-bottom:.8mm; }
+
+  .people{ display:grid; grid-template-columns:repeat(3,1fr); gap:4mm; margin-top:4mm; }
+  .person{ background:var(--paper2); padding:4mm; border-top:1mm solid var(--ink); }
+  .person .n{ font-family:'Fraunces', serif; font-size:15pt; font-weight:700; }
+  .person .r{ font-size:8.3pt; color:var(--ink2); margin-top:1mm; }
+  .person .p{ font-family:'IBM Plex Mono', monospace; font-size:7pt; color:var(--clay); margin-top:2mm; letter-spacing:.08em; text-transform:uppercase; }
+  .split-bar{ display:flex; height:9mm; margin-top:5mm; font-family:'IBM Plex Mono', monospace; font-size:7.5pt; letter-spacing:.1em; text-transform:uppercase; }
+  .split-bar div{ flex:1; display:flex; align-items:center; padding-left:3mm; color:var(--paper); }
+
+  /* quote */
+  .pull{ font-family:'Fraunces', serif; font-size:19pt; font-weight:300; font-style:italic; line-height:1.25; border-left:1.2mm solid var(--clay); padding-left:5mm; margin:6mm 0; }
+  .pull small{ display:block; font-family:'IBM Plex Mono', monospace; font-style:normal; font-size:7pt; letter-spacing:.12em; text-transform:uppercase; color:var(--mute); margin-top:2mm; }
+
+  /* pillars */
+  .pillars{ display:grid; grid-template-columns:repeat(5,1fr); gap:0; border-top:.5mm solid var(--ink); border-bottom:.5mm solid var(--ink); margin:4mm 0 6mm; }
+  .pillar{ padding:4mm 3mm 4mm 0; border-right:.3mm solid var(--line); padding-left:3mm; }
+  .pillar:first-child{ padding-left:0; } .pillar:last-child{ border-right:none; }
+  .pillar .i{ font-family:'Fraunces', serif; font-size:26pt; font-weight:300; color:var(--clay); line-height:1; }
+  .pillar .t{ font-family:'Fraunces', serif; font-weight:700; font-size:10.5pt; margin:2mm 0 1mm; line-height:1.15; }
+  .pillar .d{ font-size:7.8pt; color:var(--ink2); line-height:1.4; }
+
+  /* timeline */
+  .phases{ display:grid; grid-template-columns:1.25fr 1fr 1fr; gap:0; margin-top:4mm; }
+  .phase{ padding:5mm 5mm 5mm 0; border-top:1.5mm solid var(--ink); }
+  .phase + .phase{ padding-left:5mm; border-left:.3mm solid var(--line); }
+  .phase.now{ border-top-color:var(--clay); }
+  .phase .w{ font-family:'IBM Plex Mono', monospace; font-size:7pt; letter-spacing:.12em; text-transform:uppercase; color:var(--mute); }
+  .phase h3{ margin-top:1.5mm; font-size:16pt; }
+  .phase ol{ padding-left:4.5mm; font-size:8.8pt; } .phase ol li{ margin-bottom:1.8mm; }
+  .phase ul{ padding-left:4mm; font-size:8.8pt; } .phase ul li{ margin-bottom:1.8mm; }
+
+  /* price */
+  .prices{ display:grid; grid-template-columns:repeat(3,1fr); gap:4mm; margin:3mm 0 4mm; }
+  .price{ border:.4mm solid var(--ink); padding:4mm; background:var(--paper); }
+  .price .v{ font-family:'Fraunces', serif; font-size:30pt; font-weight:900; letter-spacing:-.02em; line-height:1; }
+  .price .v small{ font-size:10pt; font-weight:500; }
+  .price .w{ font-family:'IBM Plex Mono', monospace; font-size:7pt; letter-spacing:.1em; text-transform:uppercase; color:var(--clay); margin:2mm 0; }
+  .price p{ font-size:8.3pt; color:var(--ink2); margin:0; }
+  .price.hl{ background:var(--ink); color:var(--paper); } .price.hl p{ color:#CFC6B8; } .price.hl .w{ color:#E9B9A6; }
+
+  .stat{ font-family:'Fraunces', serif; }
+  .stat .big{ font-size:44pt; font-weight:900; line-height:.9; letter-spacing:-.03em; color:var(--clay); }
+  .stat .lbl{ font-family:'IBM Plex Sans'; font-size:8.5pt; color:var(--ink2); margin-top:2mm; }
+
+  .box{ background:var(--paper2); padding:5mm; }
+  .box.dark{ background:var(--ink); color:var(--paper); }
+  .box.dark h3{ color:#E9B9A6; margin-top:0; }
+
+  /* channels */
+  .channels{ counter-reset:c; display:grid; grid-template-columns:1fr 1fr; gap:0 8mm; }
+  .channels li{ list-style:none; padding:2.6mm 0; border-bottom:.3mm solid var(--line); display:grid; grid-template-columns:9mm 1fr; font-size:8.8pt; }
+  .channels li::before{ counter-increment:c; content:counter(c); font-family:'Fraunces', serif; font-size:15pt; font-weight:700; color:var(--olive); line-height:1; }
+  .channels li b{ display:block; }
+
+  /* risks */
+  .risk{ display:grid; grid-template-columns:10mm 1fr; padding:3.2mm 0; border-bottom:.3mm solid var(--line); }
+  .risk .k{ font-family:'Fraunces', serif; font-size:18pt; font-weight:900; color:var(--clay); line-height:1; }
+  .risk b{ font-family:'Fraunces', serif; font-size:11pt; display:block; margin-bottom:.8mm; }
+  .risk p{ font-size:8.6pt; color:var(--ink2); margin:0; }
+
+  .checks li{ list-style:none; padding:1.8mm 0 1.8mm 7mm; position:relative; font-size:8.8pt; border-bottom:.3mm solid var(--line); }
+  .checks li::before{ position:absolute; left:0; top:1.6mm; font-family:'IBM Plex Mono', monospace; font-size:9pt; }
+  .checks.done li::before{ content:'✓'; color:var(--olive); font-weight:700; }
+  .checks.open li::before{ content:'?'; color:var(--clay); font-weight:700; }
+
+  .steps td:first-child{ font-family:'Fraunces', serif; font-size:13pt; font-weight:900; color:var(--clay); width:9mm; }
+  .swatches{ display:flex; gap:2mm; margin-top:3mm; }
+  .swatches div{ flex:1; height:14mm; display:flex; align-items:flex-end; padding:1.5mm; font-family:'IBM Plex Mono', monospace; font-size:6pt; letter-spacing:.05em; }
+</style>
+</head>
+<body>
+
+<!-- 1 COVER -->
+<section class="page cover">
+  <img src="img/cover.png" alt="">
+  <div class="shade"></div>
+  <div class="top"><span>Briefing de fundação · Confidencial</span><span>v1 · Nov 2026</span></div>
+  <div class="title">
+    <h1>Saúde que<br>o plano <em>não</em><br>entrega.</h1>
+    <p class="sub">Telemedicina por assinatura para hormônios, metabolismo, sono, saúde sexual e capilar. Uma plataforma, duas marcas: ele e ela.</p>
+  </div>
+  <div class="meta">
+      <span>Projeto<b>RedePill (nome provisório)</b></span>
+      <span>Sócios<b>Renato · Ederson · Hélio</b></span>
+      <span>Meta de lançamento<b>2ª quinzena de dezembro</b></span>
+  </div>
+</section>
+
+<!-- 2 RESUMO + PESSOAS -->
+<section class="page">
+  <div class="kicker"><b>01</b> Visão geral</div>
+  <h2>O negócio em cinco linhas</h2>
+  <ol class="five">
+    <li><div><b>O que é</b>Plataforma web + app que conecta a pessoa a um médico, que prescreve tratamentos de saúde e performance que o plano de saúde costuma negar.</div></li>
+    <li><div><b>Para quem</b>Público B2C de classe média e popular que esbarra no médico do plano ou numa consulta particular de R$ 700 a R$ 1.500.</div></li>
+    <li><div><b>Como ganha dinheiro</b>Mensalidade recorrente (R$ 90 a R$ 150). Depois: marketplace de farmácias, planos superiores e wearable.</div></li>
+    <li><div><b>Modelo de referência</b>Hims &amp; Hers (EUA): mesma estrutura, marcas e sites separados para homem e mulher.</div></li>
+    <li><div><b>Meta</b>MVP enxuto, lançamento na 2ª quinzena de dezembro. Tecnologia simples, energia no marketing.</div></li>
+  </ol>
+
+  <div class="kicker" style="margin-top:9mm"><b>02</b> Quem faz</div>
+  <div class="people">
+    <div class="person"><div class="n">Renato</div><div class="r">Idealizador e mentor. Toca o dia a dia e é o rosto da marca (founder-led growth).</div><div class="p">50% · dia a dia</div></div>
+    <div class="person"><div class="n">Ederson</div><div class="r">Estruturação do negócio e modelagem financeira.</div><div class="p">50% com Hélio</div></div>
+    <div class="person"><div class="n">Hélio</div><div class="r">Tecnologia. MVP em ~1 semana a partir do escopo detalhado.</div><div class="p">50% com Ederson</div></div>
+  </div>
+  <div class="split-bar"><div style="background:var(--clay)">Renato · 50%</div><div style="background:var(--ink)">Ederson + Hélio · 50%</div></div>
+  <table style="margin-top:6mm">
+    <tr><th>Parceiro externo</th><th>Função</th></tr>
+    <tr><td>Malu</td><td>Designer: nome, logo e identidade visual</td></tr>
+    <tr><td>Capitol</td><td>Contabilidade e gestão financeira</td></tr>
+    <tr><td>Fernanda + advogado da área médica</td><td>Validação jurídica do modelo de consulta e prescrição</td></tr>
+  </table>
+  <div class="folio"><span>RedePill · Briefing</span><span>02</span></div>
+</section>
+
+<!-- 3 PROBLEMA -->
+<section class="page">
+  <div class="kicker"><b>03</b> Problema e público</div>
+  <h2>Quem quer se tratar<br>esbarra em três portas.</h2>
+  <img class="photo" src="img/problem.png" style="height:78mm" alt="">
+  <div class="cap">Imagem ilustrativa gerada por IA</div>
+  <div class="grid3" style="margin-top:6mm">
+    <div><h3 class="clay">O plano nega</h3><p>O médico segue a faixa de referência ("tua testosterona deu 500, está normal") e não assume o risco de prescrever.</p></div>
+    <div><h3 class="clay">O particular é caro</h3><p>Uma consulta custa de R$ 700 a R$ 1.500 só para sair com a receita. E o plano não integra sono, hormônio e metabolismo.</p></div>
+    <div><h3 class="clay">O atalho é perigoso</h3><p>O mercado negro, com esteroides sem controle sanitário, já teve lotes contaminados. Uma minoria responsável prefere a farmácia.</p></div>
+  </div>
+  <div class="grid2" style="margin-top:4mm">
+    <div class="box"><h3 style="margin-top:0">Ele</h3><p style="margin:0">Compra suplemento da Growth e da Max Titanium e segue Renato Cariani, Júlio Balestrin e Toguro. Quer disposição, performance, libido e cabelo.</p></div>
+    <div class="box"><h3 style="margin-top:0">Ela</h3><p style="margin:0">Tem 40 a 55 anos e está na perimenopausa ou na menopausa: libido baixa, ganho de peso, sono ruim. Sente que ninguém a escuta.</p></div>
+  </div>
+  <div class="folio"><span>RedePill · Briefing</span><span>03</span></div>
+</section>
+
+<!-- 4 PILARES -->
+<section class="page">
+  <div class="kicker"><b>04</b> Proposta de valor</div>
+  <h2>Cinco pilares,<br>um só lugar.</h2>
+  <p class="lead">O plano de saúde trata cada queixa como "firula" de um especialista diferente. Aqui o cuidado é integrado, por assinatura, por cerca de um quarto do preço de uma consulta particular.</p>
+  <div class="pillars">
+    <div class="pillar"><div class="i">I</div><div class="t">Reposição hormonal</div><div class="d">Testosterona, estradiol, menopausa</div></div>
+    <div class="pillar"><div class="i">II</div><div class="t">Metabólico</div><div class="d">Emagrecimento com agonistas de GLP-1</div></div>
+    <div class="pillar"><div class="i">III</div><div class="t">Mente e sono</div><div class="d">Ansiedade, depressão, insônia</div></div>
+    <div class="pillar"><div class="i">IV</div><div class="t">Saúde sexual</div><div class="d">Libido, disfunção erétil, ejaculação precoce</div></div>
+    <div class="pillar"><div class="i">V</div><div class="t">Capilar</div><div class="d">Queda de cabelo masculina</div></div>
+  </div>
+  <div class="grid2" style="grid-template-columns:1.3fr 1fr; align-items:start">
+    <div><img class="photo" src="img/telemed.png" style="height:82mm" alt=""><div class="cap">Imagem ilustrativa gerada por IA</div></div>
+    <div>
+      <div class="pull">"Comunicar com um bombado é muito diferente de comunicar com uma mulher de 47 anos na perimenopausa."<small>Renato, sobre separar ele e ela</small></div>
+      <p>Uma plataforma (o mesmo chassi) e duas marcas com sites, linguagem e marketing próprios.</p>
+    </div>
+  </div>
+  <div class="folio"><span>RedePill · Briefing</span><span>04</span></div>
+</section>
+
+<!-- 5 PRODUTO -->
+<section class="page">
+  <div class="kicker"><b>05</b> Produto</div>
+  <h2>Faca na boca primeiro.<br>O resto depois de tracionar.</h2>
+  <p class="lead">A V1 resolve uma coisa: ir da anamnese à receita com o mínimo de atrito para o paciente e para o médico.</p>
+  <div class="phases">
+    <div class="phase now">
+      <div class="w">V1 · MVP · dezembro</div><h3>Consulta + receita</h3>
+      <ol>
+        <li><b>Cadastro e anamnese padrão</b>, baseada no procedimento de um médico de referência</li>
+        <li><b>Copiloto médico</b> que cruza as respostas e entrega um relatório pronto para a decisão</li>
+        <li><b>Consulta</b> no formato definido pelo jurídico (vídeo, chat ou assíncrona)</li>
+        <li><b>Prescrição digital</b> com CID e QR code</li>
+        <li><b>Web + app</b></li>
+      </ol>
+    </div>
+    <div class="phase">
+      <div class="w">Fase 2 · +2–3 meses</div><h3>Ecossistema</h3>
+      <ul>
+        <li>Marketplace de farmácias, indústria e manipulação</li>
+        <li>Plano avançado: personal + nutri (a IA gera, um profissional assina)</li>
+        <li>Integração com Apple Watch, Garmin, Samsung, Fitbit, Withings</li>
+        <li>Programa de indicação</li>
+      </ul>
+    </div>
+    <div class="phase">
+      <div class="w">Fase 3 · 1.000–3.000 usuários</div><h3>Hardware</h3>
+      <ul>
+        <li>Anel ou pulseira própria (fornecedor na China, via importadora do Renato)</li>
+        <li>Sem estoque antes de validar a demanda</li>
+        <li>Simulação visual por IA do "você daqui a X meses"</li>
+      </ul>
+    </div>
+  </div>
+  <div class="grid2" style="margin-top:7mm">
+    <div class="box dark">
+      <h3>Por que o copiloto é o coração</h3>
+      <p>O modelo só fecha a conta se um médico atender de 1.500 a 2.000 pacientes por mês. No formato de consultório tradicional isso não acontece. O médico precisa receber cada caso "mastigado": quem é, o que quer, o histórico e uma sugestão.</p>
+    </div>
+    <div>
+      <h3 style="margin-top:0">Decisão: a anamnese é padrão</h3>
+      <p>O Hélio propôs formulários livres por profissional, como no projeto Evo. O grupo optou por um <b>chassi fixo</b> na V1: perguntas padronizadas, campos extras depois e complemento por chat. Assim a plataforma fica pequena e rápida de construir.</p>
+    </div>
+  </div>
+  <div class="folio"><span>RedePill · Briefing</span><span>05</span></div>
+</section>
+
+<!-- 6 MODELO DE NEGÓCIO -->
+<section class="page">
+  <div class="kicker"><b>06</b> Modelo de negócio</div>
+  <h2>Receita recorrente<br>no centro de tudo.</h2>
+  <table>
+    <tr><th>Fonte de receita</th><th>Quando</th><th>Observação</th></tr>
+    <tr><td>Assinatura mensal</td><td>V1</td><td>Consulta + prescrição. É o núcleo do negócio.</td></tr>
+    <tr><td>Planos superiores</td><td>Fase 2</td><td>Personal e nutricionista como upsell</td></tr>
+    <tr><td>Marketplace / manipulação</td><td>Fase 2</td><td>Comissão citada de "30% ou mais". <span class="clay">Ver riscos jurídicos</span></td></tr>
+    <tr><td>Wearable</td><td>Fase 3</td><td>Escolher entre o modelo Whoop (aparelho grátis + assinatura) e o Oura (vende o aparelho)</td></tr>
+    <tr><td>B2B2C</td><td>Futuro</td><td>Empresas e academias, no estilo Wellhub/TotalPass, como canal de aquisição</td></tr>
+  </table>
+
+  <h3 style="margin-top:7mm">Preço da assinatura: <span class="clay">em aberto</span></h3>
+  <div class="prices">
+    <div class="price"><div class="v">R$ 90<small>/mês</small></div><div class="w">Posição do Ederson</div><p>Com 1 médico para 2.000 pacientes já há alta rentabilidade. Sobe depois, com o cliente fidelizado.</p></div>
+    <div class="price"><div class="v">R$ 120<small>/mês</small></div><div class="w">Meio-termo</div><p>Um pouco abaixo do concorrente brasileiro que cobra R$ 150.</p></div>
+    <div class="price hl"><div class="v">R$ 150<small>/mês</small></div><div class="w">Posição de Renato e Hélio</div><p>"Se for pra errar, erra pra cima." Subir o preço depois faz o cliente se sentir lesado.</p></div>
+  </div>
+
+  <div class="grid2" style="grid-template-columns:1fr 1.1fr; align-items:start; margin-top:5mm">
+    <div>
+      <div class="stat"><div class="big">¼</div><div class="lbl"><b>A regra da Hims:</b> a telemedicina é vista como uma boa proposta quando custa até 25% da consulta tradicional. Nos EUA, US$ 600 contra US$ 150. No Brasil, R$ 600 contra R$ 150.</div></div>
+      <div class="stat" style="margin-top:6mm"><div class="big" style="color:var(--olive)">R$ 10</div><div class="lbl"><b>Para o médico, por paciente ativo por mês</b>, mesmo sem consulta naquele mês. Com 2.000 pacientes, são R$ 20 mil por mês e nenhum plantão.</div></div>
+    </div>
+    <div><img class="photo" src="img/pharmacy.png" style="height:84mm" alt=""><div class="cap">Imagem ilustrativa gerada por IA · fase 2: farmácias de manipulação</div></div>
+  </div>
+  <div class="folio"><span>RedePill · Briefing</span><span>06</span></div>
+</section>
+
+<!-- 7 GO-TO-MARKET -->
+<section class="page">
+  <div class="kicker"><b>07</b> Go-to-market</div>
+  <h2>"É muito menos tecnologia<br>e muito mais marketing."</h2>
+  <img class="photo" src="img/gym.png" style="height:82mm" alt="">
+  <div class="cap">Imagem ilustrativa gerada por IA · o público está na academia e no feed fitness</div>
+  <ol class="channels" style="margin-top:6mm">
+    <li><div><b>Founder-led growth</b>O Renato abre as redes com conteúdo de wellness. Videomaker e equipe do Fit Feed já contratados.</div></li>
+    <li><div><b>Tráfego pago + inbound</b>Anúncios e criação de conteúdo desde o dia 1.</div></li>
+    <li><div><b>Influenciadores</b>Contratados via agências, com o perfil do público de suplementos.</div></li>
+    <li><div><b>Indicação</b>No modelo da Manual, cada pessoa indicada dá 50% de desconto no mês seguinte.</div></li>
+    <li><div><b>Afiliados</b>Comissão para quem divulga ativamente.</div></li>
+    <li><div><b>Outbound terceirizado</b>Ligações para formar a massa crítica dos primeiros 1.000 a 3.000.</div></li>
+    <li><div><b>Redes de academia</b>Cellfit (Itapema, já é cliente) e Pratique, que ainda estão fora do Wellhub e do TotalPass.</div></li>
+    <li><div><b>Princípio</b>Lançar rápido, testar, errar barato e corrigir.</div></li>
+  </ol>
+  <div class="folio"><span>RedePill · Briefing</span><span>07</span></div>
+</section>
+
+<!-- 8 REFERÊNCIAS -->
+<section class="page">
+  <div class="kicker"><b>08</b> Referências</div>
+  <h2>De onde vem a inspiração.</h2>
+  <h3>Modelo de negócio</h3>
+  <table>
+    <tr><th style="width:34mm">Referência</th><th>O que é</th><th>O que aproveitar</th></tr>
+    <tr><td>Hims &amp; Hers</td><td>Telemedicina D2C por assinatura (EUA)</td><td>O modelo inteiro, as duas marcas e o argumento de "¼ do preço"</td></tr>
+    <tr><td>Manual</td><td>Saúde masculina e capilar (BR)</td><td>Rede de farmácias de manipulação, entrega em 3 dias, indicação com 50% off</td></tr>
+    <tr><td>Counsel Health</td><td>Telemedicina com IA. Segundo a conversa, comprada pela Oura por US$ 625 mi*</td><td>1 médico para 25 mil pacientes, contra a média de 1:1.500*</td></tr>
+    <tr><td>Wellhub · TotalPass</td><td>Benefício corporativo de academia</td><td>Canal B2B2C para uma fase futura</td></tr>
+    <tr><td>Natural Cycles</td><td>App de ciclo menstrual que lançou pulseira</td><td>Primeiro escala o software, depois lança o hardware</td></tr>
+    <tr><td>App do Fábio Gurgel</td><td>Alliance Jiu-Jitsu: um app B2C com pulseira e outro corporativo</td><td>Link a enviar pelo Renato</td></tr>
+    <tr><td>Concorrente BR</td><td>Nome não citado na reunião</td><td>Benchmark de preço: R$ 150/mês</td></tr>
+  </table>
+  <div class="grid2" style="margin-top:6mm; grid-template-columns:1fr 1fr">
+    <div>
+      <h3 style="margin-top:0">Design e marca</h3>
+      <ul class="clean">
+        <li><b>Fit Feed</b>: maior portal de wellness do Brasil, 30 a 40 mi de views por mês, estética colorida</li>
+        <li><b>Wellness Builders Club</b>: ecossistema de Rony Meisler (Reserva)</li>
+        <li><b>Growth Supplements</b>: fala com o mesmo público, de Tijucas/SC</li>
+      </ul>
+    </div>
+    <div>
+      <img class="photo" src="img/wearable.png" style="height:62mm" alt="">
+      <div class="cap">Wearables (fase 3): Oura, Whoop, Apple Watch, Garmin, Fitbit, Withings, Halo (BR, menos de R$ 300)</div>
+    </div>
+  </div>
+  <p class="cap" style="margin-top:5mm">* Números citados na reunião, ainda não verificados.</p>
+  <div class="folio"><span>RedePill · Briefing</span><span>08</span></div>
+</section>
+
+<!-- 9 DECISÕES -->
+<section class="page">
+  <div class="kicker"><b>09</b> Onde estamos</div>
+  <h2>Decidido e em aberto.</h2>
+  <div class="grid2">
+    <div>
+      <h3 class="olive" style="margin-top:0">Decidido</h3>
+      <ul class="checks done">
+        <li>Sociedade 50/50 e investimento 50/50</li>
+        <li>B2C por assinatura, no modelo Hims &amp; Hers</li>
+        <li>Recortes separados para homem e mulher</li>
+        <li>V1: anamnese padrão, copiloto, consulta e prescrição</li>
+        <li>Wearable só depois de 1.000 a 3.000 usuários, sem estoque</li>
+        <li>Médico primeiro. Personal e nutri vêm em plano superior</li>
+        <li>Capitol na contabilidade, Malu na marca</li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="clay" style="margin-top:0">Em aberto</h3>
+      <ul class="checks open">
+        <li>Preço: R$ 90, R$ 120 ou R$ 150</li>
+        <li>Nome da marca</li>
+        <li>Formato legal da consulta</li>
+        <li>O que entra no plano básico (1 consulta por mês? chat?)</li>
+        <li>Médico de referência para a anamnese</li>
+        <li>Quais pilares entram na V1</li>
+      </ul>
+    </div>
+  </div>
+  <div class="box dark" style="margin-top:12mm">
+    <h3>Ordem que evita retrabalho</h3>
+    <p style="margin:0">Jurídico → escopo detalhado → MVP. A resposta da advogada define se a consulta é por vídeo ou chat, quais medicamentos entram e como o marketplace pode ganhar dinheiro. Construir antes pode significar refazer.</p>
+  </div>
+  <div class="folio"><span>RedePill · Briefing</span><span>09</span></div>
+</section>
+
+<!-- 10 RISCOS -->
+<section class="page">
+  <div class="kicker"><b>10</b> Jurídico</div>
+  <h2>Perguntas para a advogada<br>antes da primeira linha de código.</h2>
+  <p class="lead" style="font-size:11.5pt">Algumas ideias da reunião podem esbarrar em regras do CFM, da ANVISA e da LGPD. São perguntas para um advogado da área médica, não conclusões.</p>
+  <div class="risk"><div class="k">1</div><div><b>Formato da consulta</b><p>O que a telemedicina exige para valer como consulta com prescrição (Res. CFM 2.314/2022)? Pode ser chat? Assíncrona? Precisa de vídeo? Tem duração mínima?</p></div></div>
+  <div class="risk"><div class="k">2</div><div><b>IA "como se fosse humano"</b><p>A sugestão foi o paciente achar que fala com o médico quando é uma IA. Isso tende a ser enganoso e pode ser vedado. É mais seguro dizer: "assistente de IA, com médico responsável que revisa".</p></div></div>
+  <div class="risk"><div class="k">3</div><div><b>Anabolizantes com fim estético</b><p>O CFM veda prescrever esteroides androgênicos para estética ou ganho de performance (Res. 2.333/2023). TRT com indicação clínica é outro caso.</p></div></div>
+  <div class="risk"><div class="k">4</div><div><b>Medicamentos controlados</b><p>Benzodiazepínicos, zolpidem e antidepressivos: quais listas da Portaria 344/98 aceitam receita digital, e como fica a notificação da lista B?</p></div></div>
+  <div class="risk"><div class="k">5</div><div><b>Rebate de farmácia</b><p>O Código de Ética Médica veda ao médico lucrar com o que prescreve ou ter vínculo com farmácia. Uma plataforma que recebe comissão e direciona o paciente entra nisso?</p></div></div>
+  <div class="risk"><div class="k">6</div><div><b>Remuneração do médico</b><p>R$ 10 por paciente ativo por mês: o modelo é aceito? Como formalizar (PJ, contrato)?</p></div></div>
+  <div class="risk"><div class="k">7</div><div><b>LGPD e prontuário</b><p>Dado de saúde é dado sensível: consentimento, armazenamento e guarda do prontuário eletrônico.</p></div></div>
+  <div class="risk"><div class="k">8</div><div><b>Registro da empresa</b><p>A plataforma precisa de diretor técnico médico e de registro no CRM?</p></div></div>
+  <div class="folio"><span>RedePill · Briefing</span><span>10</span></div>
+</section>
+
+<!-- 11 PRÓXIMOS PASSOS + MALU -->
+<section class="page">
+  <div class="kicker"><b>11</b> Próximos passos</div>
+  <h2>Quem faz o quê, e quando.</h2>
+  <table class="steps">
+    <tr><th></th><th>Ação</th><th>Responsável</th><th>Prazo</th></tr>
+    <tr><td>1</td><td>Colocar o Hélio no grupo e reencaminhar áudios e insights</td><td>Ederson</td><td>Já</td></tr>
+    <tr><td>2</td><td>Detalhar o negócio: fluxos e regras</td><td>Renato + Ederson</td><td>Fim de semana</td></tr>
+    <tr><td>3</td><td>Enviar referências (Fit Feed, app do Gurgel, concorrente)</td><td>Renato</td><td>Fim de semana</td></tr>
+    <tr><td>4</td><td>Levar as perguntas jurídicas à Fernanda e ao advogado médico</td><td>Renato + Ederson</td><td>Início da semana</td></tr>
+    <tr><td>5</td><td>Assinar o contrato societário e abrir a empresa (Capitol)</td><td>Todos</td><td>Seg / ter</td></tr>
+    <tr><td>6</td><td>Briefing com a Malu: nome e logo</td><td>Todos</td><td>Terça</td></tr>
+    <tr><td>7</td><td>Definir o preço</td><td>Todos</td><td>Antes do MVP</td></tr>
+    <tr><td>8</td><td>MVP (~1 semana depois do escopo)</td><td>Hélio</td><td>2ª quinzena dez.</td></tr>
+  </table>
+
+  <div class="box" style="margin-top:8mm">
+    <div class="kicker" style="margin-bottom:2mm"><b>12</b> Briefing para a designer · Malu</div>
+    <div class="grid2" style="gap:6mm">
+      <div>
+        <p><b>Negócio:</b> telemedicina por assinatura para hormônios, emagrecimento, sono e saúde mental, saúde sexual e capilar.</p>
+        <p><b>Duas linhas:</b> masculina e feminina, com a mesma base e linguagens diferentes.</p>
+        <p><b>Público:</b> classe média e popular, que consome suplemento e segue influenciadores fitness.</p>
+      </div>
+      <div>
+        <p><b>Tom:</b> acessível, direto, confiável (é prescrição médica). Sem cara de luxo.</p>
+        <p><b>Referências:</b> Fit Feed, Growth Supplements, Hims &amp; Hers.</p>
+        <p><b>Entregas:</b> opções de nome, logo e identidade básica para site e app.</p>
+      </div>
+    </div>
+    <div class="swatches">
+      <div style="background:#1C1A17;color:#F2ECE1">TINTA</div>
+      <div style="background:#B5482A;color:#F2ECE1">ARGILA</div>
+      <div style="background:#5E6B3B;color:#F2ECE1">OLIVA</div>
+      <div style="background:#C99A2E;color:#1C1A17">MOSTARDA</div>
+      <div style="background:#F2ECE1;color:#1C1A17;border:.3mm solid #CFC4B2">PAPEL</div>
+    </div>
+    <p class="cap" style="margin-top:1.5mm">Paleta deste documento, como ponto de partida. A decisão final é da designer.</p>
+  </div>
+  <div class="folio"><span>RedePill · Briefing</span><span>11</span></div>
+</section>
+
+</body>
+</html>
