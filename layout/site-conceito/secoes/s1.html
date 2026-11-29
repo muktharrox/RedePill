@@ -1,50 +1,75 @@
 <!-- SEÇÃO 1 · TOPO · dono: agente da seção 1. Montado por montar.py. -->
 <section class="prancha" id="s1" data-secao="1"
-  data-funcao="Primeira tela: promessa, botão da avaliação e os atalhos."
-  data-instrucao="Toque num atalho.">
+  data-funcao="Primeira tela. Abre neutra, em azul. Escolher um cuidado pinta o site inteiro."
+  data-instrucao="Toque em Cabelo, Vida sexual ou Sono e mente. Toque de novo para voltar ao azul.">
 
-  <!-- Notas da prancha. A moldura (pagina.js) move este bloco para o pé da prancha.
-       Escreva aqui o que mudou e o que você não conseguiu verificar. Frases curtas. -->
   <div class="prancha-notas">
     <div class="nota-bloco" data-notas="mudou">
       <h3>O que mudou</h3>
       <ul>
-        <li>Ainda nada. Este palco é o da versão anterior.</li>
+        <li>Abre neutra, em azul, sem nenhum atalho marcado.</li>
+        <li>Só 3 atalhos. Energia e Peso viraram a linha "Em breve".</li>
+        <li>Escolher um atalho troca a cor, o título e a cápsula do site inteiro.</li>
+        <li>A cápsula do mundo ficou grande, inclinada e sem disco.</li>
+        <li>Saiu a promessa de frequência mensal (trava do contrato). Título novo: "Cuidado médico online para o que mudou em você".</li>
+        <li>Voltaram "Ver preços" e "Entrar". O preço da avaliação fica ao lado do botão.</li>
+        <li>Em Vida sexual, o título é uma pergunta neutra. O nome fica só na pílula.</li>
       </ul>
     </div>
     <div class="nota-bloco" data-notas="nao-verificado">
       <h3>Não verificado</h3>
       <ul>
-        <li>O palco ainda não segue o sistema de temas.</li>
+        <li>Celular de verdade. Só testei a tela de 390 px no navegador.</li>
+        <li>Leitor de tela de verdade.</li>
+        <li>Se a avaliação de R$ 79 inclui retorno. Por isso a frequência mensal saiu.</li>
+        <li>As 3 cápsulas grandes são imagens novas, feitas pelo Neon. Falta o seu olhar.</li>
       </ul>
     </div>
   </div>
 
-  <div class="palco palco-topo" data-palco="topo">
-    <div class="topo-texto">
-      <p class="rotulo">CONSULTA ONLINE COM MÉDICO</p>
-      <p class="tit-palco topo-titulo">Um médico que acompanha você todo mês</p>
-      <p class="frase-palco">Avaliação online, receita digital válida e retorno marcado.</p>
-      <button type="button" class="btn btn-acento" data-exemplo>Começar avaliação</button>
-    </div>
-    <div class="topo-visual">
-      <div class="disco" data-disco data-mundo="energia">
-        <div class="mundo r-cabelo" data-mundo="cabelo"><div class="cap"><img src="escolhidas/r-cabelo.jpg" width="896" height="1200" loading="lazy" alt="Cápsula com o mundo do cabelo: grama alta, riacho e um pente"></div></div>
-        <div class="mundo r-vida" data-mundo="vida"><div class="cap"><img src="escolhidas/r-vida-sexual.jpg" width="896" height="1200" loading="lazy" alt="Cápsula com o mundo da vida sexual: um coração de vidro sobre dunas rosadas"></div></div>
-        <div class="mundo r-sono" data-mundo="sono"><div class="cap"><img src="escolhidas/r-sono.jpg" width="896" height="1200" loading="lazy" alt="Cápsula com o mundo do sono: lua e nuvens"></div></div>
-        <div class="mundo r-energia ativo" data-mundo="energia"><div class="cap"><img src="escolhidas/r-energia.jpg" width="896" height="1200" loading="lazy" alt="Cápsula com o mundo da energia: sol nascendo sobre colinas"></div></div>
-        <div class="mundo r-peso" data-mundo="peso"><div class="cap"><img src="escolhidas/r-peso.jpg" width="896" height="1200" loading="lazy" alt="Cápsula com o mundo do peso: estrada sinuosa e fita métrica"></div></div>
-      </div>
-      <div class="topo-cartao">
-        <p class="topo-cartao-t" id="topo-q">O que você quer melhorar?</p>
-        <div class="chips" role="group" aria-labelledby="topo-q">
-          <button type="button" class="chip" data-chip="cabelo" aria-pressed="false"><span class="ponto" style="--c:#32B162"></span>Cabelo</button>
-          <button type="button" class="chip" data-chip="vida" aria-pressed="false"><span class="ponto" style="--c:#FE6365"></span>Vida sexual</button>
-          <button type="button" class="chip" data-chip="sono" aria-pressed="false"><span class="ponto" style="--c:#7758F3"></span>Sono</button>
-          <button type="button" class="chip" data-chip="energia" aria-pressed="true"><span class="ponto" style="--c:#FBB302"></span>Energia</button>
-          <button type="button" class="chip" data-chip="peso" aria-pressed="false"><span class="ponto" style="--c:#1FAAA7"></span>Peso</button>
+  <div class="palco s1-palco papel-desejo" data-palco="topo">
+    <div class="s1-barra">
+      <span class="s1-marca">RedePill</span>
+      <button type="button" class="pilula-mundo s1-pilula"></button>
+      <div class="s1-barra-dir">
+        <div class="s1-linhas" role="group" aria-label="Linha do site">
+          <button type="button" data-linha-btn="ele" aria-pressed="true">Ele</button>
+          <button type="button" data-linha-btn="ela" aria-pressed="false">Ela</button>
         </div>
+        <a class="s1-link-barra" href="#s6">Ver preços</a>
+        <button type="button" class="s1-link-barra" data-exemplo="Botão de exemplo. No site real, abre o acesso à sua conta.">Entrar</button>
       </div>
     </div>
+
+    <p class="s1-rotulo">Consulta online com médico</p>
+    <h4 class="s1-titulo tit tit-caixa" data-s1-titulo>Cuidado médico online para o que mudou em você</h4>
+    <p class="s1-apoio" data-s1-apoio>Avaliação online e receita digital quando o médico indicar.</p>
+
+    <div class="s1-visual" data-s1-visual role="img" aria-label="As três cápsulas: cabelo, vida sexual, sono e mente">
+      <div class="s1-leque" data-s1-leque>
+        <div class="s1-cartao s1-c1"><img src="midia/cap-cabelo-fechado.jpg" width="540" height="960" alt="" decoding="async"></div>
+        <div class="s1-cartao s1-c2"><img src="midia/cap-vida-fechado.jpg" width="540" height="960" alt="" decoding="async"></div>
+        <div class="s1-cartao s1-c3"><img src="midia/cap-sono-fechado.jpg" width="540" height="960" alt="" decoding="async"></div>
+      </div>
+      <div class="s1-grande" data-s1-grande>
+        <div class="s1-cap" data-s1-cap="cabelo"><img src="midia/s1-m1-capsula.jpg" width="896" height="1200" alt="" loading="lazy" decoding="async"><span class="s1-gesto"></span></div>
+        <div class="s1-cap" data-s1-cap="vida"><img src="midia/s1-m2-capsula.jpg" width="896" height="1200" alt="" loading="lazy" decoding="async"><span class="s1-gesto"></span></div>
+        <div class="s1-cap" data-s1-cap="sono"><img src="midia/s1-m3-capsula.jpg" width="896" height="1200" alt="" loading="lazy" decoding="async"><span class="s1-gesto"></span></div>
+      </div>
+    </div>
+
+    <p class="s1-pergunta" id="s1-q">O que você quer melhorar?</p>
+    <div class="s1-atalhos" role="group" aria-labelledby="s1-q">
+      <button type="button" class="s1-atalho" data-s1-atalho="cabelo" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-m1"/></svg>Cabelo</button>
+      <button type="button" class="s1-atalho" data-s1-atalho="vida" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-m2"/></svg>Vida sexual</button>
+      <button type="button" class="s1-atalho" data-s1-atalho="sono" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-m3"/></svg>Sono e mente</button>
+    </div>
+    <p class="s1-breve"><a class="s1-breve-link" href="#s2">Em breve: Energia e hormônios · Peso</a></p>
+
+    <div class="s1-acoes">
+      <button type="button" class="btn btn-mundo s1-comecar" data-exemplo>Começar avaliação</button>
+      <a class="s1-precos" href="#s6">Ver preços · Avaliação R$ 79</a>
+    </div>
+    <p class="s1-crise" data-s1-crise hidden>Em crise? Ligue 188 (CVV) ou 192.</p>
   </div>
 </section>

@@ -1,0 +1,10 @@
+quadrado 1:1
+
+Style: one single isolated 3D object render to be used as an animated asset on a website, photorealistic product-render quality, at the level of an award-winning digital design studio in 2026.
+OBJECT: a two-tone capsule-shaped terrarium. The lower half is opaque glossy white ceramic. The upper half is a clear glass dome. A detailed miniature landscape diorama grows from the white half and fills the glass half. A thin polished metal ring marks the seam between the two halves, exactly horizontal, at the vertical middle of the capsule. The capsule holds a tiny world, never medicine: nothing inside it looks like powder, granules, pills or liquid drugs.
+RENDER: real glass with accurate refraction, crisp specular highlights and thin rim reflections. The miniature world has handcrafted detail and tilt-shift shallow depth of field, like macro photography of a scale model. Saturated cheerful colour, clean bright studio light.
+COMPOSITION: the capsule stands perfectly upright and perfectly centred, seen straight-on at eye level, fully visible, with wide empty margins on all four sides. The capsule height is about 60 percent of the image height. Nothing is cropped.
+BACKGROUND: one perfectly flat, uniform, solid colour filling the whole frame, the same colour in all four corners. No gradient, no vignette, no texture, no floor line, no horizon, no props, no other objects. Only one small soft contact shadow directly under the capsule.
+FORBIDDEN: no text, no letters, no numbers, no logos, no watermark, no interface elements, no frame, no border. No pills, tablets, blister packs, bottles, boxes, syringes or needles.
+SCENE INSIDE THE GLASS DOME: a lush miniature meadow of tall bright green grass tufts on both sides of a tiny winding blue stream, with one small plain white hair comb lying across the stream like a little bridge. Soft green glow inside the dome.
+BACKGROUND COLOUR: exact flat light grey #F2F4F7 filling the whole frame. The capsule height is about 78 percent of the image height, closed, standing upright, glass dome on top, white ceramic half at the bottom.

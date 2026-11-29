@@ -1,43 +1,121 @@
 <!-- SEÇÃO 3 · COMO FUNCIONA · dono: agente da seção 3. Montado por montar.py. -->
 <section class="prancha" id="s3" data-secao="3"
-  data-funcao="Os 4 passos, da avaliação ao acompanhamento."
-  data-instrucao="Role a página ou arraste o controle.">
+  data-funcao="Os 4 passos, da resposta à receita, se o médico indicar. Fundo na cor clara do mundo."
+  data-instrucao="Role a página: a cápsula anda em pé pelo trilho. No celular, a luz desce pela coluna.">
 
-  <!-- Notas da prancha. A moldura (pagina.js) move este bloco para o pé da prancha.
-       Escreva aqui o que mudou e o que você não conseguiu verificar. Frases curtas. -->
+  <!-- Notas da prancha. A moldura (pagina.js) move este bloco para o pé da prancha. -->
   <div class="prancha-notas">
     <div class="nota-bloco" data-notas="mudou">
       <h3>O que mudou</h3>
       <ul>
-        <li>Ainda nada. Este palco é o da versão anterior.</li>
+        <li>Passos do plano: Você responde, A IA organiza, Consulta online com médico, Receita se houver indicação.</li>
+        <li>A cápsula anda em pé num trilho aberto. Saiu o tubo de vidro.</li>
+        <li>O trecho até a receita é tracejado, com "Se houver indicação".</li>
+        <li>Saiu o controle deslizante. O texto fica sempre aceso.</li>
+        <li>Saíram a promessa de duração e a de frequência mensal (travas do contrato). Entrou "Começar avaliação".</li>
+        <li>Fundo na cor clara do mundo, com texto e linhas em tinta.</li>
+        <li>Quatro objetos 3D novos (Neon) sob redomas de vidro desenhadas em código.</li>
+        <li>O crachá leva a marca "Exemplo", como pede a trava do contrato.</li>
+        <li>No celular a cápsula fica parada no topo e só a luz desce.</li>
       </ul>
     </div>
     <div class="nota-bloco" data-notas="nao-verificado">
       <h3>Não verificado</h3>
       <ul>
-        <li>O palco ainda não segue o sistema de temas.</li>
+        <li>Celular de verdade e leitor de tela de verdade.</li>
+        <li>Firefox e Safari. Testei só no Chrome.</li>
+        <li>O momento do pagamento. Fica fora até a sua resposta.</li>
+        <li>Os textos do passo 1 por mundo e o do passo 2 (IA) ainda não passaram pelo diretor técnico nem pela advogada.</li>
+        <li>As cápsulas são recortes das imagens da seção 2, não imagens novas.</li>
       </ul>
     </div>
   </div>
 
-  <div class="palco palco-como" data-palco="como">
-    <div class="como-cab">
-      <p class="tit-palco tit-gigante">Como funciona</p>
-      <p class="como-nota">A assinatura não garante receita. Quem decide é o médico.</p>
+  <div class="palco s3-palco papel-explicacao" data-palco="como">
+    <div class="s3-topo">
+      <div class="s3-topo-esq">
+        <button type="button" class="pilula-mundo s3-pilula"></button>
+        <h4 class="s3-titulo tit tit-caixa">Como funciona</h4>
+      </div>
+      <p class="s3-aviso">A assinatura não garante receita. Quem decide é o médico.</p>
+      <!-- Cápsula do mundo parada no topo (só no celular) -->
+      <div class="s3-cap-topo" aria-hidden="true">
+        <img class="s3-cap s3-cap-m0" src="midia/s3-m0-capsula.webp" width="142" height="240" alt="" loading="lazy" decoding="async">
+        <img class="s3-cap s3-cap-m1" src="midia/s3-m1-capsula.webp" width="116" height="240" alt="" loading="lazy" decoding="async">
+        <img class="s3-cap s3-cap-m2" src="midia/s3-m2-capsula.webp" width="128" height="240" alt="" loading="lazy" decoding="async">
+        <img class="s3-cap s3-cap-m3" src="midia/s3-m3-capsula.webp" width="106" height="240" alt="" loading="lazy" decoding="async">
+      </div>
     </div>
-    <div class="trilho" data-trilho data-ativa="0">
-      <div class="tubo" aria-hidden="true"><span class="tubo-luz" data-tubo-luz></span></div>
-      <ol class="estacoes">
-        <li class="estacao"><span class="domo" aria-hidden="true"><span class="domo-brilho"></span><svg class="ic"><use href="#i-celular"/></svg></span><span class="est-txt"><strong>1 Avaliação</strong><span>Responda em 3 minutos</span></span></li>
-        <li class="estacao"><span class="domo" aria-hidden="true"><span class="domo-brilho"></span><svg class="ic"><use href="#i-esteto"/></svg></span><span class="est-txt"><strong>2 Médico</strong><span>Um médico com CRM analisa</span></span></li>
-        <li class="estacao"><span class="domo" aria-hidden="true"><span class="domo-brilho"></span><svg class="ic"><use href="#i-receita"/></svg></span><span class="est-txt"><strong>3 Receita</strong><span>Digital e válida, se indicada</span></span></li>
-        <li class="estacao"><span class="domo" aria-hidden="true"><span class="domo-brilho"></span><svg class="ic"><use href="#i-calendario"/></svg></span><span class="est-txt"><strong>4 Acompanhamento</strong><span>Retorno todo mês</span></span></li>
+
+    <div class="s3-trajeto" data-s3-trajeto>
+      <ol class="s3-passos">
+        <li class="s3-passo" data-s3-passo="1">
+          <div class="s3-estacao" aria-hidden="true">
+            <span class="s3-redoma"><img class="s3-obj" src="midia/s3-obj1.webp" width="137" height="300" alt="" loading="lazy" decoding="async"><span class="s3-vidro"></span></span>
+            <span class="s3-base"></span>
+          </div>
+          <div class="s3-txt">
+            <span class="s3-num tit" aria-hidden="true">1</span>
+            <h5 class="s3-passo-t tit tit-caixa">Você responde</h5>
+            <p class="s3-legenda">
+              <span class="s3-leg s3-leg-m0">Você conta o que quer conversar com o médico.</span>
+              <span class="s3-leg s3-leg-m1">Você conta o que mudou no seu cabelo.</span>
+              <span class="s3-leg s3-leg-m2">Você conta o que quer conversar com o médico, no seu ritmo.</span>
+              <span class="s3-leg s3-leg-m3">Você conta como andam o seu sono e a sua cabeça.</span>
+            </p>
+          </div>
+        </li>
+        <li class="s3-passo s3-menor" data-s3-passo="2">
+          <div class="s3-estacao" aria-hidden="true">
+            <span class="s3-redoma"><img class="s3-obj" src="midia/s3-obj2.webp" width="349" height="220" alt="" loading="lazy" decoding="async"><span class="s3-vidro"></span></span>
+            <span class="s3-base"></span>
+          </div>
+          <div class="s3-txt">
+            <span class="s3-num tit" aria-hidden="true">2</span>
+            <h5 class="s3-passo-t tit tit-caixa">A IA organiza</h5>
+            <p class="s3-legenda">Organiza suas respostas para o médico. Não decide nada. Você pode recusar.</p>
+          </div>
+        </li>
+        <li class="s3-passo s3-maior" data-s3-passo="3">
+          <span class="s3-etiqueta" aria-hidden="true">Se houver indicação</span>
+          <div class="s3-estacao" aria-hidden="true">
+            <span class="s3-redoma"><img class="s3-obj" src="midia/s3-obj3.webp" width="227" height="300" alt="" loading="lazy" decoding="async"><span class="s3-vidro"></span></span>
+            <span class="s3-base"></span>
+          </div>
+          <div class="s3-txt">
+            <span class="s3-num tit" aria-hidden="true">3</span>
+            <h5 class="s3-passo-t tit tit-caixa">Consulta online com médico</h5>
+            <p class="s3-legenda">Um médico com CRM avalia o seu caso.</p>
+          </div>
+        </li>
+        <li class="s3-passo" data-s3-passo="4">
+          <div class="s3-estacao" aria-hidden="true">
+            <span class="s3-redoma"><img class="s3-obj" src="midia/s3-obj4.webp" width="179" height="300" alt="" loading="lazy" decoding="async"><span class="s3-vidro"></span></span>
+            <span class="s3-base"></span>
+          </div>
+          <div class="s3-txt">
+            <span class="s3-num tit" aria-hidden="true">4</span>
+            <h5 class="s3-passo-t tit tit-caixa">Receita, se houver indicação médica</h5>
+            <p class="s3-legenda">O médico também pode pedir exames ou consulta presencial.</p>
+          </div>
+        </li>
       </ol>
-      <span class="viajante" data-viajante aria-hidden="true"><span class="pilula pilula-trilho"></span></span>
+
+      <!-- Cápsula que anda em pé pelo trilho (só no computador) -->
+      <div class="s3-via" aria-hidden="true">
+        <div class="s3-viajante" data-s3-viajante>
+          <div class="s3-gesto" data-s3-gesto>
+            <img class="s3-cap s3-cap-m0" src="midia/s3-m0-capsula.webp" width="142" height="240" alt="" loading="lazy" decoding="async">
+            <img class="s3-cap s3-cap-m1" src="midia/s3-m1-capsula.webp" width="116" height="240" alt="" loading="lazy" decoding="async">
+            <img class="s3-cap s3-cap-m2" src="midia/s3-m2-capsula.webp" width="128" height="240" alt="" loading="lazy" decoding="async">
+            <img class="s3-cap s3-cap-m3" src="midia/s3-m3-capsula.webp" width="106" height="240" alt="" loading="lazy" decoding="async">
+          </div>
+        </div>
+      </div>
     </div>
-    <div class="controle">
-      <label for="caminho">Arraste para ver o caminho</label>
-      <input type="range" id="caminho" min="0" max="100" value="0" step="1" data-caminho aria-valuetext="Estação 1, Avaliação">
+
+    <div class="s3-acoes">
+      <button type="button" class="btn btn-linha s3-comecar" data-exemplo>Começar avaliação</button>
     </div>
   </div>
 </section>

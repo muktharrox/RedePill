@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR" data-linha="ele" data-mundo="neutro" class="vista-site">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RedePill</title>
+<meta name="description" content="RedePill: consulta online com médico. Versão corrida do conceito, sem a moldura de aprovação.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+<link rel="stylesheet" href="pagina.css">
+<!-- ESTILOS-SECOES -->
+<link rel="stylesheet" href="capsulas-3d.css">
+<script>
+  // Mesmo estado da página de aprovação: linha e pausa em localStorage; mundo só na aba.
+  // A porta (porta.html) deixa a linha escolhida em sessionStorage ("rp-linha"). Nada vai no endereço.
+  try {
+    var h = document.documentElement;
+    var d = JSON.parse(localStorage.getItem("rp-conceito-v1") || "{}");
+    var l = sessionStorage.getItem("rp-linha") || d.linha || d.tema;
+    if (l === "ela") h.dataset.linha = "ela";
+    if (d.pausa) h.classList.add("sem-movimento");
+    var m = { m1: "cabelo", m2: "vida", m3: "sono" }[sessionStorage.getItem("rp-sel")];
+    if (m) h.dataset.mundo = m;
+  } catch (e) {}
+</script>
+</head>
+<body>
+
+<!-- SIMBOLOS -->
+
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- CABECALHO -->
+
+<main id="conteudo" class="site">
+<!-- SECOES -->
+</main>
+
+<!-- Barra do conceito: ferramenta da página de avaliação, não faz parte do site -->
+<details class="conceito" data-conceito open>
+  <summary class="conceito-sum"><span class="conceito-sum-t">Conceito</span><span class="sr"> · ferramentas de avaliação</span></summary>
+  <div class="conceito-corpo">
+    <button type="button" class="conceito-btn" data-pausar aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-pausa"/></svg>Pausar movimento</button>
+    <!-- CONCEITO-LINKS -->
+    <button type="button" class="conceito-fechar" data-conceito-fechar><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>Fechar</button>
+  </div>
+</details>
+<script>
+  // No celular a barra do conceito começa recolhida (só uma etiqueta no canto), para não cobrir o site.
+  // Aberta, ela tem um botão Fechar que recolhe e devolve o foco à etiqueta.
+  try {
+    var cc = document.querySelector("[data-conceito]");
+    if (matchMedia("(max-width: 760px)").matches) cc.open = false;
+    cc.querySelector("[data-conceito-fechar]").addEventListener("click", function () {
+      cc.open = false;
+      cc.querySelector("summary").focus();
+    });
+  } catch (e) {}
+</script>
+
+<p class="aviso" data-aviso role="status" aria-live="polite"></p>
+<p class="sr" data-anuncio aria-live="polite"></p>
+
+<script src="pagina.js"></script>
+<!-- SCRIPTS-SECOES -->
+<!-- SCRIPT-EXTRA -->
+</body>
+</html>

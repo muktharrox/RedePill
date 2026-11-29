@@ -1,53 +1,76 @@
 <!-- SEÇÃO 5 · ELE E ELA · dono: agente da seção 5. Montado por montar.py. -->
 <section class="prancha" id="s5" data-secao="5"
-  data-funcao="Um site, duas linhas. O alternador troca tudo."
-  data-instrucao="Toque em Ele ou Ela.">
+  data-funcao="A porta do site. Ele e Ela aparecem juntos, e a pessoa escolhe a linha."
+  data-instrucao="Toque em Entrar na linha Ele ou Ela. Os dois cartões têm a mesma cor; a diferença é a letra do título.">
 
-  <!-- Notas da prancha. A moldura (pagina.js) move este bloco para o pé da prancha.
-       Escreva aqui o que mudou e o que você não conseguiu verificar. Frases curtas. -->
+  <!-- Notas da prancha. A moldura (pagina.js) move este bloco para o pé da prancha. -->
   <div class="prancha-notas">
     <div class="nota-bloco" data-notas="mudou">
       <h3>O que mudou</h3>
       <ul>
-        <li>Ainda nada. Este palco é o da versão anterior.</li>
+        <li>A seção virou a porta do site: Ele e Ela aparecem juntos, com o mesmo tamanho, e nenhum vem escolhido.</li>
+        <li>A porta fica sempre em fundo névoa com texto tinta, mesmo quando você troca o cuidado.</li>
+        <li>Ele e Ela: a diferença é a letra dos títulos (decidido em 29/11/2026). Os dois cartões têm a mesma cor e cada um mantém a sua letra.</li>
+        <li>Saíram o alternador, a cápsula solta, a cortina da seção e as frases antigas.</li>
+        <li>Retratos novos em fundo cinza claro. As pessoas das fotos são geradas por IA. No site final, só entra foto real autorizada.</li>
+        <li>Abaixo das entradas: os 3 cuidados disponíveis, a linha "Em breve" e o link "Não sabe qual escolher?".</li>
       </ul>
     </div>
     <div class="nota-bloco" data-notas="nao-verificado">
       <h3>Não verificado</h3>
       <ul>
-        <li>O palco ainda não segue o sistema de temas.</li>
+        <li>Os títulos ainda não passaram pela advogada.</li>
+        <li>Leitura com letra ampliada a 200% e no alto contraste do Windows.</li>
+        <li>Tempo de carga dos retratos em 4G.</li>
       </ul>
     </div>
   </div>
 
-  <div class="palco palco-ee" data-palco="ee">
-    <div class="alternador alternador-grande" role="group" aria-label="Linha do site">
-      <button type="button" data-linha-btn="ele" aria-pressed="true">Ele</button>
-      <button type="button" data-linha-btn="ela" aria-pressed="false">Ela</button>
+  <div class="palco papel-porta s5-porta" data-palco="porta">
+    <h3 class="s5-pergunta">Qual linha você quer conhecer?</h3>
+
+    <div class="s5-entradas">
+      <article class="s5-entrada" data-entrada="ele" aria-labelledby="s5-ele-t">
+        <div class="s5-foto">
+          <img src="midia/s5-retrato-ele-640.webp"
+            srcset="midia/s5-retrato-ele-320.webp 320w, midia/s5-retrato-ele-640.webp 640w"
+            sizes="(max-width: 700px) 76px, 200px"
+            width="640" height="960" decoding="async"
+            alt="Homem de uns 45 anos, de camiseta cinza, sorrindo de leve">
+        </div>
+        <div class="s5-texto">
+          <p class="s5-rotulo">Para Ele <span class="s5-escolhida" hidden>· escolhida</span></p>
+          <h4 class="s5-tit" id="s5-ele-t">Cabelo, sono e vida sexual.</h4>
+          <p class="s5-apoio">Consulta online com médico. Avaliação por R$ 79.</p>
+        </div>
+        <button type="button" class="s5-btn" data-s5-linha="ele">Entrar na linha Ele</button>
+      </article>
+
+      <article class="s5-entrada" data-entrada="ela" aria-labelledby="s5-ela-t">
+        <div class="s5-foto">
+          <img src="midia/s5-retrato-ela-640.webp"
+            srcset="midia/s5-retrato-ela-320.webp 320w, midia/s5-retrato-ela-640.webp 640w"
+            sizes="(max-width: 700px) 76px, 200px"
+            width="640" height="960" decoding="async"
+            alt="Mulher de uns 50 anos, de cabelo ondulado com fios grisalhos e blusa mostarda, sorrindo">
+        </div>
+        <div class="s5-texto">
+          <p class="s5-rotulo">Para Ela <span class="s5-escolhida" hidden>· escolhida</span></p>
+          <h4 class="s5-tit" id="s5-ela-t">Cabelo, sono e vida sexual.</h4>
+          <p class="s5-apoio">Consulta online com médico. Avaliação por R$ 79.</p>
+        </div>
+        <button type="button" class="s5-btn" data-s5-linha="ela">Entrar na linha Ela</button>
+      </article>
     </div>
-    <div class="ee-lado ee-ele">
-      <div class="ee-texto">
-        <p class="rotulo">PARA ELE</p>
-        <p class="tit-palco ee-titulo-ele">SEM PIQUE,<br>SEM SONO,<br>SEM LIBIDO?</p>
-        <p class="frase-palco">Fale com um médico.</p>
-        <button type="button" class="btn btn-lima" data-exemplo>Ver linha Ele</button>
-      </div>
-      <div class="arco arco-ele">
-        <img src="escolhidas/r-retrato-ele.jpg" width="896" height="1200" loading="lazy" alt="Retrato de um homem de camiseta cinza, sorrindo de leve, sobre fundo azul">
-        <span class="pilula pilula-flutua" aria-hidden="true"></span>
-      </div>
-    </div>
-    <div class="ee-lado ee-ela">
-      <div class="ee-texto">
-        <p class="rotulo">PARA ELA</p>
-        <p class="tit-palco ee-titulo-ela">Não é frescura.<br>É o seu corpo mudando.</p>
-        <p class="frase-palco">Um médico escuta o seu caso.</p>
-        <button type="button" class="btn btn-ameixa" data-exemplo>Ver linha Ela</button>
-      </div>
-      <div class="arco arco-ela">
-        <img src="escolhidas/r-retrato-ela.jpg" width="896" height="1200" loading="lazy" alt="Retrato de uma mulher de cabelo grisalho ondulado e blusa mostarda, sorrindo, sobre fundo creme">
-        <span class="pilula pilula-flutua" aria-hidden="true"></span>
-      </div>
+
+    <div class="s5-rodape">
+      <ul class="s5-cuidados" aria-label="Cuidados disponíveis">
+        <li><img src="midia/s5-mini-m1.webp" width="240" height="320" loading="lazy" decoding="async" alt=""><span>Cabelo</span></li>
+        <li><img src="midia/s5-mini-m2.webp" width="240" height="320" loading="lazy" decoding="async" alt=""><span>Vida sexual</span></li>
+        <li><img src="midia/s5-mini-m3.webp" width="240" height="320" loading="lazy" decoding="async" alt=""><span>Sono e mente</span></li>
+      </ul>
+      <p class="s5-breve">Em breve: Energia e hormônios, Peso</p>
+      <button type="button" class="s5-link" data-exemplo="Exemplo. No site real, mostra uma ajuda curta para escolher a linha.">Não sabe qual escolher?</button>
     </div>
   </div>
 </section>

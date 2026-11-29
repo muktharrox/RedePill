@@ -1,48 +1,269 @@
 /* Seção 4 · IA e médico · dono: agente da seção 4.
-   Código antigo, só separado de pagina.css. Ainda usa tokens LEGADO (--marca, --acento...)
-   e seletores sem #s4. Ao reescrever: comece todo seletor por #s4 e use os tokens do contrato. */
+   Papel: bastidor. Fundo tinta #101114 em todos os mundos e nas duas linhas.
+   O mundo entra só como cor da luz, dos vistos e do rótulo (--s4-cor), no padrão atrás do vidro e no nome do rótulo.
+   Camadas da cena (contexto em .s4-cena): padrão 0, vidro de trás 1, luz 2, cópias que voam 3, vidro da frente 4, crachá 5.
+   Só transform e opacity se movem. */
 
-.palco-ia { --foco: var(--acento); }
+#s4 .s4-palco {
+  --s4-cor: var(--mundo-luz);
+  --s4-ar: 2.065; /* proporção do recorte do vidro (midia/s4-tunel.webp) */
+  --foco: var(--s4-cor);
+  background: #101114;
+  color: #FFFFFF;
+  padding: clamp(24px, 4.2vw, 56px);
+}
+html[data-mundo="sono"] #s4 .s4-palco { --s4-cor: #9B85FF; }
+#s4 [hidden] { display: none !important; }
+#s4 .s4-rotulo-mundo { white-space: nowrap; }
 
-.palco-ia { background: var(--tinta); color: #fff; padding: clamp(28px, 4.4vw, 64px); }
-.palco-ia .rotulo { color: var(--acento); margin-bottom: 16px; }
-.ia-texto { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 24px 48px; align-items: end; }
-.vistos { display: grid; gap: 12px; }
-.vistos li { display: flex; align-items: center; gap: 12px; font-size: 18px; }
-.vistos .ic { width: 28px; height: 28px; padding: 5px; border-radius: 50%; background: var(--acento); color: var(--tinta); stroke-width: 2.4; }
-.cena { position: relative; margin-top: clamp(32px, 4vw, 56px); display: grid; grid-template-columns: 1.35fr 1fr 1fr 1fr; gap: 16px; height: 320px; }
-.zona { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; padding-bottom: 4px; }
-.zona-leg { font-size: 16px; color: rgba(255, 255, 255, 0.78); text-align: center; }
-.zona-respostas, .zona-resumo { border-radius: 20px; background: rgba(255, 255, 255, 0.04); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08); padding-bottom: 14px; }
-.zona-ia { justify-content: center; }
-.tunel {
-  position: relative; width: 100%; max-width: 230px; height: 108px; border-radius: 999px;
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0.05) 50%, rgba(255, 255, 255, 0.14));
-  box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.45), inset 0 10px 18px rgba(255, 255, 255, 0.1);
-  overflow: hidden;
+/* ---------- Cabeçalho do palco ---------- */
+#s4 .s4-cab {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: 28px clamp(32px, 4vw, 64px);
+  align-items: start;
 }
-.tunel::before { content: ""; position: absolute; left: 12%; right: 12%; top: 12%; height: 14%; border-radius: 999px; background: rgba(255, 255, 255, 0.35); }
-.tunel-luz { position: absolute; inset: 0; background: radial-gradient(ellipse 55% 60% at 50% 55%, rgba(255, 255, 255, 0.26), rgba(255, 255, 255, 0.06) 50%, transparent 72%); animation: respira 7s ease-in-out infinite; }
-@keyframes respira { 0%, 100% { opacity: 0.45; transform: scale(0.92); } 50% { opacity: 0.9; transform: scale(1.04); } }
-.cartas { position: absolute; inset: 0; pointer-events: none; z-index: 3; }
-.carta {
-  position: absolute; left: 0; top: 0; width: 78px; height: 54px; margin: -27px 0 0 -39px;
-  border-radius: 9px; background: #fff; padding: 9px 10px; display: grid; align-content: start; gap: 6px;
-  box-shadow: 0 10px 18px -8px rgba(0, 0, 0, 0.55);
-  will-change: transform;
+#s4 .s4-rotulo-linha { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
+#s4 .s4-rotulo {
+  font-size: 16px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; line-height: 1.3;
+  color: var(--s4-cor);
 }
-.carta i { display: block; height: 5px; border-radius: 3px; background: #D3D7DF; }
-.carta i:first-child { width: 46%; background: var(--marca); }
-.carta i:nth-child(2) { width: 88%; }
-.carta i:nth-child(3) { width: 64%; }
-.cracha-ia { width: 172px; margin-bottom: 14px; }
+#s4 .s4-selo-linha {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 64px; min-height: 32px; padding: 0 16px; border-radius: 999px;
+  box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.72);
+  color: #FFFFFF; font-size: 16px; font-weight: 700; line-height: 1;
+}
+#s4 .s4-tit {
+  margin-top: 16px;
+  font-size: clamp(34px, 3.4vw, 48px); line-height: 1.04; letter-spacing: -0.025em;
+  color: #FFFFFF;
+}
+#s4 .s4-tit-l { display: block; }
+#s4 .s4-tit em { font-style: normal; }
+html[data-linha="ela"] #s4 .s4-tit em { font-style: italic; font-synthesis: style; }
+#s4 .s4-apoio { margin-top: 14px; max-width: 42ch; font-size: 18px; line-height: 1.45; color: rgba(255, 255, 255, 0.88); }
 
-/* Responsivo e movimento desta seção */
-@media (max-width: 1100px) {
-  .cena { grid-template-columns: 1.2fr 0.9fr 1fr 1fr; }
+#s4 .s4-vistos { display: grid; gap: 12px; }
+#s4 .s4-vistos li { display: flex; align-items: flex-start; gap: 12px; font-size: 18px; line-height: 1.4; }
+#s4 .s4-visto {
+  flex: none; display: grid; place-items: center;
+  width: 28px; height: 28px; margin-top: -1px; border-radius: 50%;
+  background: var(--s4-cor); color: #101114;
 }
-@media (max-width: 900px) {
-  .ia-texto { grid-template-columns: 1fr; }
-  .cena { grid-template-columns: 1fr; grid-template-rows: 190px 140px 150px 250px; height: auto; gap: 12px; }
-  .tunel { width: 108px; height: 140px; max-width: none; border-radius: 999px; }
+#s4 .s4-visto .ic { width: 18px; height: 18px; stroke-width: 2.8; }
+#s4 .s4-faixa {
+  margin-top: 20px; padding: 12px 18px; border-radius: 14px;
+  box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.5);
+  font-size: 16px; font-weight: 600; line-height: 1.45;
+}
+#s4 .s4-gaveta { margin-top: 6px; }
+#s4 .s4-gaveta summary {
+  display: inline-flex; align-items: center; gap: 10px;
+  min-height: 44px; padding-right: 8px; cursor: pointer; list-style: none;
+  font-size: 17px; font-weight: 700;
+}
+#s4 .s4-gaveta summary::-webkit-details-marker { display: none; }
+#s4 .s4-mais { display: grid; place-items: center; width: 24px; height: 24px; transition: transform var(--t-medio) var(--saida); }
+#s4 .s4-mais .ic { width: 20px; height: 20px; stroke-width: 2.4; }
+#s4 .s4-gaveta[open] .s4-mais { transform: rotate(45deg); }
+#s4 .s4-gaveta p { padding: 0 0 4px 34px; max-width: 46ch; font-size: 17px; line-height: 1.45; color: rgba(255, 255, 255, 0.88); }
+
+/* ---------- Botão Repetir (acima da cena) ---------- */
+#s4 .s4-barra { display: flex; justify-content: flex-end; margin-top: clamp(16px, 2vw, 24px); min-height: 44px; }
+#s4 .s4-repetir {
+  display: inline-flex; align-items: center; gap: 8px;
+  min-height: 44px; padding: 0 18px; border-radius: 999px;
+  box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.5);
+  color: #FFFFFF; font-size: 16px; font-weight: 700; white-space: nowrap;
+  transition: background-color var(--t-rapido);
+}
+#s4 .s4-repetir:hover { background: rgba(255, 255, 255, 0.08); }
+
+/* ---------- Cena: 3 estações numeradas ---------- */
+#s4 .s4-cena { position: relative; isolation: isolate; margin-top: 12px; }
+#s4 .s4-estacoes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+#s4 .s4-est { display: grid; grid-template-rows: 300px auto; justify-items: center; gap: 18px; min-width: 0; }
+#s4 .s4-vis { position: relative; width: 100%; height: 100%; }
+#s4 .s4-leg { display: flex; align-items: baseline; gap: 10px; font-size: 22px; font-weight: 800; line-height: 1.25; letter-spacing: -0.01em; }
+#s4 .s4-n { font-variant-numeric: tabular-nums; }
+#s4 .s4-leg-mais { display: none; }
+
+/* Estação 1: cartões de exemplo (os originais ficam a 60% depois que as cópias saem) */
+#s4 .s4-cartao {
+  --r: 0deg;
+  position: absolute; width: 220px; padding: 14px 16px 16px;
+  display: grid; gap: 6px; justify-items: start;
+  border-radius: 16px; background: #FFFFFF; color: #101114;
+  box-shadow: 0 18px 30px -16px rgba(0, 0, 0, 0.75);
+  transform: rotate(var(--r));
+}
+/* Os originais ficam a 60% com um véu tinta por cima (o cartão continua opaco: um não aparece através do outro) */
+#s4 .s4-cartao::after {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  background: #101114; opacity: 0.4;
+  transition: opacity var(--t-lento) var(--saida-suave);
+}
+#s4 .s4-cartao:nth-child(1) { --r: -5deg; left: 3%; top: 4px; }
+#s4 .s4-cartao:nth-child(2) { --r: -2deg; left: 19%; top: 92px; }
+#s4 .s4-cartao:nth-child(3) { --r: 3deg; left: 35%; top: 180px; }
+#s4 .s4-etq { padding: 1px 10px; border-radius: 999px; background: #E6E9EF; font-size: 16px; font-weight: 600; line-height: 1.45; }
+#s4 .s4-cartao-t { font-size: 18px; font-weight: 800; line-height: 1.2; letter-spacing: -0.01em; }
+#s4 .s4-cartao-ic { display: none; position: absolute; top: 12px; right: 12px; width: 24px; height: 24px; color: var(--mundo-escura); stroke-width: 2; }
+html[data-mundo="cabelo"] #s4 .s4-cartao-ic,
+html[data-mundo="vida"] #s4 .s4-cartao-ic,
+html[data-mundo="sono"] #s4 .s4-cartao-ic { display: block; }
+html[data-mundo="vida"] #s4 .s4-cartao-ic { fill: currentColor; }
+#s4 .s4-barras { display: grid; gap: 6px; width: 100%; margin-top: 2px; }
+#s4 .s4-barras i { display: block; height: 8px; border-radius: 4px; background: #D3D7DF; }
+#s4 .s4-barras i:nth-child(1) { width: 88%; }
+#s4 .s4-barras i:nth-child(2) { width: 62%; }
+
+/* Estação 2: padrão do mundo, vidro em 2 camadas e a luz entre elas */
+#s4 .s4-vis-ia { display: grid; place-items: center; }
+#s4 .s4-padrao { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; color: var(--mundo-luz); opacity: 0.34; pointer-events: none; }
+#s4 .s4-padrao g { display: none; }
+html[data-mundo="cabelo"] #s4 .s4-p-cabelo,
+html[data-mundo="vida"] #s4 .s4-p-vida,
+html[data-mundo="sono"] #s4 .s4-p-sono { display: inline; }
+#s4 .s4-tunel { position: relative; width: min(100%, 390px); aspect-ratio: var(--s4-ar); }
+#s4 .s4-vidro, #s4 .s4-luz { position: absolute; left: 0; top: 0; width: 100%; height: 100%; max-width: none; }
+#s4 .s4-vidro-tras { z-index: 1; }
+#s4 .s4-luz { z-index: 2; pointer-events: none; mix-blend-mode: screen; }
+#s4 .s4-vidro-frente { z-index: 4; opacity: 0.72; pointer-events: none; }
+#s4 .s4-luz-in {
+  position: absolute; inset: 8% 10%;
+  border-radius: 999px;
+  background: radial-gradient(ellipse 50% 50% at 50% 50%, var(--mundo-luz) 0%, color-mix(in srgb, var(--mundo-luz) 45%, transparent) 42%, transparent 72%);
+  opacity: 0.5;
+}
+
+/* Estação 3: crachá de exemplo e o resumo encostado nele */
+#s4 .s4-vis-medico { display: flex; flex-direction: column; align-items: center; padding-top: 18px; }
+#s4 .s4-cracha {
+  position: relative; z-index: 5; /* acima das cópias: elas deslizam por baixo dele até a pilha */
+  width: 250px; padding: 22px 16px 14px;
+  display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 10px 14px; align-items: center;
+  border-radius: 16px; background: #FFFFFF; color: #101114;
+  box-shadow: 0 22px 36px -20px rgba(0, 0, 0, 0.8);
+}
+#s4 .s4-clipe {
+  position: absolute; top: -14px; left: 50%; width: 30px; height: 26px; margin-left: -15px;
+  border-radius: 6px 6px 5px 5px; background: linear-gradient(180deg, #D5D9DF, #9CA2AE);
+}
+#s4 .s4-clipe::after { content: ""; position: absolute; left: 50%; top: 8px; width: 12px; height: 6px; margin-left: -6px; border-radius: 3px; background: #101114; opacity: 0.8; }
+#s4 .s4-silhueta { position: relative; width: 64px; height: 64px; border-radius: 12px; background: #E7E9EE; overflow: hidden; }
+#s4 .s4-silhueta::before { content: ""; position: absolute; left: 50%; top: 12px; width: 22px; height: 24px; margin-left: -11px; border-radius: 50%; background: #9CA2AE; }
+#s4 .s4-silhueta::after { content: ""; position: absolute; left: 50%; bottom: -16px; width: 48px; height: 38px; margin-left: -24px; border-radius: 50% 50% 0 0; background: #9CA2AE; }
+#s4 .s4-cracha-txt { display: grid; gap: 2px; }
+#s4 .s4-cracha-nome { font-size: 18px; font-weight: 800; line-height: 1.15; }
+#s4 .s4-cracha-crm { font-size: 16px; font-weight: 600; color: #3B404B; }
+#s4 .s4-cracha-faixa {
+  grid-column: 1 / -1; padding: 3px 12px; border-radius: 999px;
+  background: #E6E9EF; font-size: 16px; font-weight: 700; line-height: 1.45; text-align: center;
+}
+#s4 .s4-resumo { position: relative; width: 196px; height: 124px; margin-top: -4px; }
+#s4 .s4-folha, #s4 .s4-copia {
+  display: grid; align-content: start; gap: 8px;
+  padding: 16px 18px; border-radius: 12px; background: #FFFFFF;
+}
+#s4 .s4-folha {
+  position: absolute; left: 0; width: 196px; height: 108px;
+  box-shadow: 0 1px 0 #B9BEC7, 0 12px 22px -14px rgba(0, 0, 0, 0.8);
+}
+#s4 .s4-folha:nth-child(1) { top: 16px; }
+#s4 .s4-folha:nth-child(2) { top: 8px; }
+#s4 .s4-folha:nth-child(3) { top: 0; }
+#s4 .s4-folha i, #s4 .s4-copia i { display: block; height: 8px; border-radius: 4px; background: #D3D7DF; }
+#s4 .s4-folha i:nth-child(1), #s4 .s4-copia i:nth-child(1) { width: 46%; background: #8E94A0; }
+#s4 .s4-folha i:nth-child(2), #s4 .s4-copia i:nth-child(2) { width: 88%; }
+#s4 .s4-folha i:nth-child(3), #s4 .s4-copia i:nth-child(3) { width: 64%; }
+
+/* Cópias que voam (escondidas do leitor de tela). Tamanho e posição vêm de s4.js. */
+#s4 .s4-voo { position: absolute; inset: 0; z-index: 3; pointer-events: none; }
+#s4 .s4-copia {
+  position: absolute; left: 0; top: 0; opacity: 0;
+  box-shadow: 0 12px 22px -12px rgba(0, 0, 0, 0.8);
+  will-change: transform, opacity;
+}
+
+#s4 .s4-fim {
+  margin-top: 26px; text-align: center; font-size: 18px; line-height: 1.45; color: rgba(255, 255, 255, 0.88);
+  transition: opacity var(--t-lento) var(--saida-suave);
+}
+
+/* ---------- Estados da demonstração (sem JS e sem movimento: quadro final) ---------- */
+#s4 .s4-cena.s4-inicio .s4-cartao::after { opacity: 0; }
+#s4 .s4-cena.s4-inicio .s4-folha,
+#s4 .s4-cena .s4-folha.s4-espera { opacity: 0; }
+#s4 .s4-cena.s4-inicio .s4-fim,
+#s4 .s4-cena.s4-voando .s4-fim { opacity: 0; }
+#s4 .s4-cena.s4-inicio .s4-luz-in { opacity: 0.3; }
+
+/* ---------- Telas médias ---------- */
+@media (max-width: 1180px) {
+  #s4 .s4-cartao { width: 196px; }
+  #s4 .s4-cartao:nth-child(2) { left: 14%; }
+  #s4 .s4-cartao:nth-child(3) { left: 26%; }
+}
+@media (max-width: 1000px) and (min-width: 761px) {
+  #s4 .s4-cab { grid-template-columns: 1fr; }
+  #s4 .s4-estacoes { gap: 12px; }
+  #s4 .s4-cartao { width: 170px; }
+  #s4 .s4-etq { display: none; }
+  #s4 .s4-cracha { width: 210px; grid-template-columns: 48px minmax(0, 1fr); }
+  #s4 .s4-silhueta { width: 48px; height: 48px; }
+  #s4 .s4-leg { font-size: 19px; }
+}
+
+/* ---------- Celular: o mesmo percurso, de cima para baixo ---------- */
+@media (max-width: 760px) {
+  #s4 .s4-palco { padding: 24px 20px 28px; }
+  #s4 .s4-cab { grid-template-columns: 1fr; gap: 24px; }
+  #s4 .s4-tit { font-size: 34px; }
+  #s4 .s4-vistos li { font-size: 17px; }
+  #s4 .s4-barra { justify-content: flex-start; margin-top: 20px; }
+  #s4 .s4-cena { margin-top: 14px; }
+
+  #s4 .s4-estacoes { grid-template-columns: 1fr; gap: 8px; }
+  #s4 .s4-est { grid-template-rows: none; grid-template-columns: 124px minmax(0, 1fr); align-items: center; justify-items: start; gap: 16px; }
+  #s4 .s4-est-1 .s4-vis { height: 84px; }
+  #s4 .s4-est-2 .s4-vis { height: 100px; }
+  #s4 .s4-est-3 .s4-vis { height: 96px; }
+  #s4 .s4-leg { font-size: 17px; font-weight: 700; line-height: 1.35; letter-spacing: 0; gap: 8px; }
+  #s4 .s4-leg-mais { display: inline; font-weight: 500; }
+
+  #s4 .s4-cartao { width: 82px; padding: 9px 9px 10px; border-radius: 9px; gap: 0; box-shadow: 0 10px 16px -10px rgba(0, 0, 0, 0.8); }
+  #s4 .s4-cartao:nth-child(1) { left: 0; top: 2px; }
+  #s4 .s4-cartao:nth-child(2) { left: 18px; top: 22px; }
+  #s4 .s4-cartao:nth-child(3) { left: 38px; top: 42px; }
+  #s4 .s4-etq, #s4 .s4-cartao-t { display: none; }
+  #s4 .s4-cartao-ic { top: 5px; right: 5px; width: 14px; height: 14px; }
+  #s4 .s4-barras { gap: 5px; margin: 0; }
+  #s4 .s4-barras i { height: 6px; border-radius: 3px; }
+  #s4 .s4-barras i:nth-child(1) { width: 70%; }
+
+  /* O vidro fica em pé: cada camada gira sozinha, para as cópias continuarem passando entre elas */
+  #s4 .s4-tunel { width: calc(100px / var(--s4-ar)); height: 100px; aspect-ratio: auto; }
+  #s4 .s4-vidro, #s4 .s4-luz {
+    left: 50%; top: 50%; width: 100px; height: calc(100px / var(--s4-ar));
+    transform: translate(-50%, -50%) rotate(90deg);
+  }
+
+  #s4 .s4-vis-medico { padding-top: 10px; }
+  #s4 .s4-cracha { width: 76px; padding: 12px 8px 8px; grid-template-columns: 1fr; justify-items: center; gap: 0; border-radius: 9px; }
+  #s4 .s4-clipe { top: -9px; width: 20px; height: 16px; margin-left: -10px; }
+  #s4 .s4-clipe::after { top: 5px; width: 8px; height: 4px; margin-left: -4px; }
+  #s4 .s4-silhueta { width: 30px; height: 30px; border-radius: 7px; }
+  #s4 .s4-silhueta::before { top: 5px; width: 11px; height: 12px; margin-left: -5.5px; }
+  #s4 .s4-silhueta::after { bottom: -8px; width: 24px; height: 19px; margin-left: -12px; }
+  #s4 .s4-cracha-txt, #s4 .s4-cracha-faixa { display: none; }
+  #s4 .s4-resumo { width: 64px; height: 42px; margin-top: -2px; }
+  #s4 .s4-folha, #s4 .s4-copia { padding: 7px 8px; gap: 4px; border-radius: 6px; }
+  #s4 .s4-folha { width: 64px; height: 34px; }
+  #s4 .s4-folha:nth-child(1) { top: 8px; }
+  #s4 .s4-folha:nth-child(2) { top: 4px; }
+  #s4 .s4-folha i, #s4 .s4-copia i { height: 4px; border-radius: 2px; }
+
+  #s4 .s4-fim { margin-top: 12px; font-size: 16px; text-align: left; }
 }

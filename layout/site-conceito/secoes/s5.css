@@ -1,47 +1,183 @@
-/* Seção 5 · Ele e Ela · dono: agente da seção 5.
-   Código antigo, só separado de pagina.css. Ainda usa tokens LEGADO (--marca, --acento...)
-   e seletores sem #s5. Ao reescrever: comece todo seletor por #s5 e use os tokens do contrato. */
+/* Seção 5 · Ele e Ela (a porta do site) · dono: agente da seção 5.
+   A porta é sempre neutra e parada: névoa #F2F4F7 com texto tinta. Não usa nenhum token de mundo.
+   Cada cartão mostra SEMPRE a letra da sua linha, seja qual for a linha ativa da página.
+   Os dois cartões têm a mesma cor; só a letra do título muda (Letra, decidido em 29/11/2026). */
 
-html[data-linha="ele"] .palco-ee { --foco: var(--acento); }
-/* Cores do alternador grande (antes eram da moldura) */
-.alternador-grande button[aria-pressed="true"][data-linha-btn="ele"] { background: var(--lima); color: var(--tinta); }
-.alternador-grande button[aria-pressed="true"][data-linha-btn="ela"] { background: var(--tangerina); color: var(--ameixa); }
-
-.palco-ee { background: var(--ee-fundo); min-height: 620px; padding: clamp(24px, 3vw, 40px) clamp(24px, 5vw, 72px) 0; display: grid; grid-template-rows: auto 1fr; }
-.alternador-grande { justify-self: center; padding: 5px; box-shadow: none; }
-html[data-linha="ele"] .alternador-grande { background: rgba(255, 255, 255, 0.14); }
-html[data-linha="ela"] .alternador-grande { background: rgba(75, 29, 107, 0.08); }
-.alternador-grande button { min-height: 60px; min-width: 120px; font-size: 26px; font-weight: 800; letter-spacing: -0.02em; }
-html[data-linha="ele"] .alternador-grande button[aria-pressed="false"] { color: #fff; }
-html[data-linha="ela"] .alternador-grande button[aria-pressed="false"] { color: var(--ameixa); }
-.ee-lado { display: none; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: 24px 40px; align-items: end; }
-html[data-linha="ele"] .ee-ele, html[data-linha="ela"] .ee-ela { display: grid; }
-.ee-texto { align-self: center; padding-block: 32px 48px; }
-.ee-ele { color: #fff; }
-.ee-ele .rotulo { color: var(--lima); }
-.ee-ela { color: var(--ameixa); }
-.ee-ela .rotulo { color: #A8461A; }
-.ee-texto .tit-palco { margin-top: 16px; font-size: clamp(38px, 4.8vw, 70px); }
-.ee-titulo-ele { text-transform: uppercase; font-stretch: 105%; line-height: 0.94; }
-.ee-texto .frase-palco { margin-top: 18px; }
-.ee-ela .frase-palco { color: #3E2650; }
-.ee-texto .btn { margin-top: 28px; }
-.arco { position: relative; justify-self: center; width: min(400px, 100%); aspect-ratio: 0.78; border-radius: 999px 999px 0 0; }
-.arco img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%; border-radius: inherit; }
-.arco-ele { background: #0E53F0; box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.22); }
-.arco-ela { background: #FBF0DE; box-shadow: 0 0 0 2px rgba(255, 138, 61, 0.45); }
-.arco-ele img { -webkit-mask-image: linear-gradient(180deg, #000 0, #000 100%); }
-.pilula-flutua { position: absolute; z-index: 2; right: -6%; top: 12%; --pw: 120px; animation: flutua-gira 8s ease-in-out infinite; }
-@keyframes flutua-gira { 0%, 100% { transform: rotate(-24deg) translateY(0); } 50% { transform: rotate(-18deg) translateY(-12px); } }
-
-/* Responsivo e movimento desta seção */
-@media (max-width: 900px) {
-  .palco-ee { min-height: 0; }
-  .ee-lado { grid-template-columns: 1fr; }
-  html[data-linha="ele"] .ee-ele, html[data-linha="ela"] .ee-ela { display: grid; }
-  .ee-texto { padding-block: 24px 8px; }
-  .arco { width: min(300px, 82%); }
+#s5 .s5-porta {
+  --s5-tinta: #101114;
+  --s5-nevoa: #F2F4F7;
+  --s5-texto-2: #474C58;
+  --s5-arco: #DBDFE6;
+  --s5-raio: 24px;
+  --foco: #101114;
+  container-type: inline-size;
+  background: var(--s5-nevoa);
+  color: var(--s5-tinta);
+  padding: clamp(28px, 4vw, 56px) clamp(16px, 4vw, 56px) clamp(32px, 4vw, 52px);
+  font-family: "Archivo", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
-@media (max-width: 560px) {
-  .alternador-grande button { min-width: 100px; font-size: 22px; min-height: 52px; }
+
+/* Título principal: a voz da porta, sem linha */
+#s5 .s5-pergunta {
+  margin: 0 0 clamp(24px, 3vw, 36px);
+  font-size: clamp(32px, 4.2vw, 58px);
+  font-weight: 800; font-stretch: 100%; font-variation-settings: "wdth" 100;
+  letter-spacing: -0.03em; line-height: 1.02;
+  text-align: center; text-wrap: balance;
+}
+
+/* ---------- As duas entradas ---------- */
+#s5 .s5-entradas {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(16px, 2vw, 28px);
+  max-width: 1240px; margin-inline: auto;
+}
+
+#s5 .s5-entrada {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-rows: auto auto auto 1fr;
+  grid-template-areas: "rotulo foto" "tit foto" "apoio foto" "btn foto";
+  column-gap: clamp(20px, 2vw, 28px);
+  padding: clamp(24px, 2.4vw, 32px);
+  border-radius: var(--s5-raio);
+  background: #FFFFFF;
+  color: var(--s5-tinta);
+  /* Contorno real de 1 px: continua visível no alto contraste do Windows */
+  border: 1px solid transparent;
+  box-shadow: 0 0 0 1px rgba(16, 17, 20, 0.3);
+  cursor: pointer;
+  transition: box-shadow 160ms ease, background-color 160ms ease;
+}
+#s5 .s5-texto { display: contents; }
+
+#s5 .s5-rotulo {
+  grid-area: rotulo; align-self: end;
+  display: flex; align-items: center; flex-wrap: wrap; gap: 0 8px;
+  margin: 0 0 12px;
+  font-size: 16px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; line-height: 1.3;
+}
+#s5 .s5-escolhida { letter-spacing: 0.04em; text-transform: none; font-weight: 600; color: var(--s5-texto-2); }
+#s5 .s5-escolhida[hidden] { display: none; }
+
+/* A letra de cada cartão. Não depende de html[data-linha]. */
+#s5 .s5-tit {
+  grid-area: tit;
+  margin: 0;
+  font-size: clamp(30px, 3vw, 44px);
+  text-wrap: balance;
+}
+#s5 .s5-entrada[data-entrada="ele"] .s5-tit {
+  font-stretch: 75%; font-weight: 800; font-variation-settings: "wdth" 75;
+  text-transform: uppercase; letter-spacing: -0.01em; line-height: 0.96;
+}
+#s5 .s5-entrada[data-entrada="ela"] .s5-tit {
+  font-stretch: 105%; font-weight: 700; font-variation-settings: "wdth" 105;
+  text-transform: none; letter-spacing: -0.03em; line-height: 1.02;
+}
+
+#s5 .s5-apoio {
+  grid-area: apoio;
+  margin: 14px 0 0;
+  font-size: 18px; line-height: 1.45; font-weight: 500;
+}
+
+/* Retrato em arco, fundo neutro claro */
+#s5 .s5-foto {
+  grid-area: foto; align-self: end;
+  width: clamp(156px, 14vw, 200px); aspect-ratio: 3 / 4;
+  border-radius: 999px 999px 14px 14px;
+  overflow: hidden;
+  background: var(--s5-arco);
+}
+#s5 .s5-foto img {
+  display: block; width: 100%; height: 100%;
+  object-fit: cover; object-position: 50% 18%;
+}
+
+/* Botão: o clique cobre o cartão inteiro pelo ::after, sem embrulhar o cartão num link */
+#s5 .s5-btn {
+  grid-area: btn; align-self: end; justify-self: start;
+  margin-top: 24px;
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 56px; min-width: 248px; padding: 0 28px;
+  border: 0; border-radius: 999px;
+  background: var(--s5-tinta); color: #FFFFFF;
+  font: inherit; font-size: 18px; font-weight: 700; letter-spacing: -0.005em; white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+#s5 .s5-btn::after { content: ""; position: absolute; inset: 0; border-radius: var(--s5-raio); }
+
+/* Cursor e foco: só realce de contorno de 2 px. Nada muda de tamanho nem de lugar. */
+#s5 .s5-entrada:hover,
+#s5 .s5-entrada:has(.s5-btn:focus-visible) { box-shadow: 0 0 0 2px var(--s5-tinta); }
+#s5 .s5-entrada:hover .s5-btn { background: #2C2F38; }
+#s5 .s5-btn:focus-visible {
+  outline: 2px solid var(--s5-tinta); outline-offset: 2px;
+  box-shadow: 0 0 0 2px #FFFFFF;
+  border-radius: 999px;
+}
+/* Entrada escolhida: contorno de 2 px mais um halo, e a palavra "escolhida" no rótulo */
+#s5 .s5-entrada.escolhida { box-shadow: 0 0 0 2px var(--s5-tinta), 0 0 0 7px rgba(16, 17, 20, 0.12); }
+
+/* ---------- Abaixo das entradas ---------- */
+#s5 .s5-rodape { margin-top: clamp(28px, 3.4vw, 44px); display: grid; justify-items: center; text-align: center; }
+#s5 .s5-cuidados {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(3, minmax(0, 148px));
+  gap: clamp(12px, 3vw, 40px); justify-content: center;
+}
+#s5 .s5-cuidados li { display: grid; justify-items: center; gap: 6px; }
+#s5 .s5-cuidados img {
+  display: block; width: clamp(84px, 9vw, 120px); height: auto; aspect-ratio: 3 / 4; object-fit: cover;
+  /* Funde a borda da miniatura na névoa do palco */
+  -webkit-mask-image: radial-gradient(closest-side, #000 82%, transparent 100%);
+  mask-image: radial-gradient(closest-side, #000 82%, transparent 100%);
+}
+#s5 .s5-cuidados span { font-size: 18px; font-weight: 700; line-height: 1.25; }
+#s5 .s5-breve { margin: 18px 0 0; font-size: 17px; color: var(--s5-texto-2); }
+#s5 .s5-link {
+  margin-top: 4px; min-height: 44px; padding: 0 8px;
+  border: 0; background: none; color: var(--s5-tinta);
+  font: inherit; font-size: 18px; font-weight: 700;
+  text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px;
+  cursor: pointer;
+}
+#s5 .s5-link:hover { text-decoration-thickness: 3px; }
+#s5 .s5-link:focus-visible { outline: 2px solid var(--s5-tinta); outline-offset: 2px; box-shadow: 0 0 0 2px #FFFFFF; border-radius: 8px; }
+
+
+/* ---------- Larguras menores ---------- */
+/* Palco estreito: uma entrada por linha, ainda com o arco ao lado */
+@container (max-width: 900px) {
+  #s5 .s5-entradas { grid-template-columns: minmax(0, 1fr); max-width: 680px; }
+}
+/* Celular: retrato redondo de 76 px ao lado do rótulo e do título; apoio e botão na largura toda */
+@container (max-width: 600px) {
+  #s5 .s5-pergunta { text-align: left; font-size: clamp(30px, 8.6vw, 40px); }
+  #s5 .s5-entradas { gap: 16px; }
+  #s5 .s5-entrada {
+    grid-template-columns: 76px minmax(0, 1fr);
+    grid-template-rows: auto auto auto auto;
+    grid-template-areas: "foto rotulo" "foto tit" "apoio apoio" "btn btn";
+    column-gap: 16px;
+    padding: 20px;
+  }
+  #s5 .s5-foto { align-self: start; width: 76px; height: 76px; aspect-ratio: auto; border-radius: 50%; }
+  #s5 .s5-foto img { object-position: 50% 22%; }
+  #s5 .s5-rotulo { align-self: start; margin-bottom: 6px; }
+  #s5 .s5-tit { font-size: clamp(26px, 7.4vw, 32px); }
+  #s5 .s5-apoio { font-size: 17px; margin-top: 12px; }
+  #s5 .s5-btn { justify-self: stretch; min-width: 0; min-height: 48px; margin-top: 18px; }
+  #s5 .s5-cuidados { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; width: 100%; }
+  #s5 .s5-cuidados span { font-size: 16px; }
+}
+
+/* Movimento: a porta é parada; com movimento pausado nem a troca de cor tem transição */
+html.sem-movimento #s5 .s5-entrada,
+html.sem-movimento #s5 .s5-btn { transition: none; }
+@media (prefers-reduced-motion: reduce) {
+  #s5 .s5-entrada, #s5 .s5-btn { transition: none; }
 }

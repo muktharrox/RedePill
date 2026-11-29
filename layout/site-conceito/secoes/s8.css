@@ -1,52 +1,174 @@
 /* Seção 8 · Fechamento · dono: agente da seção 8.
-   Código antigo, só separado de pagina.css. Ainda usa tokens LEGADO (--marca, --acento...)
-   e seletores sem #s8. Ao reescrever: comece todo seletor por #s8 e use os tokens do contrato. */
+   Três faixas: dúvidas (branca), chamada final (cor do mundo), rodapé legal (branco).
+   Todo seletor começa por #s8. Só tokens e classes do contrato (item 5); nada do bloco LEGADO.
+   A arte é posicionada por transform, em unidades do contêiner (cqw), para a troca de mundo animar só transform e opacity. */
 
-.faixa-final { --foco: var(--acento); }
-.medalhao { background: linear-gradient(180deg, var(--a) 12%, var(--b) 88%); }
+#s8 .s8-palco { background: #FFFFFF; color: #101114; }
 
-.palco-fim { background: #fff; color: var(--tinta); padding: clamp(24px, 4vw, 56px); }
-.duvidas { display: grid; grid-template-columns: minmax(0, 0.6fr) minmax(0, 1.4fr); gap: 24px 48px; align-items: start; }
-.sanfona { border-top: 1.5px solid #E1E4EA; }
-.sf-item { border-bottom: 1.5px solid #E1E4EA; }
-.sf-botao {
+/* ---------- Faixa 1 · Dúvidas ---------- */
+#s8 .s8-duvidas {
+  display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 24px 56px; align-items: start;
+  padding: clamp(32px, 4.4vw, 64px) clamp(24px, 4.4vw, 64px);
+}
+#s8 .s8-dtit { font-size: clamp(56px, 5.6vw, 84px); line-height: 0.92; letter-spacing: -0.03em; }
+#s8 .s8-sanfona { border-top: 1.5px solid #DADDE3; }
+#s8 .s8-item { border-bottom: 1.5px solid #DADDE3; }
+#s8 .s8-h { margin: 0; font: inherit; }
+#s8 .s8-q {
   width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; text-align: left;
-  min-height: 68px; padding: 10px 4px; font-size: clamp(18px, 1.6vw, 21px); font-weight: 700; letter-spacing: -0.01em;
+  min-height: 64px; padding: 10px 4px; color: #101114;
+  font-size: clamp(19px, 1.6vw, 22px); font-weight: 700; letter-spacing: -0.01em; line-height: 1.25;
 }
-.sf-ic { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: #EEF0F4; transition: transform var(--t-medio) var(--saida), background-color var(--t-medio); }
-.sf-botao[aria-expanded="true"] .sf-ic { transform: rotate(45deg); background: var(--acento); }
-.sf-painel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows var(--t-medio) var(--saida); }
-.sf-painel > div { overflow: hidden; }
-.sf-painel p { padding: 0 56px 22px 4px; font-size: 18px; color: #474C58; opacity: 0; transform: translateY(-6px); transition: opacity var(--t-medio) var(--saida), transform var(--t-medio) var(--saida); }
-.sf-item.aberto .sf-painel { grid-template-rows: 1fr; }
-.sf-item.aberto .sf-painel p { opacity: 1; transform: none; }
-.faixa-final {
-  position: relative; margin-top: clamp(32px, 4vw, 56px); border-radius: 24px; overflow: clip;
-  background: var(--marca); color: #fff;
-  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 24px;
-  padding: clamp(28px, 4vw, 56px); min-height: 360px;
+#s8 .s8-q:focus-visible { outline-offset: -3px; border-radius: 12px; }
+#s8 .s8-ic {
+  position: relative; flex: none; width: 40px; height: 40px; border-radius: 50%; background: #EEF0F4;
+  transition: background-color var(--t-rapido);
 }
-.faixa-texto .tit-palco { font-size: clamp(36px, 4vw, 58px); }
-.faixa-texto .frase-palco { margin-top: 12px; color: rgba(255, 255, 255, 0.9); }
-.faixa-texto .btn { margin-top: 28px; }
-.orbita { position: relative; height: 290px; }
-.medalhao {
-  position: absolute; left: 50%; top: 50%; width: 108px; height: 108px; margin: -54px 0 0 -54px;
-  border-radius: 50%; overflow: hidden;
-  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.92), 0 18px 28px -12px rgba(0, 0, 20, 0.55);
-  will-change: transform;
+#s8 .s8-q:hover .s8-ic { background: #E1E4EA; }
+#s8 .s8-ic::before, #s8 .s8-ic::after {
+  content: ""; position: absolute; left: 50%; top: 50%; width: 14px; height: 2px; margin: -1px 0 0 -7px;
+  border-radius: 2px; background: #101114;
 }
-.medalhao .cap { height: 150%; top: 47%; -webkit-mask-image: none; mask-image: none; }
-.rodape-site { margin-top: 32px; padding-top: 22px; border-top: 1.5px solid #E1E4EA; display: flex; flex-wrap: wrap; gap: 10px 32px; align-items: center; font-size: 16px; color: #474C58; }
-.rodape-marca { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; color: var(--tinta); font-size: 18px; }
-.rodape-marca .pilula-marca { --pw: 26px; }
+#s8 .s8-ic::after { transform: rotate(90deg); transition: transform var(--t-medio) var(--saida); }
+#s8 .s8-q[aria-expanded="true"] .s8-ic::after { transform: rotate(90deg) scaleX(0); }
+#s8 .s8-r { overflow: hidden; }
+#s8 .s8-r[hidden] { display: none; }
+#s8 .s8-r p { margin: 0; padding: 0 64px 22px 4px; font-size: 18px; line-height: 1.5; color: #101114; }
 
-/* Responsivo e movimento desta seção */
-@media (max-width: 900px) {
-  .duvidas { grid-template-columns: 1fr; }
-  .faixa-final { grid-template-columns: 1fr; }
-  .orbita { height: 260px; }
+/* ---------- Faixa 2 · Chamada final ---------- */
+#s8 .s8-faixa {
+  position: relative; overflow: clip;
+  /* align-items: start (integração): com "center", a pílula subia e descia ao trocar o mundo, porque o título muda de altura */
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; gap: 24px 40px;
+  padding: clamp(36px, 4.4vw, 64px) clamp(24px, 4.4vw, 64px);
+  transition: background-color var(--t-medio) var(--saida), color var(--t-medio) var(--saida);
 }
-@media (max-width: 560px) {
-  .faixa-final { padding: 28px 22px; }
+#s8 .s8-texto { min-width: 0; }
+#s8 .s8-topo { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+#s8 .s8-faixa .etiqueta-linha { min-height: 36px; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.55); }
+#s8 .s8-tit {
+  margin-top: 24px; max-width: 15ch;
+  font-size: clamp(42px, 5.2vw, 78px); line-height: 0.95; letter-spacing: -0.025em; text-wrap: balance;
+}
+#s8 .s8-apoio { margin-top: 16px; max-width: 34ch; font-size: clamp(18px, 1.5vw, 21px); line-height: 1.45; }
+#s8 .s8-btn { margin-top: 28px; min-height: 56px; }
+#s8 .s8-btn:not(.btn-mundo) { background: #C8F031; color: #101114; }
+#s8 .s8-preco { margin-top: 14px; font-size: 16px; line-height: 1.45; font-weight: 600; }
+
+/* Arte: 5 cápsulas no mesmo lugar-base (meio, no chão), cada uma levada ao seu ponto do leque por transform. */
+#s8 .s8-arte {
+  --alt: 400px;
+  position: relative; height: calc(var(--alt) + 40px); min-width: 0;
+  container-type: inline-size;
+}
+#s8 .s8-cap {
+  --dx: 0px; --dy: 0px; --s: 1;
+  position: absolute; left: 50%; bottom: 0; height: var(--alt); z-index: var(--z, 1);
+  transform: translateX(-50%) translate(var(--dx), var(--dy)) scale(var(--s));
+  transform-origin: 50% 100%;
+  transition: transform 180ms var(--saida), opacity 180ms var(--saida), visibility 0s linear 0s;
+}
+#s8 .s8-cap img { display: block; height: 100%; width: auto; transform-origin: 50% 100%; }
+#s8 .s8-cap .selo-breve {
+  position: absolute; left: 50%; top: 0;
+  transform: translate(-50%, -115%) scale(calc(1 / var(--s)));
+  transform-origin: 50% 100%;
+}
+/* Leque do neutro (como no quadro): vida na frente, cabelo e sono ao lado, energia e peso atrás */
+#s8 .s8-cap[data-m="vida"]    { --z: 3; --dy: -6px; }
+#s8 .s8-cap[data-m="cabelo"]  { --z: 2; --dx: -20cqw; --dy: -42px; --s: 0.84; }
+#s8 .s8-cap[data-m="sono"]    { --z: 2; --dx: 20cqw;  --dy: -42px; --s: 0.84; }
+#s8 .s8-cap[data-m="energia"] { --z: 1; --dx: -39cqw; --dy: -84px; --s: 0.64; }
+#s8 .s8-cap[data-m="peso"]    { --z: 1; --dx: 39cqw;  --dy: -84px; --s: 0.64; }
+/* "Um pouco apagadas": menos cor e menos luz, sem transparência (a cerâmica continua branca, não azulada) */
+#s8 .s8-cap[data-m="energia"] img, #s8 .s8-cap[data-m="peso"] img { filter: saturate(0.6) brightness(0.9); }
+
+/* Brilho claro atrás da cápsula escolhida */
+#s8 .s8-brilho {
+  position: absolute; left: 50%; top: 50%; width: min(440px, 100cqw); aspect-ratio: 1; z-index: 0;
+  transform: translate(-50%, -50%) scale(0.9); opacity: 0; pointer-events: none;
+  background: radial-gradient(closest-side, rgba(255, 255, 255, 0.34), rgba(255, 255, 255, 0.12) 55%, rgba(255, 255, 255, 0));
+  transition: opacity 180ms var(--saida), transform 180ms var(--saida);
+}
+html[data-mundo="sono"] #s8 .s8-brilho {
+  background: radial-gradient(closest-side, rgba(122, 92, 255, 0.95), rgba(122, 92, 255, 0.45) 55%, rgba(122, 92, 255, 0));
+}
+
+/* Com mundo escolhido: uma cápsula grande, no meio; as outras somem */
+html[data-mundo="cabelo"] #s8 .s8-cap,
+html[data-mundo="vida"] #s8 .s8-cap,
+html[data-mundo="sono"] #s8 .s8-cap {
+  opacity: 0; visibility: hidden; --s: 0.6;
+  transition: transform 180ms var(--saida), opacity 180ms var(--saida), visibility 0s linear 180ms;
+}
+html[data-mundo="cabelo"] #s8 .s8-cap[data-m="cabelo"],
+html[data-mundo="vida"] #s8 .s8-cap[data-m="vida"],
+html[data-mundo="sono"] #s8 .s8-cap[data-m="sono"] {
+  opacity: 1; visibility: visible; --z: 4; --dx: 0px; --dy: -50px; --s: 0.76;
+  transition: transform 180ms var(--saida), opacity 180ms var(--saida), visibility 0s linear 0s;
+}
+html[data-mundo="cabelo"] #s8 .s8-brilho,
+html[data-mundo="vida"] #s8 .s8-brilho,
+html[data-mundo="sono"] #s8 .s8-brilho { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+
+/* ---------- Faixa 3 · Rodapé legal ---------- */
+#s8 .s8-rodape {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px 32px;
+  padding: clamp(28px, 3.4vw, 48px) clamp(24px, 4.4vw, 64px);
+  font-size: 16px; line-height: 1.45; color: #101114;
+}
+#s8 .s8-col { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; align-content: start; }
+#s8 .s8-col + .s8-col { border-left: 1px solid #DADDE3; padding-left: 24px; }
+#s8 .s8-marca { font-size: 20px; font-weight: 800; letter-spacing: -0.01em; }
+#s8 .s8-links { gap: 0; }
+#s8 .s8-link {
+  min-height: 44px; padding: 0; text-align: left; font-size: 16px; font-weight: 600; color: #101114;
+  text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1.5px;
+}
+#s8 .s8-link:hover { text-decoration-thickness: 2.5px; }
+
+/* ---------- Sem movimento ---------- */
+html.sem-movimento #s8 .s8-cap, html.sem-movimento #s8 .s8-brilho, html.sem-movimento #s8 .s8-faixa,
+html.sem-movimento #s8 .s8-ic::after { transition: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  #s8 .s8-cap, #s8 .s8-brilho, #s8 .s8-faixa, #s8 .s8-ic::after { transition: none !important; }
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 1100px) {
+  #s8 .s8-rodape { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #s8 .s8-col:nth-child(3) { border-left: 0; padding-left: 0; }
+}
+@media (max-width: 900px) {
+  #s8 .s8-duvidas { grid-template-columns: 1fr; }
+  #s8 .s8-faixa { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  #s8 .s8-duvidas { padding: 32px 20px 28px; gap: 16px; }
+  #s8 .s8-dtit { font-size: 56px; }
+  #s8 .s8-q { font-size: 18px; min-height: 60px; }
+  #s8 .s8-r p { padding-right: 16px; font-size: 17px; }
+  #s8 .s8-faixa { padding: 32px 20px 28px; gap: 28px; }
+  #s8 .s8-tit { margin-top: 20px; font-size: clamp(38px, 11vw, 46px); }
+  #s8 .s8-apoio { font-size: 17px; }
+  #s8 .s8-btn { width: 100%; margin-top: 24px; }
+  #s8 .s8-arte { --alt: 200px; height: 236px; }
+  #s8 .s8-cap[data-m="cabelo"], #s8 .s8-cap[data-m="sono"] { --dy: -22px; }
+  #s8 .s8-cap[data-m="energia"], #s8 .s8-cap[data-m="peso"] { --dy: -44px; }
+  #s8 .s8-cap .selo-breve { transform: translate(-50%, calc(-115% - 34px)) scale(calc(1 / var(--s))); }
+  #s8 .s8-cap[data-m="energia"] { --dx: -34cqw; }
+  #s8 .s8-cap[data-m="peso"] { --dx: 34cqw; }
+  html[data-mundo="cabelo"] #s8 .s8-cap[data-m="cabelo"],
+  html[data-mundo="vida"] #s8 .s8-cap[data-m="vida"],
+  html[data-mundo="sono"] #s8 .s8-cap[data-m="sono"] { --dy: -18px; --s: 0.8; }
+  #s8 .s8-brilho { width: 260px; }
+  #s8 .s8-rodape { grid-template-columns: 1fr; padding: 28px 20px 32px; gap: 18px; }
+  #s8 .s8-col + .s8-col { border-left: 0; padding-left: 0; border-top: 1px solid #DADDE3; padding-top: 18px; }
+}
+
+/* Preço: no celular, uma parte por linha (o "·" não começa linha) */
+#s8 .s8-valor { white-space: nowrap; }
+@media (max-width: 600px) {
+  #s8 .s8-preco span:not(.s8-sep) { display: block; }
+  #s8 .s8-sep { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 }

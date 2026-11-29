@@ -1,0 +1,16 @@
+1536x1024
+layout/site-conceito/midia/cap-energia-fechado.jpg|layout/site-conceito/midia/cap-cabelo-fechado.jpg|layout/site-conceito/midia/cap-vida-fechado.jpg|layout/site-conceito/midia/cap-sono-fechado.jpg|layout/site-conceito/midia/cap-peso-fechado.jpg
+Make a PNG image with a FULLY TRANSPARENT BACKGROUND (real alpha channel, no colour behind the objects, no checkerboard pattern drawn, no floor, no shadow plane).
+
+Show FIVE separate capsule-shaped terrariums in one horizontal row, evenly spaced, with clear transparent gaps between them so each one can be cut out on its own. They must not touch or overlap. All five are the SAME size, standing perfectly upright on their rounded lower end, seen straight-on at eye level, fully visible, nothing cropped. Each capsule is about 80 percent of the image height and about 15 percent of the image width.
+
+Every capsule is the same object as in the attached references: the lower half is opaque glossy WHITE ceramic, the upper half is a clear glass dome, and a thin polished metal ring marks the seam exactly at the vertical middle. A miniature diorama sits on the ring and fills the glass dome. Keep the photoreal 3D look of the references: real glass with refraction, crisp specular highlights, thin rim reflections, tilt-shift miniature detail, clean bright studio light. Inside the glass, behind the diorama, the dome may carry a soft tint of its own colour so it does not look empty.
+
+From left to right:
+1. Warm amber sunrise: a glowing golden sun over small green rolling hills (reference 1).
+2. Lush green grass with a tiny white comb lying on it and a small blue stream (reference 2).
+3. A glowing glass heart resting on soft pink sand, with tiny warm sparkles in a coral-red tinted dome (reference 3).
+4. A calm night: crescent moon with a soft halo, small lavender clouds, tiny stars, dark purple hills, in a violet tinted dome (reference 4).
+5. Green hills with a winding road that looks like a plain ribbon of tape. The tape is completely blank: NO numbers, NO tick marks, NO measuring marks on it (reference 5, but with the tape blank).
+
+It is a tiny world in a glass terrarium, never medicine: nothing looks like powder, granules, pills or liquid. No text, no letters, no numbers, no logo, no watermark, no frame, no border, no other objects, no hands, no background colour.

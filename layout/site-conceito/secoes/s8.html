@@ -1,65 +1,102 @@
 <!-- SEÇÃO 8 · FECHAMENTO · dono: agente da seção 8. Montado por montar.py. -->
 <section class="prancha" id="s8" data-secao="8"
-  data-funcao="Dúvidas, chamada final e rodapé legal."
-  data-instrucao="Abra uma pergunta. Passe o cursor nos medalhões.">
+  data-funcao="Tira as últimas dúvidas, chama para a avaliação e mostra o rodapé legal."
+  data-instrucao="Abra uma pergunta. Troque o cuidado pela pílula da faixa colorida.">
 
-  <!-- Notas da prancha. A moldura (pagina.js) move este bloco para o pé da prancha.
-       Escreva aqui o que mudou e o que você não conseguiu verificar. Frases curtas. -->
+  <!-- Notas da prancha. A moldura (pagina.js) move este bloco para o pé da prancha. -->
   <div class="prancha-notas">
     <div class="nota-bloco" data-notas="mudou">
       <h3>O que mudou</h3>
       <ul>
-        <li>Ainda nada. Este palco é o da versão anterior.</li>
+        <li>A faixa final pega a cor do cuidado escolhido. Dúvidas e rodapé ficam brancos e iguais sempre.</li>
+        <li>Sem cuidado: as 5 cápsulas em leque, paradas. Energia e Peso atrás, com "Em breve".</li>
+        <li>Com cuidado: uma cápsula grande, com brilho atrás. Ela faz um gesto curto uma vez.</li>
+        <li>Título e apoio mudam com o cuidado. Em Vida sexual, o assunto fica só na pílula.</li>
+        <li>Saíram a promessa de duração, a órbita, os discos e o ícone de comprimido.</li>
+        <li>Preço abaixo do botão. Cancelamento sem promessa de número de cliques.</li>
+        <li>Rodapé com os itens legais. São marcadores até a empresa e o diretor técnico existirem.</li>
       </ul>
     </div>
     <div class="nota-bloco" data-notas="nao-verificado">
       <h3>Não verificado</h3>
       <ul>
-        <li>O palco ainda não segue o sistema de temas.</li>
+        <li>Sanfona e troca de cuidado com leitor de tela em aparelho real.</li>
+        <li>Os textos do rodapé com a advogada.</li>
+        <li>O que acontece com os R$ 79 se o médico não receitar. A resposta ainda não diz.</li>
       </ul>
     </div>
   </div>
 
-  <div class="palco palco-fim" data-palco="fim">
-    <div class="duvidas">
-      <p class="tit-palco tit-medio">Dúvidas</p>
-      <div class="sanfona" data-sanfona>
-        <div class="sf-item">
-          <h4><button type="button" class="sf-botao" aria-expanded="true" aria-controls="sf1" id="sf1b">A assinatura garante a receita?<span class="sf-ic"><svg class="ic" aria-hidden="true"><use href="#i-mais"/></svg></span></button></h4>
-          <div class="sf-painel" id="sf1" role="region" aria-labelledby="sf1b"><div><p>Não. O médico avalia o seu caso e só receita se houver indicação.</p></div></div>
+  <div class="palco s8-palco" data-palco="fim">
+
+    <!-- Faixa 1 · Dúvidas (branca, igual em todos os estados) -->
+    <div class="s8-duvidas papel-confianca">
+      <h2 class="tit s8-dtit">Dúvidas</h2>
+      <div class="s8-sanfona" data-s8-sanfona>
+        <div class="s8-item">
+          <h3 class="s8-h"><button type="button" class="s8-q" id="s8-q1" aria-expanded="true" aria-controls="s8-r1"><span>A assinatura garante a receita?</span><span class="s8-ic" aria-hidden="true"></span></button></h3>
+          <div class="s8-r" id="s8-r1" role="region" aria-labelledby="s8-q1"><p>Não. O médico avalia o seu caso e só receita se houver indicação.</p></div>
         </div>
-        <div class="sf-item">
-          <h4><button type="button" class="sf-botao" aria-expanded="false" aria-controls="sf2" id="sf2b">O remédio está incluído?<span class="sf-ic"><svg class="ic" aria-hidden="true"><use href="#i-mais"/></svg></span></button></h4>
-          <div class="sf-painel" id="sf2" role="region" aria-labelledby="sf2b"><div><p>Não. A mensalidade paga o médico e o acompanhamento. Você compra o remédio na farmácia que preferir.</p></div></div>
+        <div class="s8-item">
+          <h3 class="s8-h"><button type="button" class="s8-q" id="s8-q2" aria-expanded="true" aria-controls="s8-r2"><span>O remédio está incluído?</span><span class="s8-ic" aria-hidden="true"></span></button></h3>
+          <div class="s8-r" id="s8-r2" role="region" aria-labelledby="s8-q2"><p>Não. A mensalidade paga o médico e o acompanhamento. Você compra o remédio na farmácia que preferir.</p></div>
         </div>
-        <div class="sf-item">
-          <h4><button type="button" class="sf-botao" aria-expanded="false" aria-controls="sf3" id="sf3b">Como é a consulta?<span class="sf-ic"><svg class="ic" aria-hidden="true"><use href="#i-mais"/></svg></span></button></h4>
-          <div class="sf-painel" id="sf3" role="region" aria-labelledby="sf3b"><div><p>É online, com um médico com CRM. Você responde a avaliação e o médico analisa o seu caso.</p></div></div>
+        <div class="s8-item">
+          <h3 class="s8-h"><button type="button" class="s8-q" id="s8-q3" aria-expanded="true" aria-controls="s8-r3"><span>Como é a consulta?</span><span class="s8-ic" aria-hidden="true"></span></button></h3>
+          <div class="s8-r" id="s8-r3" role="region" aria-labelledby="s8-q3"><p>É online, com um médico com CRM. Você responde a avaliação e o médico analisa o seu caso.</p></div>
         </div>
-        <div class="sf-item">
-          <h4><button type="button" class="sf-botao" aria-expanded="false" aria-controls="sf4" id="sf4b">Posso cancelar quando quiser?<span class="sf-ic"><svg class="ic" aria-hidden="true"><use href="#i-mais"/></svg></span></button></h4>
-          <div class="sf-painel" id="sf4" role="region" aria-labelledby="sf4b"><div><p>Sim. Você cancela em 1 clique, direto na sua conta.</p></div></div>
+        <div class="s8-item">
+          <h3 class="s8-h"><button type="button" class="s8-q" id="s8-q4" aria-expanded="true" aria-controls="s8-r4"><span>Posso cancelar quando quiser?</span><span class="s8-ic" aria-hidden="true"></span></button></h3>
+          <div class="s8-r" id="s8-r4" role="region" aria-labelledby="s8-q4"><p>Sim. Você cancela pela sua conta.</p></div>
         </div>
       </div>
     </div>
-    <div class="faixa-final">
-      <div class="faixa-texto">
-        <p class="tit-palco">Comece pela avaliação.</p>
-        <p class="frase-palco">Leva 3 minutos.</p>
-        <button type="button" class="btn btn-acento" data-exemplo>Começar avaliação</button>
+
+    <!-- Faixa 2 · Chamada final (papel de desejo: cor do mundo) -->
+    <div class="s8-faixa papel-desejo">
+      <div class="s8-texto">
+        <div class="s8-topo">
+          <span class="etiqueta-linha">RedePill · Ele</span>
+          <button type="button" class="pilula-mundo">Escolher cuidado</button>
+        </div>
+        <h2 class="tit tit-caixa s8-tit" data-s8-tit>Comece pela avaliação.</h2>
+        <p class="s8-apoio" data-s8-apoio>Você começa por um questionário, antes da consulta online com médico.</p>
+        <button type="button" class="btn btn-grande s8-btn" data-exemplo>Começar avaliação</button>
+        <p class="s8-preco"><span>Questionário e consulta online com médico</span><span class="s8-sep"> · </span><span class="s8-valor">Avaliação R$ 79</span></p>
       </div>
-      <div class="orbita" data-orbita>
-        <span class="medalhao r-cabelo"><span class="cap"><img src="escolhidas/r-cabelo.jpg" width="896" height="1200" loading="lazy" alt="Medalhão do mundo do cabelo"></span></span>
-        <span class="medalhao r-vida"><span class="cap"><img src="escolhidas/r-vida-sexual.jpg" width="896" height="1200" loading="lazy" alt="Medalhão do mundo da vida sexual"></span></span>
-        <span class="medalhao r-sono"><span class="cap"><img src="escolhidas/r-sono.jpg" width="896" height="1200" loading="lazy" alt="Medalhão do mundo do sono"></span></span>
-        <span class="medalhao r-energia"><span class="cap"><img src="escolhidas/r-energia.jpg" width="896" height="1200" loading="lazy" alt="Medalhão do mundo da energia"></span></span>
-        <span class="medalhao r-peso"><span class="cap"><img src="escolhidas/r-peso.jpg" width="896" height="1200" loading="lazy" alt="Medalhão do mundo do peso"></span></span>
+
+      <div class="s8-arte" data-s8-arte role="img" aria-label="Cápsulas dos cuidados. Energia e Peso chegam em breve.">
+        <span class="s8-brilho" aria-hidden="true"></span>
+        <span class="s8-cap" data-m="energia" style="--i: 3"><span class="selo-breve">Em breve</span><img src="midia/s8-m4-cap.webp" width="297" height="681" alt="" decoding="async"></span>
+        <span class="s8-cap" data-m="peso" style="--i: 4"><span class="selo-breve">Em breve</span><img src="midia/s8-m5-cap.webp" width="297" height="681" alt="" decoding="async"></span>
+        <span class="s8-cap" data-m="cabelo" style="--i: 0"><img src="midia/s8-m1-cap.webp" width="297" height="681" alt="" decoding="async"></span>
+        <span class="s8-cap" data-m="sono" style="--i: 2"><img src="midia/s8-m3-cap.webp" width="297" height="681" alt="" decoding="async"></span>
+        <span class="s8-cap" data-m="vida" style="--i: 1"><img src="midia/s8-m2-cap.webp" width="297" height="681" alt="" decoding="async"></span>
       </div>
     </div>
-    <footer class="rodape-site">
-      <span class="rodape-marca"><span class="pilula pilula-marca" aria-hidden="true"></span>RedePill</span>
-      <span>Diretor técnico: nome e CRM</span>
-      <span>Remédio não incluído</span>
+
+    <!-- Faixa 3 · Rodapé legal (branco, 16 px, igual em todos os estados e nas duas linhas) -->
+    <footer class="s8-rodape papel-confianca">
+      <ul class="s8-col">
+        <li class="s8-marca">RedePill</li>
+        <li>Razão social e CNPJ</li>
+        <li>Endereço · CRM da empresa</li>
+      </ul>
+      <ul class="s8-col">
+        <li>Diretor técnico · Médico: nome e CRM/UF</li>
+        <li>Remédio não incluído. A receita depende da avaliação do médico.</li>
+        <li>Para maiores de 18 anos.</li>
+      </ul>
+      <ul class="s8-col">
+        <li>Emergência: ligue 192</li>
+        <li>Apoio emocional · CVV 188</li>
+        <li>Atendimento e encarregado de dados</li>
+      </ul>
+      <ul class="s8-col s8-links">
+        <li><button type="button" class="s8-link" data-exemplo="Exemplo. No site real, abre os Termos de uso.">Termos de uso</button></li>
+        <li><button type="button" class="s8-link" data-exemplo="Exemplo. No site real, abre a Política de privacidade.">Privacidade</button></li>
+        <li><button type="button" class="s8-link" data-exemplo="Exemplo. No site real, abre as preferências de cookies.">Preferências de cookies</button></li>
+      </ul>
     </footer>
   </div>
 </section>

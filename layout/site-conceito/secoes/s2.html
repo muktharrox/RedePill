@@ -1,86 +1,126 @@
 <!-- SEÇÃO 2 · TRATAMENTOS · dono: agente da seção 2. Montado por montar.py. -->
 <section class="prancha" id="s2" data-secao="2"
-  data-funcao="Os cuidados, cada um como um mundo dentro da cápsula."
-  data-instrucao="Passe o cursor ou toque num painel.">
+  data-funcao="A porta de escolha: cada cuidado é um mundo dentro da cápsula, e escolher um muda o site inteiro."
+  data-instrucao="Passe o cursor para espiar. Clique para escolher. Experimente um Em breve.">
 
-  <!-- Notas da prancha. A moldura (pagina.js) move este bloco para o pé da prancha.
-       Escreva aqui o que mudou e o que você não conseguiu verificar. Frases curtas. -->
   <div class="prancha-notas">
     <div class="nota-bloco" data-notas="mudou">
       <h3>O que mudou</h3>
       <ul>
-        <li>Ainda nada. Este palco é o da versão anterior.</li>
+        <li>Clicar num cuidado escolhe o mundo da página inteira. Espiar com o cursor só abre a cápsula.</li>
+        <li>O escolhido alarga e ganha um quadro branco com pergunta, botão e preço. "Ver todos os cuidados" volta ao neutro.</li>
+        <li>Energia e Peso ficam fechados, sem seta. Clicar mostra só um aviso.</li>
+        <li>Na carga vêm só imagens. Os 3 vídeos (0,86 MB, antes 3,66 MB) vêm no computador, perto da seção.</li>
+        <li>No celular, grade de 2 colunas em vez do carrossel.</li>
+        <li>Rótulo, seta e botão seguem Ele e Ela. A cápsula é branca nas duas.</li>
+        <li>Energia tem imagem nova, com a cápsula apoiada no chão.</li>
       </ul>
     </div>
     <div class="nota-bloco" data-notas="nao-verificado">
       <h3>Não verificado</h3>
       <ul>
-        <li>O palco ainda não segue o sistema de temas.</li>
+        <li>Safari e celular de verdade. Testei só no Chrome.</li>
+        <li>A cor do vídeo em outros navegadores (pode aparecer uma borda).</li>
+        <li>Os textos do quadro: são exemplos, falta o médico e a advogada.</li>
       </ul>
     </div>
   </div>
 
   <div class="palco palco-trat" data-palco="trat">
-    <p class="tit-palco">O que você quer resolver primeiro?</p>
+    <div class="s2-cab">
+      <h4 class="s2-tit tit">O que você quer resolver primeiro?</h4>
+      <p class="s2-apoio">Cada cuidado começa com uma avaliação.</p>
+      <button type="button" class="s2-todos" data-s2-todos hidden>Ver todos os cuidados</button>
+    </div>
+
     <ul class="paineis" role="list">
-      <li>
-        <button type="button" class="painel r-cabelo" aria-expanded="false" data-painel>
+      <li class="s2-item" data-item="cabelo">
+        <button type="button" class="painel r-cabelo" data-painel data-mundo-id="cabelo" aria-pressed="false">
           <span class="cap cap-abre" aria-hidden="true">
-            <img class="tampa" src="escolhidas/r-cabelo.jpg" width="896" height="1200" loading="lazy" alt="Cápsula do cabelo">
-            <img class="base" src="escolhidas/r-cabelo.jpg" width="896" height="1200" loading="lazy" alt="">
-            <span class="luzes"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            <img class="tampa" src="midia/cap-cabelo-fechado.jpg" width="540" height="960" decoding="async" alt="">
+            <img class="base" src="midia/cap-cabelo-aberto.jpg" width="540" height="960" decoding="async" alt="">
           </span>
-          <span class="painel-desc">Avaliação da queda de cabelo com médico.</span>
-          <span class="painel-rotulo"><span>Cabelo</span><span class="seta"><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg></span></span>
+          <span class="painel-rotulo"><span class="painel-nome">Cabelo</span><span class="seta" aria-hidden="true"><svg class="ic"><use href="#i-seta"/></svg></span></span>
+          <span class="painel-desc">Avaliação de queda e falhas no cabelo.</span>
         </button>
+        <div class="s2-quadro" hidden>
+          <p class="s2-q-rotulo"><svg class="ic" aria-hidden="true"><use href="#i-m1"/></svg>Cabelo</p>
+          <p class="s2-q-pergunta"><span data-so="ele">Notou entradas ou falhas no cabelo?</span><span data-so="ela">Fios mais finos ou mais queda que o normal?</span></p>
+          <p class="s2-q-apoio">Na consulta online com médico, você conta quando percebeu.</p>
+          <button type="button" class="btn s2-avaliar" data-exemplo>Começar avaliação</button>
+          <p class="s2-preco">Avaliação: R$ 79</p>
+        </div>
       </li>
-      <li>
-        <button type="button" class="painel r-vida" aria-expanded="false" data-painel>
+      <li class="s2-item" data-item="vida">
+        <button type="button" class="painel r-vida" data-painel data-mundo-id="vida" aria-pressed="false">
           <span class="cap cap-abre" aria-hidden="true">
-            <img class="tampa" src="escolhidas/r-vida-sexual.jpg" width="896" height="1200" loading="lazy" alt="Cápsula da vida sexual">
-            <img class="base" src="escolhidas/r-vida-sexual.jpg" width="896" height="1200" loading="lazy" alt="">
-            <span class="luzes"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            <img class="tampa" src="midia/cap-vida-fechado.jpg" width="540" height="960" decoding="async" alt="">
+            <img class="base" src="midia/cap-vida-aberto.jpg" width="540" height="960" decoding="async" alt="">
           </span>
-          <span class="painel-desc">Conversa reservada sobre desejo e desempenho.</span>
-          <span class="painel-rotulo"><span>Vida sexual</span><span class="seta"><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg></span></span>
+          <span class="painel-rotulo"><span class="painel-nome">Vida sexual</span><span class="seta" aria-hidden="true"><svg class="ic"><use href="#i-seta"/></svg></span></span>
+          <span class="painel-desc">Conversa reservada com médico.</span>
         </button>
+        <div class="s2-quadro" hidden>
+          <p class="s2-q-rotulo"><svg class="ic" aria-hidden="true"><use href="#i-m2"/></svg>Vida sexual</p>
+          <p class="s2-q-pergunta">O que mudou na sua vida sexual?</p>
+          <p class="s2-q-apoio"><span data-so="ele">Conversa reservada com médico sobre desejo ou desempenho.</span><span data-so="ela">Conversa reservada com médico sobre desejo ou desconforto.</span></p>
+          <button type="button" class="btn s2-avaliar" data-exemplo>Começar avaliação</button>
+          <p class="s2-preco">Avaliação: R$ 79</p>
+        </div>
       </li>
-      <li>
-        <button type="button" class="painel r-sono" aria-expanded="false" data-painel>
+      <li class="s2-item" data-item="sono">
+        <button type="button" class="painel r-sono" data-painel data-mundo-id="sono" aria-pressed="false">
           <span class="cap cap-abre" aria-hidden="true">
-            <img class="tampa" src="escolhidas/r-sono.jpg" width="896" height="1200" loading="lazy" alt="Cápsula do sono">
-            <img class="base" src="escolhidas/r-sono.jpg" width="896" height="1200" loading="lazy" alt="">
-            <span class="luzes"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            <img class="tampa" src="midia/cap-sono-fechado.jpg" width="540" height="960" decoding="async" alt="">
+            <img class="base" src="midia/cap-sono-aberto.jpg" width="540" height="960" decoding="async" alt="">
           </span>
-          <span class="painel-desc">Sono ruim, ansiedade e cansaço mental.</span>
-          <span class="painel-rotulo"><span>Sono e mente</span><span class="seta"><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg></span></span>
+          <span class="painel-rotulo"><span class="painel-nome">Sono e mente</span><span class="seta" aria-hidden="true"><svg class="ic"><use href="#i-seta"/></svg></span></span>
+          <span class="painel-desc">Avaliação de sono, ansiedade e cansaço.</span>
         </button>
+        <div class="s2-quadro" hidden>
+          <p class="s2-q-rotulo"><svg class="ic" aria-hidden="true"><use href="#i-m3"/></svg>Sono e mente</p>
+          <p class="s2-q-pergunta">Como têm sido suas noites e seus dias?</p>
+          <p class="s2-q-apoio">Conte ao médico como estão seu sono e sua cabeça.</p>
+          <button type="button" class="btn s2-avaliar" data-exemplo>Começar avaliação</button>
+          <p class="s2-preco">Avaliação: R$ 79</p>
+        </div>
       </li>
-      <li>
-        <button type="button" class="painel r-energia" aria-expanded="false" data-painel>
-          <span class="em-breve">Em breve</span>
-          <span class="cap cap-abre" aria-hidden="true">
-            <img class="tampa" src="escolhidas/r-energia.jpg" width="896" height="1200" loading="lazy" alt="Cápsula da energia">
-            <img class="base" src="escolhidas/r-energia.jpg" width="896" height="1200" loading="lazy" alt="">
-            <span class="luzes"><i></i><i></i><i></i><i></i><i></i><i></i></span>
-          </span>
-          <span class="painel-desc">Avaliação hormonal, com exame.</span>
-          <span class="painel-rotulo"><span>Energia e hormônios</span><span class="seta"><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg></span></span>
-        </button>
-      </li>
-      <li>
-        <button type="button" class="painel r-peso" aria-expanded="false" data-painel>
-          <span class="em-breve">Em breve</span>
-          <span class="cap cap-abre" aria-hidden="true">
-            <img class="tampa" src="escolhidas/r-peso.jpg" width="896" height="1200" loading="lazy" alt="Cápsula do peso">
-            <img class="base" src="escolhidas/r-peso.jpg" width="896" height="1200" loading="lazy" alt="">
-            <span class="luzes"><i></i><i></i><i></i><i></i><i></i><i></i></span>
-          </span>
-          <span class="painel-desc">Acompanhamento de peso com médico.</span>
-          <span class="painel-rotulo"><span>Peso</span><span class="seta"><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg></span></span>
-        </button>
+      <li class="s2-grupo-breve">
+        <p class="s2-grupo-t"><span class="selo-breve">Em breve</span></p>
+        <ul class="s2-grupo-lista" role="list">
+          <li class="s2-item s2-breve" data-item="energia">
+            <button type="button" class="painel r-energia" data-painel data-breve="energia" aria-expanded="false" aria-controls="s2-aviso-energia">
+              <span class="selo-breve" aria-hidden="true">Em breve</span>
+              <span class="cap" aria-hidden="true">
+                <img class="tampa" src="midia/s2-m4-fechada.jpg" width="540" height="960" decoding="async" alt="">
+              </span>
+              <span class="painel-rotulo"><svg class="ic s2-ic-breve" aria-hidden="true"><use href="#i-m4"/></svg><span class="painel-nome">Energia e hormônios</span></span>
+              <span class="painel-desc">Em breve.</span>
+            </button>
+            <div class="s2-aviso" id="s2-aviso-energia" hidden>
+              <p>Este cuidado ainda não está disponível para avaliação.</p>
+              <button type="button" class="s2-aviso-ver" data-s2-ver>Ver cuidados disponíveis</button>
+              <button type="button" class="s2-aviso-fechar" data-s2-fechar><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg><span class="sr">Fechar aviso</span></button>
+            </div>
+          </li>
+          <li class="s2-item s2-breve" data-item="peso">
+            <button type="button" class="painel r-peso" data-painel data-breve="peso" aria-expanded="false" aria-controls="s2-aviso-peso">
+              <span class="selo-breve" aria-hidden="true">Em breve</span>
+              <span class="cap" aria-hidden="true">
+                <img class="tampa" src="midia/cap-peso-fechado.jpg" width="540" height="960" decoding="async" alt="">
+              </span>
+              <span class="painel-rotulo"><svg class="ic s2-ic-breve" aria-hidden="true"><use href="#i-m5"/></svg><span class="painel-nome">Peso</span></span>
+              <span class="painel-desc">Em breve.</span>
+            </button>
+            <div class="s2-aviso" id="s2-aviso-peso" hidden>
+              <p>O acompanhamento de peso ainda não está disponível.</p>
+              <button type="button" class="s2-aviso-ver" data-s2-ver>Ver cuidados disponíveis</button>
+              <button type="button" class="s2-aviso-fechar" data-s2-fechar><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg><span class="sr">Fechar aviso</span></button>
+            </div>
+          </li>
+        </ul>
       </li>
     </ul>
-    <p class="trat-pe">O médico avalia o seu caso e decide o tratamento.</p>
+    <p class="s2-pe">O médico avalia o seu caso e diz se há tratamento indicado.</p>
   </div>
 </section>

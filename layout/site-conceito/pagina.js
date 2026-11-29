@@ -1,64 +1,67 @@
-/* RedePill · Conceito do site · interações
-   Sem framework. Laços em requestAnimationFrame, pausados fora da tela e com movimento reduzido. */
+/* RedePill · Conceito do site · moldura da página de aprovação e sistema de temas
+   Dono: Fundação. Agentes de seção NÃO editam este arquivo.
+   Cria window.RP (contrato, item 4). Cada seção se registra em secoes/sN.js com RP.secao(N, fn).
+
+   Onde cada seção define o que aparece na sua prancha (tudo em secoes/sN.html):
+     - data-funcao="..."      frase curta embaixo do nome da seção
+     - data-instrucao="..."   o que fazer no palco ("Toque num atalho.")
+     - <div class="prancha-notas"> com os blocos data-notas="mudou" e data-notas="nao-verificado"
+   O nome da seção e as legendas das duas imagens ficam aqui, na lista SECOES. */
 (() => {
   "use strict";
 
-  const CHAVE = "rp-conceito-v1";
+  const CHAVE = "rp-conceito-v1";       // preferências da página de aprovação (localStorage)
+  const CHAVE_MUNDO = "rp-sel";         // mundo escolhido, só na aba (sessionStorage), com código neutro
+  const CHAVE_LINHA = "rp-linha";       // linha escolhida na porta, só na aba (a linha pode ir; o mundo não)
   const raiz = document.documentElement;
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const limitar = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
+  /* ---------- Fichas dos mundos ---------- */
+  const MUNDOS = Object.freeze({
+    neutro: { id: "neutro", codigo: "m0", nome: "Todos os cuidados", nomeCurto: "Todos", icone: "i-m0", disponivel: true,
+      cores: { mundo: "#2340FF", sobre: "#FFFFFF", clara: "#F2F4F7", escura: "#2340FF", luz: "#F2F4F7", botao: "#FFFFFF", botaoTexto: "#101114" } },
+    cabelo: { id: "cabelo", codigo: "m1", nome: "Cabelo", nomeCurto: "Cabelo", icone: "i-m1", disponivel: true,
+      cores: { mundo: "#2DBE60", sobre: "#101114", clara: "#9BE8B4", escura: "#157A3C", luz: "#2DBE60", botao: "#101114", botaoTexto: "#FFFFFF" } },
+    vida: { id: "vida", codigo: "m2", nome: "Vida sexual", nomeCurto: "Vida", icone: "i-m2", disponivel: true,
+      cores: { mundo: "#FF4D6D", sobre: "#101114", clara: "#FFB3C0", escura: "#C4223F", luz: "#FF4D6D", botao: "#101114", botaoTexto: "#FFFFFF" } },
+    sono: { id: "sono", codigo: "m3", nome: "Sono e mente", nomeCurto: "Sono", icone: "i-m3", disponivel: true,
+      cores: { mundo: "#5035C6", sobre: "#FFFFFF", clara: "#C4B5FF", escura: "#5B3FD6", luz: "#7A5CFF", botao: "#FFFFFF", botaoTexto: "#101114" } },
+    energia: { id: "energia", codigo: "m4", nome: "Energia e hormônios", nomeCurto: "Energia", icone: "i-m4", disponivel: false,
+      cores: { mundo: "#FBB302", sobre: "#101114", clara: "#FFE29A", escura: "#8A6100", luz: "#FBB302", botao: "#101114", botaoTexto: "#FFFFFF" } },
+    peso: { id: "peso", codigo: "m5", nome: "Peso", nomeCurto: "Peso", icone: "i-m5", disponivel: false,
+      cores: { mundo: "#1FAAA7", sobre: "#101114", clara: "#A6E6E3", escura: "#0E6B69", luz: "#1FAAA7", botao: "#101114", botaoTexto: "#FFFFFF" } },
+  });
+  const POR_CODIGO = Object.fromEntries(Object.values(MUNDOS).map((m) => [m.codigo, m.id]));
+  const ESCOLHIVEIS = ["neutro", "cabelo", "vida", "sono"];
+
+  /* ---------- Seções da página de aprovação ----------
+     nome: título da prancha e do resumo. imgs: as duas imagens de avaliação (revisao/IMAGENS.md). */
   const SECOES = [
-    { n: 1, nome: "Topo", funcao: "Primeira tela: promessa, botão da avaliação e os 5 atalhos.", img: "01-topo.jpg",
-      alt: "Quadro do topo: título à esquerda e, à direita, uma cápsula com sol e colinas sobre fundo azul, com o cartão dos 5 atalhos.",
-      instr: "Toque num atalho.",
-      mov: ["A cápsula flutua devagar e inclina seguindo o cursor.", "Tocar num atalho troca o mundo da cápsula e a cor do disco."],
-      def: ["Faixa de confiança agrupada à esquerda.", "O cartão cobre parte do vidro."] },
-    { n: 2, nome: "Tratamentos", funcao: "Os 5 cuidados, cada um como um mundo dentro da cápsula.", img: "02-tratamentos.jpg",
-      alt: "Quadro dos tratamentos: cinco painéis coloridos, cada um com uma cápsula e o nome do cuidado embaixo.",
-      instr: "Passe o cursor ou toque num painel.",
-      mov: ["Ao passar o cursor, o painel sobe, a cápsula abre e luzes sobem do vão.", "Clique ou Enter mostra uma linha sobre o cuidado."],
-      def: ["Dois rótulos quebram em duas linhas.", "O painel do meio subiu pouco."] },
-    { n: 3, nome: "Como funciona", funcao: "Os 4 passos, da avaliação ao retorno mensal.", img: "03-como-funciona.jpg",
-      alt: "Quadro do como funciona: quatro redomas de vidro ligadas por um tubo, sobre fundo lima, com os 4 passos embaixo.",
-      instr: "Role a página ou arraste o controle.",
-      mov: ["Uma cápsula anda pelo tubo conforme a página rola.", "Cada estação acende quando a cápsula chega nela."],
-      def: ["A cápsula deitada no tubo é pequena e lembra um comprimido.", "O tubo não atravessa a página toda."] },
-    { n: 4, nome: "IA e médico", funcao: "Deixa claro: a IA organiza, o médico decide.", img: "04-ia-medico.jpg",
-      alt: "Quadro da IA e médico: cartões de respostas entram numa cápsula de vidro e saem empilhados até o crachá do médico.",
-      instr: "Role até aqui ou toque em Repetir.",
-      mov: ["Ao entrar na tela, os cartões atravessam a cápsula de vidro.", "Saem empilhados e seguem para o crachá do médico."],
-      def: ["Cartões embolados dentro da cápsula.", "Texto do crachá pequeno."] },
-    { n: 5, nome: "Ele e Ela", funcao: "Um site, dois temas. O alternador troca tudo.", img: "05-ele-ela.jpg",
-      alt: "Quadro Ele e Ela: metade azul com um homem e o título em caixa alta, metade creme com uma mulher e o título em ameixa.",
-      instr: "Toque em Ele ou Ela.",
-      mov: ["O alternador troca as cores do site inteiro.", "Uma cortina cobre a troca, em menos de um segundo."],
-      def: ["O texto de Ela começa um pouco abaixo do de Ele.", "As cápsulas encostam no ombro."] },
-    { n: 6, nome: "Preços", funcao: "Três degraus de preço, sem letra miúda.", img: "06-precos.jpg",
-      alt: "Quadro dos preços: três cartões sobre degraus de vidro lima, azul-claro e azul, com uma cápsula ao lado do plano anual.",
-      instr: "Passe o cursor ou toque num cartão.",
-      mov: ["O cartão inclina com o cursor e sobe ao receber foco.", "Uma pequena cápsula pula para o degrau escolhido."],
-      def: ["Os dois primeiros degraus têm altura parecida.", "Há um brilho lima vazando à esquerda."] },
-    { n: 7, nome: "Confiança", funcao: "Quem cuida, o que não fazemos e o sigilo.", img: "07-confianca.jpg",
-      alt: "Quadro da confiança: cartão azul com crachá do médico, cartão branco com o que não fazemos e cartão escuro com a cápsula numa redoma.",
-      instr: "Role devagar ou toque em Repetir.",
-      mov: ["A redoma desce sobre a cápsula conforme a rolagem.", "Ao fechar, o cadeado acende e as etiquetas aparecem."],
-      def: ["A cápsula ficou pequena dentro da redoma.", "As etiquetas do sigilo saíram pequenas."] },
-    { n: 8, nome: "Fechamento", funcao: "Dúvidas, chamada final e rodapé legal.", img: "08-fechamento.jpg",
-      alt: "Quadro do fechamento: perguntas frequentes em cima e faixa azul com a chamada final e cápsulas em volta.",
-      instr: "Abra uma pergunta. Passe o cursor nos medalhões.",
-      mov: ["As respostas abrem com a altura animada.", "Os medalhões giram devagar e param sob o cursor."],
-      def: ["A cápsula âmbar invade a área branca."] },
+    { n: 1, nome: "Topo", imgs: [["Neutro, ninguém escolheu ainda", "Ele"], ["Mundo Cabelo escolhido", "Ela"]] },
+    { n: 2, nome: "Tratamentos", imgs: [["Neutro, 5 painéis", "Ele"], ["Vida sexual escolhida, painel alargado", "Ela"]] },
+    { n: 3, nome: "Como funciona", imgs: [["Mundo Cabelo", "Ele"], ["Mundo Sono e mente", "Ela"]] },
+    { n: 4, nome: "IA e médico", imgs: [["Neutro", "Ele"], ["Mundo Vida sexual", "Ela"]] },
+    { n: 5, nome: "Ele e Ela", imgs: [["Sempre neutra", "Computador"], ["Sempre neutra", "Celular", 1024, 1536]] },
+    { n: 6, nome: "Preços", imgs: [["Mundo Cabelo", "Ele"], ["Mundo Sono e mente", "Ela"]] },
+    { n: 7, nome: "Confiança", imgs: [["Mundo Cabelo", "Ele"], ["Mundo Vida sexual", "Ela"]] },
+    { n: 8, nome: "Fechamento", imgs: [["Neutro, 5 cápsulas em leque", "Ele"], ["Mundo Sono e mente, uma cápsula", "Ela"]] },
   ];
+  const presentes = SECOES.filter((s) => document.getElementById(`s${s.n}`));
 
-  /* ---------- Estado salvo ---------- */
+  /* ---------- Preferências salvas ---------- */
   function carregar() {
     try {
       const d = JSON.parse(localStorage.getItem(CHAVE) || "{}");
-      return { tema: d.tema === "ela" ? "ela" : "ele", pausa: Boolean(d.pausa), secoes: d.secoes && typeof d.secoes === "object" ? d.secoes : {} };
+      // A linha da aba (vinda da porta) vale sobre a preferência guardada
+      let daAba = null;
+      try { daAba = sessionStorage.getItem(CHAVE_LINHA); } catch (e) {}
+      const linha = (daAba || d.linha || d.tema) === "ela" ? "ela" : "ele";
+      return { linha, pausa: Boolean(d.pausa), secoes: d.secoes && typeof d.secoes === "object" ? d.secoes : {} };
     } catch (e) {
-      return { tema: "ele", pausa: false, secoes: {} };
+      return { linha: "ele", pausa: false, secoes: {} };
     }
   }
   const dados = carregar();
@@ -68,24 +71,234 @@
 
   const mqReduz = matchMedia("(prefers-reduced-motion: reduce)");
   const semMov = () => mqReduz.matches || dados.pausa;
+  const emitir = (nome, detail) => window.dispatchEvent(new CustomEvent(nome, { detail }));
 
-  /* ---------- Aviso curto ---------- */
+  /* ---------- Aviso curto e anúncio para leitor de tela ---------- */
   const aviso = $("[data-aviso]");
   let avisoTimer = 0;
   function avisar(txt) {
+    if (!aviso) return;
     aviso.textContent = txt;
     aviso.classList.add("mostra");
     clearTimeout(avisoTimer);
     avisoTimer = setTimeout(() => aviso.classList.remove("mostra"), 2600);
   }
+  const anuncio = $("[data-anuncio]");
+  let anuncioTimer = 0;
+  function anunciar(txt) {
+    if (!anuncio) return;
+    anuncio.textContent = "";
+    clearTimeout(anuncioTimer);
+    anuncioTimer = setTimeout(() => { anuncio.textContent = txt; }, 60);
+  }
+
+  /* ---------- Medidas: seções pedem para remedir depois de resize, troca de tema e fontes ---------- */
+  const medidores = [];
+  function medirTudo() {
+    for (const fn of medidores) { try { fn(); } catch (e) { console.error(e); } }
+  }
+  let medirPendente = false;
+  function medirLogo() {
+    if (medirPendente) return;
+    medirPendente = true;
+    requestAnimationFrame(() => { medirPendente = false; medirTudo(); });
+  }
+
+  /* ---------- Laços de animação (pausam fora da tela e sem movimento) ---------- */
+  const lacos = [];
+  let rafId = 0;
+  const ioLaco = new IntersectionObserver((ents) => {
+    for (const e of ents) for (const l of lacos) if (l.el === e.target) { l.vis = e.isIntersecting; if (!l.vis) l.ultimo = null; }
+    garantirLaco();
+  }, { rootMargin: "80px" });
+  function laco(el, fn) { lacos.push({ el, fn, vis: false, ultimo: null }); ioLaco.observe(el); }
+  function garantirLaco() {
+    if (!rafId && !semMov() && lacos.some((l) => l.vis)) rafId = requestAnimationFrame(passo);
+  }
+  function passo(t) {
+    rafId = 0;
+    if (semMov()) return;
+    let algum = false;
+    for (const l of lacos) if (l.vis) {
+      const dt = l.ultimo == null ? 16 : Math.min(64, t - l.ultimo);
+      l.ultimo = t;
+      l.fn(t, dt);
+      algum = true;
+    }
+    if (algum) rafId = requestAnimationFrame(passo);
+  }
+
+  /* ---------- aoVer: chama fn quando o elemento entra na tela ---------- */
+  function aoVer(el, fn, opcoes = {}) {
+    if (!el) return () => {};
+    const io = new IntersectionObserver((ents) => {
+      for (const e of ents) {
+        if (!e.isIntersecting) continue;
+        fn(el, e);
+        if (opcoes.uma) io.disconnect();
+      }
+    }, { rootMargin: opcoes.margem || "0px", threshold: opcoes.limiar ?? 0 });
+    io.observe(el);
+    return () => io.disconnect();
+  }
+
+  /* ---------- Mundo ---------- */
+  function mundoSalvo() {
+    try { return POR_CODIGO[sessionStorage.getItem(CHAVE_MUNDO)] || "neutro"; } catch (e) { return "neutro"; }
+  }
+  function pintarPilulas() {
+    const m = MUNDOS[raiz.dataset.mundo] || MUNDOS.neutro;
+    const neutro = m.id === "neutro";
+    $$(".pilula-mundo").forEach((b) => {
+      if (b.tagName === "BUTTON") b.type = "button";
+      b.setAttribute("aria-haspopup", "dialog");
+      if (!b.hasAttribute("aria-expanded")) b.setAttribute("aria-expanded", "false");
+      b.innerHTML = `<svg class="ic" aria-hidden="true"><use href="#${m.icone}"/></svg>` +
+        `<span class="sr">Cuidado: </span>` +
+        `<span class="pm-nome"><span class="pm-longo">${esc(m.nome)}</span>${neutro ? "" : `<span class="pm-curto" aria-hidden="true">${esc(m.nomeCurto)}</span>`}</span>` +
+        (neutro ? `<span class="sr">. Escolher um cuidado</span><span class="pm-seta" aria-hidden="true"></span>` : `<span class="pm-trocar"><span aria-hidden="true">· </span>Trocar</span>`);
+    });
+    if (trocaEl) $$(".troca-item[data-troca]", trocaEl).forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.troca === m.id)));
+  }
+  function escolherMundo(id, origem = "api") {
+    if (!ESCOLHIVEIS.includes(id)) return false;
+    const anterior = raiz.dataset.mundo || "neutro";
+    if (id === anterior) return true;
+    raiz.dataset.mundo = id;
+    try {
+      if (id === "neutro") sessionStorage.removeItem(CHAVE_MUNDO);
+      else sessionStorage.setItem(CHAVE_MUNDO, MUNDOS[id].codigo);
+    } catch (e) {}
+    pintarPilulas();
+    anunciar(id === "neutro" ? "Página atualizada para todos os cuidados." : `Página atualizada para ${MUNDOS[id].nome}.`);
+    emitir("redepill:mundo", { mundo: id, anterior, origem });
+    medirLogo();
+    return true;
+  }
+
+  /* ---------- Linha (Ele / Ela) ---------- */
+  function aplicarLinha(l) {
+    raiz.dataset.linha = l;
+    $$("[data-linha-btn]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.linhaBtn === l)));
+    $$(".etiqueta-linha").forEach((e) => { e.textContent = l === "ela" ? "RedePill · Ela" : "RedePill · Ele"; });
+  }
+  function escolherLinha(l) {
+    if (l !== "ele" && l !== "ela") return false;
+    if (l === raiz.dataset.linha) return true;
+    aplicarLinha(l);
+    dados.linha = l;
+    salvar();
+    try { sessionStorage.setItem(CHAVE_LINHA, l); } catch (e) {}
+    // Troca imediata, sem animação de tela
+    emitir("redepill:linha", { linha: l });
+    medirLogo();
+    return true;
+  }
+
+  /* ---------- Lista de troca de mundo ---------- */
+  let trocaEl = null, trocaAncora = null;
+  function criarTroca() {
+    trocaEl = document.createElement("div");
+    trocaEl.className = "troca";
+    trocaEl.id = "troca-mundo";
+    trocaEl.hidden = true;
+    trocaEl.setAttribute("role", "dialog");
+    trocaEl.setAttribute("aria-labelledby", "troca-t");
+    const item = (m) => m.disponivel
+      ? `<li><button type="button" class="troca-item" data-troca="${m.id}" aria-pressed="false" style="--c:${m.cores.escura}"><svg class="ic" aria-hidden="true"><use href="#${m.icone}"/></svg><span>${esc(m.nome)}</span></button></li>`
+      : `<li><button type="button" class="troca-item" data-troca-breve="${m.id}" aria-disabled="true"><svg class="ic" aria-hidden="true"><use href="#${m.icone}"/></svg><span>${esc(m.nome)}</span><span class="selo-breve">Em breve</span></button></li>`;
+    trocaEl.innerHTML = `<p class="troca-t" id="troca-t">Escolha um cuidado</p>
+      <ul class="troca-lista">
+        ${["cabelo", "vida", "sono", "energia", "peso"].map((id) => item(MUNDOS[id])).join("")}
+        <li class="troca-todos"><button type="button" class="troca-item" data-troca="neutro" aria-pressed="false" style="--c:#101114"><svg class="ic" aria-hidden="true"><use href="#i-m0"/></svg><span>Ver todos os cuidados</span></button></li>
+      </ul>`;
+    document.body.append(trocaEl);
+    trocaEl.addEventListener("click", (e) => {
+      const b = e.target.closest(".troca-item");
+      if (!b) return;
+      if (b.dataset.trocaBreve) { avisar(`${MUNDOS[b.dataset.trocaBreve].nome}: em breve.`); return; }
+      escolherMundo(b.dataset.troca, "troca");
+      fecharTroca(true);
+    });
+    trocaEl.addEventListener("keydown", (e) => {
+      const itens = $$(".troca-item", trocaEl);
+      const i = itens.indexOf(document.activeElement);
+      if (e.key === "Escape") { e.preventDefault(); fecharTroca(true); }
+      else if (e.key === "ArrowDown") { e.preventDefault(); itens[(i + 1) % itens.length].focus(); }
+      else if (e.key === "ArrowUp") { e.preventDefault(); itens[(i - 1 + itens.length) % itens.length].focus(); }
+      else if (e.key === "Home") { e.preventDefault(); itens[0].focus(); }
+      else if (e.key === "End") { e.preventDefault(); itens[itens.length - 1].focus(); }
+      else if (e.key === "Tab") {
+        // Tab mantém o foco dentro da lista enquanto ela está aberta
+        e.preventDefault();
+        itens[(i + (e.shiftKey ? -1 : 1) + itens.length) % itens.length].focus();
+      }
+    });
+    pintarPilulas();
+  }
+  function posicionarTroca() {
+    if (!trocaEl || trocaEl.hidden || !trocaAncora) return;
+    const r = trocaAncora.getBoundingClientRect();
+    const w = trocaEl.offsetWidth, h = trocaEl.offsetHeight;
+    const x = limitar(r.left, 16, Math.max(16, innerWidth - w - 16));
+    let y = r.bottom + 8;
+    if (y + h > innerHeight - 8 && r.top - h - 8 > 8) y = r.top - h - 8;
+    trocaEl.style.left = `${Math.round(x)}px`;
+    trocaEl.style.top = `${Math.round(y)}px`;
+  }
+  function abrirTroca(ancora) {
+    if (!trocaEl) criarTroca();
+    if (!trocaEl.hidden && trocaAncora === ancora) { fecharTroca(true); return; }
+    if (!trocaEl.hidden) fecharTroca(false);
+    trocaAncora = ancora || $(".cab-mundo");
+    trocaEl.hidden = false;
+    trocaAncora.setAttribute("aria-expanded", "true");
+    trocaAncora.setAttribute("aria-controls", "troca-mundo");
+    posicionarTroca();
+    const atual = $(`.troca-item[data-troca="${raiz.dataset.mundo || "neutro"}"]`, trocaEl) || $(".troca-item", trocaEl);
+    atual.focus({ preventScroll: true });
+  }
+  function fecharTroca(devolverFoco = true) {
+    if (!trocaEl || trocaEl.hidden) return;
+    trocaEl.hidden = true;
+    const a = trocaAncora;
+    trocaAncora = null;
+    if (a) { a.setAttribute("aria-expanded", "false"); if (devolverFoco) a.focus({ preventScroll: true }); }
+  }
+  document.addEventListener("pointerdown", (e) => {
+    if (!trocaEl || trocaEl.hidden) return;
+    if (trocaEl.contains(e.target) || (trocaAncora && trocaAncora.contains(e.target))) return;
+    fecharTroca(false);
+  });
+  addEventListener("scroll", () => { if (trocaEl && !trocaEl.hidden) requestAnimationFrame(posicionarTroca); }, { passive: true });
 
   /* ---------- Montagem das pranchas ---------- */
-  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  // Página de aprovação (index.html, teste-sN.html) ou visão sem moldura (site.html, porta.html)
+  const comMoldura = !!$("[data-indice]");
   function montarPranchas() {
-    for (const s of SECOES) {
-      const sec = $(`[data-secao="${s.n}"]`);
+    if (!comMoldura) return;
+    for (const s of presentes) {
+      const sec = $(`#s${s.n}`);
       const palco = $(".palco", sec);
+      const notas = $(".prancha-notas", sec);
+      const funcao = sec.dataset.funcao || "";
+      const instr = sec.dataset.instrucao || "";
       sec.setAttribute("aria-labelledby", `s${s.n}-t`);
+      const quadros = s.imgs.map(([estado, linha, w = 1536, h = 1024], i) => {
+        const letra = i === 0 ? "A" : "B";
+        const src = `revisao/secao-${s.n}/avaliacao-${letra}.png`;   // original, para Ampliar
+        const leve = `midia/aval/s${s.n}-${letra.toLowerCase()}.webp`;  // cópia leve para a prancha
+        const lw = Math.min(1100, w), lh = Math.round(h * lw / w);
+        const ar = (w / h).toFixed(3);
+        const legenda = `${estado} · ${linha}`;
+        return `<figure class="quadro${w < h ? " quadro-retrato" : ""}" style="--ar:${ar}">
+            <div class="quadro-moldura">
+              <img src="${leve}" width="${lw}" height="${lh}" loading="lazy" decoding="async" alt="Proposta para ${esc(s.nome)}, imagem ${letra}: ${esc(estado)}, ${esc(linha)}.">
+              <button type="button" class="btn-ampliar" data-ampliar="${src}" data-w="${w}" data-h="${h}" data-nome="${esc(s.nome)}, imagem ${letra}"><svg class="ic" aria-hidden="true"><use href="#i-ampliar"/></svg>Ampliar<span class="sr">: ${esc(s.nome)}, imagem ${letra}</span></button>
+            </div>
+            <figcaption><span class="quadro-letra" aria-hidden="true">${letra}</span><span>${esc(legenda)}</span></figcaption>
+          </figure>`;
+      }).join("");
       const dentro = document.createElement("div");
       dentro.className = "prancha-in";
       dentro.innerHTML = `
@@ -93,31 +306,16 @@
           <span class="prancha-num" aria-hidden="true">${s.n}</span>
           <div>
             <h2 id="s${s.n}-t"><span class="sr">Seção ${s.n}: </span>${esc(s.nome)}</h2>
-            <p class="funcao">${esc(s.funcao)}</p>
+            ${funcao ? `<p class="funcao">${esc(funcao)}</p>` : ""}
           </div>
           <span class="selo" data-selo>Sem resposta</span>
         </header>
-        <figure class="quadro">
-          <div class="quadro-moldura">
-            <img src="escolhidas/${s.img}" width="1376" height="768" loading="lazy" alt="${esc(s.alt)}">
-            <button type="button" class="btn-4k" data-4k="4k/${s.img}" data-nome="${esc(s.nome)}"><svg class="ic" aria-hidden="true"><use href="#i-ampliar"/></svg>Ver em 4K<span class="sr">: ${esc(s.nome)}</span></button>
-          </div>
-          <figcaption>Quadro de conceito · 1376×768</figcaption>
-        </figure>
+        <div class="quadros">${quadros}</div>
         <div class="ao-vivo">
-          <div class="ao-vivo-cab"><h3>Ao vivo</h3><p class="instrucao">${esc(s.instr)}</p></div>
+          <div class="ao-vivo-cab"><h3>Ao vivo</h3>${instr ? `<p class="instrucao">${esc(instr)}</p>` : ""}</div>
         </div>
         <div class="prancha-pe">
-          <div class="notas">
-            <div class="nota-mov">
-              <h3>Movimento no site real</h3>
-              ${s.mov.map((m) => `<p>${esc(m)}</p>`).join("")}
-            </div>
-            <details class="defeitos">
-              <summary>O que ainda não está perfeito na imagem <span class="defeitos-n">${s.def.length}</span></summary>
-              <ul>${s.def.map((d) => `<li>${esc(d)}</li>`).join("")}</ul>
-            </details>
-          </div>
+          <div class="prancha-pe-notas"></div>
           <div class="aprovacao" data-aprovacao="${s.n}">
             <h3>Sua decisão</h3>
             <div class="decisao" role="group" aria-label="Decisão sobre ${esc(s.nome)}">
@@ -130,13 +328,14 @@
           </div>
         </div>`;
       sec.prepend(dentro);
-      $(".ao-vivo", dentro).append(palco);
+      if (palco) $(".ao-vivo", dentro).append(palco);
+      if (notas) $(".prancha-pe-notas", dentro).replaceWith(notas);
     }
-    $("[data-indice]").innerHTML = SECOES.map((s) =>
+    $("[data-indice]").innerHTML = presentes.map((s) =>
       `<li><a href="#s${s.n}"><span class="indice-n">${s.n}</span><span>${esc(s.nome)}</span><span class="indice-estado" data-indice-estado="${s.n}">Sem resposta</span></a></li>`).join("");
+    const pular = $(".pular");
+    if (pular && presentes.length) pular.setAttribute("href", `#s${presentes[0].n}`);
   }
-
-  montarPranchas();
 
   /* ---------- Aprovação, contador e resumo ---------- */
   const ROTULO = { aprovado: "Aprovada", ajustar: "Ajustar" };
@@ -158,11 +357,13 @@
     return linhas.join("\n");
   }
   function atualizarTudo() {
+    if (!comMoldura) return;
     let aprovadas = 0;
     for (const s of SECOES) {
       const e = estadoDe(s.n);
       if (e.estado === "aprovado") aprovadas++;
-      const sec = $(`[data-secao="${s.n}"]`);
+      const sec = $(`#s${s.n}`);
+      if (!sec) continue;
       const selo = $("[data-selo]", sec);
       selo.textContent = ROTULO[e.estado] || "Sem resposta";
       selo.dataset.estado = e.estado || "";
@@ -176,13 +377,15 @@
     $("[data-contador]").textContent = String(aprovadas);
     $("[data-resumo]").innerHTML = SECOES.map((s) => {
       const e = estadoDe(s.n);
-      return `<li><span class="rs-n">${s.n}</span><span class="rs-nome"><a href="#s${s.n}">${esc(s.nome)}</a></span><span class="selo" data-estado="${e.estado || ""}">${ROTULO[e.estado] || "Sem resposta"}</span><span class="rs-nota">${esc((e.nota || "").trim())}</span></li>`;
+      const nome = document.getElementById(`s${s.n}`) ? `<a href="#s${s.n}">${esc(s.nome)}</a>` : esc(s.nome);
+      return `<li><span class="rs-n">${s.n}</span><span class="rs-nome">${nome}</span><span class="selo" data-estado="${e.estado || ""}">${ROTULO[e.estado] || "Sem resposta"}</span><span class="rs-nota">${esc((e.nota || "").trim())}</span></li>`;
     }).join("");
     $("[data-resumo-texto]").textContent = textoResumo();
   }
   function ligarAprovacao() {
-    for (const s of SECOES) {
-      const sec = $(`[data-secao="${s.n}"]`);
+    if (!comMoldura) return;
+    for (const s of presentes) {
+      const sec = $(`#s${s.n}`);
       const salvo = $("[data-salvo]", sec);
       $$(".decisao button", sec).forEach((b) => b.addEventListener("click", () => {
         const atual = estadoDe(s.n).estado;
@@ -222,28 +425,18 @@
     avisar(ok ? "Resumo copiado. É só colar na conversa." : "Não deu para copiar. Abra o texto no fim da página.");
   }
 
-  /* ---------- Laços de animação ---------- */
-  const lacos = [];
-  let rafId = 0;
-  const io = new IntersectionObserver((ents) => {
-    for (const e of ents) for (const l of lacos) if (l.el === e.target) { l.vis = e.isIntersecting; if (!l.vis) l.ultimo = null; }
-    garantirLaco();
-  }, { rootMargin: "80px" });
-  function laco(el, fn) { lacos.push({ el, fn, vis: false, ultimo: null }); io.observe(el); }
-  function garantirLaco() {
-    if (!rafId && !semMov() && lacos.some((l) => l.vis)) rafId = requestAnimationFrame(passo);
-  }
-  function passo(t) {
-    rafId = 0;
-    if (semMov()) return;
-    let algum = false;
-    for (const l of lacos) if (l.vis) {
-      const dt = l.ultimo == null ? 16 : Math.min(64, t - l.ultimo);
-      l.ultimo = t;
-      l.fn(t, dt);
-      algum = true;
+  /* ---------- Pausar movimento ---------- */
+  const btnPausa = $("[data-pausar]");
+  function aplicarPausa(avisarMudanca) {
+    raiz.classList.toggle("sem-movimento", dados.pausa);
+    if (btnPausa) {
+      btnPausa.setAttribute("aria-pressed", String(dados.pausa));
+      const u = $("use", btnPausa);
+      if (u) u.setAttribute("href", dados.pausa ? "#i-play" : "#i-pausa");
+      btnPausa.title = dados.pausa ? "Movimento pausado. Toque para retomar." : "Pausar movimento";
     }
-    if (algum) rafId = requestAnimationFrame(passo);
+    garantirLaco();
+    if (avisarMudanca) emitir("redepill:movimento", { pausado: semMov() });
   }
 
   // Animações CSS de laço param fora da tela
@@ -251,310 +444,29 @@
     for (const e of ents) e.target.classList.toggle("fora-da-tela", !e.isIntersecting);
   });
 
-  /* ---------- Tema Ele / Ela ---------- */
-  const cortina = $("[data-cortina]");
-  let trocando = false;
-  function aplicarTema(t) {
-    raiz.dataset.tema = t;
-    $$("[data-tema-btn]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.temaBtn === t)));
-    dados.tema = t;
-    salvar();
-    requestAnimationFrame(recalcular);
-  }
-  function trocarTema(t) {
-    if (t === raiz.dataset.tema || trocando) return;
-    if (semMov() || !cortina.animate) { aplicarTema(t); return; }
-    trocando = true;
-    cortina.style.setProperty("--cortina-cor", t === "ela" ? "#4B1D6B" : "#2340FF");
-    const a1 = cortina.animate(
-      [{ transform: "scaleY(0)", transformOrigin: "50% 0" }, { transform: "scaleY(1)", transformOrigin: "50% 0" }],
-      { duration: 300, easing: "cubic-bezier(0.7, 0, 0.84, 0)", fill: "forwards" });
-    a1.onfinish = () => {
-      aplicarTema(t);
-      const a2 = cortina.animate(
-        [{ transform: "scaleY(1)", transformOrigin: "50% 100%" }, { transform: "scaleY(0)", transformOrigin: "50% 100%" }],
-        { duration: 440, easing: "cubic-bezier(0.16, 1, 0.3, 1)", fill: "forwards" });
-      a2.onfinish = () => { a1.cancel(); a2.cancel(); trocando = false; };
-    };
-  }
-
-  /* ---------- Pausar movimento ---------- */
-  const btnPausa = $("[data-pausar]");
-  function aplicarPausa() {
-    raiz.classList.toggle("sem-movimento", dados.pausa);
-    btnPausa.setAttribute("aria-pressed", String(dados.pausa));
-    $("use", btnPausa).setAttribute("href", dados.pausa ? "#i-play" : "#i-pausa");
-    btnPausa.title = dados.pausa ? "Movimento pausado. Toque para retomar." : "Pausar movimento";
-    if (semMov()) { assentarIA(); }
-    garantirLaco();
-  }
-
-  /* ---------- 1 Topo ---------- */
-  const disco = $("[data-disco]");
-  const topoVisual = $(".topo-visual");
-  let rotAlvo = 0, rot = 0;
-  function escolherMundo(m) {
-    disco.dataset.mundo = m;
-    $$(".mundo", disco).forEach((el) => el.classList.toggle("ativo", el.dataset.mundo === m));
-    $$("[data-chip]").forEach((c) => c.setAttribute("aria-pressed", String(c.dataset.chip === m)));
-  }
-  $$("[data-chip]").forEach((c) => c.addEventListener("click", () => escolherMundo(c.dataset.chip)));
-  topoVisual.addEventListener("pointermove", (e) => {
-    const r = disco.getBoundingClientRect();
-    rotAlvo = limitar((e.clientX - (r.left + r.width / 2)) / (r.width / 2), -1, 1) * 9;
-    if (semMov()) disco.style.setProperty("--rot", rotAlvo.toFixed(2) + "deg");
-  });
-  topoVisual.addEventListener("pointerleave", () => { rotAlvo = 0; if (semMov()) disco.style.setProperty("--rot", "0deg"); });
-  $$("[data-chip]").forEach((c, i) => c.addEventListener("focus", () => { rotAlvo = (i - 2) * 3; }));
-  laco(disco, (t) => {
-    const fy = Math.sin((t / 7000) * Math.PI * 2) * 10;
-    rot += (rotAlvo - rot) * 0.07;
-    disco.style.setProperty("--fy", fy.toFixed(2) + "px");
-    disco.style.setProperty("--rot", rot.toFixed(2) + "deg");
-  });
-
-  /* ---------- 2 Tratamentos ---------- */
-  const paineis = $$("[data-painel]");
-  paineis.forEach((p) => p.addEventListener("click", () => {
-    const abrir = p.getAttribute("aria-expanded") !== "true";
-    paineis.forEach((o) => o.setAttribute("aria-expanded", "false"));
-    p.setAttribute("aria-expanded", String(abrir));
-  }));
-
-  /* ---------- 3 Como funciona ---------- */
-  const trilho = $("[data-trilho]");
-  const estacoes = $$(".estacao", trilho);
-  const domos = $$(".domo", trilho);
-  const viajante = $("[data-viajante]");
-  const tuboLuz = $("[data-tubo-luz]");
-  const range = $("[data-caminho]");
-  const NOMES_EST = ["Avaliação", "Médico", "Receita", "Acompanhamento"];
-  let centros = [], vertical = false, progTrilho = 0, trilhoVisivel = false;
-  function medirTrilho() {
-    const r = trilho.getBoundingClientRect();
-    centros = domos.map((d) => { const b = d.getBoundingClientRect(); return { x: b.left + b.width / 2 - r.left, y: b.top + b.height / 2 - r.top }; });
-    vertical = Math.abs(centros[0].x - centros[1].x) < 4;
-  }
-  function pintarTrilho(p, deRange) {
-    if (!centros.length) medirTrilho();
-    progTrilho = limitar(p);
-    const seg = progTrilho * (centros.length - 1);
-    const i = Math.min(Math.floor(seg), centros.length - 2);
-    const f = seg - i;
-    const x = centros[i].x + (centros[i + 1].x - centros[i].x) * f;
-    const y = centros[i].y + (centros[i + 1].y - centros[i].y) * f;
-    viajante.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0)`;
-    const ativa = Math.min(centros.length - 1, Math.floor(seg + 0.04));
-    estacoes.forEach((e, k) => e.classList.toggle("acesa", k <= ativa));
-    trilho.dataset.ativa = String(ativa);
-    tuboLuz.style.transform = vertical ? `scaleY(${progTrilho.toFixed(3)})` : `scaleX(${progTrilho.toFixed(3)})`;
-    if (!deRange) range.value = String(Math.round(progTrilho * 100));
-    range.setAttribute("aria-valuetext", `Estação ${ativa + 1}, ${NOMES_EST[ativa]}`);
-  }
-  range.addEventListener("input", () => pintarTrilho(Number(range.value) / 100, true));
-  function trilhoPorRolagem() {
-    const r = trilho.getBoundingClientRect();
-    const vh = innerHeight;
-    const cy = r.top + r.height / 2;
-    pintarTrilho((vh * 0.9 - cy) / (vh * 0.9 - vh * 0.35));
-  }
-  new IntersectionObserver((ents) => { trilhoVisivel = ents[0].isIntersecting; if (trilhoVisivel) trilhoPorRolagem(); }).observe(trilho);
-
-  /* ---------- 4 IA e médico ---------- */
-  const cena = $("[data-cena]");
-  const cartas = $$(".carta", cena);
-  const ESPALHO = [[0.1, 0.06, -14], [0.5, 0.0, 9], [0.86, 0.14, -6], [0.26, 0.44, 12], [0.7, 0.48, -11], [0.06, 0.86, 7], [0.46, 0.92, -4], [0.88, 0.8, 13]];
-  let estadoIA = "espalhado", iaTocou = false;
-  function geoIA() {
-    const rc = cena.getBoundingClientRect();
-    const z = (n) => { const b = $(`[data-zona="${n}"]`, cena).getBoundingClientRect(); return { x: b.left - rc.left, y: b.top - rc.top, w: b.width, h: b.height }; };
-    const tun = $(".tunel", cena).getBoundingClientRect();
-    return { respostas: z("respostas"), resumo: z("resumo"), ia: { x: tun.left - rc.left + tun.width / 2, y: tun.top - rc.top + tun.height / 2, vert: tun.height > tun.width } };
-  }
-  const tf = (p) => `translate(${p.x.toFixed(1)}px, ${p.y.toFixed(1)}px) rotate(${p.r}deg) scale(${p.s || 1})`;
-  function posEspalho(i, g) {
-    const z = g.respostas, [fx, fy, r] = ESPALHO[i];
-    return { x: z.x + 58 + fx * (z.w - 116), y: z.y + 44 + fy * (z.h - 44 - 78), r };
-  }
-  function posPilha(i, g) {
-    const z = g.resumo;
-    return { x: z.x + z.w / 2 + (i % 2 ? 2 : -2), y: z.y + z.h / 2 - 6 - i * 5, r: (i % 3 - 1) * 1.5 };
-  }
-  function assentarIA(forma) {
-    const g = geoIA();
-    if (forma) estadoIA = forma;
-    cartas.forEach((c, i) => {
-      c.getAnimations().forEach((a) => a.cancel());
-      c.style.transform = tf(estadoIA === "pilha" ? posPilha(i, g) : posEspalho(i, g));
-    });
-  }
-  function tocarIA() {
-    const g = geoIA();
-    estadoIA = "pilha";
-    iaTocou = true;
-    if (semMov() || !cartas[0].animate) { assentarIA(); return; }
-    cartas.forEach((c, i) => {
-      c.getAnimations().forEach((a) => a.cancel());
-      const a = posEspalho(i, g), b = posPilha(i, g);
-      const d = g.ia.vert ? { x: 0, y: 18 } : { x: 22, y: 0 };
-      const m1 = { x: g.ia.x - d.x, y: g.ia.y - d.y, r: 0, s: 0.82 };
-      const m2 = { x: g.ia.x + d.x, y: g.ia.y + d.y, r: 0, s: 0.82 };
-      c.style.transform = tf(b);
-      c.animate([
-        { transform: tf(a) },
-        { transform: tf(m1), offset: 0.42 },
-        { transform: tf(m2), offset: 0.62 },
-        { transform: tf(b) },
-      ], { duration: 1150, delay: i * 130, easing: "cubic-bezier(0.45, 0, 0.2, 1)", fill: "backwards" });
-    });
-  }
-  new IntersectionObserver((ents) => {
-    const e = ents[0];
-    if (e.isIntersecting && e.intersectionRatio >= 0.5 && !iaTocou) tocarIA();
-    if (!e.isIntersecting) { iaTocou = false; if (!semMov()) assentarIA("espalhado"); }
-  }, { threshold: [0, 0.5] }).observe(cena);
-  $("[data-repetir-ia]").addEventListener("click", () => { assentarIA("espalhado"); requestAnimationFrame(() => tocarIA()); });
-
-  /* ---------- 5 Ele e Ela ---------- */
-  $$("[data-tema-btn]").forEach((b) => b.addEventListener("click", () => trocarTema(b.dataset.temaBtn)));
-
-  /* ---------- 6 Preços ---------- */
-  const escada = $("[data-escada]");
-  const planos = $$("[data-plano]", escada);
-  const saltadora = $("[data-saltadora]");
-  let planoAtual = 2, posSalto = null;
-  function alvoSalto(i) {
-    const p = planos[i], d = p.parentElement;
-    return { x: d.offsetLeft + p.offsetLeft + p.offsetWidth * 0.18, y: d.offsetTop + p.offsetTop - 12 };
-  }
-  function saltar(i, instantaneo) {
-    planos.forEach((p, k) => p.classList.toggle("em-foco", k === i));
-    const para = alvoSalto(i);
-    const de = posSalto || para;
-    posSalto = para;
-    const final = `translate3d(${para.x}px, ${para.y}px, 0)`;
-    saltadora.getAnimations().forEach((a) => a.cancel());
-    saltadora.style.transform = final;
-    if (instantaneo || i === planoAtual || semMov() || !saltadora.animate) { planoAtual = i; return; }
-    planoAtual = i;
-    const topo = Math.min(de.y, para.y) - 90;
-    saltadora.animate([
-      { transform: `translate3d(${de.x}px, ${de.y}px, 0)` },
-      { transform: `translate3d(${(de.x + para.x) / 2}px, ${topo}px, 0)`, easing: "cubic-bezier(0.3, 0, 0.6, 1)" },
-      { transform: final },
-    ], { duration: 560, easing: "cubic-bezier(0.2, 0.8, 0.3, 1)" });
-  }
-  planos.forEach((p, i) => {
-    p.addEventListener("pointerenter", () => saltar(i));
-    p.addEventListener("focusin", () => saltar(i));
-    p.addEventListener("pointerdown", () => saltar(i));
-    p.addEventListener("pointermove", (e) => {
-      if (e.pointerType !== "mouse") return;
-      const r = p.getBoundingClientRect();
-      const nx = (e.clientX - r.left) / r.width - 0.5, ny = (e.clientY - r.top) / r.height - 0.5;
-      p.style.setProperty("--ry", (nx * 10).toFixed(2) + "deg");
-      p.style.setProperty("--rx", (-ny * 8).toFixed(2) + "deg");
-    });
-    p.addEventListener("pointerleave", () => { p.style.setProperty("--rx", "0deg"); p.style.setProperty("--ry", "0deg"); });
-  });
-
-  /* ---------- 7 Confiança ---------- */
-  const cofre = $("[data-cofre]");
-  const redoma = $("[data-redoma]");
-  let cofreManual = false, cofreVisivel = false, animCofre = 0;
-  function pintarCofre(p) {
-    p = limitar(p);
-    const e = 1 - Math.pow(1 - p, 3);
-    redoma.style.transform = `translate3d(0, ${(-(1 - e) * 420).toFixed(1)}px, 0)`;
-    redoma.style.opacity = (0.35 + 0.65 * e).toFixed(3);
-    cofre.classList.toggle("fechada", p >= 0.98);
-  }
-  function cofrePorRolagem() {
-    if (cofreManual) return;
-    const r = cofre.getBoundingClientRect();
-    const vh = innerHeight;
-    const cy = r.top + r.height / 2;
-    pintarCofre((vh * 1.0 - cy) / (vh * 1.0 - vh * 0.5));
-  }
-  new IntersectionObserver((ents) => {
-    cofreVisivel = ents[0].isIntersecting;
-    if (cofreVisivel) cofrePorRolagem();
-    if (!cofreVisivel) { cofreManual = false; cancelAnimationFrame(animCofre); }
-  }).observe(cofre);
-  $("[data-repetir-cofre]").addEventListener("click", () => {
-    cofreManual = true;
-    cancelAnimationFrame(animCofre);
-    if (semMov()) { pintarCofre(0); requestAnimationFrame(() => pintarCofre(1)); return; }
-    const t0 = performance.now(), dur = 1400;
-    const passoCofre = (t) => {
-      const p = limitar((t - t0) / dur);
-      pintarCofre(p);
-      if (p < 1) animCofre = requestAnimationFrame(passoCofre);
-    };
-    pintarCofre(0);
-    animCofre = requestAnimationFrame(passoCofre);
-  });
-
-  /* ---------- 8 Fechamento ---------- */
-  $$(".sf-botao").forEach((b) => {
-    const item = b.closest(".sf-item");
-    if (b.getAttribute("aria-expanded") === "true") item.classList.add("aberto");
-    b.addEventListener("click", () => {
-      const abrir = b.getAttribute("aria-expanded") !== "true";
-      b.setAttribute("aria-expanded", String(abrir));
-      item.classList.toggle("aberto", abrir);
-    });
-  });
-  const orbita = $("[data-orbita]");
-  const medalhoes = $$(".medalhao", orbita);
-  let angulo = -Math.PI / 2, orbitaParada = false;
-  function pintarOrbita() {
-    const w = orbita.clientWidth, h = orbita.clientHeight;
-    const rx = Math.max(60, w / 2 - 70), ry = Math.max(40, h / 2 - 66);
-    medalhoes.forEach((m, i) => {
-      const a = angulo + (i * Math.PI * 2) / medalhoes.length;
-      const prof = (Math.sin(a) + 1) / 2;
-      const s = 0.74 + 0.34 * prof;
-      m.style.transform = `translate3d(${(Math.cos(a) * rx).toFixed(1)}px, ${(Math.sin(a) * ry).toFixed(1)}px, 0) scale(${s.toFixed(3)})`;
-      m.style.zIndex = String(Math.round(prof * 10));
-    });
-  }
-  orbita.addEventListener("pointerenter", () => { orbitaParada = true; });
-  orbita.addEventListener("pointerleave", (e) => { if (e.pointerType === "mouse") orbitaParada = false; });
-  orbita.addEventListener("pointerdown", (e) => { if (e.pointerType !== "mouse") orbitaParada = !orbitaParada; });
-  laco(orbita, (t, dt) => {
-    if (!orbitaParada) angulo += (dt / 1000) * ((Math.PI * 2) / 48);
-    pintarOrbita();
-  });
-
-  /* ---------- Exemplos e cópia ---------- */
-  $$("[data-exemplo]").forEach((b) => b.addEventListener("click", () => avisar("Botão de exemplo. No site real, leva à avaliação.")));
-  $$("[data-copiar]").forEach((b) => b.addEventListener("click", () => copiarResumo(b)));
-  btnPausa.addEventListener("click", () => { dados.pausa = !dados.pausa; salvar(); aplicarPausa(); avisar(dados.pausa ? "Movimento pausado." : "Movimento retomado."); });
-  mqReduz.addEventListener("change", aplicarPausa);
-
-  /* ---------- Visualizador 4K ---------- */
+  /* ---------- Visualizador (Ampliar) ---------- */
   const visor = $("#visor");
   const vPalco = $("[data-visor-palco]");
   const vCarregando = $("[data-visor-carregando]");
   const vZoom = $("[data-visor-zoom]");
+  const vLegenda = $("[data-visor-legenda]");
   const vImg = document.createElement("img");
-  vImg.width = 3840; vImg.height = 2160; vImg.alt = ""; vImg.draggable = false; vImg.decoding = "async";
+  vImg.alt = ""; vImg.draggable = false; vImg.decoding = "async";
   vImg.setAttribute("data-visor-img", "");
-  vPalco.prepend(vImg);
-  const W4 = 3840, H4 = 2160;
+  if (vPalco) vPalco.prepend(vImg);
+  let IW = 1536, IH = 1024;
   let vEsc = 1, vx = 0, vy = 0, vModo = "caber", gatilho = null;
   function vAplicar(suave) {
     vImg.style.transition = suave && !semMov() ? "transform 420ms cubic-bezier(0.16, 1, 0.3, 1)" : "none";
     vImg.style.transform = `translate(${vx.toFixed(1)}px, ${vy.toFixed(1)}px) scale(${vEsc})`;
   }
   function vLimitar() {
-    const W = vPalco.clientWidth, H = vPalco.clientHeight, w = W4 * vEsc, h = H4 * vEsc;
+    const W = vPalco.clientWidth, H = vPalco.clientHeight, w = IW * vEsc, h = IH * vEsc;
     vx = w <= W ? (W - w) / 2 : limitar(vx, W - w, 0);
     vy = h <= H ? (H - h) / 2 : limitar(vy, H - h, 0);
   }
   function vCaber(suave) {
-    vEsc = Math.min(vPalco.clientWidth / W4, vPalco.clientHeight / H4);
+    vEsc = Math.min(vPalco.clientWidth / IW, vPalco.clientHeight / IH);
     vModo = "caber";
     vLimitar(); vAplicar(suave);
     vPalco.classList.remove("em-100");
@@ -571,23 +483,28 @@
     vZoom.textContent = "Caber na tela";
     vZoom.setAttribute("aria-pressed", "true");
   }
-  function abrirVisor(src, nome, botao) {
+  function abrirVisor(src, w, h, nome, botao) {
     gatilho = botao;
+    IW = w; IH = h;
+    vImg.width = w; vImg.height = h;
+    vImg.style.width = `${w}px`; vImg.style.height = `${h}px`;
     vCarregando.hidden = false;
+    vCarregando.textContent = "Carregando a imagem…";
     vImg.style.opacity = "0";
-    vImg.alt = `Quadro ${nome} em 4K, ampliado de 1376×768`;
+    vImg.alt = `${nome}, ampliada`;
+    vLegenda.textContent = `${nome} · ${w} × ${h} px`;
     vImg.onload = () => { vCarregando.hidden = true; vImg.style.opacity = "1"; };
-    vImg.onerror = () => { vCarregando.hidden = false; vCarregando.textContent = "Não deu para abrir o 4K."; };
+    vImg.onerror = () => { vCarregando.hidden = false; vCarregando.textContent = "Não deu para abrir a imagem."; };
     if (vImg.getAttribute("src") !== src) vImg.src = src; else if (vImg.complete) vImg.onload();
     visor.showModal();
     vCaber(false);
     $("[data-visor-fechar]").focus();
   }
-  $$("[data-4k]").forEach((b) => b.addEventListener("click", () => abrirVisor(b.dataset["4k"], b.dataset.nome, b)));
+  let arr = null;
+  if (visor) {
   $("[data-visor-fechar]").addEventListener("click", () => visor.close());
   visor.addEventListener("close", () => { if (gatilho) gatilho.focus(); });
   vZoom.addEventListener("click", () => (vModo === "caber" ? vCem(null, null, true) : vCaber(true)));
-  let arr = null;
   vPalco.addEventListener("pointerdown", (e) => {
     if (e.button !== 0) return;
     arr = { x: e.clientX, y: e.clientY, vx, vy, moveu: false, id: e.pointerId };
@@ -615,43 +532,85 @@
     const passoV = 80, mapa = { ArrowLeft: [passoV, 0], ArrowRight: [-passoV, 0], ArrowUp: [0, passoV], ArrowDown: [0, -passoV] };
     if (mapa[e.key]) { e.preventDefault(); vx += mapa[e.key][0]; vy += mapa[e.key][1]; vLimitar(); vAplicar(true); }
   });
+  }
 
-  /* ---------- Rolagem e redimensionamento ---------- */
-  let rolPendente = false;
-  function aoRolar() {
-    if (rolPendente) return;
-    rolPendente = true;
-    requestAnimationFrame(() => {
-      rolPendente = false;
-      if (trilhoVisivel) trilhoPorRolagem();
-      if (cofreVisivel) cofrePorRolagem();
-    });
+  /* ---------- Cliques delegados (valem também para o que as seções criarem) ---------- */
+  document.addEventListener("click", (e) => {
+    const alvo = e.target.closest("[data-linha-btn], .pilula-mundo, [data-exemplo], [data-copiar], [data-ampliar]");
+    if (!alvo) return;
+    if (alvo.matches("[data-linha-btn]")) escolherLinha(alvo.dataset.linhaBtn);
+    else if (alvo.matches(".pilula-mundo")) abrirTroca(alvo);
+    else if (alvo.matches("[data-exemplo]")) {
+      // data-exemplo="Texto próprio" troca a frase; vazio mantém a frase padrão
+      avisar(alvo.dataset.exemplo.trim() || "Botão de exemplo. No site real, leva à avaliação.");
+    }
+    else if (alvo.matches("[data-copiar]")) copiarResumo(alvo);
+    else if (alvo.matches("[data-ampliar]")) abrirVisor(alvo.dataset.ampliar, Number(alvo.dataset.w) || 1536, Number(alvo.dataset.h) || 1024, alvo.dataset.nome || "Imagem", alvo);
+  });
+  if (btnPausa) btnPausa.addEventListener("click", () => { dados.pausa = !dados.pausa; salvar(); aplicarPausa(true); avisar(dados.pausa ? "Movimento pausado." : "Movimento retomado."); });
+  mqReduz.addEventListener("change", () => aplicarPausa(true));
+
+  /* ---------- Altura do cabeçalho (muda entre uma e duas linhas) ---------- */
+  const cab = $(".cabecalho");
+  function medirCabecalho() { if (!cab) return; raiz.style.setProperty("--cab-altura", `${Math.round(cab.getBoundingClientRect().height)}px`); }
+  if (window.ResizeObserver && cab) new ResizeObserver(medirCabecalho).observe(cab);
+
+  /* ---------- Registro das seções ---------- */
+  const registradas = new Map();
+  let pronta = false;
+  function rodarSecao(n, fn) {
+    const el = document.getElementById(`s${n}`);
+    if (!el) return;
+    try { fn(el); } catch (e) { console.error(`Seção ${n}:`, e); }
   }
-  addEventListener("scroll", aoRolar, { passive: true });
-  function recalcular() {
-    medirTrilho();
-    pintarTrilho(progTrilho);
-    if (estadoIA === "pilha" && !cartas[0].getAnimations().length) assentarIA(); else if (estadoIA === "espalhado") assentarIA();
-    posSalto = null;
-    saltar(planoAtual, true);
-    pintarOrbita();
-    if (visor.open) (vModo === "caber" ? vCaber(false) : (vLimitar(), vAplicar(false)));
-    aoRolar();
+  function secao(n, fn) {
+    if (registradas.has(n)) { console.error(`Seção ${n} registrada duas vezes.`); return; }
+    registradas.set(n, fn);
+    if (pronta) { rodarSecao(n, fn); medirLogo(); }
   }
-  let rzT = 0;
-  addEventListener("resize", () => { clearTimeout(rzT); rzT = setTimeout(recalcular, 120); });
+
+  /* ---------- API pública ---------- */
+  window.RP = Object.freeze({
+    secao,
+    mundo: () => raiz.dataset.mundo || "neutro",
+    linha: () => raiz.dataset.linha || "ele",
+    escolherMundo,
+    escolherLinha,
+    MUNDOS,
+    semMov,
+    aoVer,
+    abrirTroca,
+    fecharTroca,
+    laco,
+    aoMedir: (fn) => { medidores.push(fn); },
+    avisar,
+  });
 
   /* ---------- Início ---------- */
+  montarPranchas();
   ligarAprovacao();
-  aplicarTema(dados.tema);
-  aplicarPausa();
+  aplicarLinha(dados.linha);
+  raiz.dataset.mundo = mundoSalvo();
+  pintarPilulas();
+  aplicarPausa(false);
   atualizarTudo();
-  escolherMundo("energia");
-  $$(".palco, .vitrine-mundos, .cracha-conf").forEach((el) => ioFora.observe(el));
-  recalcular();
-  pintarCofre(0);
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(recalcular);
-  addEventListener("load", recalcular);
+  medirCabecalho();
+
+  function iniciarSecoes() {
+    pronta = true;
+    for (const [n, fn] of registradas) rodarSecao(n, fn);
+    $$(".palco, .vitrine-mundos").forEach((el) => ioFora.observe(el));
+    medirTudo();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { medirCabecalho(); medirTudo(); });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", iniciarSecoes, { once: true });
+  else iniciarSecoes();
+  addEventListener("load", () => { medirCabecalho(); medirTudo(); });
+  let rzT = 0;
+  addEventListener("resize", () => {
+    clearTimeout(rzT);
+    rzT = setTimeout(() => { medirTudo(); posicionarTroca(); if (visor && visor.open) (vModo === "caber" ? vCaber(false) : (vLimitar(), vAplicar(false))); }, 120);
+  });
 
   window.__rp = { textoResumo, SECOES };
 })();

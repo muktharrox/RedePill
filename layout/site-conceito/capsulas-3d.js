@@ -1,234 +1,114 @@
 /**
- * RedePill · Cápsulas 3D Fotorrealistas (Seção 2 · Tratamentos)
- * Motor interativo de reprodução bidirecional quadro-a-quadro (all-intra 30fps)
- * + inclinação 3D em tempo real ao cursor/arraste + brilho especular.
+ * RedePill · Cápsulas da seção 2 (Tratamentos)
+ * Clipes 3D do Antigravity tocados quadro a quadro, para a frente e para trás (todos os quadros completos).
  *
- * Mantém 100% de compatibilidade com pagina.js, testar-pagina.mjs e COORDENACAO-3D.md.
+ * Revisto em 29/11/2026 (Claude). Contrato em COORDENACAO-3D.md:
+ * - Na carga, só imagens (.tampa fechada e .base aberta, já no HTML). Nenhum vídeo.
+ * - Vídeo só nos 3 cuidados disponíveis (data-mundo-id), só no computador (cursor fino, 901 px ou mais),
+ *   com movimento ligado e sem economia de dados, quando a seção chega perto da tela.
+ * - Aberta = espiar (cursor ou foco de teclado visível) ou escolhida (aria-pressed="true", posto por secoes/s2.js).
+ *   "Em breve" (data-breve) nunca abre.
+ * - Sem arraste. Inclinação leve ao cursor.
  */
 (() => {
   "use strict";
 
-  const MUNDOS = [
-    { key: "cabelo",  selector: ".painel.r-cabelo" },
-    { key: "vida",    selector: ".painel.r-vida" },
-    { key: "sono",    selector: ".painel.r-sono" },
-    { key: "energia", selector: ".painel.r-energia" },
-    { key: "peso",    selector: ".painel.r-peso" },
-  ];
+  // Arquivos com código neutro (m1 cabelo, m2 vida, m3 sono): o endereço não diz o cuidado
+  const VIDEOS = { cabelo: "midia/s2-m1-abre.mp4", vida: "midia/s2-m2-abre.mp4", sono: "midia/s2-m3-abre.mp4" };
+  const T_ABRE = 1.1;   // segundos para abrir
+  const T_FECHA = 0.8;  // segundos para fechar
 
   function iniciar() {
-    const palcoSec = document.querySelector("#s2 .palco-trat");
-    if (!palcoSec) return;
-
+    const palco = document.querySelector("#s2 .palco-trat");
+    if (!palco) return;
+    const raiz = document.documentElement;
     const mqReduz = matchMedia("(prefers-reduced-motion: reduce)");
-    const semMov = () =>
-      mqReduz.matches || document.documentElement.classList.contains("sem-movimento");
+    const mqComputador = matchMedia("(min-width: 901px) and (hover: hover) and (pointer: fine)");
+    const semMov = () => mqReduz.matches || raiz.classList.contains("sem-movimento");
+    const redeFraca = () => {
+      const c = navigator.connection;
+      return Boolean(c && (c.saveData || /(^|-)2g$/.test(c.effectiveType || "")));
+    };
+    const podeVideo = () => mqComputador.matches && !semMov() && !redeFraca();
 
     const itens = [];
+    let pedidos = 0;
+    let perto = false;
     let emTela = false;
     let rafId = 0;
     let ultimoT = 0;
 
-    for (const cfg of MUNDOS) {
-      const painel = palcoSec.querySelector(cfg.selector);
-      if (!painel) continue;
-
-      painel.dataset.mundo3d = cfg.key;
-
-      const stage = document.createElement("span");
-      stage.className = "cap-3d-palco";
-      stage.setAttribute("aria-hidden", "true");
-
-      const video = document.createElement("video");
-      video.className = "cap-3d-video";
-      video.src = `midia/cap-${cfg.key}.mp4`;
-      video.poster = `midia/cap-${cfg.key}-fechado.jpg`;
-      video.muted = true;
-      video.playsInline = true;
-      video.preload = "auto";
-      video.disableRemotePlayback = true;
-      video.setAttribute("muted", "");
-      video.setAttribute("playsinline", "");
-      video.setAttribute("aria-hidden", "true");
-
-      // Quadro aberto instantâneo para modo sem-movimento / fallback de carregamento
-      const stillAberto = document.createElement("img");
-      stillAberto.className = "cap-3d-still";
-      stillAberto.src = `midia/cap-${cfg.key}-aberto.jpg`;
-      stillAberto.width = 540;
-      stillAberto.height = 960;
-      stillAberto.alt = "";
-      stillAberto.decoding = "async";
-      stillAberto.loading = "eager";
-
-      const reflexo = document.createElement("span");
-      reflexo.className = "cap-3d-reflexo";
-
-      const estrelas = document.createElement("span");
-      estrelas.className = "cap-3d-estrelas";
-      estrelas.innerHTML = "<i></i><i></i><i></i><i></i><i></i>";
-
-      stage.append(video, stillAberto, reflexo, estrelas);
-      painel.insertBefore(stage, painel.firstChild);
-
+    for (const painel of palco.querySelectorAll(".painel[data-painel]")) {
+      const key = painel.dataset.mundoId || painel.dataset.breve;
+      const cap = painel.querySelector(".cap");
+      if (!key || !cap) continue;
+      painel.dataset.mundo3d = key;
       const st = {
-        key: cfg.key,
-        painel,
-        stage,
-        video,
-        reflexo,
-        pronto: false,
-        duracao: 1.35,
-        progresso: 0,
-        alvo: 0,
-        hovered: false,
-        focused: false,
-        expanded: painel.getAttribute("aria-expanded") === "true",
-        forcado: false,
-        arrastando: false,
-        arrastou: false,
-        startX: 0,
-        startY: 0,
-        ultimoTempoVideo: -1,
+        key, painel, cap, video: null, pronto: false, duracao: 1.35,
+        progresso: 0, alvo: 0, hovered: false, focused: false, forcado: false, ultimoTempo: -1,
+        escolhido: painel.getAttribute("aria-pressed") === "true",
+        disponivel: Boolean(painel.dataset.mundoId),
       };
+      itens.push(st);
+      if (!st.disponivel) continue;
 
-      const marcarPronto = () => {
-        if (Number.isFinite(video.duration) && video.duration > 0.1) {
-          st.duracao = video.duration;
-          st.pronto = true;
-          aplicarFrame(st, st.progresso, true);
-        }
-      };
-      video.addEventListener("loadedmetadata", marcarPronto);
-      video.addEventListener("loadeddata", marcarPronto);
-      video.addEventListener("canplay", marcarPronto);
-      if (video.readyState >= 1) marcarPronto();
-
-      const atualizarAlvo = () => {
-        st.alvo = st.hovered || st.focused || st.expanded || st.forcado ? 1 : 0;
-        if (semMov()) {
-          st.progresso = st.alvo;
-          aplicarFrame(st, st.progresso, true);
-          st.painel.classList.toggle("aberta-3d", st.alvo >= 0.85);
-        } else {
-          ligarLoop();
-        }
-      };
-
-      // Sincroniza com aria-expanded manipulado por pagina.js
       new MutationObserver(() => {
-        const exp = painel.getAttribute("aria-expanded") === "true";
-        if (exp !== st.expanded) {
-          st.expanded = exp;
-          atualizarAlvo();
-          window.dispatchEvent(
-            new CustomEvent("redepill:capsula-toggle", {
-              detail: { segmento: cfg.key, aberto: exp, elemento: painel },
-            })
-          );
-        }
-      }).observe(painel, { attributes: true, attributeFilter: ["aria-expanded"] });
+        const e = painel.getAttribute("aria-pressed") === "true";
+        if (e === st.escolhido) return;
+        st.escolhido = e;
+        atualizar(st);
+        // Não ligar este evento a ferramenta de medição: ele leva o nome do cuidado
+        window.dispatchEvent(new CustomEvent("redepill:capsula-toggle", { detail: { segmento: key, aberto: e, elemento: painel } }));
+      }).observe(painel, { attributes: true, attributeFilter: ["aria-pressed"] });
 
       painel.addEventListener("pointerenter", (e) => {
-        if (e.pointerType === "mouse") {
-          st.hovered = true;
-          painel.classList.add("interagindo-3d");
-          atualizarAlvo();
-        }
+        if (e.pointerType !== "mouse") return;
+        st.hovered = true;
+        atualizar(st);
       });
-
       painel.addEventListener("pointerleave", () => {
         st.hovered = false;
-        painel.classList.remove("interagindo-3d");
-        stage.style.setProperty("--rx", "0deg");
-        stage.style.setProperty("--ry", "0deg");
-        atualizarAlvo();
+        painel.classList.remove("inclinando");
+        cap.style.setProperty("--rx", "0deg");
+        cap.style.setProperty("--ry", "0deg");
+        atualizar(st);
       });
-
-      painel.addEventListener("focus", () => {
-        st.focused = true;
-        atualizarAlvo();
-      });
-
-      painel.addEventListener("blur", () => {
-        st.focused = false;
-        atualizarAlvo();
-      });
-
-      // Inclinação 3D interativa ao mover o cursor ou arrastar sobre a cápsula
-      painel.addEventListener("pointerdown", (e) => {
-        if (e.button !== 0) return;
-        st.arrastando = true;
-        st.arrastou = false;
-        st.startX = e.clientX;
-        st.startY = e.clientY;
-        painel.classList.add("interagindo-3d");
-      });
-
+      // Inclinação leve ao cursor (sem arraste)
       painel.addEventListener("pointermove", (e) => {
-        if (semMov()) return;
+        if (e.pointerType !== "mouse" || semMov()) return;
         const r = painel.getBoundingClientRect();
         const nx = Math.max(-1, Math.min(1, ((e.clientX - r.left) / Math.max(1, r.width) - 0.5) * 2));
         const ny = Math.max(-1, Math.min(1, ((e.clientY - r.top) / Math.max(1, r.height) - 0.5) * 2));
-
-        let ampY = 7.5;
-        let ampX = 5.0;
-        if (st.arrastando) {
-          const dist = Math.hypot(e.clientX - st.startX, e.clientY - st.startY);
-          if (dist > 8) st.arrastou = true;
-          ampY = 15.0;
-          ampX = 10.0;
-        }
-        stage.style.setProperty("--ry", `${(nx * ampY).toFixed(2)}deg`);
-        stage.style.setProperty("--rx", `${(-ny * ampX).toFixed(2)}deg`);
-        reflexo.style.setProperty("--gx", `${((nx * 0.5 + 0.5) * 100).toFixed(1)}%`);
-        reflexo.style.setProperty("--gy", `${((ny * 0.5 + 0.5) * 100).toFixed(1)}%`);
+        painel.classList.add("inclinando");
+        cap.style.setProperty("--ry", `${(nx * 6).toFixed(2)}deg`);
+        cap.style.setProperty("--rx", `${(-ny * 4).toFixed(2)}deg`);
       });
-
-      const fimArraste = () => {
-        if (!st.arrastando) return;
-        st.arrastando = false;
-        if (!st.hovered) {
-          painel.classList.remove("interagindo-3d");
-          stage.style.setProperty("--rx", "0deg");
-          stage.style.setProperty("--ry", "0deg");
-        }
-        if (st.arrastou) {
-          setTimeout(() => { st.arrastou = false; }, 60);
-        }
-      };
-      painel.addEventListener("pointerup", fimArraste);
-      painel.addEventListener("pointercancel", fimArraste);
-      painel.addEventListener(
-        "click",
-        (e) => {
-          if (st.arrastou) {
-            e.preventDefault();
-            e.stopImmediatePropagation();
-            st.arrastou = false;
-          }
-        },
-        true
-      );
-
-      itens.push(st);
+      // Foco só abre quando é foco de teclado visível (clique com o mouse não deixa a cápsula presa aberta)
+      painel.addEventListener("focus", () => { st.focused = painel.matches(":focus-visible"); atualizar(st); });
+      painel.addEventListener("blur", () => { st.focused = false; atualizar(st); });
     }
-
     if (!itens.length) return;
+
+    function marcarAberta(st, aberta) { st.painel.classList.toggle("aberta-3d", aberta); }
+
+    function atualizar(st) {
+      st.alvo = st.hovered || st.focused || st.escolhido || st.forcado ? 1 : 0;
+      if (!st.pronto || semMov()) {
+        st.progresso = st.alvo;
+        marcarAberta(st, st.alvo === 1);
+        if (st.pronto) aplicarFrame(st, st.progresso, true);
+      } else {
+        ligarLaco();
+      }
+    }
 
     function aplicarFrame(st, p, forcar = false) {
       if (!st.pronto) return;
-      // Curva suave na ida e na volta: abertura expressiva e assentamento macio
-      const eased = p <= 0 ? 0 : p >= 1 ? 1 : p < 0.5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2;
-      const maxT = Math.max(0.05, st.duracao - 0.035);
-      const t = eased * maxT;
-      if (!forcar && Math.abs(t - st.ultimoTempoVideo) < 0.008) return;
-      if (!st.video.seeking || forcar) {
-        try {
-          st.video.currentTime = t;
-          st.ultimoTempoVideo = t;
-        } catch {}
-      }
+      const suave = p <= 0 ? 0 : p >= 1 ? 1 : p < 0.5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2;
+      const t = suave * Math.max(0.05, st.duracao - 0.04);
+      if (!forcar && Math.abs(t - st.ultimoTempo) < 0.01) return;
+      if (st.video.seeking && !forcar) return;
+      try { st.video.currentTime = t; st.ultimoTempo = t; } catch (e) {}
     }
 
     function passo(agora) {
@@ -236,99 +116,118 @@
       if (semMov()) return;
       const dt = ultimoT ? Math.min(0.05, (agora - ultimoT) / 1000) : 0.016;
       ultimoT = agora;
-
-      let precisaContinuar = false;
+      let continuar = false;
       for (const st of itens) {
-        const diff = st.alvo - st.progresso;
-        if (Math.abs(diff) > 0.002) {
-          // Abertura em ~1.15s, fechamento suave em ~0.85s
-          const vel = diff > 0 ? 1 / 1.12 : 1 / 0.82;
-          const passoP = Math.sign(diff) * Math.min(Math.abs(diff), dt * vel);
-          st.progresso = Math.max(0, Math.min(1, st.progresso + passoP));
+        if (!st.pronto) continue;
+        const dif = st.alvo - st.progresso;
+        if (Math.abs(dif) > 0.002) {
+          const vel = dif > 0 ? 1 / T_ABRE : 1 / T_FECHA;
+          st.progresso = Math.max(0, Math.min(1, st.progresso + Math.sign(dif) * Math.min(Math.abs(dif), dt * vel)));
           aplicarFrame(st, st.progresso);
-          precisaContinuar = true;
+          continuar = true;
         } else if (st.progresso !== st.alvo) {
           st.progresso = st.alvo;
           aplicarFrame(st, st.progresso, true);
         }
-        st.painel.classList.toggle("aberta-3d", st.progresso >= 0.82);
+        marcarAberta(st, st.progresso >= 0.5);
       }
+      if (continuar && emTela) rafId = requestAnimationFrame(passo);
+      else ultimoT = 0;
+    }
+    function ligarLaco() {
+      if (!rafId && emTela && !semMov()) { ultimoT = 0; rafId = requestAnimationFrame(passo); }
+    }
 
-      if (precisaContinuar && emTela) {
-        rafId = requestAnimationFrame(passo);
-      } else {
-        ultimoT = 0;
+    // Vídeo: criado só quando pode e quando a seção está perto
+    function carregarVideos() {
+      if (!perto || !podeVideo()) return;
+      for (const st of itens) {
+        if (!st.disponivel || st.video || !VIDEOS[st.key]) continue;
+        const v = document.createElement("video");
+        v.className = "cap-3d-video";
+        v.muted = true;
+        v.playsInline = true;
+        v.preload = "auto";
+        v.disableRemotePlayback = true;
+        v.setAttribute("muted", "");
+        v.setAttribute("playsinline", "");
+        v.setAttribute("aria-hidden", "true");
+        v.setAttribute("tabindex", "-1");
+        st.video = v;
+        let primeiro = true;
+        const pronto = () => {
+          if (!(Number.isFinite(v.duration) && v.duration > 0.1)) return;
+          st.duracao = v.duration;
+          if (primeiro) {
+            primeiro = false;
+            st.pronto = true;
+            st.progresso = st.alvo;
+            aplicarFrame(st, st.progresso, true);
+            v.addEventListener("seeked", () => st.painel.classList.add("tem-video"), { once: true });
+          }
+        };
+        v.addEventListener("loadeddata", pronto);
+        v.addEventListener("error", () => { st.video = null; st.pronto = false; v.remove(); });
+        v.src = VIDEOS[st.key];
+        st.cap.append(v);
+        pedidos++;
       }
     }
 
-    function ligarLoop() {
-      if (!rafId && emTela && !semMov()) {
-        ultimoT = 0;
-        rafId = requestAnimationFrame(passo);
-      }
-    }
+    new IntersectionObserver((ents) => {
+      perto = ents.some((e) => e.isIntersecting);
+      carregarVideos();
+    }, { rootMargin: "600px 0px" }).observe(palco);
 
-    const io = new IntersectionObserver(
-      (ents) => {
-        emTela = ents[0].isIntersecting;
-        if (emTela) ligarLoop();
-        else if (rafId) {
-          cancelAnimationFrame(rafId);
-          rafId = 0;
-        }
-      },
-      { rootMargin: "200px" }
-    );
-    io.observe(palcoSec);
+    new IntersectionObserver((ents) => {
+      emTela = ents.some((e) => e.isIntersecting);
+      if (emTela) ligarLaco();
+      else if (rafId) { cancelAnimationFrame(rafId); rafId = 0; }
+    }, { rootMargin: "200px 0px" }).observe(palco);
 
-    new MutationObserver(() => {
+    // Pausar movimento: tudo vai direto para o estado final. Retomar: o vídeo pode carregar.
+    const aoMudarMovimento = () => {
       if (semMov()) {
+        if (rafId) { cancelAnimationFrame(rafId); rafId = 0; }
         for (const st of itens) {
           st.progresso = st.alvo;
+          marcarAberta(st, st.alvo === 1);
           aplicarFrame(st, st.progresso, true);
-          st.painel.classList.toggle("aberta-3d", st.alvo >= 0.85);
         }
       } else {
-        ligarLoop();
+        carregarVideos();
+        ligarLaco();
       }
-    }).observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
+    };
+    new MutationObserver(aoMudarMovimento).observe(raiz, { attributes: true, attributeFilter: ["class"] });
+    mqReduz.addEventListener("change", aoMudarMovimento);
+    mqComputador.addEventListener("change", carregarVideos);
 
-    document.documentElement.classList.add("tem-3d");
+    raiz.classList.add("tem-3d");
 
-    // API pública documentada em COORDENACAO-3D.md
+    // API pública (COORDENACAO-3D.md)
+    const achar = (m) => itens.find((x) => x.key === m && x.disponivel);
     window.__rp3d = {
       ativo: true,
-      modo: "studio-flow-3d",
-      mundos: itens.map((s) => s.key),
-      abrir(mundo) {
-        const s = itens.find((x) => x.key === mundo);
-        if (!s) return;
-        s.forcado = true;
-        s.alvo = 1;
-        ligarLoop();
-      },
-      fechar(mundo) {
-        const s = itens.find((x) => x.key === mundo);
-        if (!s) return;
-        s.forcado = false;
-        s.alvo = s.hovered || s.focused || s.expanded ? 1 : 0;
-        ligarLoop();
-      },
-      progresso(mundo, p) {
-        const s = itens.find((x) => x.key === mundo);
+      modo: "s2-imagem-e-video",
+      mundos: itens.filter((s) => s.disponivel).map((s) => s.key),
+      abrir(m) { const s = achar(m); if (s) { s.forcado = true; atualizar(s); } },
+      fechar(m) { const s = achar(m); if (s) { s.forcado = false; atualizar(s); } },
+      progresso(m, p) {
+        const s = achar(m);
         if (!s) return;
         s.forcado = p > 0.5;
         s.progresso = Math.max(0, Math.min(1, p));
         s.alvo = s.progresso;
         aplicarFrame(s, s.progresso, true);
-        s.painel.classList.toggle("aberta-3d", s.progresso >= 0.82);
+        marcarAberta(s, s.progresso >= 0.5);
       },
+      videos: () => itens.filter((s) => s.video).map((s) => s.key),
+      pedidos: () => pedidos,
+      estado: () => itens.map((s) => ({ mundo: s.key, aberta: s.painel.classList.contains("aberta-3d"), progresso: Number(s.progresso.toFixed(3)), video: Boolean(s.video), pronto: s.pronto })),
     };
   }
 
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", iniciar, { once: true });
-  } else {
-    iniciar();
-  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", iniciar, { once: true });
+  else iniciar();
 })();

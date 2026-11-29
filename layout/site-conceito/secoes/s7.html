@@ -1,60 +1,101 @@
 <!-- SEÇÃO 7 · CONFIANÇA · dono: agente da seção 7. Montado por montar.py. -->
 <section class="prancha" id="s7" data-secao="7"
-  data-funcao="Quem cuida, o que não fazemos e o sigilo."
-  data-instrucao="Role devagar ou toque em Repetir.">
+  data-funcao="Quem decide, o que a gente não faz e quem lê o que você conta."
+  data-instrucao="Role até o cartão escuro. No computador, a redoma desce uma vez e encaixa. Troque o mundo: só a cápsula muda.">
 
-  <!-- Notas da prancha. A moldura (pagina.js) move este bloco para o pé da prancha.
-       Escreva aqui o que mudou e o que você não conseguiu verificar. Frases curtas. -->
+  <!-- Notas da prancha. A moldura (pagina.js) move este bloco para o pé da prancha. -->
   <div class="prancha-notas">
     <div class="nota-bloco" data-notas="mudou">
       <h3>O que mudou</h3>
       <ul>
-        <li>Ainda nada. Este palco é o da versão anterior.</li>
+        <li>O sigilo fica escrito desde o início, com quatro fatos e o painel "Quem pode acessar meus dados?".</li>
+        <li>A redoma é uma peça de vidro inteira, sobre base branca. Desce uma vez no computador e fica parada no celular.</li>
+        <li>O mundo aparece só dentro da cápsula. A seção não muda de cor e não escreve o nome do assunto.</li>
+        <li>Saiu "Não receitamos para estética". Entrou "A assinatura não garante receita".</li>
+        <li>Saíram "Protegido pela LGPD", "Dados no Brasil", "Nada vai para anúncios" e o bloco azul.</li>
+        <li>O crachá virou credencial deitada, neutra, com CRM, RQE e o link "Conferir no CFM".</li>
+        <li>Ele e Ela usam a mesma cor no cartão do sigilo; muda só a letra do título.</li>
       </ul>
     </div>
     <div class="nota-bloco" data-notas="nao-verificado">
       <h3>Não verificado</h3>
       <ul>
-        <li>O palco ainda não segue o sistema de temas.</li>
+        <li>Cada fato do sigilo só vai ao ar depois de conferido em teste.</li>
+        <li>O crachá depende do diretor técnico: nome, CRM/UF e RQE reais.</li>
+        <li>As linhas do painel de dados são exemplo. Faltam quem atende, quem cobra, onde os dados ficam e o contato do encarregado.</li>
+        <li>As frases de cada assunto dependem do diretor técnico e da advogada.</li>
+        <li>Leitor de tela de verdade, zoom de 200% e tela de 320 px.</li>
       </ul>
     </div>
   </div>
 
-  <div class="palco palco-conf" data-palco="conf">
-    <div class="conf-cartao conf-azul">
-      <p class="tit-palco">Quem decide é o médico. Sempre.</p>
-      <div class="cracha cracha-conf">
-        <span class="cracha-clipe" aria-hidden="true"></span>
-        <span class="silhueta" aria-hidden="true"></span>
-        <span class="cracha-nome">Médico responsável</span>
-        <span class="cracha-crm">CRM-SC 00000</span>
-        <span class="cracha-ex">Exemplo</span>
-      </div>
-    </div>
-    <div class="conf-cartao conf-branco">
-      <p class="tit-palco tit-medio">O que a gente não faz</p>
-      <ul class="naos">
-        <li><span class="nao-ic"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></span>Não vendemos remédio</li>
-        <li><span class="nao-ic"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></span>Não prometemos resultado</li>
-        <li><span class="nao-ic"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></span>Não receitamos para estética</li>
-        <li><span class="nao-ic"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></span>Não atendemos urgência</li>
-      </ul>
-    </div>
-    <div class="conf-cartao conf-escuro" data-cofre>
-      <div class="cofre-texto">
-        <p class="tit-palco tit-medio">O que você conta fica entre você e o médico.</p>
-        <ul class="etiquetas">
-          <li>Dados no Brasil</li>
-          <li>Nada vai para anúncios</li>
-          <li>Protegido pela LGPD</li>
+  <div class="palco papel-confianca s7-palco" data-palco="conf">
+    <h4 class="s7-titulo tit">Quem decide é o médico. Sempre.</h4>
+
+    <div class="s7-grade">
+      <!-- 1. Quem decide -->
+      <article class="s7-cartao s7-medico" aria-labelledby="s7-t-medico">
+        <h5 class="sr" id="s7-t-medico">Médico responsável</h5>
+        <div class="s7-cracha">
+          <span class="s7-clipe" aria-hidden="true"></span>
+          <span class="s7-silhueta" aria-hidden="true"></span>
+          <div class="s7-cracha-txt">
+            <p class="s7-cracha-nome">Nome do médico</p>
+            <p>Médico · Diretor técnico</p>
+            <p class="s7-cracha-num">CRM/UF</p>
+            <p class="s7-cracha-num">RQE, se houver</p>
+            <span class="s7-exemplo">Exemplo</span>
+          </div>
+        </div>
+        <a class="s7-cfm" href="https://portal.cfm.org.br/busca-medicos/" rel="noreferrer noopener" target="_blank" data-exemplo="Abre a busca de médicos do CFM em outra aba. No site real, já com o CRM do médico.">Conferir no CFM<span class="sr"> (abre em outra aba)</span></a>
+        <p class="s7-apoio" data-s7-mundo="neutro">Um médico com CRM lê o seu caso e decide. A IA só organiza.</p>
+        <p class="s7-apoio" data-s7-mundo="cabelo">O médico investiga a causa da queda antes de indicar tratamento.</p>
+        <p class="s7-apoio" data-s7-mundo="vida">Antes de indicar um tratamento, o médico pergunta sobre sua saúde e os remédios que você usa.</p>
+        <p class="s7-apoio" data-s7-mundo="sono">O médico avalia o seu sono e a sua rotina antes de indicar tratamento.</p>
+      </article>
+
+      <!-- 2. Limites -->
+      <article class="s7-cartao s7-limites" aria-labelledby="s7-t-limites">
+        <h5 class="s7-sub tit" id="s7-t-limites">O que a gente não faz</h5>
+        <ul class="s7-naos">
+          <li><span class="s7-x" aria-hidden="true"><svg class="ic"><use href="#i-x"/></svg></span><span>Não vendemos remédio. A receita é sua: compre onde quiser.</span></li>
+          <li><span class="s7-x" aria-hidden="true"><svg class="ic"><use href="#i-x"/></svg></span><span>Não prometemos resultado.</span></li>
+          <li><span class="s7-x" aria-hidden="true"><svg class="ic"><use href="#i-x"/></svg></span><span>A assinatura não garante receita.</span></li>
+          <li><span class="s7-x" aria-hidden="true"><svg class="ic"><use href="#i-x"/></svg></span><span>Não atendemos urgência. Em emergência, ligue 192.</span></li>
+          <li class="s7-extra" data-s7-mundo="sono"><span class="s7-x s7-x-fala" aria-hidden="true"><svg class="ic"><use href="#i-celular"/></svg></span><span>Precisa conversar agora? CVV 188.</span></li>
         </ul>
-        <button type="button" class="btn btn-fantasma btn-repetir" data-repetir-cofre><svg class="ic" aria-hidden="true"><use href="#i-repetir"/></svg>Repetir</button>
-      </div>
-      <div class="cofre-visual" aria-hidden="true">
-        <span class="cofre-base"><span class="cadeado"><svg class="ic"><use href="#i-cadeado"/></svg></span></span>
-        <div class="cap cap-cofre"><img src="escolhidas/r-capsula-escuro.jpg" width="896" height="1200" loading="lazy" alt="Cápsula de vidro escuro com um sol sobre colinas"></div>
-        <span class="redoma" data-redoma></span>
-      </div>
+      </article>
+
+      <!-- 3. Sigilo -->
+      <article class="s7-cartao s7-sigilo" aria-labelledby="s7-t-sigilo" data-s7-sigilo>
+        <div class="s7-sigilo-txt">
+          <h5 class="s7-sub tit" id="s7-t-sigilo">Quem lê o que você conta.</h5>
+          <ul class="s7-fatos">
+            <li>O médico lê tudo. É ele quem decide.</li>
+            <li>A IA organiza suas respostas, separadas do seu cadastro.</li>
+            <li>Anúncio não recebe seu tratamento nem suas respostas.</li>
+            <li>Sua escolha de assunto fica neste aparelho até você autorizar o envio.</li>
+          </ul>
+          <details class="s7-acesso">
+            <summary><span class="s7-mais" aria-hidden="true"><svg class="ic"><use href="#i-mais"/></svg></span>Quem pode acessar meus dados?</summary>
+            <dl class="s7-acesso-lista">
+              <div><dt>Suporte</dt><dd>Vê seu nome e contato. Não vê suas respostas. <span class="s7-ex">Exemplo</span></dd></div>
+              <div><dt>Pagamento</dt><dd>Recebe só o que a cobrança precisa. <span class="s7-ex">Exemplo</span></dd></div>
+              <div><dt>Onde os dados ficam</dt><dd>Servidor e país a confirmar. <span class="s7-ex">Exemplo</span></dd></div>
+              <div><dt>Encarregado de dados</dt><dd>Nome e e-mail a confirmar. <span class="s7-ex">Exemplo</span></dd></div>
+            </dl>
+          </details>
+        </div>
+
+        <!-- A redoma: peça de estúdio, fora do foco e do leitor de tela. Sem JavaScript, já nasce fechada. -->
+        <div class="s7-peca" aria-hidden="true" data-s7-peca>
+          <div class="s7-cena">
+            <span class="s7-base"><span class="s7-base-lado"></span><span class="s7-base-topo"></span><span class="s7-cadeado"><svg class="ic"><use href="#i-cadeado"/></svg></span></span>
+            <span class="s7-cap"><img src="midia/s7-capsulas.webp" width="1176" height="562" alt="" loading="lazy" decoding="async"></span>
+            <span class="s7-redoma" data-s7-redoma><img src="midia/s7-redoma.webp" width="531" height="1021" alt="" loading="lazy" decoding="async"><span class="s7-brilho"></span></span>
+          </div>
+        </div>
+      </article>
     </div>
   </div>
 </section>

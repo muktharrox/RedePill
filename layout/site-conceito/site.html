@@ -1,0 +1,680 @@
+<!doctype html>
+<!-- GERADO por montar.py a partir de base/ e secoes/. Não edite à mão. -->
+<html lang="pt-BR" data-linha="ele" data-mundo="neutro" data-marca="letra" class="vista-site">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RedePill</title>
+<meta name="description" content="RedePill: consulta online com médico. Versão corrida do conceito, sem a moldura de aprovação.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+<link rel="stylesheet" href="pagina.css">
+<link rel="stylesheet" href="secoes/s1.css">
+<link rel="stylesheet" href="secoes/s2.css">
+<link rel="stylesheet" href="secoes/s3.css">
+<link rel="stylesheet" href="secoes/s4.css">
+<link rel="stylesheet" href="secoes/s6.css">
+<link rel="stylesheet" href="secoes/s7.css">
+<link rel="stylesheet" href="secoes/s8.css">
+<link rel="stylesheet" href="capsulas-3d.css">
+<script>
+  // Mesmo estado da página de aprovação: linha, diferença Ele/Ela e pausa em localStorage; mundo só na aba.
+  // A porta (porta.html) deixa a linha escolhida em sessionStorage ("rp-linha"). Nada vai no endereço.
+  try {
+    var h = document.documentElement;
+    var d = JSON.parse(localStorage.getItem("rp-conceito-v1") || "{}");
+    var l = sessionStorage.getItem("rp-linha") || d.linha || d.tema;
+    if (l === "ela") h.dataset.linha = "ela";
+    if (d.marca === "tinta") h.dataset.marca = "tinta";
+    if (d.pausa) h.classList.add("sem-movimento");
+    var m = { m1: "cabelo", m2: "vida", m3: "sono" }[sessionStorage.getItem("rp-sel")];
+    if (m) h.dataset.mundo = m;
+  } catch (e) {}
+</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol>
+    <symbol id="i-seta" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-cadeado" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5M12 14.5v2"/></symbol>
+    <symbol id="i-celular" viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M9 8.5l1.2 1.2L12.5 7.4M9 13.5l1.2 1.2 2.3-2.3M14.5 8.5h.5M14.5 13.5h.5M10.5 18.5h3"/></symbol>
+    <symbol id="i-esteto" viewBox="0 0 24 24"><path d="M5.5 3.5H4.5v5.5a4.5 4.5 0 0 0 9 0V3.5h-1"/><path d="M9 13.5v1.5a5 5 0 0 0 10 0v-2"/><circle cx="19" cy="10.5" r="2.2"/></symbol>
+    <symbol id="i-receita" viewBox="0 0 24 24"><path d="M6 2.5h12v19l-3-1.8-3 1.8-3-1.8-3 1.8z"/><path d="M9 7.5h6M9 11h6M9 14.5h3.5"/></symbol>
+    <symbol id="i-calendario" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4M9 15l2 2 4-4"/></symbol>
+    <symbol id="i-copiar" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="12" height="12" rx="2.5"/><path d="M15.5 8.5V6A2.5 2.5 0 0 0 13 3.5H6A2.5 2.5 0 0 0 3.5 6v7A2.5 2.5 0 0 0 6 15.5h2.5"/></symbol>
+    <symbol id="i-pausa" viewBox="0 0 24 24"><path d="M9 5.5v13M15 5.5v13"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M7.5 5.5l11 6.5-11 6.5z"/></symbol>
+    <symbol id="i-ampliar" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></symbol>
+    <symbol id="i-volta" viewBox="0 0 24 24"><path d="M9 5L4.5 9.5 9 14M4.5 9.5H14a5 5 0 0 1 0 10h-3"/></symbol>
+    <symbol id="i-sair" viewBox="0 0 24 24"><path d="M14 4h4a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-4M10 16l4-4-4-4M14 12H4"/></symbol>
+    <symbol id="i-repetir" viewBox="0 0 24 24"><path d="M4.5 12a7.5 7.5 0 0 1 13.2-4.9L19.5 9M19.5 4v5h-5M19.5 12a7.5 7.5 0 0 1-13.2 4.9L4.5 15M4.5 20v-5h5"/></symbol>
+    <symbol id="i-mais" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <!-- Símbolos dos mundos (código neutro). m0 todos, m1 capim, m2 coração, m3 lua, m4 sol, m5 estrada -->
+    <symbol id="i-m0" viewBox="0 0 24 24"><circle cx="7.5" cy="7.5" r="3"/><circle cx="16.5" cy="7.5" r="3"/><circle cx="7.5" cy="16.5" r="3"/><circle cx="16.5" cy="16.5" r="3"/></symbol>
+    <symbol id="i-m1" viewBox="0 0 24 24"><path d="M3.5 20.5h17"/><path d="M7 20.5c0-4.5-1-8-3-11"/><path d="M11 20.5c0-6 .6-10.5 1.8-15"/><path d="M15 20.5c0-4.5 1.6-8.3 4.6-11"/><path d="M9 20.5c-.2-2.6-1-4.6-2.4-6.3M13.4 20.5c.3-2.8 1.2-5 2.8-6.6"/></symbol>
+    <symbol id="i-m2" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 7.5 2.8C19.5 15.4 12 20 12 20z"/></symbol>
+    <symbol id="i-m3" viewBox="0 0 24 24"><path d="M19.5 14.6A8 8 0 1 1 9.4 4.5a6.3 6.3 0 0 0 10.1 10.1z"/></symbol>
+    <symbol id="i-m4" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></symbol>
+    <symbol id="i-m5" viewBox="0 0 24 24"><path d="M6 21c.8-4 4.6-5 6.4-7.6 1.6-2.3-.4-4.2.8-6.4.7-1.3 2-2.3 3.8-3.5"/><path d="M11 21c.6-2.6 3.4-3.7 5-5.8 1.8-2.4.2-4.6 1.4-6.8"/></symbol>
+  </defs>
+</svg>
+
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="cabecalho site-cab">
+  <a class="site-marca" href="#conteudo"><span class="pilula pilula-marca" aria-hidden="true"></span><span>RedePill</span></a>
+  <button type="button" class="pilula-mundo site-mundo"><span class="pm-nome"><span class="pm-longo">Todos os cuidados</span></span></button>
+  <div class="alternador site-linha" role="group" aria-label="Linha do site">
+    <button type="button" data-linha-btn="ele" aria-pressed="true">Ele</button>
+    <button type="button" data-linha-btn="ela" aria-pressed="false">Ela</button>
+  </div>
+  <button type="button" class="btn btn-linha site-comecar" data-exemplo>Começar avaliação</button>
+</header>
+
+<main id="conteudo" class="site">
+<section class="site-secao" id="s1" data-secao="1">
+  <div class="palco s1-palco papel-desejo" data-palco="topo">
+    <div class="s1-barra">
+      <span class="s1-marca">RedePill</span>
+      <button type="button" class="pilula-mundo s1-pilula"></button>
+      <div class="s1-barra-dir">
+        <div class="s1-linhas" role="group" aria-label="Linha do site">
+          <button type="button" data-linha-btn="ele" aria-pressed="true">Ele</button>
+          <button type="button" data-linha-btn="ela" aria-pressed="false">Ela</button>
+        </div>
+        <a class="s1-link-barra" href="#s6">Ver preços</a>
+        <button type="button" class="s1-link-barra" data-exemplo="Botão de exemplo. No site real, abre o acesso à sua conta.">Entrar</button>
+      </div>
+    </div>
+
+    <p class="s1-rotulo">Consulta online com médico</p>
+    <h4 class="s1-titulo tit tit-caixa" data-s1-titulo>Cuidado médico online para o que mudou em você</h4>
+    <p class="s1-apoio" data-s1-apoio>Avaliação online e receita digital quando o médico indicar.</p>
+
+    <div class="s1-visual" data-s1-visual role="img" aria-label="As três cápsulas: cabelo, vida sexual, sono e mente">
+      <div class="s1-leque" data-s1-leque>
+        <div class="s1-cartao s1-c1"><img src="midia/cap-cabelo-fechado.jpg" width="540" height="960" alt="" decoding="async"></div>
+        <div class="s1-cartao s1-c2"><img src="midia/cap-vida-fechado.jpg" width="540" height="960" alt="" decoding="async"></div>
+        <div class="s1-cartao s1-c3"><img src="midia/cap-sono-fechado.jpg" width="540" height="960" alt="" decoding="async"></div>
+      </div>
+      <div class="s1-grande" data-s1-grande>
+        <div class="s1-cap" data-s1-cap="cabelo"><img src="midia/s1-m1-capsula.jpg" width="896" height="1200" alt="" loading="lazy" decoding="async"><span class="s1-gesto"></span></div>
+        <div class="s1-cap" data-s1-cap="vida"><img src="midia/s1-m2-capsula.jpg" width="896" height="1200" alt="" loading="lazy" decoding="async"><span class="s1-gesto"></span></div>
+        <div class="s1-cap" data-s1-cap="sono"><img src="midia/s1-m3-capsula.jpg" width="896" height="1200" alt="" loading="lazy" decoding="async"><span class="s1-gesto"></span></div>
+      </div>
+    </div>
+
+    <p class="s1-pergunta" id="s1-q">O que você quer melhorar?</p>
+    <div class="s1-atalhos" role="group" aria-labelledby="s1-q">
+      <button type="button" class="s1-atalho" data-s1-atalho="cabelo" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-m1"/></svg>Cabelo</button>
+      <button type="button" class="s1-atalho" data-s1-atalho="vida" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-m2"/></svg>Vida sexual</button>
+      <button type="button" class="s1-atalho" data-s1-atalho="sono" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-m3"/></svg>Sono e mente</button>
+    </div>
+    <p class="s1-breve"><a class="s1-breve-link" href="#s2">Em breve: Energia e hormônios · Peso</a></p>
+
+    <div class="s1-acoes">
+      <button type="button" class="btn btn-mundo s1-comecar" data-exemplo>Começar avaliação</button>
+      <a class="s1-precos" href="#s6">Ver preços · Avaliação R$ 79</a>
+    </div>
+    <p class="s1-crise" data-s1-crise hidden>Em crise? Ligue 188 (CVV) ou 192.</p>
+  </div>
+</section>
+
+<section class="site-secao" id="s2" data-secao="2">
+  <div class="palco palco-trat" data-palco="trat">
+    <div class="s2-cab">
+      <h4 class="s2-tit tit">O que você quer resolver primeiro?</h4>
+      <p class="s2-apoio">Cada cuidado começa com uma avaliação.</p>
+      <button type="button" class="s2-todos" data-s2-todos hidden>Ver todos os cuidados</button>
+    </div>
+
+    <ul class="paineis" role="list">
+      <li class="s2-item" data-item="cabelo">
+        <button type="button" class="painel r-cabelo" data-painel data-mundo-id="cabelo" aria-pressed="false">
+          <span class="cap cap-abre" aria-hidden="true">
+            <img class="tampa" src="midia/cap-cabelo-fechado.jpg" width="540" height="960" decoding="async" alt="">
+            <img class="base" src="midia/cap-cabelo-aberto.jpg" width="540" height="960" decoding="async" alt="">
+          </span>
+          <span class="painel-rotulo"><span class="painel-nome">Cabelo</span><span class="seta" aria-hidden="true"><svg class="ic"><use href="#i-seta"/></svg></span></span>
+          <span class="painel-desc">Avaliação de queda e falhas no cabelo.</span>
+        </button>
+        <div class="s2-quadro" hidden>
+          <p class="s2-q-rotulo"><svg class="ic" aria-hidden="true"><use href="#i-m1"/></svg>Cabelo</p>
+          <p class="s2-q-pergunta"><span data-so="ele">Notou entradas ou falhas no cabelo?</span><span data-so="ela">Fios mais finos ou mais queda que o normal?</span></p>
+          <p class="s2-q-apoio">Na consulta online com médico, você conta quando percebeu.</p>
+          <button type="button" class="btn s2-avaliar" data-exemplo>Começar avaliação</button>
+          <p class="s2-preco">Avaliação: R$ 79</p>
+        </div>
+      </li>
+      <li class="s2-item" data-item="vida">
+        <button type="button" class="painel r-vida" data-painel data-mundo-id="vida" aria-pressed="false">
+          <span class="cap cap-abre" aria-hidden="true">
+            <img class="tampa" src="midia/cap-vida-fechado.jpg" width="540" height="960" decoding="async" alt="">
+            <img class="base" src="midia/cap-vida-aberto.jpg" width="540" height="960" decoding="async" alt="">
+          </span>
+          <span class="painel-rotulo"><span class="painel-nome">Vida sexual</span><span class="seta" aria-hidden="true"><svg class="ic"><use href="#i-seta"/></svg></span></span>
+          <span class="painel-desc">Conversa reservada com médico.</span>
+        </button>
+        <div class="s2-quadro" hidden>
+          <p class="s2-q-rotulo"><svg class="ic" aria-hidden="true"><use href="#i-m2"/></svg>Vida sexual</p>
+          <p class="s2-q-pergunta">O que mudou na sua vida sexual?</p>
+          <p class="s2-q-apoio"><span data-so="ele">Conversa reservada com médico sobre desejo ou desempenho.</span><span data-so="ela">Conversa reservada com médico sobre desejo ou desconforto.</span></p>
+          <button type="button" class="btn s2-avaliar" data-exemplo>Começar avaliação</button>
+          <p class="s2-preco">Avaliação: R$ 79</p>
+        </div>
+      </li>
+      <li class="s2-item" data-item="sono">
+        <button type="button" class="painel r-sono" data-painel data-mundo-id="sono" aria-pressed="false">
+          <span class="cap cap-abre" aria-hidden="true">
+            <img class="tampa" src="midia/cap-sono-fechado.jpg" width="540" height="960" decoding="async" alt="">
+            <img class="base" src="midia/cap-sono-aberto.jpg" width="540" height="960" decoding="async" alt="">
+          </span>
+          <span class="painel-rotulo"><span class="painel-nome">Sono e mente</span><span class="seta" aria-hidden="true"><svg class="ic"><use href="#i-seta"/></svg></span></span>
+          <span class="painel-desc">Avaliação de sono, ansiedade e cansaço.</span>
+        </button>
+        <div class="s2-quadro" hidden>
+          <p class="s2-q-rotulo"><svg class="ic" aria-hidden="true"><use href="#i-m3"/></svg>Sono e mente</p>
+          <p class="s2-q-pergunta">Como têm sido suas noites e seus dias?</p>
+          <p class="s2-q-apoio">Conte ao médico como estão seu sono e sua cabeça.</p>
+          <button type="button" class="btn s2-avaliar" data-exemplo>Começar avaliação</button>
+          <p class="s2-preco">Avaliação: R$ 79</p>
+        </div>
+      </li>
+      <li class="s2-grupo-breve">
+        <p class="s2-grupo-t"><span class="selo-breve">Em breve</span></p>
+        <ul class="s2-grupo-lista" role="list">
+          <li class="s2-item s2-breve" data-item="energia">
+            <button type="button" class="painel r-energia" data-painel data-breve="energia" aria-expanded="false" aria-controls="s2-aviso-energia">
+              <span class="selo-breve" aria-hidden="true">Em breve</span>
+              <span class="cap" aria-hidden="true">
+                <img class="tampa" src="midia/s2-m4-fechada.jpg" width="540" height="960" decoding="async" alt="">
+              </span>
+              <span class="painel-rotulo"><svg class="ic s2-ic-breve" aria-hidden="true"><use href="#i-m4"/></svg><span class="painel-nome">Energia e hormônios</span></span>
+              <span class="painel-desc">Em breve.</span>
+            </button>
+            <div class="s2-aviso" id="s2-aviso-energia" hidden>
+              <p>Este cuidado ainda não está disponível para avaliação.</p>
+              <button type="button" class="s2-aviso-ver" data-s2-ver>Ver cuidados disponíveis</button>
+              <button type="button" class="s2-aviso-fechar" data-s2-fechar><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg><span class="sr">Fechar aviso</span></button>
+            </div>
+          </li>
+          <li class="s2-item s2-breve" data-item="peso">
+            <button type="button" class="painel r-peso" data-painel data-breve="peso" aria-expanded="false" aria-controls="s2-aviso-peso">
+              <span class="selo-breve" aria-hidden="true">Em breve</span>
+              <span class="cap" aria-hidden="true">
+                <img class="tampa" src="midia/cap-peso-fechado.jpg" width="540" height="960" decoding="async" alt="">
+              </span>
+              <span class="painel-rotulo"><svg class="ic s2-ic-breve" aria-hidden="true"><use href="#i-m5"/></svg><span class="painel-nome">Peso</span></span>
+              <span class="painel-desc">Em breve.</span>
+            </button>
+            <div class="s2-aviso" id="s2-aviso-peso" hidden>
+              <p>O acompanhamento de peso ainda não está disponível.</p>
+              <button type="button" class="s2-aviso-ver" data-s2-ver>Ver cuidados disponíveis</button>
+              <button type="button" class="s2-aviso-fechar" data-s2-fechar><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg><span class="sr">Fechar aviso</span></button>
+            </div>
+          </li>
+        </ul>
+      </li>
+    </ul>
+    <p class="s2-pe">O médico avalia o seu caso e diz se há tratamento indicado.</p>
+  </div>
+</section>
+
+<section class="site-secao" id="s3" data-secao="3">
+  <div class="palco s3-palco papel-explicacao" data-palco="como">
+    <div class="s3-topo">
+      <div class="s3-topo-esq">
+        <button type="button" class="pilula-mundo s3-pilula"></button>
+        <h4 class="s3-titulo tit tit-caixa">Como funciona</h4>
+      </div>
+      <p class="s3-aviso">A assinatura não garante receita. Quem decide é o médico.</p>
+      <!-- Cápsula do mundo parada no topo (só no celular) -->
+      <div class="s3-cap-topo" aria-hidden="true">
+        <img class="s3-cap s3-cap-m0" src="midia/s3-m0-capsula.webp" width="142" height="240" alt="" loading="lazy" decoding="async">
+        <img class="s3-cap s3-cap-m1" src="midia/s3-m1-capsula.webp" width="116" height="240" alt="" loading="lazy" decoding="async">
+        <img class="s3-cap s3-cap-m2" src="midia/s3-m2-capsula.webp" width="128" height="240" alt="" loading="lazy" decoding="async">
+        <img class="s3-cap s3-cap-m3" src="midia/s3-m3-capsula.webp" width="106" height="240" alt="" loading="lazy" decoding="async">
+      </div>
+    </div>
+
+    <div class="s3-trajeto" data-s3-trajeto>
+      <ol class="s3-passos">
+        <li class="s3-passo" data-s3-passo="1">
+          <div class="s3-estacao" aria-hidden="true">
+            <span class="s3-redoma"><img class="s3-obj" src="midia/s3-obj1.webp" width="137" height="300" alt="" loading="lazy" decoding="async"><span class="s3-vidro"></span></span>
+            <span class="s3-base"></span>
+          </div>
+          <div class="s3-txt">
+            <span class="s3-num tit" aria-hidden="true">1</span>
+            <h5 class="s3-passo-t tit tit-caixa">Você responde</h5>
+            <p class="s3-legenda">
+              <span class="s3-leg s3-leg-m0">Você conta o que quer conversar com o médico.</span>
+              <span class="s3-leg s3-leg-m1">Você conta o que mudou no seu cabelo.</span>
+              <span class="s3-leg s3-leg-m2">Você conta o que quer conversar com o médico, no seu ritmo.</span>
+              <span class="s3-leg s3-leg-m3">Você conta como andam o seu sono e a sua cabeça.</span>
+            </p>
+          </div>
+        </li>
+        <li class="s3-passo s3-menor" data-s3-passo="2">
+          <div class="s3-estacao" aria-hidden="true">
+            <span class="s3-redoma"><img class="s3-obj" src="midia/s3-obj2.webp" width="349" height="220" alt="" loading="lazy" decoding="async"><span class="s3-vidro"></span></span>
+            <span class="s3-base"></span>
+          </div>
+          <div class="s3-txt">
+            <span class="s3-num tit" aria-hidden="true">2</span>
+            <h5 class="s3-passo-t tit tit-caixa">A IA organiza</h5>
+            <p class="s3-legenda">Organiza suas respostas para o médico. Não decide nada. Você pode recusar.</p>
+          </div>
+        </li>
+        <li class="s3-passo s3-maior" data-s3-passo="3">
+          <span class="s3-etiqueta" aria-hidden="true">Se houver indicação</span>
+          <div class="s3-estacao" aria-hidden="true">
+            <span class="s3-redoma"><img class="s3-obj" src="midia/s3-obj3.webp" width="227" height="300" alt="" loading="lazy" decoding="async"><span class="s3-vidro"></span></span>
+            <span class="s3-base"></span>
+          </div>
+          <div class="s3-txt">
+            <span class="s3-num tit" aria-hidden="true">3</span>
+            <h5 class="s3-passo-t tit tit-caixa">Consulta online com médico</h5>
+            <p class="s3-legenda">Um médico com CRM avalia o seu caso.</p>
+          </div>
+        </li>
+        <li class="s3-passo" data-s3-passo="4">
+          <div class="s3-estacao" aria-hidden="true">
+            <span class="s3-redoma"><img class="s3-obj" src="midia/s3-obj4.webp" width="179" height="300" alt="" loading="lazy" decoding="async"><span class="s3-vidro"></span></span>
+            <span class="s3-base"></span>
+          </div>
+          <div class="s3-txt">
+            <span class="s3-num tit" aria-hidden="true">4</span>
+            <h5 class="s3-passo-t tit tit-caixa">Receita, se houver indicação médica</h5>
+            <p class="s3-legenda">O médico também pode pedir exames ou consulta presencial.</p>
+          </div>
+        </li>
+      </ol>
+
+      <!-- Cápsula que anda em pé pelo trilho (só no computador) -->
+      <div class="s3-via" aria-hidden="true">
+        <div class="s3-viajante" data-s3-viajante>
+          <div class="s3-gesto" data-s3-gesto>
+            <img class="s3-cap s3-cap-m0" src="midia/s3-m0-capsula.webp" width="142" height="240" alt="" loading="lazy" decoding="async">
+            <img class="s3-cap s3-cap-m1" src="midia/s3-m1-capsula.webp" width="116" height="240" alt="" loading="lazy" decoding="async">
+            <img class="s3-cap s3-cap-m2" src="midia/s3-m2-capsula.webp" width="128" height="240" alt="" loading="lazy" decoding="async">
+            <img class="s3-cap s3-cap-m3" src="midia/s3-m3-capsula.webp" width="106" height="240" alt="" loading="lazy" decoding="async">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="s3-acoes">
+      <button type="button" class="btn btn-linha s3-comecar" data-exemplo>Começar avaliação</button>
+    </div>
+  </div>
+</section>
+
+<section class="site-secao" id="s4" data-secao="4">
+  <div class="palco papel-bastidor s4-palco" data-palco="ia">
+    <div class="s4-cab">
+      <div class="s4-titulo">
+        <p class="s4-rotulo-linha">
+          <span class="s4-rotulo">Tecnologia com regra<span class="s4-rotulo-mundo" data-s4-mundo></span></span>
+          <span class="s4-selo-linha" data-s4-linha>Ele</span>
+        </p>
+        <h4 class="tit s4-tit"><span class="s4-tit-l">A IA organiza.</span> <span class="s4-tit-l">O médico <em>decide.</em></span></h4>
+        <p class="s4-apoio" data-s4-apoio hidden></p>
+      </div>
+      <div class="s4-regras">
+        <ul class="s4-vistos">
+          <li><span class="s4-visto" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></span>Você é avisado de todo uso de IA</li>
+          <li><span class="s4-visto" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></span>Pode recusar e seguir só com o médico</li>
+          <li><span class="s4-visto" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></span>Suas respostas e o tema escolhido não vão para anúncios</li>
+        </ul>
+        <p class="s4-faixa">A IA não receita. Diagnóstico e tratamento, só o médico define e comunica a você.</p>
+        <details class="s4-gaveta">
+          <summary><span class="s4-mais" aria-hidden="true"><svg class="ic"><use href="#i-mais"/></svg></span>Onde escolho seguir sem IA?</summary>
+          <p>Na avaliação, antes da primeira pergunta. Aqui na página nada é ligado nem desligado.</p>
+        </details>
+      </div>
+    </div>
+
+    <div class="s4-barra">
+      <button type="button" class="s4-repetir" data-s4-repetir hidden><svg class="ic" aria-hidden="true"><use href="#i-repetir"/></svg>Repetir demonstração</button>
+    </div>
+
+    <div class="s4-cena" data-s4-cena>
+      <ol class="s4-estacoes" aria-label="Como a sua avaliação chega ao médico">
+        <li class="s4-est s4-est-1">
+          <div class="s4-vis s4-vis-respostas">
+            <div class="s4-cartao" data-s4-original>
+              <span class="s4-etq">Exemplo ilustrativo</span>
+              <svg class="ic s4-cartao-ic" aria-hidden="true" data-s4-icone><use href="#i-m0"/></svg>
+              <span class="s4-cartao-t">Objetivo da avaliação</span>
+              <span class="s4-barras" aria-hidden="true"><i></i><i></i></span>
+            </div>
+            <div class="s4-cartao" data-s4-original>
+              <span class="s4-etq">Exemplo ilustrativo</span>
+              <span class="s4-cartao-t">Há quanto tempo?</span>
+              <span class="s4-barras" aria-hidden="true"><i></i><i></i></span>
+            </div>
+            <div class="s4-cartao" data-s4-original>
+              <span class="s4-etq">Exemplo ilustrativo</span>
+              <span class="s4-cartao-t">Medicamentos em uso</span>
+              <span class="s4-barras" aria-hidden="true"><i></i><i></i></span>
+            </div>
+          </div>
+          <p class="s4-leg"><span class="s4-n">1</span><span>Suas respostas<span class="s4-leg-mais">: objetivo, tempo e uso atual</span></span></p>
+        </li>
+        <li class="s4-est s4-est-2">
+          <div class="s4-vis s4-vis-ia">
+            <svg class="s4-padrao" viewBox="0 0 400 240" aria-hidden="true" focusable="false">
+              <g class="s4-p-cabelo" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+                <path d="M-10 200C80 150 140 60 240 40S380 30 420 10"/><path d="M-10 220C90 170 160 90 250 70S380 60 420 40"/>
+                <path d="M-10 240C100 190 170 120 260 100S380 90 420 70"/><path d="M-10 180C70 130 120 40 230 12S370 0 420-20"/>
+                <path d="M-10 260C110 210 180 150 270 130S390 120 420 100"/>
+              </g>
+              <g class="s4-p-vida" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="200" cy="120" r="60"/><circle cx="200" cy="120" r="88"/><circle cx="200" cy="120" r="116"/><circle cx="200" cy="120" r="144"/>
+              </g>
+              <g class="s4-p-sono" fill="currentColor">
+                <circle cx="40" cy="30" r="2"/><circle cx="96" cy="70" r="2.8"/><circle cx="150" cy="22" r="2.8"/><circle cx="210" cy="56" r="2"/>
+                <circle cx="262" cy="18" r="2"/><circle cx="318" cy="64" r="2.4"/><circle cx="370" cy="30" r="2.8"/><circle cx="24" cy="120" r="2"/>
+                <circle cx="70" cy="170" r="2"/><circle cx="350" cy="140" r="2"/><circle cx="384" cy="196" r="2"/><circle cx="120" cy="214" r="2.4"/>
+                <circle cx="190" cy="226" r="2"/><circle cx="256" cy="210" r="2"/><circle cx="306" cy="226" r="2.8"/><circle cx="30" cy="222" r="2.4"/>
+              </g>
+            </svg>
+            <div class="s4-tunel" data-s4-tunel>
+              <img class="s4-vidro s4-vidro-tras" src="midia/s4-tunel.webp" width="760" height="368" alt="" decoding="async">
+              <span class="s4-luz" aria-hidden="true"><span class="s4-luz-in" data-s4-luz></span></span>
+              <img class="s4-vidro s4-vidro-frente" src="midia/s4-tunel.webp" width="760" height="368" alt="" decoding="async">
+            </div>
+          </div>
+          <p class="s4-leg"><span class="s4-n">2</span><span>A IA organiza</span></p>
+        </li>
+        <li class="s4-est s4-est-3">
+          <div class="s4-vis s4-vis-medico">
+            <div class="s4-cracha">
+              <span class="s4-clipe" aria-hidden="true"></span>
+              <span class="s4-silhueta" aria-hidden="true"></span>
+              <span class="s4-cracha-txt">
+                <span class="s4-cracha-nome">Médico responsável</span>
+                <span class="s4-cracha-crm">CRM/UF</span>
+              </span>
+              <span class="s4-cracha-faixa">Crachá de exemplo</span>
+            </div>
+            <div class="s4-resumo" data-s4-resumo aria-hidden="true">
+              <span class="s4-folha" data-s4-folha><i></i><i></i><i></i></span>
+              <span class="s4-folha" data-s4-folha><i></i><i></i><i></i></span>
+              <span class="s4-folha" data-s4-folha><i></i><i></i><i></i></span>
+            </div>
+          </div>
+          <p class="s4-leg"><span class="s4-n">3</span><span>O médico decide<span class="s4-leg-mais">: crachá de exemplo</span></span></p>
+        </li>
+      </ol>
+      <div class="s4-voo" data-s4-voo aria-hidden="true">
+        <span class="s4-copia"><i></i><i></i><i></i></span>
+        <span class="s4-copia"><i></i><i></i><i></i></span>
+        <span class="s4-copia"><i></i><i></i><i></i></span>
+      </div>
+      <p class="s4-fim" data-s4-fim>O médico lê o resumo e as suas respostas originais.</p>
+    </div>
+  </div>
+</section>
+
+<section class="site-secao" id="s6" data-secao="6">
+  <div class="palco papel-confianca s6-palco" data-palco="precos">
+    <div class="s6-cab">
+      <div class="s6-cab-texto">
+        <h4 class="s6-titulo tit tit-caixa" id="s6-titulo">Preço claro, sem surpresa</h4>
+        <p class="s6-apoio">A mensalidade paga o médico. O remédio é à parte.</p>
+        <p class="s6-neutro">Veja quanto custa a primeira avaliação e quanto custa continuar.</p>
+        <p class="s6-escolha"><span class="s6-escolha-rot">Você escolheu:</span> <button type="button" class="pilula-mundo"></button></p>
+      </div>
+      <div class="s6-domo" aria-hidden="true">
+        <img data-s6-capsula src="midia/s6-m0-capsula.webp" width="336" height="560" alt="" decoding="async">
+      </div>
+    </div>
+
+    <div class="s6-capsula" aria-hidden="true">
+      <span class="s6-base"></span>
+      <img data-s6-capsula src="midia/s6-m0-capsula.webp" width="336" height="560" alt="" decoding="async">
+    </div>
+
+    <div class="s6-oferta">
+      <ol class="s6-etapas" aria-label="As duas etapas do preço">
+        <li class="s6-etapa">
+          <h5 class="s6-etapa-nome"><span class="s6-num" aria-hidden="true">1</span><span class="sr">Etapa 1: </span>Primeira avaliação</h5>
+          <p class="s6-preco tit"><span class="s6-valor">R$ 79</span></p>
+          <p class="s6-desc">Questionário e consulta online com médico</p>
+        </li>
+        <li class="s6-seta" aria-hidden="true"><svg class="ic"><use href="#i-seta"/></svg></li>
+        <li class="s6-etapa">
+          <h5 class="s6-etapa-nome"><span class="s6-num" aria-hidden="true">2</span><span class="sr">Etapa 2: </span>Depois, acompanhamento</h5>
+          <p class="s6-preco tit"><span class="s6-valor">R$ 150</span> <span class="s6-periodo">por mês</span></p>
+          <p class="s6-desc">Só começa se o médico indicar e você confirmar</p>
+        </li>
+      </ol>
+
+      <div class="s6-regra">
+        <p>Você paga R$ 79 depois de responder o questionário. A mensalidade só começa se o médico indicar e você confirmar.</p>
+        <p class="s6-rascunho">Regra a confirmar com os sócios</p>
+      </div>
+
+      <table class="s6-tabela" role="table">
+        <caption class="sr">O que a mensalidade inclui e o que fica fora</caption>
+        <thead role="rowgroup">
+          <tr role="row">
+            <th scope="col" role="columnheader" class="s6-th-inclui">A mensalidade inclui</th>
+            <th scope="col" role="columnheader" class="s6-th-fora">Fica fora</th>
+          </tr>
+        </thead>
+        <tbody role="rowgroup">
+          <tr role="row">
+            <td role="cell" class="s6-td-inclui">
+              <ul class="s6-lista">
+                <li><span class="s6-visto" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></span>Médico e retornos</li>
+                <li><span class="s6-visto" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></span>Pedidos de exame</li>
+                <li><span class="s6-visto" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></span>Receita digital, se indicada</li>
+              </ul>
+            </td>
+            <td role="cell" class="s6-td-fora">
+              <ul class="s6-lista">
+                <li><span class="s6-traco" aria-hidden="true"></span>Remédio: você compra na farmácia que escolher</li>
+              </ul>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="s6-acao">
+        <button type="button" class="btn btn-linha s6-botao" data-exemplo>Começar minha avaliação</button>
+        <p class="s6-rodape">Preços provisórios.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="site-secao" id="s7" data-secao="7">
+  <div class="palco papel-confianca s7-palco" data-palco="conf">
+    <h4 class="s7-titulo tit">Quem decide é o médico. Sempre.</h4>
+
+    <div class="s7-grade">
+      <!-- 1. Quem decide -->
+      <article class="s7-cartao s7-medico" aria-labelledby="s7-t-medico">
+        <h5 class="sr" id="s7-t-medico">Médico responsável</h5>
+        <div class="s7-cracha">
+          <span class="s7-clipe" aria-hidden="true"></span>
+          <span class="s7-silhueta" aria-hidden="true"></span>
+          <div class="s7-cracha-txt">
+            <p class="s7-cracha-nome">Nome do médico</p>
+            <p>Médico · Diretor técnico</p>
+            <p class="s7-cracha-num">CRM/UF</p>
+            <p class="s7-cracha-num">RQE, se houver</p>
+            <span class="s7-exemplo">Exemplo</span>
+          </div>
+        </div>
+        <a class="s7-cfm" href="https://portal.cfm.org.br/busca-medicos/" rel="noreferrer noopener" target="_blank" data-exemplo="Abre a busca de médicos do CFM em outra aba. No site real, já com o CRM do médico.">Conferir no CFM<span class="sr"> (abre em outra aba)</span></a>
+        <p class="s7-apoio" data-s7-mundo="neutro">Um médico com CRM lê o seu caso e decide. A IA só organiza.</p>
+        <p class="s7-apoio" data-s7-mundo="cabelo">O médico investiga a causa da queda antes de indicar tratamento.</p>
+        <p class="s7-apoio" data-s7-mundo="vida">Antes de indicar um tratamento, o médico pergunta sobre sua saúde e os remédios que você usa.</p>
+        <p class="s7-apoio" data-s7-mundo="sono">O médico avalia o seu sono e a sua rotina antes de indicar tratamento.</p>
+      </article>
+
+      <!-- 2. Limites -->
+      <article class="s7-cartao s7-limites" aria-labelledby="s7-t-limites">
+        <h5 class="s7-sub tit" id="s7-t-limites">O que a gente não faz</h5>
+        <ul class="s7-naos">
+          <li><span class="s7-x" aria-hidden="true"><svg class="ic"><use href="#i-x"/></svg></span><span>Não vendemos remédio. A receita é sua: compre onde quiser.</span></li>
+          <li><span class="s7-x" aria-hidden="true"><svg class="ic"><use href="#i-x"/></svg></span><span>Não prometemos resultado.</span></li>
+          <li><span class="s7-x" aria-hidden="true"><svg class="ic"><use href="#i-x"/></svg></span><span>A assinatura não garante receita.</span></li>
+          <li><span class="s7-x" aria-hidden="true"><svg class="ic"><use href="#i-x"/></svg></span><span>Não atendemos urgência. Em emergência, ligue 192.</span></li>
+          <li class="s7-extra" data-s7-mundo="sono"><span class="s7-x s7-x-fala" aria-hidden="true"><svg class="ic"><use href="#i-celular"/></svg></span><span>Precisa conversar agora? CVV 188.</span></li>
+        </ul>
+      </article>
+
+      <!-- 3. Sigilo -->
+      <article class="s7-cartao s7-sigilo" aria-labelledby="s7-t-sigilo" data-s7-sigilo>
+        <div class="s7-sigilo-txt">
+          <h5 class="s7-sub tit" id="s7-t-sigilo">Quem lê o que você conta.</h5>
+          <ul class="s7-fatos">
+            <li>O médico lê tudo. É ele quem decide.</li>
+            <li>A IA organiza suas respostas, separadas do seu cadastro.</li>
+            <li>Anúncio não recebe seu tratamento nem suas respostas.</li>
+            <li>Sua escolha de assunto fica neste aparelho até você autorizar o envio.</li>
+          </ul>
+          <details class="s7-acesso">
+            <summary><span class="s7-mais" aria-hidden="true"><svg class="ic"><use href="#i-mais"/></svg></span>Quem pode acessar meus dados?</summary>
+            <dl class="s7-acesso-lista">
+              <div><dt>Suporte</dt><dd>Vê seu nome e contato. Não vê suas respostas. <span class="s7-ex">Exemplo</span></dd></div>
+              <div><dt>Pagamento</dt><dd>Recebe só o que a cobrança precisa. <span class="s7-ex">Exemplo</span></dd></div>
+              <div><dt>Onde os dados ficam</dt><dd>Servidor e país a confirmar. <span class="s7-ex">Exemplo</span></dd></div>
+              <div><dt>Encarregado de dados</dt><dd>Nome e e-mail a confirmar. <span class="s7-ex">Exemplo</span></dd></div>
+            </dl>
+          </details>
+        </div>
+
+        <!-- A redoma: peça de estúdio, fora do foco e do leitor de tela. Sem JavaScript, já nasce fechada. -->
+        <div class="s7-peca" aria-hidden="true" data-s7-peca>
+          <div class="s7-cena">
+            <span class="s7-base"><span class="s7-base-lado"></span><span class="s7-base-topo"></span><span class="s7-cadeado"><svg class="ic"><use href="#i-cadeado"/></svg></span></span>
+            <span class="s7-cap"><img src="midia/s7-capsulas.webp" width="1176" height="562" alt="" loading="lazy" decoding="async"></span>
+            <span class="s7-redoma" data-s7-redoma><img src="midia/s7-redoma.webp" width="531" height="1021" alt="" loading="lazy" decoding="async"><span class="s7-brilho"></span></span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="site-secao" id="s8" data-secao="8">
+  <div class="palco s8-palco" data-palco="fim">
+
+    <!-- Faixa 1 · Dúvidas (branca, igual em todos os estados) -->
+    <div class="s8-duvidas papel-confianca">
+      <h2 class="tit s8-dtit">Dúvidas</h2>
+      <div class="s8-sanfona" data-s8-sanfona>
+        <div class="s8-item">
+          <h3 class="s8-h"><button type="button" class="s8-q" id="s8-q1" aria-expanded="true" aria-controls="s8-r1"><span>A assinatura garante a receita?</span><span class="s8-ic" aria-hidden="true"></span></button></h3>
+          <div class="s8-r" id="s8-r1" role="region" aria-labelledby="s8-q1"><p>Não. O médico avalia o seu caso e só receita se houver indicação.</p></div>
+        </div>
+        <div class="s8-item">
+          <h3 class="s8-h"><button type="button" class="s8-q" id="s8-q2" aria-expanded="true" aria-controls="s8-r2"><span>O remédio está incluído?</span><span class="s8-ic" aria-hidden="true"></span></button></h3>
+          <div class="s8-r" id="s8-r2" role="region" aria-labelledby="s8-q2"><p>Não. A mensalidade paga o médico e o acompanhamento. Você compra o remédio na farmácia que preferir.</p></div>
+        </div>
+        <div class="s8-item">
+          <h3 class="s8-h"><button type="button" class="s8-q" id="s8-q3" aria-expanded="true" aria-controls="s8-r3"><span>Como é a consulta?</span><span class="s8-ic" aria-hidden="true"></span></button></h3>
+          <div class="s8-r" id="s8-r3" role="region" aria-labelledby="s8-q3"><p>É online, com um médico com CRM. Você responde a avaliação e o médico analisa o seu caso.</p></div>
+        </div>
+        <div class="s8-item">
+          <h3 class="s8-h"><button type="button" class="s8-q" id="s8-q4" aria-expanded="true" aria-controls="s8-r4"><span>Posso cancelar quando quiser?</span><span class="s8-ic" aria-hidden="true"></span></button></h3>
+          <div class="s8-r" id="s8-r4" role="region" aria-labelledby="s8-q4"><p>Sim. Você cancela pela sua conta.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Faixa 2 · Chamada final (papel de desejo: cor do mundo) -->
+    <div class="s8-faixa papel-desejo">
+      <div class="s8-texto">
+        <div class="s8-topo">
+          <span class="etiqueta-linha">RedePill · Ele</span>
+          <button type="button" class="pilula-mundo">Escolher cuidado</button>
+        </div>
+        <h2 class="tit tit-caixa s8-tit" data-s8-tit>Comece pela avaliação.</h2>
+        <p class="s8-apoio" data-s8-apoio>Você começa por um questionário, antes da consulta online com médico.</p>
+        <button type="button" class="btn btn-grande s8-btn" data-exemplo>Começar avaliação</button>
+        <p class="s8-preco"><span>Questionário e consulta online com médico</span><span class="s8-sep"> · </span><span class="s8-valor">Avaliação R$ 79</span></p>
+      </div>
+
+      <div class="s8-arte" data-s8-arte role="img" aria-label="Cápsulas dos cuidados. Energia e Peso chegam em breve.">
+        <span class="s8-brilho" aria-hidden="true"></span>
+        <span class="s8-cap" data-m="energia" style="--i: 3"><span class="selo-breve">Em breve</span><img src="midia/s8-m4-cap.webp" width="297" height="681" alt="" decoding="async"></span>
+        <span class="s8-cap" data-m="peso" style="--i: 4"><span class="selo-breve">Em breve</span><img src="midia/s8-m5-cap.webp" width="297" height="681" alt="" decoding="async"></span>
+        <span class="s8-cap" data-m="cabelo" style="--i: 0"><img src="midia/s8-m1-cap.webp" width="297" height="681" alt="" decoding="async"></span>
+        <span class="s8-cap" data-m="sono" style="--i: 2"><img src="midia/s8-m3-cap.webp" width="297" height="681" alt="" decoding="async"></span>
+        <span class="s8-cap" data-m="vida" style="--i: 1"><img src="midia/s8-m2-cap.webp" width="297" height="681" alt="" decoding="async"></span>
+      </div>
+    </div>
+
+    <!-- Faixa 3 · Rodapé legal (branco, 16 px, igual em todos os estados e nas duas linhas) -->
+    <footer class="s8-rodape papel-confianca">
+      <ul class="s8-col">
+        <li class="s8-marca">RedePill</li>
+        <li>Razão social e CNPJ</li>
+        <li>Endereço · CRM da empresa</li>
+      </ul>
+      <ul class="s8-col">
+        <li>Diretor técnico · Médico: nome e CRM/UF</li>
+        <li>Remédio não incluído. A receita depende da avaliação do médico.</li>
+        <li>Para maiores de 18 anos.</li>
+      </ul>
+      <ul class="s8-col">
+        <li>Emergência: ligue 192</li>
+        <li>Apoio emocional · CVV 188</li>
+        <li>Atendimento e encarregado de dados</li>
+      </ul>
+      <ul class="s8-col s8-links">
+        <li><button type="button" class="s8-link" data-exemplo="Exemplo. No site real, abre os Termos de uso.">Termos de uso</button></li>
+        <li><button type="button" class="s8-link" data-exemplo="Exemplo. No site real, abre a Política de privacidade.">Privacidade</button></li>
+        <li><button type="button" class="s8-link" data-exemplo="Exemplo. No site real, abre as preferências de cookies.">Preferências de cookies</button></li>
+      </ul>
+    </footer>
+  </div>
+</section>
+</main>
+
+<!-- Barra do conceito: ferramenta da página de avaliação, não faz parte do site -->
+<details class="conceito" data-conceito open>
+  <summary class="conceito-sum"><span class="conceito-sum-t">Conceito</span><span class="sr"> · ferramentas de avaliação</span></summary>
+  <div class="conceito-corpo">
+    <div class="conceito-grupo" role="group" aria-labelledby="conceito-marca-t">
+      <span class="conceito-rot" id="conceito-marca-t">Diferença Ele e Ela</span>
+      <div class="alternador conceito-alt">
+        <button type="button" data-marca-btn="letra" aria-pressed="true">Letra</button>
+        <button type="button" data-marca-btn="tinta" aria-pressed="false">Tinta e papel</button>
+      </div>
+    </div>
+    <button type="button" class="conceito-btn" data-pausar aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-pausa"/></svg>Pausar movimento</button>
+    <a class="conceito-btn" href="porta.html">Ver a porta Ele e Ela</a>
+    <a class="conceito-btn" href="index.html">Voltar à página de aprovação</a>
+  </div>
+</details>
+<script>
+  // No celular a barra do conceito começa recolhida, para não cobrir o site
+  try { if (matchMedia("(max-width: 760px)").matches) document.querySelector("[data-conceito]").open = false; } catch (e) {}
+</script>
+
+<p class="aviso" data-aviso role="status" aria-live="polite"></p>
+<p class="sr" data-anuncio aria-live="polite"></p>
+
+<script src="pagina.js"></script>
+<script src="secoes/s1.js"></script>
+<script src="secoes/s2.js"></script>
+<script src="secoes/s3.js"></script>
+<script src="secoes/s4.js"></script>
+<script src="secoes/s6.js"></script>
+<script src="secoes/s7.js"></script>
+<script src="secoes/s8.js"></script>
+<script defer src="capsulas-3d.js"></script>
+</body>
+</html>

@@ -1,57 +1,139 @@
 <!-- SEÇÃO 4 · IA E MÉDICO · dono: agente da seção 4. Montado por montar.py. -->
 <section class="prancha" id="s4" data-secao="4"
-  data-funcao="Deixa claro: a IA organiza, o médico decide."
-  data-instrucao="Role até aqui ou toque em Repetir.">
+  data-funcao="Mostra por dentro: a IA organiza as respostas, o médico lê e decide."
+  data-instrucao="Role até a cena e veja as respostas passarem pelo vidro. Toque em Repetir demonstração. Troque o mundo no topo: muda só a luz.">
 
-  <!-- Notas da prancha. A moldura (pagina.js) move este bloco para o pé da prancha.
-       Escreva aqui o que mudou e o que você não conseguiu verificar. Frases curtas. -->
   <div class="prancha-notas">
     <div class="nota-bloco" data-notas="mudou">
       <h3>O que mudou</h3>
       <ul>
-        <li>Ainda nada. Este palco é o da versão anterior.</li>
+        <li>Fundo tinta em todos os mundos e nas duas linhas. O mundo entra só na luz, nos vistos, no padrão e no rótulo.</li>
+        <li>Título em duas linhas, uma frase por linha. Em Ela, "decide" fica em itálico.</li>
+        <li>Selo "Ele" ou "Ela" ao lado do rótulo.</li>
+        <li>Nova faixa: a IA não receita. Nova gaveta: onde escolher seguir sem IA.</li>
+        <li>"Suas respostas e o tema escolhido não vão para anúncios" no lugar de "Seus dados nunca vão".</li>
+        <li>A cena virou lista de 3 etapas numeradas, sem caixas cinza.</li>
+        <li>Cápsula-túnel de vidro em duas camadas (Neon). Os cartões passam por dentro dela.</li>
+        <li>O resumo encosta no crachá. Crachá com "CRM/UF" e "Crachá de exemplo".</li>
+        <li>A demonstração toca uma vez por visita. "Repetir demonstração" fica acima da cena.</li>
+        <li>No celular a cena cabe em cerca de 340 px, de cima para baixo.</li>
       </ul>
     </div>
     <div class="nota-bloco" data-notas="nao-verificado">
       <h3>Não verificado</h3>
       <ul>
-        <li>O palco ainda não segue o sistema de temas.</li>
+        <li>Leitor de tela real (NVDA, VoiceOver) e teclado num aparelho de verdade.</li>
+        <li>Zoom de 200% com os cartões entre as duas camadas do vidro.</li>
+        <li>A recusa da IA na avaliação ainda não existe. A gaveta descreve um fluxo a construir.</li>
+        <li>"Não vão para anúncios" depende do contrato com o fornecedor de IA e do bloqueio de captura.</li>
+        <li>O itálico de "decide" é simulado pelo navegador: a fonte carregada não tem itálico.</li>
       </ul>
     </div>
   </div>
 
-  <div class="palco palco-ia" data-palco="ia">
-    <div class="ia-texto">
-      <div>
-        <p class="rotulo">TECNOLOGIA COM REGRA</p>
-        <p class="tit-palco">A IA organiza. O médico decide.</p>
+  <div class="palco papel-bastidor s4-palco" data-palco="ia">
+    <div class="s4-cab">
+      <div class="s4-titulo">
+        <p class="s4-rotulo-linha">
+          <span class="s4-rotulo">Tecnologia com regra<span class="s4-rotulo-mundo" data-s4-mundo></span></span>
+          <span class="s4-selo-linha" data-s4-linha>Ele</span>
+        </p>
+        <h4 class="tit s4-tit"><span class="s4-tit-l">A IA organiza.</span> <span class="s4-tit-l">O médico <em>decide.</em></span></h4>
+        <p class="s4-apoio" data-s4-apoio hidden></p>
       </div>
-      <ul class="vistos">
-        <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Você é avisado de todo uso de IA</li>
-        <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Pode recusar e seguir só com o médico</li>
-        <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Seus dados nunca vão para anúncios</li>
-      </ul>
-    </div>
-    <div class="cena" data-cena>
-      <div class="zona zona-respostas" data-zona="respostas"><span class="zona-leg">Suas respostas</span></div>
-      <div class="zona zona-ia" data-zona="ia"><span class="tunel" aria-hidden="true"><span class="tunel-luz"></span></span></div>
-      <div class="zona zona-resumo" data-zona="resumo"><span class="zona-leg">Resumo organizado pela IA</span></div>
-      <div class="zona zona-medico" data-zona="medico">
-        <div class="cracha cracha-ia">
-          <span class="cracha-clipe" aria-hidden="true"></span>
-          <span class="silhueta" aria-hidden="true"></span>
-          <span class="cracha-nome">Médico responsável</span>
-          <span class="cracha-crm">CRM-SC 00000</span>
-        </div>
-        <span class="zona-leg">Decisão do médico</span>
-      </div>
-      <div class="cartas" aria-hidden="true">
-        <span class="carta"><i></i><i></i><i></i></span><span class="carta"><i></i><i></i><i></i></span>
-        <span class="carta"><i></i><i></i><i></i></span><span class="carta"><i></i><i></i><i></i></span>
-        <span class="carta"><i></i><i></i><i></i></span><span class="carta"><i></i><i></i><i></i></span>
-        <span class="carta"><i></i><i></i><i></i></span><span class="carta"><i></i><i></i><i></i></span>
+      <div class="s4-regras">
+        <ul class="s4-vistos">
+          <li><span class="s4-visto" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></span>Você é avisado de todo uso de IA</li>
+          <li><span class="s4-visto" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></span>Pode recusar e seguir só com o médico</li>
+          <li><span class="s4-visto" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></span>Suas respostas e o tema escolhido não vão para anúncios</li>
+        </ul>
+        <p class="s4-faixa">A IA não receita. Diagnóstico e tratamento, só o médico define e comunica a você.</p>
+        <details class="s4-gaveta">
+          <summary><span class="s4-mais" aria-hidden="true"><svg class="ic"><use href="#i-mais"/></svg></span>Onde escolho seguir sem IA?</summary>
+          <p>Na avaliação, antes da primeira pergunta. Aqui na página nada é ligado nem desligado.</p>
+        </details>
       </div>
     </div>
-    <button type="button" class="btn btn-fantasma btn-repetir" data-repetir-ia><svg class="ic" aria-hidden="true"><use href="#i-repetir"/></svg>Repetir</button>
+
+    <div class="s4-barra">
+      <button type="button" class="s4-repetir" data-s4-repetir hidden><svg class="ic" aria-hidden="true"><use href="#i-repetir"/></svg>Repetir demonstração</button>
+    </div>
+
+    <div class="s4-cena" data-s4-cena>
+      <ol class="s4-estacoes" aria-label="Como a sua avaliação chega ao médico">
+        <li class="s4-est s4-est-1">
+          <div class="s4-vis s4-vis-respostas">
+            <div class="s4-cartao" data-s4-original>
+              <span class="s4-etq">Exemplo ilustrativo</span>
+              <svg class="ic s4-cartao-ic" aria-hidden="true" data-s4-icone><use href="#i-m0"/></svg>
+              <span class="s4-cartao-t">Objetivo da avaliação</span>
+              <span class="s4-barras" aria-hidden="true"><i></i><i></i></span>
+            </div>
+            <div class="s4-cartao" data-s4-original>
+              <span class="s4-etq">Exemplo ilustrativo</span>
+              <span class="s4-cartao-t">Há quanto tempo?</span>
+              <span class="s4-barras" aria-hidden="true"><i></i><i></i></span>
+            </div>
+            <div class="s4-cartao" data-s4-original>
+              <span class="s4-etq">Exemplo ilustrativo</span>
+              <span class="s4-cartao-t">Medicamentos em uso</span>
+              <span class="s4-barras" aria-hidden="true"><i></i><i></i></span>
+            </div>
+          </div>
+          <p class="s4-leg"><span class="s4-n">1</span><span>Suas respostas<span class="s4-leg-mais">: objetivo, tempo e uso atual</span></span></p>
+        </li>
+        <li class="s4-est s4-est-2">
+          <div class="s4-vis s4-vis-ia">
+            <svg class="s4-padrao" viewBox="0 0 400 240" aria-hidden="true" focusable="false">
+              <g class="s4-p-cabelo" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+                <path d="M-10 200C80 150 140 60 240 40S380 30 420 10"/><path d="M-10 220C90 170 160 90 250 70S380 60 420 40"/>
+                <path d="M-10 240C100 190 170 120 260 100S380 90 420 70"/><path d="M-10 180C70 130 120 40 230 12S370 0 420-20"/>
+                <path d="M-10 260C110 210 180 150 270 130S390 120 420 100"/>
+              </g>
+              <g class="s4-p-vida" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="200" cy="120" r="60"/><circle cx="200" cy="120" r="88"/><circle cx="200" cy="120" r="116"/><circle cx="200" cy="120" r="144"/>
+              </g>
+              <g class="s4-p-sono" fill="currentColor">
+                <circle cx="40" cy="30" r="2"/><circle cx="96" cy="70" r="2.8"/><circle cx="150" cy="22" r="2.8"/><circle cx="210" cy="56" r="2"/>
+                <circle cx="262" cy="18" r="2"/><circle cx="318" cy="64" r="2.4"/><circle cx="370" cy="30" r="2.8"/><circle cx="24" cy="120" r="2"/>
+                <circle cx="70" cy="170" r="2"/><circle cx="350" cy="140" r="2"/><circle cx="384" cy="196" r="2"/><circle cx="120" cy="214" r="2.4"/>
+                <circle cx="190" cy="226" r="2"/><circle cx="256" cy="210" r="2"/><circle cx="306" cy="226" r="2.8"/><circle cx="30" cy="222" r="2.4"/>
+              </g>
+            </svg>
+            <div class="s4-tunel" data-s4-tunel>
+              <img class="s4-vidro s4-vidro-tras" src="midia/s4-tunel.webp" width="760" height="368" alt="" decoding="async">
+              <span class="s4-luz" aria-hidden="true"><span class="s4-luz-in" data-s4-luz></span></span>
+              <img class="s4-vidro s4-vidro-frente" src="midia/s4-tunel.webp" width="760" height="368" alt="" decoding="async">
+            </div>
+          </div>
+          <p class="s4-leg"><span class="s4-n">2</span><span>A IA organiza</span></p>
+        </li>
+        <li class="s4-est s4-est-3">
+          <div class="s4-vis s4-vis-medico">
+            <div class="s4-cracha">
+              <span class="s4-clipe" aria-hidden="true"></span>
+              <span class="s4-silhueta" aria-hidden="true"></span>
+              <span class="s4-cracha-txt">
+                <span class="s4-cracha-nome">Médico responsável</span>
+                <span class="s4-cracha-crm">CRM/UF</span>
+              </span>
+              <span class="s4-cracha-faixa">Crachá de exemplo</span>
+            </div>
+            <div class="s4-resumo" data-s4-resumo aria-hidden="true">
+              <span class="s4-folha" data-s4-folha><i></i><i></i><i></i></span>
+              <span class="s4-folha" data-s4-folha><i></i><i></i><i></i></span>
+              <span class="s4-folha" data-s4-folha><i></i><i></i><i></i></span>
+            </div>
+          </div>
+          <p class="s4-leg"><span class="s4-n">3</span><span>O médico decide<span class="s4-leg-mais">: crachá de exemplo</span></span></p>
+        </li>
+      </ol>
+      <div class="s4-voo" data-s4-voo aria-hidden="true">
+        <span class="s4-copia"><i></i><i></i><i></i></span>
+        <span class="s4-copia"><i></i><i></i><i></i></span>
+        <span class="s4-copia"><i></i><i></i><i></i></span>
+      </div>
+      <p class="s4-fim" data-s4-fim>O médico lê o resumo e as suas respostas originais.</p>
+    </div>
   </div>
 </section>

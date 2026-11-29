@@ -54,6 +54,8 @@ Se você quiser mais movimento, o lugar certo é o Topo e Tratamentos. É uma de
 
 ## A4. Ele e Ela: a diferença única
 
+> **Decidido pelo Helio em 29/11/2026: a letra dos títulos.** Ele testou as duas finalistas ao vivo na página e escolheu "Letra". O modo "Tinta e papel" saiu da página. O texto abaixo fica como registro de como se chegou aqui.
+
 **Não houve maioria.** Foram 32 votos (4 modelos em 8 seções). Sobraram duas finalistas.
 
 | Finalista | O que é | Quem votou | A favor | Contra |
