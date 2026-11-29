@@ -1,0 +1,9 @@
+paisagem 16:9
+Desktop landing page section about how artificial intelligence is used. Full-bleed ink #101114 background with a very faint dot grid.
+LEFT THIRD: a small uppercase lime #C8F031 label "TECNOLOGIA COM REGRA". Below it a large white extra-bold headline in exactly two lines: "A IA organiza." then "O médico decide." Below, three short white lines, each with a small lime check icon: "Você é avisado de todo uso de IA", "Pode recusar e seguir só com o médico", "Seus dados nunca vão para anúncios".
+RIGHT TWO THIRDS: one continuous 3D scene reading from left to right in three stages.
+Stage 1: a loose cloud of about eight thick glossy white rounded cards floating at different angles, each with a few grey placeholder bars instead of text, softly lit in electric blue #2340FF.
+Stage 2: the cards fly into a large horizontal clear glass capsule that works like a tunnel: a true pill-shaped capsule with two rounded hemispherical glass ends (not a cylinder, not a jar), a thin polished metal ring around its middle, a soft lime glow of light inside (not a solid block of colour) and realistic refraction. Inside the glass the cards are turning and lining up.
+Stage 3: the cards leave the capsule as one neat, perfectly aligned stack, standing next to a floating 3D identity badge card. The badge shows an empty grey silhouette placeholder instead of a face, the line "Médico responsável" and the monospace line "CRM-SC 00000", with a small lime verified seal in its corner.
+Under the three stages, three small white captions aligned to each stage: "Suas respostas", "Resumo organizado pela IA", "Decisão do médico".
+The glass capsule in this scene is empty except for the cards and the light: no miniature world, no liquid, no powder.

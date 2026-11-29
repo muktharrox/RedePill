@@ -1,0 +1,16 @@
+01-topo.jpg	3840x2160	ampliada de 1376x768
+02-tratamentos.jpg	3840x2160	ampliada de 1376x768
+03-como-funciona.jpg	3840x2160	ampliada de 1376x768
+04-ia-medico.jpg	3840x2160	ampliada de 1376x768
+05-ele-ela.jpg	3840x2160	ampliada de 1376x768
+06-precos.jpg	3840x2160	ampliada de 1376x768
+07-confianca.jpg	3840x2160	ampliada de 1376x768
+08-fechamento.jpg	3840x2160	ampliada de 1376x768
+r-cabelo.jpg	2867x3840	ampliada de 896x1200
+r-capsula-escuro.jpg	2867x3840	ampliada de 896x1200
+r-energia.jpg	2867x3840	ampliada de 896x1200
+r-peso.jpg	2867x3840	ampliada de 896x1200
+r-retrato-ela.jpg	2867x3840	ampliada de 896x1200
+r-retrato-ele.jpg	2867x3840	ampliada de 896x1200
+r-sono.jpg	2867x3840	ampliada de 896x1200
+r-vida-sexual.jpg	2867x3840	ampliada de 896x1200

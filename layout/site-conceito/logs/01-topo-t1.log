@@ -1,0 +1,6 @@
+Iniciei a geração da imagem `sc_01_topo_t1` via subagente `image-generator` em formato 16:9 com a maior resolução/qualidade disponível. Assim que o resultado retornar, vou conferir cada texto em português e o layout contra o prompt.
+Imagem gerada: [sc_01_topo_t1_1795954091601.jpg](file:///C:/Users/user/.gemini/antigravity-cli/brain/f6975fe6-85a0-462a-996d-fa0fcc0be74c/sc_01_topo_t1_1795954091601.jpg) (não foi necessário gerar `sc_01_topo_t1_v2`).
+
+**Bom vs. errado:** Ficaram muito bons todos os textos em português (ortografia, acentos e cedilhas 100% corretos, sem texto inventado), a paleta, o terrário em cápsula 3D e o card com os 5 chips e `"Energia"` selecionado; de errado/impreciso há apenas a ausência de controle de resolução 4K (3840px), as duas esferas flutuantes pouco desfocadas e a linha inferior de confiança agrupada à esquerda em vez de distribuída em toda a largura.
+
+**Opções de tamanho/resolução aceitas pelo gerador (`generate_image`):** Não existem parâmetros de tamanho, resolução (como 4K/3840px) ou qualidade — o gerador aceita apenas `AspectRatio` com os valores `"1:1"`, `"2:3"`, `"3:2"`, `"3:4"`, `"4:3"`, `"9:16"` e `"16:9"` (usado `"16:9"`), definindo a resolução automaticamente por padrão.

@@ -1,0 +1,11 @@
+paisagem 16:9
+Desktop landing page section about the five treatments. Mist white #F2F4F7 background.
+TOP: at left a large ink #101114 extra-bold headline in one line: "O que você quer resolver primeiro?". At right, aligned to the headline baseline, one small grey sentence: "Cada cuidado começa com uma avaliação."
+MAIN: a row of five tall vertical panels with 32 pixel rounded corners and equal gaps, spanning the full content width. Each panel is one flat saturated colour and holds one upright two-tone capsule terrarium in its centre: lower half glossy white ceramic, upper half a clear glass dome with a miniature world inside. Each capsule casts a soft shadow on its panel. From left to right:
+Panel 1, green #2DBE60. World: a tiny meadow of tall soft grass bending in the wind, with a small white comb laid across a little stream like a bridge. Label "Cabelo".
+Panel 2, coral #FF4D6D. World: a glossy glass heart glowing from inside with warm light, resting on soft pink dunes, with tiny sparks of light around it. Label "Vida sexual".
+Panel 3, violet #7A5CFF. World: a night scene with a glowing crescent moon, soft puffy clouds, tiny stars and small dark violet hills. Label "Sono e mente". This middle panel is shown in its hover state: it is raised higher than the other four with a larger shadow, its capsule is bigger and slightly opened at the seam, the glass half lifting off the white half, with moonlight and a few tiny stars escaping through the gap.
+Panel 4, amber #FFB703. World: a sunrise over small rolling green hills, with a glowing sun, a tiny winding road and tiny round trees. Label "Energia e hormônios". A small white pill tag with ink text "Em breve" sits in the top right corner of this panel.
+Panel 5, turquoise #12B5A6. World: a white measuring tape unrolling into a winding road across small green hills. Label "Peso". A small white pill tag with ink text "Em breve" sits in the top right corner of this panel.
+At the bottom of every panel, inset from the edges, a white rounded label bar: the label in ink bold at the left and a small round ink button with a white arrow at the right. All five label bars are aligned and identical in size.
+BOTTOM: one centred small grey line under the row: "O médico avalia o seu caso e decide o tratamento."

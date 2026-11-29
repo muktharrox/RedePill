@@ -1,0 +1,2 @@
+retrato 3:4|estilo-recurso.txt
+Background colour: flat amber #FFB703, a bright warm yellow-amber exactly this hex value, with the same brightness at the top and at the bottom of the frame (no darker top, no lighting falloff). World inside the glass: a sunrise over small rolling green hills, with a glowing sun, a tiny winding road and tiny round trees.

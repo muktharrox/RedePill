@@ -1,0 +1,2 @@
+retrato 3:4|estilo-recurso.txt
+Background colour: flat violet #7A5CFF. World inside the glass: a night scene that grows from the base, with small dark violet hills at the bottom, soft puffy clouds above them, a glowing crescent moon and tiny stars near the top of the dome.

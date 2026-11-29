@@ -1,0 +1,10 @@
+paisagem 16:9
+Desktop landing page, last viewport: questions, final call to action and legal footer.
+UPPER HALF, pure white #FFFFFF background. At left a large ink #101114 extra-bold headline "Dúvidas". At right, an accordion of four rows separated by hairlines, each row with the question in ink bold at the left and a small round icon at the right.
+Row 1 is open, with a minus icon. Question: "A assinatura garante a receita?". Under it, the answer in grey regular text: "Não. O médico avalia o seu caso e só receita se houver indicação."
+Row 2, closed, with a plus icon: "O remédio está incluído?"
+Row 3, closed, with a plus icon: "Como é a consulta?"
+Row 4, closed, with a plus icon: "Posso cancelar quando quiser?"
+LOWER HALF: one very large electric blue #2340FF band with 48 pixel rounded top corners, running to the bottom of the page. At its left, a huge white extra-bold headline in two lines: "Comece pela" then "avaliação." Under it a lime #C8F031 line "Leva 3 minutos." and a large lime pill button with ink text "Começar avaliação".
+At the right side of the blue band, a floating group of five two-tone capsule terrariums of different sizes, at different tilts, arranged in a loose orbit. Each one is half glossy white ceramic and half clear glass with a different miniature world inside: a green meadow of tall grass, a glowing glass heart on pink dunes, a night sky with a crescent moon, a sunrise over small hills, and a measuring tape winding like a road. Each glass glows with its own colour: green, coral, violet, amber and turquoise. Soft coloured reflections fall on the blue.
+FOOTER, at the very bottom of the blue band: one thin white line, then one row of small white text: at left the wordmark "RedePill", in the centre "Diretor técnico: nome e CRM", at right "Remédio não incluído".
