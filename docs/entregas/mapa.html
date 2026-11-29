@@ -1,0 +1,1152 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RedePill · Mapa do lançamento</title>
+<meta name="description" content="Mapa interativo do check-up de lançamento do RedePill: travas, decisões, modelo de negócio, produto, mercado, marketing, riscos e próximos passos.">
+<meta name="theme-color" content="#0b1324">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap" rel="stylesheet">
+<style>
+/* RedePill · Check-up de lançamento · mapa interativo
+   Mesmo mundo dos PDFs: caixa de remédio, tarja de status, tipografia Archivo com eixo de largura.
+   Aqui a bancada é escura, porque a tela é de apresentação. */
+:root {
+  --bancada: #0b1324;
+  --folha: #ffffff;
+  --papel: #edf1f5;
+  --tinta: #0b1324;
+  --tinta-2: #3c4962;
+  --tinta-3: #5b6a84;
+  --fio: #c3ccd8;
+  --fio-2: #dde3ea;
+  --vermelho: #d6181f;
+  --vermelho-escuro: #a8121a;
+  --vermelho-luz: #ff4d52;
+  --azul: #1456a8;
+  --verde: #0f7b55;
+  --amarelo: #f6dc5a;
+  --claro: #edf1f5;
+  --claro-2: #a9b4c6;
+  --linha: rgba(195, 204, 216, 0.26);
+  --sans: "Archivo", "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --barra-h: 48px;
+  --painel-w: min(460px, 100vw);
+  --sai: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html, body { height: 100%; margin: 0; }
+body {
+  overflow: hidden;
+  background: var(--bancada);
+  color: var(--claro);
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.5;
+  font-weight: 420;
+  font-kerning: normal;
+  font-variant-numeric: lining-nums;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+::selection { background: var(--vermelho); color: #fff; }
+button { font: inherit; color: inherit; border-radius: 0; }
+:focus-visible { outline: 3px solid var(--amarelo); outline-offset: 3px; }
+.so-leitor { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* ---------- Tarjas: as cores de status, usadas em caixa, legenda e painel ---------- */
+.t-trava { background: #05080f; color: #fff; box-shadow: inset 0 0 0 1px var(--fio); }
+.t-parecer { background: var(--vermelho); color: #fff; }
+.t-hipotese {
+  color: var(--tinta);
+  background: repeating-linear-gradient(135deg, rgba(11, 19, 36, 0.2) 0 1.2px, transparent 1.2px 6px), var(--folha);
+  box-shadow: inset 0 0 0 1.2px var(--tinta);
+}
+.t-confirmado { background: var(--verde); color: #fff; }
+.t-info { background: var(--azul); color: #fff; }
+.t-inferencia { background: var(--folha); color: var(--tinta); box-shadow: inset 0 0 0 1.2px var(--tinta); }
+
+/* ---------- Barra do topo ---------- */
+.barra {
+  position: fixed; z-index: 40; top: 0; left: 0; right: 0;
+  display: flex; align-items: stretch;
+  background: var(--bancada);
+  border-bottom: 1px solid var(--linha);
+  font-size: 12px; font-stretch: 72%; font-weight: 700; letter-spacing: 0.07em;
+  text-transform: uppercase; white-space: nowrap;
+  user-select: none; -webkit-user-select: none;
+}
+.marca { display: flex; align-items: center; gap: 10px; height: 48px; padding: 0 16px; border-right: 1px solid var(--linha); }
+.marca b { font-size: 15px; font-stretch: 118%; font-weight: 840; letter-spacing: -0.012em; text-transform: none; }
+.marca span { display: none; color: var(--claro-2); }
+.pilula { display: block; flex: none; width: 26px; height: 12px; border-radius: 6px; background: linear-gradient(90deg, #fff 50%, var(--vermelho) 50%); }
+.tira { display: contents; }
+.grupo { display: flex; align-items: stretch; border-right: 1px solid var(--linha); }
+.g-acoes { margin-left: auto; border-left: 1px solid var(--linha); border-right: 0; }
+.b {
+  display: inline-flex; align-items: center; gap: 7px; height: 48px; padding: 0 10px;
+  border: 0; background: transparent; color: var(--claro);
+  letter-spacing: inherit; text-transform: inherit; cursor: pointer;
+  transition: background-color 0.15s, color 0.15s;
+}
+.b:hover { background: rgba(237, 241, 245, 0.12); }
+.b[aria-pressed="true"] { background: var(--folha); color: var(--tinta); }
+.b:focus-visible { outline-offset: -3px; }
+.b b { font-size: 13px; font-stretch: 112%; font-weight: 820; letter-spacing: 0; font-variant-numeric: tabular-nums; }
+.mini { display: inline-flex; align-items: center; height: 20px; padding: 0 7px; }
+.b-zoom { width: 42px; justify-content: center; font-size: 19px; font-stretch: 100%; font-weight: 600; letter-spacing: 0; }
+.b-caminho { order: 9; gap: 10px; padding: 0 18px; background: var(--vermelho); color: #fff; }
+.b-caminho:hover { background: var(--vermelho-escuro); }
+.b-caminho[aria-pressed="true"] { background: var(--folha); color: var(--vermelho-escuro); }
+.tri { display: block; width: 0; height: 0; border: 5px solid transparent; border-left: 8px solid currentColor; border-right: 0; }
+
+@media (min-width: 1500px) { .marca span { display: inline; } }
+@media (max-width: 1300px) {
+  .barra { flex-wrap: wrap; }
+  .marca { flex: 1; border-right: 0; }
+  .b-caminho { order: 0; }
+  .tira { display: flex; order: 9; flex: 0 0 100%; overflow-x: auto; box-shadow: 0 -1px 0 var(--linha); scrollbar-width: none; }
+  .tira::-webkit-scrollbar { display: none; }
+  .tira .b { height: 42px; }
+  .g-acoes { border-right: 0; }
+}
+@media (min-width: 560px) and (max-width: 1300px) { .marca span { display: inline; } }
+
+/* ---------- Palco, fios e mundo ---------- */
+#palco {
+  position: fixed; inset: 0; overflow: hidden; overflow: clip;
+  touch-action: none; cursor: grab;
+  background-color: var(--bancada);
+  background-image: radial-gradient(circle at 1px 1px, rgba(195, 204, 216, 0.2) 1px, transparent 1.5px);
+  background-size: 40px 40px;
+  user-select: none; -webkit-user-select: none;
+}
+#palco.arrastando { cursor: grabbing; }
+#palco.sem-grade { background-image: none; }
+#fios, #rota { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+#fios { z-index: 1; }
+#mundo { position: absolute; z-index: 2; left: 0; top: 0; width: 0; height: 0; transform-origin: 0 0; }
+#rota { z-index: 3; opacity: 0; transition: opacity 0.3s; }
+body.modo-caminho #rota { opacity: 1; }
+
+#fios path, #rota path { fill: none; vector-effect: non-scaling-stroke; }
+/* Cada elo: um fio de base e um pulso em forma de cápsula, com rastro. A cor é a do status do filho. */
+.elo { --luz: #ffffff; --esp: 3px; --cap: 14px; --ras: 46px; --per: 150px; --dur: 1s; }
+.elo.e-trava { --luz: #ffffff; --esp: 4px; --cap: 18px; --ras: 64px; --per: 120px; --dur: 0.46s; }
+.elo.e-parecer { --luz: #ff4d52; --per: 150px; --dur: 1s; }
+.elo.e-hipotese { --luz: #c3ccd8; --per: 170px; --dur: 1.55s; }
+.elo.e-info { --luz: #5ea8f2; --cap: 12px; --per: 180px; --dur: 1.9s; }
+.elo.e-confirmado { --luz: #2ec08e; --cap: 12px; --ras: 38px; --per: 220px; --dur: 3.6s; }
+.elo .d { transition: opacity 0.3s; }
+.elo.apagado .d { opacity: 0.22; }
+.fio { stroke: rgba(195, 204, 216, 0.44); stroke-width: 1.5px; }
+.e-trava .fio { stroke: rgba(255, 255, 255, 0.7); stroke-width: 2px; }
+.cap {
+  stroke: var(--luz); stroke-width: var(--esp); stroke-linecap: round;
+  stroke-dasharray: var(--cap) calc(var(--per) - var(--cap));
+  animation: corre var(--dur) linear infinite;
+}
+.ras {
+  --o: calc(var(--ras) - var(--cap));
+  stroke: var(--luz); stroke-opacity: 0.3; stroke-width: calc(var(--esp) - 1px); stroke-linecap: round;
+  stroke-dasharray: var(--ras) calc(var(--per) - var(--ras));
+  stroke-dashoffset: var(--o);
+  animation: corre-r var(--dur) linear infinite;
+}
+.e-hipotese .cap { stroke-dasharray: 5px 6px 5px calc(var(--per) - 16px); }
+.elo.apagado .cap, .elo.apagado .ras { display: none; }
+@keyframes corre { to { stroke-dashoffset: calc(var(--per) * -1); } }
+@keyframes corre-r { from { stroke-dashoffset: var(--o); } to { stroke-dashoffset: calc(var(--o) - var(--per)); } }
+
+/* Rota do caminho crítico: arcos por cima das caixas */
+.perna { --per: 130px; }
+.perna .base { stroke: rgba(237, 241, 245, 0.45); stroke-width: 1.5px; stroke-dasharray: 3px 7px; }
+.perna .luz { display: none; }
+.perna.viva .base { stroke: var(--vermelho-luz); stroke-width: 3px; stroke-dasharray: none; }
+.perna.viva .luz {
+  display: inline; stroke: #fff; stroke-width: 4.5px; stroke-linecap: round;
+  stroke-dasharray: 20px 110px; animation: corre 0.55s linear infinite;
+}
+
+/* ---------- Nó: a caixa de remédio ---------- */
+.no { position: absolute; left: 0; top: 0; opacity: 0; }
+.caixa { position: relative; width: 100%; height: 100%; transition: opacity 0.3s, transform 0.2s var(--sai); }
+.no:hover .caixa { transform: translateY(-3px); }
+.no:active .caixa { transform: none; }
+.cartao {
+  display: flex; flex-direction: column; width: 100%; height: 100%; padding: 0; border: 0;
+  background: var(--folha); color: var(--tinta); text-align: left; cursor: pointer;
+}
+.cartao:focus-visible { outline: 3px solid var(--amarelo); outline-offset: 5px; }
+.tarja {
+  display: flex; flex: none; align-items: center; justify-content: space-between; gap: 10px;
+  height: 26px; padding: 0 13px;
+  font-size: 12px; font-stretch: 68%; font-weight: 760; letter-spacing: 0.085em;
+  text-transform: uppercase; white-space: nowrap;
+}
+.miolo { display: flex; flex: 1; flex-direction: column; gap: 7px; min-height: 0; overflow: hidden; padding: 12px 14px 0; }
+.titulo { display: block; font-size: 17px; line-height: 1.1; font-weight: 820; font-stretch: 112%; letter-spacing: -0.016em; text-wrap: balance; }
+.resumo { display: block; font-size: 12.5px; line-height: 1.36; font-weight: 440; font-stretch: 96%; color: var(--tinta-2); text-wrap: pretty; }
+.rodape {
+  display: flex; flex: none; align-items: center; height: 34px; padding: 0 14px;
+  font-size: 12px; font-stretch: 72%; font-weight: 720; letter-spacing: 0.07em; text-transform: uppercase;
+  color: var(--tinta-3);
+}
+.seta { display: inline-block; width: 0; height: 0; margin-right: 7px; border: 5px solid transparent; border-top: 6px solid var(--tinta); border-bottom: 0; transition: transform 0.25s var(--sai); }
+.no.aberto .seta { transform: rotate(180deg); }
+.mais {
+  position: absolute; right: 6px; bottom: 1px; height: 32px; padding: 0 8px; border: 0; background: transparent;
+  color: var(--tinta); font-size: 12px; font-stretch: 72%; font-weight: 760; letter-spacing: 0.07em; text-transform: uppercase;
+  text-decoration: underline; text-decoration-color: var(--vermelho); text-decoration-thickness: 2px; text-underline-offset: 3px;
+  cursor: pointer;
+}
+.mais:hover { color: var(--vermelho-escuro); }
+.no.apagado .caixa { opacity: 0.2; }
+.no.sel .caixa { outline: 3px solid var(--amarelo); outline-offset: 5px; }
+
+.ramo .titulo { font-size: 20px; }
+.ramo .resumo { font-size: 13.5px; }
+.raiz .tarja { height: 32px; padding: 0 22px; font-size: 13px; }
+.raiz .miolo { gap: 12px; padding: 18px 22px 0; }
+.raiz .titulo { font-size: 38px; line-height: 1; font-weight: 860; font-stretch: 118%; letter-spacing: -0.034em; }
+.raiz .resumo { font-size: 17px; line-height: 1.34; font-stretch: 100%; }
+.raiz .rodape { height: 40px; padding: 0 22px; }
+.raiz .mais { right: 14px; bottom: 4px; }
+
+/* De longe, o resumo some e o título cresce */
+#palco.longe .no:not(.raiz) .titulo { font-size: 22px; line-height: 1.06; }
+#palco.longe .ramo .titulo { font-size: 27px; }
+#palco.longe .no:not(.raiz) .resumo, #palco.longe .no:not(.raiz) .rodape, #palco.longe .no:not(.raiz) .mais { opacity: 0; }
+#palco.longe .no:not(.raiz) .mais { pointer-events: none; }
+
+/* Selo de passo do caminho crítico: uma cápsula */
+.passo {
+  position: absolute; left: 50%; top: -36px; display: none; width: 52px; height: 26px; margin-left: -26px;
+  border-radius: 13px; background: linear-gradient(90deg, #fff 50%, var(--vermelho) 50%);
+  transition: transform 0.3s var(--sai);
+}
+.passo b { display: block; width: 26px; color: var(--tinta); font-size: 15px; line-height: 26px; font-stretch: 112%; font-weight: 840; text-align: center; }
+body.modo-caminho .no.parada .passo { display: block; }
+body.modo-caminho .no:not(.parada) .caixa { opacity: 0.2; }
+body.modo-caminho .no.trilha:not(.parada) .caixa { opacity: 0.5; }
+body.modo-caminho .no.atual .caixa { outline: 3px solid var(--amarelo); outline-offset: 5px; }
+body.modo-caminho .no.atual .passo { transform: scale(1.3); }
+body.modo-caminho .elo .cap, body.modo-caminho .elo .ras { display: none; }
+body.modo-caminho .elo .d { opacity: 0.45; }
+
+/* ---------- Painel de detalhe: a bula ---------- */
+#painel {
+  position: fixed; z-index: 30; top: var(--barra-h); right: 0; bottom: 0; width: var(--painel-w);
+  display: flex; flex-direction: column;
+  background: var(--folha); color: var(--tinta);
+  transform: translateX(102%); visibility: hidden;
+  transition: transform 0.38s var(--sai), visibility 0s 0.38s;
+}
+#painel.aberto { transform: none; visibility: visible; transition: transform 0.38s var(--sai), visibility 0s; }
+.p-tarja {
+  display: flex; flex: none; align-items: center; gap: 14px; height: 44px; padding-left: 24px;
+  font-size: 13px; font-stretch: 68%; font-weight: 760; letter-spacing: 0.085em; text-transform: uppercase; white-space: nowrap;
+}
+.p-tarja span:first-child { margin-right: auto; }
+#p-fechar {
+  align-self: stretch; padding: 0 18px; border: 0; background: var(--tinta); color: #fff;
+  font-size: 12px; font-stretch: 72%; font-weight: 760; letter-spacing: 0.07em; text-transform: uppercase; cursor: pointer;
+}
+#p-fechar:hover { background: var(--tinta-2); }
+#p-fechar:focus-visible { outline-offset: -4px; }
+.p-rolagem {
+  flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 26px 24px 30px;
+  scrollbar-width: thin; scrollbar-color: var(--tinta) var(--fio-2);
+}
+.p-rolagem::-webkit-scrollbar { width: 10px; }
+.p-rolagem::-webkit-scrollbar-track { background: var(--fio-2); }
+.p-rolagem::-webkit-scrollbar-thumb { background: var(--tinta); }
+#p-titulo { margin: 0; font-size: 28px; line-height: 1.04; font-weight: 840; font-stretch: 114%; letter-spacing: -0.024em; text-wrap: balance; }
+#p-resumo { margin: 12px 0 0; font-size: 17px; line-height: 1.4; color: var(--tinta-2); text-wrap: pretty; }
+.laudo { margin: 22px 0 0; border-top: 2px solid var(--tinta); }
+.laudo > div { display: grid; grid-template-columns: 96px 1fr; gap: 0 16px; padding: 13px 0 14px; border-bottom: 1px solid var(--fio); }
+.laudo > div:last-child { border-bottom: 2px solid var(--tinta); }
+.laudo dt { padding-top: 3px; font-size: 12px; line-height: 1.25; font-stretch: 70%; font-weight: 720; letter-spacing: 0.075em; text-transform: uppercase; color: var(--tinta-2); }
+.laudo dd { margin: 0; font-size: 15px; line-height: 1.5; text-wrap: pretty; }
+.laudo dd strong { font-weight: 740; }
+.selo { display: inline-block; margin: 0 8px 4px 0; padding: 3px 8px 2px; font-size: 12px; line-height: 1.3; font-stretch: 70%; font-weight: 760; letter-spacing: 0.085em; text-transform: uppercase; vertical-align: 1px; }
+.p-fonte { margin: 16px 0 0; font-size: 12.5px; line-height: 1.45; font-stretch: 92%; color: var(--tinta-3); }
+
+/* ---------- Faixa do caminho crítico ---------- */
+#faixa {
+  position: fixed; z-index: 20; left: 0; right: 0; bottom: 0;
+  display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 12px 26px;
+  padding: 16px 24px 17px;
+  background: var(--vermelho); color: #fff;
+  transform: translateY(102%); visibility: hidden;
+  transition: transform 0.38s var(--sai), visibility 0s 0.38s, right 0.38s var(--sai);
+}
+body.modo-caminho #faixa { transform: none; visibility: visible; transition: transform 0.38s var(--sai), visibility 0s, right 0.38s var(--sai); }
+.f-num { display: flex; align-items: baseline; gap: 8px; white-space: nowrap; }
+.f-num b { font-size: 46px; line-height: 0.9; font-weight: 860; font-stretch: 120%; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
+.f-num span { font-size: 13px; font-stretch: 70%; font-weight: 720; letter-spacing: 0.08em; text-transform: uppercase; }
+.f-txt { min-width: 0; }
+.f-txt strong { display: block; font-size: 21px; line-height: 1.14; font-weight: 800; font-stretch: 110%; letter-spacing: -0.014em; text-wrap: balance; }
+.f-txt span { display: block; margin-top: 4px; font-size: 15.5px; line-height: 1.38; max-width: 76ch; text-wrap: pretty; }
+.f-ctl { display: flex; align-items: center; gap: 8px; }
+.cartela { display: flex; gap: 5px; margin-right: 12px; }
+.cartela i { display: block; width: 22px; height: 10px; border-radius: 5px; box-shadow: inset 0 0 0 1.5px #fff; }
+.cartela i.cheio { background: #fff; }
+.f-ctl button {
+  height: 40px; padding: 0 14px; border: 0; background: transparent; color: #fff; box-shadow: inset 0 0 0 1.5px #fff;
+  font-size: 12.5px; font-stretch: 72%; font-weight: 760; letter-spacing: 0.07em; text-transform: uppercase; cursor: pointer;
+  transition: background-color 0.15s, color 0.15s;
+}
+.f-ctl button:hover:not([aria-disabled="true"]) { background: #fff; color: var(--vermelho-escuro); }
+.f-ctl button[aria-disabled="true"] { opacity: 0.45; cursor: default; }
+.f-ctl button:focus-visible { outline-color: #fff; }
+
+/* ---------- Dica de uso ---------- */
+#dica {
+  position: fixed; z-index: 4; left: 16px; bottom: 12px; margin: 0; pointer-events: none;
+  font-size: 12.5px; font-stretch: 86%; font-weight: 520; letter-spacing: 0.01em; color: var(--claro-2);
+  transition: opacity 0.3s;
+}
+#dica .toque { display: none; }
+body.modo-caminho #dica { opacity: 0; }
+
+@media (min-width: 701px) {
+  body.painel-aberto #faixa { right: var(--painel-w); }
+}
+@media (max-width: 900px) {
+  #faixa { grid-template-columns: auto 1fr; padding: 12px 16px 14px; }
+  .f-num b { font-size: 34px; }
+  .f-txt strong { font-size: 17px; }
+  .f-txt span { font-size: 14px; }
+  .f-ctl { grid-column: 1 / -1; }
+  .cartela { margin-right: auto; }
+}
+@media (max-width: 700px) {
+  #painel { top: auto; left: 0; width: 100%; max-height: 62vh; max-height: 62dvh; transform: translateY(102%); }
+  .p-tarja { padding-left: 16px; }
+  .p-rolagem { padding: 20px 16px 26px; }
+  #p-titulo { font-size: 24px; }
+  #p-resumo { font-size: 16px; }
+  .laudo > div { grid-template-columns: 84px 1fr; gap: 0 12px; }
+  #dica { display: none; }
+}
+@media (pointer: coarse) {
+  #dica .mouse { display: none; }
+  #dica .toque { display: inline; }
+}
+
+/* Movimento reduzido: as linhas ficam estáticas e ganham a cor do status */
+@media (prefers-reduced-motion: reduce) {
+  .cap, .ras, .perna.viva .luz { display: none; animation: none; }
+  .fio, .e-trava .fio { stroke: var(--luz); stroke-opacity: 0.75; stroke-width: 1.75px; }
+  .e-hipotese .fio { stroke-dasharray: 5px 5px; }
+  *, *::before, *::after { transition-duration: 0.01ms !important; }
+}
+</style>
+</head>
+<body>
+
+<header class="barra">
+  <div class="marca"><i class="pilula" aria-hidden="true"></i><b>RedePill</b><span>Check-up de lançamento</span></div>
+  <button type="button" class="b b-caminho" id="b-caminho" aria-pressed="false"><i class="tri" aria-hidden="true"></i>Caminho crítico</button>
+  <div class="tira">
+    <div class="grupo" role="group" aria-label="Lente por papel">
+      <button type="button" class="b" data-lente="todos" aria-pressed="true">Todos</button>
+      <button type="button" class="b" data-lente="ceo" aria-pressed="false">CEO</button>
+      <button type="button" class="b" data-lente="cto" aria-pressed="false">CTO</button>
+    </div>
+    <div class="grupo" id="legenda" role="group" aria-label="Legenda das tarjas. Clique numa tarja para destacar os nós daquele status"></div>
+    <div class="grupo g-acoes" role="group" aria-label="Vista do mapa">
+      <button type="button" class="b" id="b-abrir">Abrir tudo</button>
+      <button type="button" class="b" id="b-fechar">Fechar tudo</button>
+      <button type="button" class="b" id="b-enq">Enquadrar</button>
+      <button type="button" class="b b-zoom" id="b-menos" aria-label="Menos zoom">&minus;</button>
+      <button type="button" class="b b-zoom" id="b-mais" aria-label="Mais zoom">+</button>
+    </div>
+  </div>
+</header>
+
+<main id="palco" aria-label="Mapa do lançamento. Arraste para mover e use a roda do mouse ou a pinça para o zoom">
+  <svg id="fios" aria-hidden="true"><g id="fios-g"></g></svg>
+  <div id="mundo"></div>
+  <svg id="rota" aria-hidden="true"><g id="rota-g"></g></svg>
+</main>
+
+<aside id="painel" role="dialog" aria-modal="false" aria-labelledby="p-titulo" inert>
+  <div class="p-tarja" id="p-tarja"><span id="p-status"></span><span id="p-papel"></span><button type="button" id="p-fechar">Fechar</button></div>
+  <div class="p-rolagem" id="p-rolagem" tabindex="-1">
+    <h2 id="p-titulo"></h2>
+    <p id="p-resumo"></p>
+    <dl class="laudo">
+      <div><dt>O achado</dt><dd id="p-achado"></dd></div>
+      <div><dt>Para o RedePill</dt><dd id="p-rec"></dd></div>
+      <div><dt>Certeza</dt><dd id="p-certeza"></dd></div>
+      <div id="p-falta-l"><dt>Falta para decidir</dt><dd id="p-falta"></dd></div>
+      <div><dt>Interessa a</dt><dd id="p-quem"></dd></div>
+      <div><dt>Onde ler mais</dt><dd id="p-onde"></dd></div>
+    </dl>
+    <p class="p-fonte">Fonte: compilado-negocio.md, fechado em 28/11/2026. Recomendações sobre regra médica, sanitária e de publicidade são leitura de normas. Não substituem o parecer da advogada.</p>
+  </div>
+</aside>
+
+<section id="faixa" aria-label="Caminho crítico do lançamento" inert>
+  <div class="f-num"><b id="f-n">01</b><span>de 07</span></div>
+  <div class="f-txt"><strong id="f-t"></strong><span id="f-d"></span></div>
+  <div class="f-ctl">
+    <div class="cartela" id="f-cartela" aria-hidden="true"></div>
+    <button type="button" id="f-ant">Anterior</button>
+    <button type="button" id="f-prox">Próximo</button>
+    <button type="button" id="f-sair">Sair</button>
+  </div>
+</section>
+
+<p id="dica" aria-hidden="true"><span class="mouse">Arraste para mover · Roda para zoom · Espaço abre e fecha · Enter lê mais · Setas navegam · 0 enquadra</span><span class="toque">Arraste para mover · Pinça para zoom</span></p>
+<div class="so-leitor" id="anuncio" aria-live="polite"></div>
+<noscript><p style="position:fixed;inset:80px 24px auto;color:#edf1f5">Este mapa precisa de JavaScript. O conteúdo completo está em compilado-negocio.md.</p></noscript>
+
+<script>
+(() => {
+'use strict';
+/* ---------- Conteúdo: tudo vem de docs/compilado-negocio.md, fechado em 28/11/2026 ----------
+   t título, r resumo, s status, p papel, a achado, rec recomendação, c grau de certeza, cn nota da certeza,
+   f o que falta para decidir, l onde ler no compilado. A ordem é a da leitura (pai antes dos filhos). */
+const DADOS = [
+{ id: "raiz", pai: null, t: "Lançar em dezembro?", r: "Só se três coisas estiverem prontas: diretor técnico e inscrição no CRM, receita digital integrada e escopo reduzido.", s: "trava", p: "ambos",
+  a: "O briefing prevê o lançamento na segunda quinzena de dezembro de 2026. De 28/11, data das fontes, até 16/12 são 18 dias. Para o Conselho Federal de Medicina, a plataforma é um estabelecimento médico. Antes de atender, precisa de diretor técnico médico e de inscrição no CRM.",
+  rec: "Manter dezembro só com três itens prontos: diretor técnico e inscrição no CRM, sistema de receita digital integrado e o escopo reduzido da decisão 1. O botão Caminho crítico mostra a ordem.",
+  c: "confirmado", cn: "Confirmado nas normas lidas. A recomendação é inferência.", f: "O prazo real de cada um dos três itens.", l: "Decisão 2 e seções 1.4 e 7.8" },
+
+{ id: "travas", pai: "raiz", t: "Travas do lançamento", r: "Cinco pontos do resumo executivo que podem impedir o atendimento em dezembro.", s: "trava", p: "ambos",
+  a: "O resumo executivo lista cinco travas: médico responsável pela empresa, pilares que não entram juntos, formato da consulta, regra própria para a IA e o precedente da Anvisa com a Voy.",
+  rec: "Resolver as duas primeiras antes de qualquer outra coisa. As outras três vão para a advogada, na lista de 25 perguntas.",
+  c: "confirmado", cn: "Normas e casos regulatórios confirmados. A ordem de prioridade é inferência.", l: "Resumo executivo, itens 1 a 5" },
+{ id: "t1", pai: "travas", t: "Médico responsável antes de atender", r: "O CFM trata a plataforma como estabelecimento médico. Exige diretor técnico e inscrição no CRM.", s: "trava", p: "ceo",
+  a: "Parecer CFM 15/2026, de 23/04/2026: a empresa de telessaúde que faz ato médico exerce atividade médica. Precisa de diretor técnico médico inscrito no CRM da sede. Ele responde por segurança da informação, guarda do prontuário e sigilo.",
+  rec: "Contratar o diretor técnico junto com a abertura da empresa. O nome e o CRM dele vão no site e em toda peça. Orçar o prontuário no nível de segurança que a norma exige.",
+  c: "confirmado", cn: "O texto da Resolução CFM 2.147/2016, sobre diretoria técnica, não foi lido.", f: "Em qual CRM inscrever a empresa (pergunta 10 da lista) e o prazo real da inscrição.", l: "Seções 7.8 e 8.3" },
+{ id: "t2", pai: "travas", t: "Cinco pilares não entram juntos", r: "Testosterona, antidepressivos e zolpidem são controlados. As fontes só concordam em queda capilar e saúde sexual.", s: "trava", p: "ambos",
+  a: "A receita eletrônica de remédio controlado só vale com certificado digital do médico (ICP-Brasil) e em plataforma ligada ao sistema de receitas da Anvisa (SNCR). Para a receita branca, a exigência vale desde 30/10/2026.",
+  rec: "Abrir a primeira versão com o que está fora das listas de controlados da Portaria 344/98. Conferir remédio por remédio com o médico de referência.",
+  c: "confirmado", cn: "Confirmado para as listas e para as regras de receita. A ordem dos pilares é inferência.", f: "Resposta da advogada sobre controlados em teleconsulta e sobre canetas (perguntas 12 e 13).", l: "Seções 3.6, 7.6, 7.7 e 8.4" },
+{ id: "t2a", pai: "t2", t: "Queda capilar e saúde sexual", r: "São os dois pilares em que as fontes concordam. Em princípio, usam remédios fora das listas.", s: "confirmado", p: "ambos",
+  a: "Foi por essas duas dores que Hims, Manual e Omens começaram. São dores com pouca barreira de entrada. As duas pesquisas só coincidem nesses dois pilares para a primeira versão.",
+  rec: "Lançar com eles. Sono e saúde mental entram sem remédio controlado. Conferir item a item, no anexo da norma, se cada remédio fica fora das listas.",
+  c: "confirmado", cn: "Confirmado para o histórico das empresas e para as listas. A ordem dos pilares é inferência.", l: "Seções 2.3 e 3.6" },
+{ id: "t2b", pai: "t2", t: "Controlados ficam para a segunda etapa", r: "Testosterona e antidepressivos usam receita branca. Zolpidem usa notificação azul e entra por último.", s: "parecer", p: "ambos",
+  a: "Testosterona está na lista C5 e antidepressivos na C1: receita branca, que só pede plataforma integrada e certificado. Zolpidem e ansiolíticos estão na B1: notificação azul, que ainda pede numeração na vigilância sanitária local.",
+  rec: "Hormônio numa segunda etapa, com exame e vídeo. Notificação azul por último, porque a numeração local dificulta uma operação digital no país todo.",
+  c: "confirmado", cn: "Listas confirmadas pelo anexo da norma. Há divergência: uma leitura tira só a notificação azul, a outra tira tudo o que é controlado.", f: "Parecer sobre controlados em teleconsulta. Confirmar com o sistema de receita escolhido se ele emite receita branca digital em todo o país.", l: "Seções 7.7 e 8.4 e divergência 1 da seção 13.3" },
+{ id: "t2c", pai: "t2", t: "Canetas só depois do parecer", r: "Não são controladas, mas a receita fica retida e a regra do manipulado segue em discussão.", s: "parecer", p: "ceo",
+  a: "As canetas de emagrecimento são o maior ímã de demanda e o que mais atrai fiscalização. A receita fica retida na farmácia. A Anvisa discutiria em 25/11/2026 a regra da tirzepatida manipulada.",
+  rec: "Emagrecimento continua pilar, mas fora da estreia. Não anunciar preço de caneta nem vender caneta no site. Nunca dizer que é igual ao Ozempic.",
+  c: "não verificado", cn: "A retenção da receita vem da imprensa. O resultado da discussão da Anvisa não foi confirmado.", f: "Resposta da advogada sobre o que pode ser prescrito hoje (pergunta 13).", l: "Seções 1.3 e 7.6 e risco 10 da seção 11" },
+{ id: "t3", pai: "travas", t: "Formato da consulta em aberto", r: "A norma permite atendimento sem conversa ao vivo. Não diz que formulário aprovado vale como consulta.", s: "parecer", p: "ambos",
+  a: "A Resolução CFM 2.314/2022 permite o atendimento sem conversa ao vivo e não exige vídeo nem duração mínima. Não há parecer do CFM sobre atendimento por questionário. Onde há hormônio, todas as referências exigem vídeo de 10 a 45 minutos.",
+  rec: "Até o parecer: contato ao vivo curto na primeira consulta de todos os pilares e retornos sem conversa ao vivo. Testosterona pede exame e vídeo.",
+  c: "confirmado", cn: "Texto da norma lido por inteiro. A regra sugerida é inferência.", f: "Resposta da advogada à pergunta 1 da lista.", l: "Seções 3.5 e 7.1" },
+{ id: "t4", pai: "travas", t: "IA só apoia o médico", r: "Regra em vigor desde 26/08/2026. O paciente é avisado, pode recusar, e o uso vai ao prontuário.", s: "confirmado", p: "cto",
+  a: "Pela Resolução CFM 2.454/2026, a decisão é sempre do médico. A IA não comunica diagnóstico nem tratamento. A ideia de o paciente achar que fala com o médico está descartada.",
+  rec: "Copiloto só na tela do médico. Avaliação de risco escrita antes do lançamento. Usar a regra como argumento de venda: a IA prepara, o médico decide.",
+  c: "confirmado", cn: "Texto lido por inteiro. O enquadramento do copiloto como risco médio é inferência.", f: "Nível de risco do copiloto e se a comissão de IA é exigida já na primeira versão (perguntas 5 e 6).", l: "Seções 6.2 e 7.2" },
+{ id: "t5", pai: "travas", t: "Anvisa já proibiu plataforma parecida", r: "A Voy ficou proibida de 26/06 a 05/08/2026, tratada como software médico sem registro.", s: "parecer", p: "ambos",
+  a: "A Anvisa alegou falta de autorização de funcionamento e dispositivo médico sem registro. Revogou ao concluir que a plataforma, no formato atual, não é software médico. O copiloto do RedePill está mais perto de software de apoio à decisão do que o questionário da Voy.",
+  rec: "Perguntar antes de programar: o copiloto é software médico? A empresa precisa de autorização da Anvisa? Cabe o modelo de clínica terceira? Nunca recomendar dose ao paciente.",
+  c: "confirmado", cn: "Proibição e revogação confirmadas pela imprensa. O enquadramento do copiloto é inferência.", f: "Respostas às perguntas 8 e 9 da lista.", l: "Seção 7.10 e risco 2 da seção 11" },
+
+{ id: "decisoes", pai: "raiz", t: "Decisões dos sócios", r: "Seis decisões de negócio, cada uma com a recomendação e o que falta para fechar.", s: "info", p: "ambos",
+  a: "O compilado separa seis decisões que só os sócios podem tomar. Cada uma tem uma recomendação e um dado que falta. Duas esperam a advogada e duas esperam o Renato.",
+  rec: "Começar pela decisão 5: enviar a lista de perguntas nesta semana. As respostas da advogada fecham as decisões 1 e 4.",
+  c: "inferência", cn: "As recomendações são leitura nossa do material.", l: "Tabela de decisões, no início" },
+{ id: "d1", pai: "decisoes", t: "Pilares da primeira versão", r: "Queda capilar e saúde sexual. Sono e saúde mental sem controlado. Hormônio e emagrecimento depois.", s: "parecer", p: "ambos",
+  a: "Decisão 1. As duas pesquisas só coincidem em queda capilar e saúde sexual. Uma tira da estreia só a notificação azul. A outra tira tudo o que está nas listas de controlados.",
+  rec: "Queda capilar e saúde sexual. Sono e saúde mental sem remédio controlado. Hormônio numa segunda etapa, com exame e vídeo. Emagrecimento depois do parecer.",
+  c: "inferência", f: "Resposta da advogada sobre controlados e sobre canetas.", l: "Seções 3.6 e 8.4" },
+{ id: "d2", pai: "decisoes", t: "Manter dezembro ou adiar", r: "Manter só com diretor técnico e CRM, receita digital integrada e escopo reduzido prontos.", s: "trava", p: "ambos",
+  a: "Decisão 2. Dezembro só é viável com o mínimo regulatório pronto e com pilares cujo remédio esteja fora das listas de controlados. Em 28/11 faltavam 18 dias para 16/12.",
+  rec: "Manter só se as três estiverem prontas: diretor técnico e inscrição no CRM, sistema de receita digital integrado e o escopo reduzido da decisão 1.",
+  c: "inferência", cn: "Normas confirmadas. A recomendação é inferência.", f: "Prazo real de cada um dos três itens.", l: "Seções 1.4 e 7.8" },
+{ id: "d3", pai: "decisoes", t: "Valores do preço", r: "Adotar a escada. Escolher os valores depois de saber o custo por assinante.", s: "hipotese", p: "ceo",
+  a: "Decisão 3. Posição A: mensal de R$ 150 e anual em 12 vezes de R$ 120. Posição B: avaliação de R$ 79 a R$ 99, mensal de R$ 119 a R$ 129 e anual em 12 vezes de R$ 99 a R$ 109. As fontes sustentam a estrutura, não os valores.",
+  rec: "Adotar a escada de três degraus agora. Fechar os números só com o custo por assinante na mão.",
+  c: "inferência", cn: "A testar.", f: "Custo por assinante, custo de aquisição nos primeiros canais e o concorrente de R$ 150.", l: "Seções 4.5 e 9.4" },
+{ id: "d4", pai: "decisoes", t: "Formato da primeira consulta", r: "Contato ao vivo curto até o parecer. Retornos sem conversa ao vivo.", s: "parecer", p: "ambos",
+  a: "Decisão 4. Uma pesquisa sugere contato ao vivo na primeira consulta, por cautela. Uma análise sugere revisão sem conversa ao vivo, com chat obrigatório do médico e vídeo só quando ele pedir. A norma não resolve.",
+  rec: "Contato ao vivo curto (vídeo, áudio ou chat em tempo real) até o parecer. É escolha de cautela, não exigência achada na norma.",
+  c: "inferência", f: "Resposta da advogada (pergunta 1 da lista).", l: "Seções 3.5 e 7.1" },
+{ id: "d5", pai: "decisoes", t: "Quem é a advogada", r: "Enviar a lista de 25 perguntas nesta semana. Falta confirmar o nome com o Renato.", s: "confirmado", p: "ceo",
+  a: "Decisão 5. Uma análise leu o portfólio de Marina de Andrade, do escritório LVS Advocacia. A busca aberta não confirmou essa pessoa. O briefing cita uma Fernanda.",
+  rec: "Confirmar o nome completo e o número da OAB com o Renato e enviar a lista nesta semana. Perguntar se ela já atende plataformas digitais.",
+  c: "não verificado", cn: "O nome da advogada segue em aberto.", f: "Confirmar com o Renato: Marina de Andrade ou Fernanda.", l: "Seção 7.12" },
+{ id: "d5a", pai: "d5", t: "As 25 perguntas da lista", r: "Juntam as oito do briefing com as novas. Três temas o briefing não tinha.", s: "info", p: "ambos",
+  a: "Das oito perguntas do briefing, o registro da empresa está respondido e a IA que se passa por humano está descartada. Farmácia e pagamento por paciente dependem de parecer. Os três temas novos: presencial a cada 180 dias, copiloto na Anvisa depois do caso Voy e o artigo 59 do Código de Ética.",
+  rec: "Mandar a lista inteira. As respostas sobre consulta, controlados e copiloto são as que mudam o produto.",
+  c: "confirmado", cn: "É leitura das normas feita por nós. A resposta que vale é a da advogada.", l: "Seções 7.12 e 13.2" },
+{ id: "d6", pai: "decisoes", t: "Faixa de renda do público", r: "Não decidir sem dado. Falta o perfil de renda da audiência do Renato.", s: "hipotese", p: "ceo",
+  a: "Decisão 6. A renda domiciliar por pessoa foi de R$ 2.316 por mês em 2025 (IBGE). Uma mensalidade de R$ 150 pesa 6,5% disso. Uma leitura mantém o público popular. A outra mira primeiro a classe C alta e a B, que já paga academia e suplemento.",
+  rec: "Não decidir agora. Medir o cancelamento por faixa de renda nos primeiros assinantes.",
+  c: "inferência", cn: "O dado do IBGE é confirmado. As duas leituras são inferência.", f: "Perfil de renda da audiência do Renato.", l: "Seção 2.2" },
+
+{ id: "modelo", pai: "raiz", t: "Modelo de negócio", r: "Preço em escada, mensalidade sem remédio e duas fontes de receita que dependem de parecer.", s: "hipotese", p: "ceo",
+  a: "A mensalidade paga o acompanhamento médico, e o remédio fica fora. A comissão de farmácia e o pagamento por paciente ativo esbarram no Código de Ética Médica. A meta de pacientes por médico não tem prova no mercado.",
+  rec: "Na primeira versão, a plataforma ganha só a mensalidade. O resto espera parecer ou medição.",
+  c: "inferência", l: "Resumo executivo, itens 6 a 9, e seção 4" },
+{ id: "m1", pai: "modelo", t: "Preço em três degraus", r: "Avaliação de entrada paga, mensalidade única e plano anual parcelado. O remédio fica fora.", s: "hipotese", p: "ceo",
+  a: "A faixa de R$ 90 a R$ 150 fica acima da consulta avulsa e abaixo das assinaturas que incluem remédio. A norma de publicidade médica veda anunciar serviço médico gratuito. Por isso não existe primeira consulta grátis.",
+  rec: "Avaliação de entrada com preço fixo e baixo, abatido na primeira mensalidade. Uma mensalidade única, com médico, chat, ajuste de dose e retorno. Plano anual em 12 vezes como opção.",
+  c: "inferência", cn: "A testar. As fontes sustentam a estrutura, não os valores.", f: "Custo por assinante, custo de aquisição dos primeiros canais e o link do concorrente de R$ 150.", l: "Seção 4.5" },
+{ id: "m3", pai: "modelo", t: "Comissão de farmácia sai do plano", r: "O Código de Ética Médica atinge o modelo. A alternativa é desconto em farmácia, sem comissão.", s: "parecer", p: "ceo",
+  a: "O briefing previa comissão de 30% ou mais. O Código de Ética veda ao médico o mercantilismo, a dependência de farmácia e a vantagem pela prescrição. Um parecer do CRM do Pará diz que telemedicina associada a farmácia colide com dois desses artigos.",
+  rec: "Receita aberta: o paciente escolhe a farmácia e a plataforma ganha só a mensalidade. Depois, avaliar com parecer o desconto como benefício ao assinante, como faz a Impulso+.",
+  c: "confirmado", cn: "Normas confirmadas. A aplicação a uma plataforma que recebe comissão é não verificada.", f: "Resposta da advogada à pergunta 14.", l: "Seções 4.6, 7.5 e 8.5" },
+{ id: "m4", pai: "modelo", t: "R$ 10 por paciente ativo", r: "Nenhuma empresa publica esse modelo. Levar o contrato à advogada antes de recrutar médicos.", s: "parecer", p: "ceo",
+  a: "O pagamento toca três regras: o Código de Ética (artigos 58 e 59), a regra de honorários da telemedicina e a proibição de metas que subordinem a conduta do médico. Com 2.000 pacientes, seriam R$ 20 mil por mês por médico.",
+  rec: "O contrato deve dizer que o médico pode recusar a prescrição sem perder remuneração. Levar também o modelo de clínica terceira da Voy como alternativa.",
+  c: "inferência", f: "Resposta da advogada à pergunta 15.", l: "Seções 1.4 e 8.2" },
+{ id: "m5", pai: "modelo", t: "Um médico para 2.000 pacientes", r: "A meta não tem prova no mercado. Vira hipótese a medir desde o primeiro dia.", s: "hipotese", p: "ambos",
+  a: "Só os modelos por chat ou sem conversa ao vivo chegam perto da meta de 1.500 a 2.000. O número de 1 para 25 mil da Counsel Health é alegação da própria empresa. Com 2.000 pacientes e um contato a cada 3 meses, são cerca de 30 revisões por dia útil.",
+  rec: "Começar com uma carteira bem menor por médico. Medir o tempo por revisão desde o primeiro dia e só então fixar o número. O modelo financeiro precisa de um cenário conservador.",
+  c: "não verificado", cn: "Os números de Counsel e Omens são das próprias empresas. A conta das 30 revisões é inferência.", f: "Três respostas jurídicas: consulta sem conversa ao vivo, vídeo para controlados e o presencial a cada 180 dias.", l: "Seções 1.4 e 8.1" },
+{ id: "m6", pai: "modelo", t: "Cobrar só depois da aprovação", r: "Cobrança e cancelamento derrubam as referências. Avisar antes de renovar e cancelar em 1 clique.", s: "confirmado", p: "ambos",
+  a: "O órgão americano de defesa do consumidor processou a Hims em 29/07/2026. A Noom pagou US$ 62 milhões num acordo por renovação automática e cancelamento difícil. Na Manual, 32% das reclamações seriam de cobrança indevida.",
+  rec: "Preço, ciclo e data de renovação na tela antes do cartão. Cobrança só depois da aprovação do médico. Aviso por WhatsApp 3 dias antes de renovar. Cancelamento em 1 clique, sem fidelidade.",
+  c: "confirmado", cn: "Processos e acordos confirmados. O número da Manual vem de matéria paga pela própria empresa.", l: "Seções 3.8, 3.9 e 9.3" },
+{ id: "m7", pai: "modelo", t: "Presencial a cada 180 dias", r: "Doença crônica pede consulta presencial com o médico assistente. Esse custo não está no plano.", s: "parecer", p: "ceo",
+  a: "A Resolução CFM 2.314/2022 exige consulta presencial a cada 180 dias, no máximo, em doença crônica ou acompanhamento longo. É o ponto mais sensível para testosterona, canetas e saúde mental por assinatura.",
+  rec: "Antes de fechar o plano básico, saber se o médico assistente pode ser outro médico, de rede parceira ou do plano de saúde do paciente. O custo fica com o paciente ou com a plataforma.",
+  c: "confirmado", cn: "Norma confirmada. O impacto no preço é inferência.", f: "Resposta da advogada à pergunta 3.", l: "Seções 4.5 e 7.1" },
+
+{ id: "produto", pai: "raiz", t: "Produto e tecnologia", r: "O que construir: anamnese, copiloto, um site só e as integrações da primeira versão.", s: "info", p: "cto",
+  a: "A primeira versão tem quatro peças: o questionário de saúde, o copiloto que prepara o caso para o médico, as telas e as integrações. A governança de IA entra no custo.",
+  rec: "Comprar pronta a receita digital, em vez de construir. Prever no custo o aviso de IA, o registro no prontuário e o teste de ataque.",
+  c: "inferência", l: "Seção 6" },
+{ id: "pr1", pai: "produto", t: "Receita digital se compra pronta", r: "Contratar sistema já integrado ao da Anvisa. Certificado digital para cada médico desde o primeiro dia.", s: "trava", p: "cto",
+  a: "Receita com QR code não basta. A receita só vale se sair de plataforma integrada ao sistema de receitas da Anvisa (SNCR) e com assinatura ICP-Brasil. A assinatura do gov.br não serve para controlados. A Anvisa já liberou a documentação da integração.",
+  rec: "Exigir do fornecedor a integração comprovada. Perguntar se ele emite receita branca digital em todo o país.",
+  c: "confirmado", cn: "Confirmado para as regras. Comprar em vez de construir é recomendação da pesquisa.", f: "Escolher o fornecedor e confirmar o que ele emite.", l: "Seções 6.5 e 8.4" },
+{ id: "pr2", pai: "produto", t: "Copiloto só na tela do médico", r: "Entrega resumo em quatro partes, alertas e sugestões marcadas. O enquadramento na Anvisa vai à advogada.", s: "parecer", p: "cto",
+  a: "O bastidor a copiar é o da Doctronic: a IA faz a anamnese e entrega ao médico um resumo com queixa, dados, avaliação e plano. A vitrine dela não pode ser copiada: mostrar diagnóstico ao paciente é vedado no Brasil.",
+  rec: "Recusar a sugestão tem de ser tão fácil quanto aceitar, e a recusa fica registrada. Gravar desde o primeiro dia o tempo por revisão e a decisão do médico.",
+  c: "confirmado", cn: "Confirmado para a Doctronic. O desenho do copiloto é inferência, a validar com a advogada.", f: "Nível de risco do copiloto e enquadramento como software médico (perguntas 5 e 8).", l: "Seções 6.2, 6.3 e 7.10" },
+{ id: "pr2a", pai: "pr2", t: "Caminho sem IA é obrigatório", r: "O paciente pode recusar a IA. O médico precisa ler a anamnese sem o resumo.", s: "confirmado", p: "cto",
+  a: "A norma de IA do CFM dá ao paciente o direito de recusar. Por isso o copiloto não pode ser condição de atendimento.",
+  rec: "Um botão claro de recusa manda as respostas direto ao médico, sem resumo. O painel do médico mostra quando o paciente recusou a IA.",
+  c: "confirmado", f: "Texto do aviso e do direito de recusa (pergunta 4).", l: "Seções 6.2 e 13.1" },
+{ id: "pr2b", pai: "pr2", t: "Teste de ataque antes do lançamento", r: "O chat da Doctronic foi manipulado em março de 2026. As notas falsas iam para o prontuário.", s: "confirmado", p: "cto",
+  a: "Em 03/03/2026, uma empresa de segurança fez o chat da Doctronic revelar instruções internas e aceitar ordens falsas. As notas manipuladas seguiam para o médico e entravam no prontuário.",
+  rec: "O médico vê as respostas originais ao lado do resumo. Texto livre e arquivos do paciente são dado, nunca instrução. A IA não executa nenhuma ação. Teste de ataque simulado antes de lançar.",
+  c: "confirmado", cn: "Caso confirmado. Tratar arquivos como risco e proibir ações da IA são inferência a partir da norma.", l: "Seção 6.7" },
+{ id: "pr3", pai: "produto", t: "Anamnese padrão em dez blocos", r: "Uma pergunta por tela, botões grandes e opções clicáveis no lugar de texto livre.", s: "info", p: "cto",
+  a: "A proposta parte de Form Health, Brello e Doctronic. Vai da motivação aos consentimentos, com um bloco por pilar e sinais de alarme que param o fluxo e mostram o telefone 192.",
+  rec: "Montar com um médico de referência. As perguntas clínicas finais vêm dele. Menos texto livre também reduz o risco de manipulação da IA.",
+  c: "inferência", l: "Seção 6.1" },
+{ id: "pr5", pai: "produto", t: "Um site, botão Ele e Ela", r: "Um domínio com dois temas de cor sai mais barato e mais rápido que dois sites.", s: "confirmado", p: "ambos",
+  a: "A Joi + Blokes usa um domínio só, com o alternador fixo no topo. A Hims usa dois domínios e duas marcas. A Voy espalhou a experiência em subdomínio e segundo app.",
+  rec: "Um domínio, dois temas de cor sobre a mesma base técnica e tudo num lugar só: ajuda, cancelamento e histórico. As linguagens continuam separadas.",
+  c: "confirmado", cn: "Confirmado para as empresas. A escolha é inferência.", l: "Seções 2.1 e 6.4" },
+{ id: "pr6", pai: "produto", t: "Dado de saúde fora do anúncio", r: "Código de rastreamento só em páginas institucionais. Dado de saúde é dado sensível na LGPD.", s: "confirmado", p: "cto",
+  a: "Uma das acusações contra a Hims é enviar a plataformas de anúncio listas de clientes e eventos ligados a condições de saúde. São alegações ainda não julgadas.",
+  rec: "Nada de pilar, remédio, resposta da anamnese ou resultado de exame nos códigos de Meta, Google e TikTok. Eventos de conversão genéricos. Validar com a advogada antes do lançamento.",
+  c: "confirmado", cn: "Confirmado para os casos. A lista do que bloquear é inferência.", f: "Base legal e formato do consentimento (pergunta 23).", l: "Seções 6.6 e 7.9" },
+{ id: "pr7", pai: "produto", t: "Pulseira própria fica para depois", r: "Primeiro ler o relógio que o cliente já tem. Medir oxigenação torna a pulseira dispositivo médico.", s: "info", p: "ambos",
+  a: "Ninguém vende o aparelho solto. A Natural Cycles só lançou pulseira própria 13 anos depois da fundação, com mais de 5 milhões de usuárias. Para a Anvisa, aparelho que mede oxigenação do sangue ou pressão é dispositivo médico.",
+  rec: "Primeira versão sem aparelho. Na fase 2, ler Apple Health e o equivalente do Android. Trocar o gatilho de 1.000 a 3.000 usuários por um gatilho medido: quem conecta e quanto cancela a menos.",
+  c: "confirmado", cn: "Normas, datas e produtos confirmados. Os números de usuários são das empresas.", f: "Dados dos primeiros meses. Custos e prazos de Anatel e Anvisa não foram verificados.", l: "Seção 10" },
+
+{ id: "mercado", pai: "raiz", t: "Mercado e concorrência", r: "Nenhuma empresa brasileira mapeada junta os pilares para homem e mulher num plano popular.", s: "hipotese", p: "ceo",
+  a: "As referências vendem avaliação e acompanhamento, não o remédio. O ponto fraco comum dos grandes é cobrança e cancelamento.",
+  rec: "Ocupar o lugar de saúde hormonal e metabólica por assinatura, para homem e mulher. É o espaço vazio e também o escopo mais difícil de operar com segurança.",
+  c: "não verificado", cn: "Não achar na busca não prova que não exista.", l: "Seções 1.2 e 9" },
+{ id: "me1", pai: "mercado", t: "Espaço vazio no Brasil", r: "Ninguém vende reposição de testosterona por mensalidade com preço público. A busca só achou consulta avulsa.", s: "hipotese", p: "ceo",
+  a: "Nenhuma empresa brasileira mapeada reúne hormônio, sono e saúde mental, saúde sexual, cabelo e emagrecimento num plano de valor baixo. As referências de longevidade têm visual escuro e de luxo.",
+  rec: "O visual popular e colorido é um diferencial real, não só questão de gosto. Fazer de preço claro, aviso antes de renovar e cancelamento em 1 clique uma promessa pública da marca.",
+  c: "não verificado", cn: "Não achar na busca não prova que não exista. A leitura do visual é inferência.", l: "Seção 1.2" },
+{ id: "me2", pai: "mercado", t: "Menopausa é o espaço mais vazio", r: "Hers, Joi, Hone e Voy têm linha própria. No Brasil, só planos sem preço público.", s: "hipotese", p: "ceo",
+  a: "A mulher não é espelho do homem: é produto próprio, com dor própria. No Brasil, a menopausa da Isha estava prevista e a marca Elas estava planejada, sem preço público achado.",
+  rec: "Lançar a linha feminina na primeira versão ou logo depois, com o mesmo questionário-base e tom acolhedor. Sem linguagem de rejuvenescer.",
+  c: "não verificado", cn: "Normas confirmadas. A ausência no mercado é não verificada.", l: "Seções 2.1 e 2.4" },
+{ id: "me3", pai: "mercado", t: "Concorrente de R$ 150 não achado", r: "Há cinco candidatos, nenhum confirmado. O número não deve sustentar a decisão de preço.", s: "hipotese", p: "ceo",
+  a: "O candidato mais próximo é a B-Life, que cobra R$ 1.800 por ano em 12 vezes de R$ 150. Mas é programa de prevenção, sem tratamento hormonal. A sugestão de R$ 120, um pouco abaixo dele, fica sem base.",
+  rec: "O Renato precisa mandar o link. Até lá, a régua real é a tabela de preços do mercado.",
+  c: "inferência", f: "O link do concorrente citado na reunião.", l: "Seção 9.4" },
+{ id: "me4", pai: "mercado", t: "Régua de preços no Brasil", r: "De R$ 55 por mês na Manual a R$ 349 na Voy. Consulta avulsa desde R$ 69.", s: "info", p: "ceo",
+  a: "Quem cobra assinatura barata embute remédio e entrega: a Eles vai de R$ 80 a R$ 295. A Medleve cobra R$ 69 por consulta avulsa e a Omens, de R$ 79 a R$ 89. A Voy Brasil cobra a partir de R$ 349 por mês, com o remédio à parte.",
+  rec: "Contra a consulta avulsa, o argumento é o acompanhamento contínuo. A comparação com a consulta particular precisa de fonte brasileira antes de ir para o site.",
+  c: "confirmado", cn: "Confirmado nos sites. Os preços de Manual e Voy Brasil vêm de matéria paga pelas próprias empresas.", l: "Seções 2.2, 3.8 e 4.2" },
+
+{ id: "marketing", pai: "raiz", t: "Marketing", r: "É o maior custo do setor. A Hims gastou 39% da receita em marketing em 2025.", s: "confirmado", p: "ceo",
+  a: "A Hims gastou US$ 919,3 milhões em marketing em 2025, com 2,51 milhões de assinantes. Ela só libera verba para uma oferta nova quando o cliente paga o custo de trazê-lo em menos de 1 ano.",
+  rec: "Tratar a aquisição como a maior linha de custo, acima da tecnologia e do médico. Fixar o prazo de retorno, de 6 a 12 meses, antes do primeiro real em mídia.",
+  c: "confirmado", cn: "Confirmado nos balanços. A meta de 6 a 12 meses é inferência.", l: "Seções 5 e 12" },
+{ id: "mk1", pai: "marketing", t: "Renato como rosto", r: "Prioridade alta. Guia das resoluções antes do primeiro vídeo e médico com CRM sempre ao lado.", s: "confirmado", p: "ceo",
+  a: "A Joi + Blokes cresceu com educação e fundadores na mídia. Soul8 e KINSYN usam os sócios como rosto. Nenhuma referência usa o famoso como autoridade médica.",
+  rec: "Guia de uma página antes do primeiro post. Toda peça passa pelo diretor técnico. Nenhum anúncio cita remédio, dose ou promessa.",
+  c: "inferência", cn: "Os exemplos são confirmados. A prioridade é inferência.", f: "Até onde a norma de publicidade alcança um fundador que não é médico (pergunta 21).", l: "Seções 5.3 e 5.6" },
+{ id: "mk2", pai: "marketing", t: "Conteúdo antes de mídia paga", r: "Calculadoras e teste de sintomas grátis. Mídia paga em lotes pequenos, com meta de retorno.", s: "confirmado", p: "ceo",
+  a: "Os canais mais baratos das referências são os que não pagam mídia: fundador, conteúdo, indicação e empresas. A Hims publica calculadoras e um teste de testosterona baixa para captar contatos.",
+  rec: "Publicar ferramentas simples para captar WhatsApp e e-mail, sem prometer diagnóstico e sem chamar isso de consulta. Mídia paga só em lotes, com verba liberada por etapa.",
+  c: "inferência", cn: "As ferramentas das referências são confirmadas. A ordem dos canais é inferência.", l: "Seções 5.1 e 5.6" },
+{ id: "mk3", pai: "marketing", t: "Indicação espera a advogada", r: "Desconto na mensalidade, nunca pagamento por paciente. Afiliados só depois do parecer.", s: "parecer", p: "ceo",
+  a: "Na Voy, quem indica e quem é indicado economizam 50%. A norma de publicidade permite desconto em campanha, mas veda premiação. O Código de Ética veda vantagem por paciente encaminhado.",
+  rec: "Indicação como desconto na mensalidade, com texto aprovado pela advogada. Comissão a afiliado por paciente captado só depois do parecer.",
+  c: "inferência", f: "Resposta da advogada à pergunta 19.", l: "Seções 4.6 e 5.6" },
+{ id: "mk4", pai: "marketing", t: "Influenciadores fitness ficam fora", r: "A norma veda estimular testosterona para estética. A porta é energia, libido, sono e disposição.", s: "confirmado", p: "ceo",
+  a: "O público fitness é o mesmo do mercado paralelo de anabolizantes. A Resolução CFM 2.333/2023 veda testosterona para estética, massa ou performance, e veda a publicidade disso. O conteúdo do Renato entra na mesma regra.",
+  rec: "Falar de energia, libido, sono e disposição. Massa, shape e performance ficam fora. Ligações ativas também saem do lançamento: nenhuma referência usa para captar paciente.",
+  c: "confirmado", cn: "Confirmado para a norma. A prioridade dos canais é inferência.", l: "Seções 2.4, 5.3 e 5.6" },
+{ id: "mk5", pai: "marketing", t: "Academias: prioridade ou piloto", r: "É o canal de aquisição mais barato. Falta saber se a Cellfit topa um piloto.", s: "hipotese", p: "ceo",
+  a: "Uma leitura põe as academias como prioridade alta, porque a Cellfit já é cliente. A outra limita a um piloto, porque o modelo exige contrato e cuidado com dado de saúde e comissão.",
+  rec: "Dado de saúde só agregado, em grupos de 10 ou mais pessoas. Contrato sem comissão por paciente.",
+  c: "inferência", f: "Saber se a Cellfit topa um piloto em dezembro e em que modelo. Parecer sobre o artigo 59 do Código de Ética.", l: "Seção 5.6 e divergência 5 da seção 13.3" },
+
+{ id: "riscos", pai: "raiz", t: "Riscos", r: "Treze riscos por ordem de gravidade. Os três primeiros dependem do parecer jurídico.", s: "parecer", p: "ambos",
+  a: "A lista segue a ordem de gravidade e de chance de travar o lançamento. Os riscos 1 a 3 podem mudar o fluxo do produto.",
+  rec: "Rever a lista quando o parecer chegar. Acompanhar os indicadores de gestão toda semana no primeiro trimestre.",
+  c: "confirmado", cn: "Normas e casos confirmados. A ordem de prioridade e as ações são inferência.", l: "Seções 11 e 12" },
+{ id: "r1", pai: "riscos", t: "Formulário não valer como consulta", r: "A norma permite atendimento sem conversa ao vivo, mas não diz que formulário aprovado é consulta.", s: "parecer", p: "ambos",
+  a: "Risco 1. Se o formulário não valer para prescrever, o fluxo do produto muda. Doença crônica ainda pede consulta presencial a cada 180 dias.",
+  rec: "Até o parecer: contato ao vivo curto na primeira consulta, retornos sem conversa ao vivo e vídeo para testosterona. Rede presencial parceira, com o custo no plano.",
+  c: "confirmado", cn: "Norma confirmada. As ações são inferência.", f: "Parecer sobre quem pode ser o médico assistente do presencial.", l: "Seção 11, risco 1, e seção 8.1" },
+{ id: "r2", pai: "riscos", t: "Plataforma proibida pela Anvisa", r: "A Voy ficou proibida por cerca de 40 dias. O copiloto está mais perto de software médico.", s: "parecer", p: "cto",
+  a: "Risco 2. Para a agência, plataforma que recomenda remédio e dose é software médico. Ela revogou a proibição ao concluir que a Voy, no formato atual, não é.",
+  rec: "Copiloto só na tela do médico. Nunca recomendar dose ao paciente. Perguntar à advogada antes de programar.",
+  c: "confirmado", cn: "Caso confirmado. O enquadramento do copiloto é inferência.", f: "Se o copiloto é software médico e se a empresa precisa de autorização da Anvisa.", l: "Seção 11, risco 2, e seção 7.10" },
+{ id: "r3", pai: "riscos", t: "Testosterona para o público fitness", r: "A norma veda testosterona sem deficiência comprovada. O público do briefing é o do mercado paralelo.", s: "parecer", p: "ambos",
+  a: "Risco 3. A Resolução CFM 2.333/2023 veda testosterona para estética ou performance. Oxandrolona e outros anabolizantes ficam fora do catálogo.",
+  rec: "Exame obrigatório e vídeo. Bloquear ganho de massa no questionário. Texto de venda sobre saúde hormonal, não sobre shape.",
+  c: "confirmado", f: "Que exames comprovam a deficiência e como falar com esse público (pergunta 11).", l: "Seção 11, risco 3, e seção 7.3" },
+{ id: "r10", pai: "riscos", t: "Depender de um medicamento", r: "A margem bruta da Hims caiu de 74% em 2025 para 57% no 3º trimestre de 2026.", s: "info", p: "ceo",
+  a: "Risco 10. A Novo Nordisk cortou a parceria com a Hims em 06/2025, e a ação caiu cerca de 35% num dia. Em 2026 a Hims parou de anunciar o manipulado e passou a vender o de marca.",
+  rec: "Lançar com vários pilares. Canetas só depois do parecer. Nunca dizer que é igual ao Ozempic.",
+  c: "confirmado", cn: "Números confirmados. A ligação entre a troca do manipulado e a queda da margem é inferência.", l: "Seção 11, risco 10" },
+{ id: "rx", pai: "riscos", t: "Outros nove riscos da lista", r: "Cobrança, dado em anúncio, IA, publicidade, farmácia, controlados, aquisição cara, qualidade médica e pulseira.", s: "info", p: "ambos",
+  a: "São os riscos 4 a 9 e 11 a 13. Quase todos aparecem em outros ramos deste mapa: cobrança no modelo de negócio, IA e dados no produto, publicidade no marketing.",
+  rec: "Dois pedem medição desde o primeiro dia: o custo de aquisição com cliente que pega a receita e cancela, e a qualidade médica em volume. Rever casos por amostra.",
+  c: "confirmado", cn: "Normas e casos confirmados. As ações são inferência.", l: "Seção 11, riscos 4 a 13" },
+
+{ id: "proximos", pai: "raiz", t: "Próximos passos", r: "Sete passos sugeridos, da advogada ao guia de comunicação.", s: "confirmado", p: "ambos",
+  a: "A lista fecha o compilado. Entra um passo que o briefing não tinha: contratar o diretor técnico médico e inscrever a empresa no CRM.",
+  rec: "Seguir a ordem. Cinco perguntas ficam com o Renato: a advogada, o concorrente de R$ 150, a regra de indicação da Manual, a renda da audiência e o app do Fábio Gurgel.",
+  c: "inferência", l: "Seções 13.4 e 13.6" },
+{ id: "p1", pai: "proximos", t: "Enviar as 25 perguntas", r: "Confirmar quem é a advogada e mandar a lista nesta semana.", s: "confirmado", p: "ceo",
+  a: "Passo 1. A lista junta as oito perguntas do briefing com as que as análises e pesquisas levantaram.",
+  rec: "Enviar nesta semana. As respostas pesam nos pilares, no formato da consulta e nas fontes de receita.",
+  c: "inferência", f: "Confirmar com o Renato quem é a advogada.", l: "Seções 7.12 e 13.6" },
+{ id: "p2", pai: "proximos", t: "Contratar o diretor técnico", r: "E iniciar a inscrição da empresa no CRM, junto com a abertura da empresa.", s: "trava", p: "ceo",
+  a: "Passo 2. É o passo novo que o compilado acrescenta ao briefing. Para o CFM, a plataforma é estabelecimento médico.",
+  rec: "Contratar junto com a abertura da empresa. O nome e o CRM dele vão no site e em toda peça.",
+  c: "confirmado", cn: "Confirmado para a norma.", f: "Prazo real da inscrição.", l: "Seções 7.8, 8.3 e 13.6" },
+{ id: "p3", pai: "proximos", t: "Escolher a receita digital", r: "Sistema já integrado ao da Anvisa e com certificado digital do médico.", s: "trava", p: "cto",
+  a: "Passo 3. Receita com QR code não basta. É preciso sistema integrado ao da Anvisa e certificado ICP-Brasil para cada médico.",
+  rec: "Contratar um sistema pronto, em vez de construir. Exigir a integração comprovada.",
+  c: "confirmado", cn: "Confirmado para as regras. Comprar em vez de construir é recomendação da pesquisa.", l: "Seções 6.5, 8.4 e 13.6" },
+{ id: "p4", pai: "proximos", t: "Fechar os pilares", r: "É a decisão 1. Depende da resposta da advogada sobre controlados e canetas.", s: "parecer", p: "ambos",
+  a: "Passo 4. Enquanto a advogada não responde, vale a posição mais cautelosa: primeiro o que está fora das listas de controlados.",
+  rec: "Queda capilar e saúde sexual na estreia. O resto entra por etapas.",
+  c: "inferência", f: "Resposta da advogada.", l: "Seções 3.6, 9.5 e 13.6" },
+{ id: "p5", pai: "proximos", t: "Levantar o custo por assinante", r: "Médico, meio de pagamento, tecnologia e consulta presencial. Só então fechar os valores do preço.", s: "hipotese", p: "ceo",
+  a: "Passo 5. O teto do custo de aquisição sai dessa conta: margem mensal por assinante vezes os meses de retorno aceitos. Com R$ 80 de sobra por mês e retorno em 12 meses, o teto seria de R$ 960. É exemplo com hipótese, não com dado.",
+  rec: "Fechar a conta antes de gastar em mídia e antes de publicar o preço.",
+  c: "inferência", l: "Seções 4.5 e 13.6" },
+{ id: "p6", pai: "proximos", t: "Montar a anamnese padrão", r: "Com um médico de referência, a partir da proposta do compilado.", s: "confirmado", p: "cto",
+  a: "Passo 6. A proposta tem dez blocos e foi montada a partir de Form Health, Brello e Doctronic.",
+  rec: "As perguntas clínicas finais vêm do médico de referência. A advogada indicada lista ficha de anamnese guiada no portfólio e pode validar o formato.",
+  c: "inferência", l: "Seções 6.1 e 13.6" },
+{ id: "p7", pai: "proximos", t: "Guia de comunicação de uma página", r: "O que pode e o que não pode ser dito, antes do primeiro post.", s: "confirmado", p: "ceo",
+  a: "Passo 7. A norma de publicidade médica veda prometer resultado e anunciar serviço médico gratuito. Toda peça traz o nome do diretor técnico e o CRM.",
+  rec: "Um guia para o Renato e para cada influenciador. Nenhum anúncio cita remédio, dose ou shape.",
+  c: "confirmado", cn: "Confirmado para a norma. O guia é recomendação nossa.", l: "Seções 5.3 e 13.6" }
+];
+
+const ST = {
+  trava: { rot: "Trava o lançamento", curto: "Trava" },
+  parecer: { rot: "Depende de parecer", curto: "Parecer" },
+  hipotese: { rot: "Hipótese", curto: "Hipótese" },
+  confirmado: { rot: "Confirmado", curto: "Confirmado" },
+  info: { rot: "Informação", curto: "Info" }
+};
+const PAPEL = { ceo: "CEO", cto: "CTO", ambos: "CEO · CTO" };
+const QUEM = { ceo: "CEO", cto: "CTO", ambos: "CEO e CTO" };
+const SELO = { "confirmado": "t-confirmado", "não verificado": "t-hipotese", "inferência": "t-inferencia" };
+
+/* Caminho crítico: a cadeia de dependências do lançamento, na ordem. d = o que o passo destrava. */
+const CAMINHO = [
+  { id: "d5", t: "Escolher a advogada e enviar as 25 perguntas", d: "Destrava as respostas de que dependem os pilares, o formato da consulta, o copiloto e as duas fontes de receita." },
+  { id: "t1", t: "Contratar o diretor técnico médico e inscrever a empresa no CRM", d: "Destrava o atendimento: sem diretor técnico e inscrição no CRM, a plataforma não pode atender." },
+  { id: "pr1", t: "Escolher o sistema de receita digital integrado", d: "Destrava a receita válida: sistema ligado ao da Anvisa e certificado digital para cada médico." },
+  { id: "d1", t: "Fechar os pilares da primeira versão", d: "Destrava o escopo: o que o produto atende em dezembro e o que fica para depois." },
+  { id: "d4", t: "Definir o formato da primeira consulta", d: "Destrava a conta de pacientes por médico e o custo de cada atendimento." },
+  { id: "m1", t: "Fechar o preço", d: "Destrava a página de venda: os valores da escada entram depois do custo por assinante." },
+  { id: "raiz", t: "Lançar", d: "Dezembro se mantém só com diretor técnico e CRM, receita digital integrada e escopo reduzido prontos." }
+];
+/* ---------- Motor: árvore, layout, câmera, fios e controles ---------- */
+const $ = s => document.querySelector(s);
+const palco = $('#palco'), mundo = $('#mundo'), fiosG = $('#fios-g'), rotaG = $('#rota-g'), barra = $('.barra'),
+      painel = $('#painel'), faixa = $('#faixa'), anuncio = $('#anuncio');
+const NS = 'http://www.w3.org/2000/svg';
+const reduzido = matchMedia('(prefers-reduced-motion: reduce)').matches;
+// Medidas no mundo: caixa, raiz, vão do tronco, vão entre linhas, descida, vão da linha de ramos
+const W = 248, H = 204, RW = 572, RH = 226, GX = 76, GY = 26, DESCE = 58, GLINHA = 24, DRAIZ = 124;
+const lim = (v, a, b) => Math.min(b, Math.max(a, v));
+const r1 = v => Math.round(v * 10) / 10;
+const estreito = () => innerWidth <= 700;
+
+const mapa = {}, todos = [];
+for (const d of DADOS) { const n = { ...d, filhos: [], aberto: false, vis: false, x: 0, y: 0, o: 0, t0: null }; mapa[n.id] = n; todos.push(n); }
+for (const n of todos) { n.pai = n.pai ? mapa[n.pai] : null; if (n.pai) n.pai.filhos.push(n); }
+const raiz = mapa.raiz;
+(function prof(n, p) { n.prof = p; n.w = p ? W : RW; n.h = p ? H : RH; n.filhos.forEach((f, i) => { f.idx = i; prof(f, p + 1); }); })(raiz, 0);
+const comFilhos = todos.filter(n => n.filhos.length);
+
+let lente = 'todos', filtro = null, painelNo = null, caminhoOn = false, passo = 0, salvoAbertos = [];
+const cam = { x: 0, y: 0, k: 1 };
+let voo = null, rodando = false, mexeu = false;
+let focoInicial = () => todos.filter(n => n.vis);
+const pernas = [];
+
+/* ----- DOM ----- */
+function svg(tag, cls, pai) { const e = document.createElementNS(NS, tag); e.setAttribute('class', cls); pai.appendChild(e); return e; }
+function criarNos() {
+  for (const n of todos) {
+    const el = document.createElement('div'), nf = n.filhos.length;
+    el.className = 'no' + (n.prof === 0 ? ' raiz' : n.prof === 1 ? ' ramo' : '');
+    el.dataset.id = n.id; el.hidden = true;
+    el.style.width = n.w + 'px'; el.style.height = n.h + 'px'; el.style.zIndex = String(20 - n.prof);
+    el.innerHTML = '<div class="caixa"><button type="button" class="cartao"' + (nf ? ' aria-expanded="false"' : ' aria-haspopup="dialog"') + '>' +
+      '<span class="tarja t-' + n.s + '"><span>' + ST[n.s].rot + '</span><span>' + PAPEL[n.p] + '</span></span>' +
+      '<span class="miolo"><span class="titulo">' + n.t + '</span><span class="resumo">' + n.r + '</span></span>' +
+      '<span class="rodape">' + (nf ? '<i class="seta"></i>' + nf + (n.prof === 0 ? ' ramos' : nf > 1 ? ' itens' : ' item') : '') + '</span>' +
+      '</button><button type="button" class="mais" tabindex="-1" aria-label="Ler mais sobre: ' + n.t + '">Ler mais</button></div>' +
+      '<span class="passo" aria-hidden="true"><b></b></span>';
+    mundo.appendChild(el); n.el = el; n.btn = el.querySelector('.cartao');
+    if (n.pai) {
+      const g = svg('g', 'elo e-' + n.s, fiosG), d = svg('g', 'd', g);
+      g.style.display = 'none';
+      n.elo = { g, fio: svg('path', 'fio', d), ras: svg('path', 'ras', d), cap: svg('path', 'cap', d), on: false, d: '' };
+    }
+  }
+  // Caminho crítico: selos, trilha e pernas
+  CAMINHO.forEach((c, i) => {
+    const n = mapa[c.id]; n.parada = i + 1; n.el.classList.add('parada'); n.el.querySelector('.passo b').textContent = i + 1;
+    for (let p = n.pai; p; p = p.pai) p.el.classList.add('trilha');
+    if (i < CAMINHO.length - 1) { const g = svg('g', 'perna', rotaG); pernas.push({ g, base: svg('path', 'base', g), luz: svg('path', 'luz', g) }); }
+    $('#f-cartela').appendChild(document.createElement('i'));
+  });
+  // Legenda com a contagem de nós por status
+  const cont = {}; for (const n of todos) cont[n.s] = (cont[n.s] || 0) + 1;
+  $('#legenda').innerHTML = Object.keys(ST).map(s => '<button type="button" class="b" data-st="' + s + '" aria-pressed="false" aria-label="' +
+    ST[s].rot + ': ' + (cont[s] || 0) + ' nós"><span class="mini t-' + s + '">' + ST[s].curto + '</span><b>' + (cont[s] || 0) + '</b></button>').join('');
+}
+
+/* ----- Layout calculado -----
+   A raiz abre os ramos numa linha. Dali para baixo, os filhos descem em duas colunas, uma de cada lado do tronco.
+   Em tela estreita, a raiz também usa o tronco. Cada subárvore ocupa só a largura dos filhos abertos. */
+function visivel(n) { for (let p = n.pai; p; p = p.pai) if (!p.aberto) return false; return true; }
+function medir(n) {
+  const fs = n.aberto ? n.filhos : [];
+  n.ax = n.w / 2; n.bw = n.w; n.bh = n.h;
+  if (!fs.length) return;
+  fs.forEach(medir);
+  if (n.prof === 0 && innerWidth >= 760) {
+    let x = 0; for (const f of fs) { f.rx = x; x += f.bw + GLINHA; }
+    const tot = x - GLINHA, ax = Math.max(tot / 2, n.w / 2), off = ax - tot / 2;
+    fs.forEach((f, i) => { f.rx += off; f.ry = n.h + DRAIZ; f.lado = 0; f.porta = (i - (fs.length - 1) / 2) * 9; });
+    n.ax = ax; n.bw = Math.max(tot, n.w); n.bh = n.h + DRAIZ + Math.max(...fs.map(f => f.bh));
+  } else if (fs.length === 1) {
+    const f = fs[0], ax = Math.max(f.ax, n.w / 2);
+    f.rx = ax - f.ax; f.ry = n.h + DESCE; f.lado = 0; f.porta = 0;
+    n.ax = ax; n.bw = Math.max(f.rx + f.bw, ax + n.w / 2); n.bh = f.ry + f.bh;
+  } else {
+    const E = fs.filter((_, i) => i % 2 === 0), D = fs.filter((_, i) => i % 2 === 1);
+    const lw = Math.max(...E.map(f => f.bw)), rw = Math.max(...D.map(f => f.bw));
+    const ax = Math.max(lw + GX / 2, n.w / 2);
+    let y = n.h + DESCE;
+    E.forEach((a, r) => {
+      const b = D[r];
+      a.rx = ax - GX / 2 - a.bw; a.ry = y; a.lado = -1; a.raia = E.length - 1 - r;
+      if (b) { b.rx = ax + GX / 2; b.ry = y; b.lado = 1; b.raia = D.length - 1 - r; }
+      // uma linha com neto aberto ganha respiro, para o grupo de netos não se colar na linha de baixo
+      y += Math.max(a.bh, b ? b.bh : 0) + GY + (a.bh > a.h || (b && b.bh > b.h) ? 38 : 0);
+    });
+    const ult = E[E.length - 1], ultD = D[E.length - 1];
+    n.ax = ax; n.bw = ax + Math.max(rw + GX / 2, n.w / 2);
+    n.bh = y - GY - (ult.bh > ult.h || (ultD && ultD.bh > ultD.h) ? 38 : 0);
+  }
+}
+function posicionar(n, bx, by) { n.tx = bx + n.ax - n.w / 2; n.ty = by; if (n.aberto) for (const f of n.filhos) posicionar(f, bx + f.rx, by + f.ry); }
+function animar(n, dx, dy, dO, t0, dur) { n.fx = n.x; n.fy = n.y; n.fo = n.o; n.dx = dx; n.dy = dy; n.dO = dO; n.t0 = t0; n.dur = reduzido ? 0 : dur; }
+function aplicarLayout() {
+  medir(raiz); posicionar(raiz, -raiz.ax, 0);
+  const agora = performance.now(); let base = 99;
+  for (const n of todos) { const v = visivel(n); n.entrando = v && !n.vis; if (n.entrando) base = Math.min(base, n.prof); n.vis = v; }
+  for (const n of todos) {              // pré-ordem: o pai é tratado antes dos filhos
+    if (n.entrando) {                   // o filho sai de dentro do pai e desce, um depois do outro
+      const p = n.pai;
+      if (p) { n.x = p.x + (p.w - n.w) / 2; n.y = p.y + p.h - n.h; } else { n.x = n.tx; n.y = n.ty; }
+      n.o = 0; n.el.hidden = false;
+      animar(n, n.tx, n.ty, 1, agora + (n.prof - base) * 150 + (n.idx || 0) * 55, 580);
+    } else if (n.vis) {
+      animar(n, n.tx, n.ty, 1, agora, 520);
+    } else if (!n.el.hidden) {          // ao fechar, volta para dentro do ancestral visível
+      let a = n.pai; while (a && !a.vis) a = a.pai;
+      animar(n, a.tx + (a.w - n.w) / 2, a.ty + a.h - n.h, 0, agora, 360);
+    }
+    if (n.filhos.length) { n.el.classList.toggle('aberto', n.aberto); n.btn.setAttribute('aria-expanded', String(n.aberto)); }
+  }
+  pedir();
+}
+
+/* ----- Quadro de animação: caixas (transform e opacity), fios e câmera ----- */
+function pedir() { if (!rodando) { rodando = true; requestAnimationFrame(quadro); } }
+function quadro() {
+  const ts = performance.now();
+  let vivo = false;
+  for (const n of todos) {
+    if (n.t0 == null) continue;
+    let p = n.dur > 0 ? (ts - n.t0) / n.dur : 1;
+    if (p < 0) p = 0;
+    if (p >= 1) p = 1; else vivo = true;
+    const e = 1 - Math.pow(1 - p, 4);
+    n.x = n.fx + (n.dx - n.fx) * e; n.y = n.fy + (n.dy - n.fy) * e;
+    n.o = n.fo + (n.dO - n.fo) * Math.min(1, p * 1.8);
+    n.el.style.transform = 'translate(' + r1(n.x) + 'px,' + r1(n.y) + 'px)';
+    n.el.style.opacity = n.o.toFixed(3);
+    if (p === 1) { n.t0 = null; if (!n.vis) n.el.hidden = true; }
+  }
+  desenharElos();
+  if (caminhoOn) desenharRota();
+  if (voo) passoCam(ts);
+  if (vivo || voo) requestAnimationFrame(quadro); else rodando = false;
+}
+function caminhoElo(n) {
+  const p = n.pai, px = p.x + p.w / 2, pb = p.y + p.h;
+  if (!n.lado) {                        // curva de cima para baixo
+    const x0 = px + (n.porta || 0), x1 = n.x + n.w / 2, y1 = n.y, c = Math.max(20, (y1 - pb) * 0.55);
+    return 'M' + r1(x0) + ',' + r1(pb) + 'C' + r1(x0) + ',' + r1(pb + c) + ' ' + r1(x1) + ',' + r1(y1 - c) + ' ' + r1(x1) + ',' + r1(y1);
+  }
+  // desce pelo tronco, na sua raia, e vira para entrar na tarja do filho
+  const lx = px + (4 + 5 * n.raia) * n.lado, ey = n.y + 13, ex = n.lado < 0 ? n.x + n.w : n.x;
+  const R = Math.min(24, Math.abs(ex - lx)), yq = Math.max(pb, ey - R);
+  return 'M' + r1(lx) + ',' + r1(pb) + 'L' + r1(lx) + ',' + r1(yq) + 'Q' + r1(lx) + ',' + r1(ey) + ' ' + r1(lx + n.lado * R) + ',' + r1(ey) + 'L' + r1(ex) + ',' + r1(ey);
+}
+function desenharElos() {
+  for (const n of todos) {
+    const L = n.elo; if (!L) continue;
+    if (n.el.hidden) { if (L.on) { L.g.style.display = 'none'; L.on = false; } continue; }
+    if (!L.on) { L.g.style.display = ''; L.on = true; }
+    const d = caminhoElo(n);
+    if (d !== L.d) { L.d = d; L.fio.setAttribute('d', d); L.ras.setAttribute('d', d); L.cap.setAttribute('d', d); }
+    L.g.style.opacity = n.o.toFixed(3);
+  }
+}
+function desenharRota() {
+  pernas.forEach((pn, i) => {
+    const a = mapa[CAMINHO[i].id], b = mapa[CAMINHO[i + 1].id];
+    const ax = a.x + a.w / 2, ay = a.y - 23, bx = b.x + b.w / 2, by = b.y - 23;
+    const alt = lim(Math.hypot(bx - ax, by - ay) * 0.24, 70, 340);
+    const d = 'M' + r1(ax) + ',' + r1(ay) + 'C' + r1(ax) + ',' + r1(ay - alt) + ' ' + r1(bx) + ',' + r1(by - alt) + ' ' + r1(bx) + ',' + r1(by);
+    pn.base.setAttribute('d', d); pn.luz.setAttribute('d', d);
+  });
+}
+
+/* ----- Câmera ----- */
+function aplicarCam() {
+  const x = r1(cam.x), y = r1(cam.y), k = cam.k.toFixed(4);
+  mundo.style.transform = 'translate(' + x + 'px,' + y + 'px) scale(' + k + ')';
+  const s = 'translate(' + x + ' ' + y + ') scale(' + k + ')';
+  fiosG.setAttribute('transform', s); rotaG.setAttribute('transform', s);
+  palco.classList.toggle('longe', cam.k < 0.5);
+  palco.classList.toggle('sem-grade', cam.k < 0.3);
+  const g = r1(40 * cam.k);
+  palco.style.backgroundSize = g + 'px ' + g + 'px'; palco.style.backgroundPosition = x + 'px ' + y + 'px';
+}
+function area() {                        // parte do palco livre de barra, painel e faixa
+  const t = barra.getBoundingClientRect().height; let r = innerWidth, b = innerHeight;
+  if (painelNo) { if (estreito()) b -= Math.min(innerHeight * 0.65, painel.offsetHeight); else r -= painel.offsetWidth; }
+  if (caminhoOn) b -= faixa.offsetHeight;
+  return { l: 0, t, w: Math.max(160, r), h: Math.max(160, b - t) };
+}
+function centroAtual(A) { return { cx: (A.l + A.w / 2 - cam.x) / cam.k, cy: (A.t + A.h / 2 - cam.y) / cam.k, k: cam.k }; }
+function voar(para, dur, mergulho) {
+  const A = area(), de = centroAtual(A);
+  const dist = Math.hypot(para.cx - de.cx, para.cy - de.cy) * Math.min(de.k, para.k);
+  if (dur == null) dur = lim(420 + dist * 0.3, 520, 1500);
+  if (reduzido) dur = 0;
+  if (dur === 0) { voo = null; cam.k = para.k; cam.x = A.l + A.w / 2 - para.cx * para.k; cam.y = A.t + A.h / 2 - para.cy * para.k; aplicarCam(); return; }
+  voo = { de, para, t0: performance.now(), dur, m: mergulho ? lim(dist / 2600, 0, 0.42) : 0, A };
+  pedir();
+}
+function passoCam(ts) {
+  const v = voo, p = lim((ts - v.t0) / v.dur, 0, 1);
+  const e = p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2;
+  const lk = Math.log(v.de.k), k = Math.exp(lk + (Math.log(v.para.k) - lk) * e) * (1 - v.m * Math.sin(Math.PI * e));
+  const cx = v.de.cx + (v.para.cx - v.de.cx) * e, cy = v.de.cy + (v.para.cy - v.de.cy) * e;
+  cam.k = k; cam.x = v.A.l + v.A.w / 2 - cx * k; cam.y = v.A.t + v.A.h / 2 - cy * k; aplicarCam();
+  if (p === 1) voo = null;
+}
+function enquadrar(ns, o) {
+  o = o || {};
+  let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+  for (const n of ns) { x0 = Math.min(x0, n.tx); y0 = Math.min(y0, n.ty - (caminhoOn && n.parada ? 44 : 0)); x1 = Math.max(x1, n.tx + n.w); y1 = Math.max(y1, n.ty + n.h); }
+  const A = area(), mg = estreito() ? 18 : 44;
+  const k = lim(Math.min((A.w - 2 * mg) / (x1 - x0), (A.h - 2 * mg) / (y1 - y0), o.max || 1), 0.06, 2.4);
+  voar({ cx: (x0 + x1) / 2, cy: (y0 + y1) / 2, k }, o.dur);
+}
+function garantirVisivel(n) {            // leva a câmera até o nó, sem mudar o zoom
+  if (voo && performance.now() - voo.t0 < 80) return;
+  const A = area(), k = cam.k, mg = 28;
+  const x0 = n.tx * k + cam.x, y0 = n.ty * k + cam.y, x1 = x0 + n.w * k, y1 = y0 + n.h * k;
+  let dx = 0, dy = 0;
+  if (x1 - x0 > A.w - 2 * mg) dx = A.l + A.w / 2 - (x0 + x1) / 2; else if (x0 < A.l + mg) dx = A.l + mg - x0; else if (x1 > A.l + A.w - mg) dx = A.l + A.w - mg - x1;
+  if (y1 - y0 > A.h - 2 * mg) dy = A.t + A.h / 2 - (y0 + y1) / 2; else if (y0 < A.t + mg) dy = A.t + mg - y0; else if (y1 > A.t + A.h - mg) dy = A.t + A.h - mg - y1;
+  if (dx || dy) voar({ cx: (A.l + A.w / 2 - cam.x - dx) / k, cy: (A.t + A.h / 2 - cam.y - dy) / k, k }, 360);
+}
+function zoomEm(sx, sy, f) { const k = lim(cam.k * f, 0.06, 2.4); cam.x = sx - (sx - cam.x) * k / cam.k; cam.y = sy - (sy - cam.y) * k / cam.k; cam.k = k; aplicarCam(); }
+function zoomBotao(f) { const c = centroAtual(area()); voar({ cx: c.cx, cy: c.cy, k: lim(cam.k * f, 0.06, 2.4) }, 240); }
+const visiveis = () => todos.filter(n => n.vis);
+function ramoDe(n) { const out = []; (function v(m) { out.push(m); if (m.aberto) m.filhos.forEach(v); })(n); return out; }
+function abrirAte(n) { for (let p = n.pai; p; p = p.pai) p.aberto = true; }
+
+/* ----- Abrir e fechar ----- */
+function alternar(n, quer) {
+  if (!n.filhos.length) { abrirPainel(n); return; }
+  const abrir = quer == null ? !n.aberto : quer;
+  if (abrir === n.aberto) return;
+  n.aberto = abrir; mexeu = true;
+  if (!abrir) (function f(m) { for (const c of m.filhos) { c.aberto = false; f(c); } })(n);
+  aplicarLayout();
+  enquadrar(abrir ? ramoDe(n) : n.pai ? ramoDe(n.pai) : [n]);
+  anunciar(n.t + (abrir ? ': aberto, ' + n.filhos.length + (n.filhos.length > 1 ? ' itens' : ' item') : ': fechado'));
+  salvarURL();
+}
+function abrirTudo() { if (caminhoOn) sairCaminho(true); for (const n of comFilhos) n.aberto = true; aplicarLayout(); enquadrar(visiveis()); salvarURL(); }
+function fecharTudo() { if (caminhoOn) sairCaminho(true); for (const n of todos) n.aberto = n === raiz; aplicarLayout(); enquadrar(visiveis()); salvarURL(); }
+
+/* ----- Lente e legenda ----- */
+function atualizarApagados() {
+  for (const n of todos) {
+    const ap = (lente !== 'todos' && n.p !== 'ambos' && n.p !== lente) || (!!filtro && n.s !== filtro);
+    n.el.classList.toggle('apagado', ap); if (n.elo) n.elo.g.classList.toggle('apagado', ap);
+  }
+  document.querySelectorAll('[data-lente]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lente === lente)));
+  document.querySelectorAll('[data-st]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.st === filtro)));
+}
+function setLente(v) { lente = v; atualizarApagados(); anunciar(v === 'todos' ? 'Lente: todos os nós' : 'Lente: ' + v.toUpperCase()); salvarURL(); }
+function setFiltro(s) {
+  filtro = filtro === s ? null : s;
+  if (filtro) {
+    if (caminhoOn) sairCaminho(true);
+    const alvo = todos.filter(n => n.s === filtro); alvo.forEach(abrirAte);
+    aplicarLayout(); enquadrar(alvo);
+    anunciar(ST[filtro].rot + ': ' + alvo.length + ' nós em destaque');
+  }
+  atualizarApagados(); salvarURL();
+}
+
+/* ----- Painel de detalhe ----- */
+function abrirPainel(n) {
+  if (!n.vis) { abrirAte(n); aplicarLayout(); }
+  painelNo = n;
+  $('#p-tarja').className = 'p-tarja t-' + n.s;
+  $('#p-status').textContent = ST[n.s].rot; $('#p-papel').textContent = PAPEL[n.p];
+  $('#p-titulo').textContent = n.t; $('#p-resumo').textContent = n.r;
+  $('#p-achado').textContent = n.a; $('#p-rec').textContent = n.rec;
+  const ce = $('#p-certeza'), selo = document.createElement('span');
+  ce.textContent = ''; selo.className = 'selo ' + SELO[n.c]; selo.textContent = n.c; ce.appendChild(selo);
+  if (n.cn) ce.appendChild(document.createTextNode(n.cn));
+  $('#p-falta-l').hidden = !n.f; $('#p-falta').textContent = n.f || '';
+  $('#p-quem').textContent = QUEM[n.p]; $('#p-onde').textContent = n.l + ' do compilado.';
+  painel.classList.add('aberto'); painel.inert = false; document.body.classList.add('painel-aberto');
+  for (const m of todos) m.el.classList.toggle('sel', m === n);
+  $('#p-rolagem').scrollTop = 0;
+  garantirVisivel(n);
+  $('#p-fechar').focus({ preventScroll: true });
+  salvarURL();
+}
+function fecharPainel(semFoco) {
+  if (!painelNo) return;
+  const n = painelNo; painelNo = null;
+  painel.classList.remove('aberto'); painel.inert = true; document.body.classList.remove('painel-aberto');
+  n.el.classList.remove('sel');
+  if (!semFoco && n.vis) n.btn.focus({ preventScroll: true });
+  salvarURL();
+}
+
+/* ----- Caminho crítico ----- */
+function entrarCaminho(i) {
+  if (!caminhoOn) {
+    salvoAbertos = todos.filter(n => n.aberto).map(n => n.id);
+    if (painelNo) fecharPainel(true);
+    filtro = null; caminhoOn = true;
+    for (const n of todos) n.aberto = n === raiz;
+    for (const c of CAMINHO) abrirAte(mapa[c.id]);
+    document.body.classList.add('modo-caminho'); faixa.inert = false;
+    $('#b-caminho').setAttribute('aria-pressed', 'true');
+    atualizarApagados(); aplicarLayout();
+  }
+  irPasso(i || 1, true);
+}
+function irPasso(i, foco) {
+  passo = lim(i, 1, CAMINHO.length);
+  const c = CAMINHO[passo - 1], n = mapa[c.id];
+  for (const m of todos) m.el.classList.toggle('atual', m === n);
+  pernas.forEach((pn, j) => pn.g.classList.toggle('viva', j < passo - 1));
+  $('#f-n').textContent = String(passo).padStart(2, '0'); $('#f-t').textContent = c.t; $('#f-d').textContent = c.d;
+  [...$('#f-cartela').children].forEach((el, j) => el.classList.toggle('cheio', j < passo));
+  $('#f-ant').setAttribute('aria-disabled', String(passo === 1));
+  $('#f-prox').setAttribute('aria-disabled', String(passo === CAMINHO.length));
+  const A = area(), e = estreito();
+  const k = lim(Math.min(A.w / (n.w + (e ? 60 : n.prof ? 460 : 200)), A.h / (n.h + (e ? 150 : 200))), 0.3, 1.05);
+  voar({ cx: n.tx + n.w / 2, cy: n.ty + n.h / 2 - 16, k }, null, true);
+  anunciar('Passo ' + passo + ' de ' + CAMINHO.length + '. ' + c.t + '. ' + c.d);
+  if (foco) $('#f-prox').focus({ preventScroll: true });
+  salvarURL();
+}
+function sairCaminho(semEnquadrar) {
+  if (!caminhoOn) return;
+  caminhoOn = false; passo = 0;
+  document.body.classList.remove('modo-caminho'); faixa.inert = true;
+  $('#b-caminho').setAttribute('aria-pressed', 'false');
+  for (const n of todos) { n.aberto = salvoAbertos.includes(n.id); n.el.classList.remove('atual'); }
+  if (semEnquadrar) return;
+  aplicarLayout(); enquadrar(visiveis());
+  $('#b-caminho').focus({ preventScroll: true });
+  salvarURL();
+}
+
+/* ----- Estado na URL e avisos ----- */
+function anunciar(t) { anuncio.textContent = t; }
+function salvarURL() {
+  const q = [];
+  if (caminhoOn) q.push('caminho=' + passo);
+  else {
+    const ab = comFilhos.filter(n => n.aberto && n.prof > 0).map(n => n.id);
+    if (ab.length === comFilhos.length - 1) q.push('abrir=tudo'); else if (ab.length) q.push('abrir=' + ab.join(','));
+  }
+  if (lente !== 'todos') q.push('lente=' + lente);
+  if (filtro) q.push('status=' + filtro);
+  if (painelNo) q.push('no=' + painelNo.id);
+  try { history.replaceState(null, '', location.pathname + (q.length ? '?' + q.join('&') : '')); } catch (err) { /* aberto do disco em navegador que bloqueia: segue sem gravar */ }
+}
+
+/* ----- Eventos ----- */
+document.querySelectorAll('[data-lente]').forEach(b => b.addEventListener('click', () => setLente(b.dataset.lente)));
+$('#legenda').addEventListener('click', e => { const b = e.target.closest('[data-st]'); if (b) setFiltro(b.dataset.st); });
+$('#b-abrir').addEventListener('click', abrirTudo);
+$('#b-fechar').addEventListener('click', fecharTudo);
+$('#b-enq').addEventListener('click', () => enquadrar(visiveis()));
+$('#b-menos').addEventListener('click', () => zoomBotao(1 / 1.3));
+$('#b-mais').addEventListener('click', () => zoomBotao(1.3));
+$('#b-caminho').addEventListener('click', () => { if (caminhoOn) sairCaminho(); else entrarCaminho(1); });
+$('#f-ant').addEventListener('click', () => { if (passo > 1) irPasso(passo - 1); });
+$('#f-prox').addEventListener('click', () => { if (passo < CAMINHO.length) irPasso(passo + 1); });
+$('#f-sair').addEventListener('click', () => sairCaminho());
+$('#p-fechar').addEventListener('click', () => fecharPainel());
+
+mundo.addEventListener('click', e => {
+  const el = e.target.closest('.no'); if (!el) return;
+  const n = mapa[el.dataset.id];
+  if (e.target.closest('.mais')) { abrirPainel(n); return; }
+  if (caminhoOn) { if (n.parada) irPasso(n.parada); return; }
+  alternar(n);
+});
+mundo.addEventListener('focusin', e => {
+  const el = e.target.closest('.no');
+  if (el && e.target.matches(':focus-visible')) garantirVisivel(mapa[el.dataset.id]);
+});
+
+// Arraste com mouse ou dedo, pinça com dois dedos, roda do mouse para o zoom
+const pts = new Map(); let arr = null, pin = null, moveu = false, suprimir = false;
+palco.addEventListener('pointerdown', e => {
+  if (e.pointerType === 'mouse' && e.button !== 0) return;
+  pts.set(e.pointerId, { x: e.clientX, y: e.clientY }); voo = null;
+  if (pts.size === 1) { arr = { id: e.pointerId, x: e.clientX, y: e.clientY, cx: cam.x, cy: cam.y }; moveu = false; }
+  else if (pts.size === 2) {
+    const [a, b] = [...pts.values()];
+    pin = { d: Math.hypot(a.x - b.x, a.y - b.y) || 1, k: cam.k, mx: (a.x + b.x) / 2, my: (a.y + b.y) / 2, cx: cam.x, cy: cam.y }; moveu = true;
+  }
+});
+palco.addEventListener('pointermove', e => {
+  const p = pts.get(e.pointerId); if (!p) return;
+  p.x = e.clientX; p.y = e.clientY;
+  if (pin && pts.size >= 2) {
+    const [a, b] = [...pts.values()], d = Math.hypot(a.x - b.x, a.y - b.y) || 1, mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2;
+    const k = lim(pin.k * d / pin.d, 0.06, 2.4);
+    cam.k = k; cam.x = mx - (pin.mx - pin.cx) * k / pin.k; cam.y = my - (pin.my - pin.cy) * k / pin.k; aplicarCam(); return;
+  }
+  if (!arr || arr.id !== e.pointerId) return;
+  const dx = e.clientX - arr.x, dy = e.clientY - arr.y;
+  if (!moveu && Math.hypot(dx, dy) > 6) { moveu = true; palco.classList.add('arrastando'); try { palco.setPointerCapture(e.pointerId); } catch (err) { /* ponteiro já solto */ } }
+  if (moveu) { cam.x = arr.cx + dx; cam.y = arr.cy + dy; aplicarCam(); }
+});
+function soltar(e) {
+  if (!pts.has(e.pointerId)) return;
+  pts.delete(e.pointerId);
+  if (pts.size < 2) pin = null;
+  if (pts.size === 1) { const [id, p] = [...pts.entries()][0]; arr = { id, x: p.x, y: p.y, cx: cam.x, cy: cam.y }; }
+  if (pts.size === 0) {
+    if (moveu) { suprimir = true; setTimeout(() => { suprimir = false; }, 60); }
+    arr = null; moveu = false; palco.classList.remove('arrastando');
+  }
+}
+palco.addEventListener('pointerup', soltar);
+palco.addEventListener('pointercancel', soltar);
+palco.addEventListener('click', e => { if (suprimir) { e.stopPropagation(); e.preventDefault(); suprimir = false; } }, true);
+palco.addEventListener('dragstart', e => e.preventDefault());
+palco.addEventListener('wheel', e => { e.preventDefault(); voo = null; zoomEm(e.clientX, e.clientY, Math.exp(-e.deltaY * (e.ctrlKey ? 0.01 : 0.0016))); }, { passive: false });
+
+// Teclado: Tab percorre, espaço abre e fecha, Enter lê mais, setas navegam, + e - dão zoom, 0 enquadra, Esc fecha
+addEventListener('keydown', e => {
+  if (e.ctrlKey || e.metaKey || e.altKey) return;
+  const el = document.activeElement, k = e.key;
+  const noEl = el && el.closest ? el.closest('.no') : null, n = noEl ? mapa[noEl.dataset.id] : null;
+  if (k === 'Escape') { if (painelNo) fecharPainel(); else if (caminhoOn) sairCaminho(); else if (filtro) setFiltro(filtro); return; }
+  if (caminhoOn && (k === 'ArrowRight' || k === 'ArrowLeft')) { e.preventDefault(); irPasso(passo + (k === 'ArrowRight' ? 1 : -1)); return; }
+  if (painel.contains(el) && k.startsWith('Arrow')) return;
+  if (k === '+' || k === '=') { zoomBotao(1.3); return; }
+  if (k === '-' || k === '_') { zoomBotao(1 / 1.3); return; }
+  if (k === '0') { enquadrar(visiveis()); return; }
+  if (!n || !el.classList.contains('cartao')) return;
+  if (k === 'Enter') { e.preventDefault(); abrirPainel(n); return; }
+  let alvo = null;
+  if (k === 'ArrowUp') alvo = n.pai;
+  else if (k === 'ArrowDown') { if (n.filhos.length && !n.aberto && !caminhoOn) alternar(n, true); if (n.aberto) alvo = n.filhos[0]; }
+  else if (k === 'ArrowLeft' || k === 'ArrowRight') alvo = n.pai ? n.pai.filhos[n.idx + (k === 'ArrowRight' ? 1 : -1)] : null;
+  else return;
+  e.preventDefault();
+  if (alvo && alvo.vis) { alvo.btn.focus({ preventScroll: true }); garantirVisivel(alvo); }
+});
+
+let rz = 0;
+addEventListener('resize', () => {
+  cancelAnimationFrame(rz);
+  rz = requestAnimationFrame(() => { medirBarra(); aplicarLayout(); if (caminhoOn) irPasso(passo); else enquadrar(focoInicial(), { dur: 0 }); });
+});
+function medirBarra() { document.documentElement.style.setProperty('--barra-h', barra.getBoundingClientRect().height + 'px'); }
+
+/* ----- Partida: lê o estado da URL (?abrir=travas,produto ou tudo, ?lente=cto, ?status=trava, ?caminho=3, ?no=t1) ----- */
+(function iniciar() {
+  criarNos(); medirBarra();
+  const q = new URLSearchParams(location.search), focos = [];
+  raiz.aberto = true;
+  const ab = (q.get('abrir') || '').toLowerCase().split(',').map(s => s.trim()).filter(Boolean);
+  if (ab.includes('tudo')) for (const n of comFilhos) n.aberto = true;
+  else for (const id of ab) { const n = mapa[id]; if (!n) continue; if (n.filhos.length) n.aberto = true; abrirAte(n); focos.push(n); }
+  const l = (q.get('lente') || '').toLowerCase(); if (l === 'ceo' || l === 'cto') lente = l;
+  const s = (q.get('status') || '').toLowerCase();
+  if (ST[s]) { filtro = s; todos.filter(n => n.s === s).forEach(abrirAte); }
+  atualizarApagados(); aplicarLayout();
+  // Até a primeira ação, um redimensionamento reenquadra o que a URL pediu
+  focoInicial = () => filtro ? todos.filter(n => n.s === filtro) : focos.length && !mexeu ? focos.flatMap(ramoDe) : visiveis();
+  enquadrar(focoInicial(), { dur: 0 });
+  const c = parseInt(q.get('caminho'), 10); if (c >= 1) entrarCaminho(c);
+  const no = mapa[q.get('no')]; if (no && !caminhoOn) abrirPainel(no);
+  window.__mapa = { nos: todos.length, cam };
+})();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,636 @@
+/* RedePill · Check-up de lançamento
+   Sistema visual dos PDFs. O dossiê é montado como um laudo de exame:
+   parâmetro, valor encontrado, referência e resultado.
+   Status usa as tarjas de caixa de remédio; receitas usam as cores do receituário. */
+
+@import url("https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap");
+
+:root {
+  --papel: #edf1f5;
+  --folha: #ffffff;
+  --tinta: #0b1324;
+  --tinta-2: #3c4962;
+  --tinta-3: #5b6a84;
+  --fio: #c3ccd8;
+  --fio-2: #dde3ea;
+  --vermelho: #d6181f;
+  --vermelho-escuro: #a8121a;
+  --azul: #1456a8;
+  --azul-rx: #cfe3f6;
+  --amarelo-rx: #f6dc5a;
+  --verde: #0f7b55;
+  --verde-claro: #d5efe4;
+
+  --margem: 16mm;
+  --coluna-rotulo: 40mm;
+
+  --sans: "Archivo", "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+}
+
+@page { size: 210mm 297mm; margin: 0; }
+
+* { box-sizing: border-box; }
+
+html {
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+  background: #8b96a8;
+}
+
+body {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 10.5pt;
+  font-weight: 420;
+  line-height: 1.5;
+  color: var(--tinta);
+  font-variant-numeric: lining-nums;
+  font-kerning: normal;
+  text-rendering: geometricPrecision;
+}
+
+::selection { background: var(--vermelho); color: #fff; }
+
+p, ul, ol, h1, h2, h3, figure, table { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+strong, b { font-weight: 720; }
+em { font-style: italic; }
+a { color: inherit; text-decoration-color: var(--vermelho); text-underline-offset: 2pt; }
+
+/* ---------- Página ---------- */
+
+.pg {
+  position: relative;
+  width: 210mm;
+  height: 297mm;
+  overflow: hidden;
+  background: var(--papel);
+  break-after: page;
+  page-break-after: always;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  padding: 11mm var(--margem) 10mm;
+}
+.pg:last-child { break-after: auto; page-break-after: auto; }
+
+@media screen {
+  body { padding: 10mm 0; }
+  .pg { margin: 0 auto 10mm; box-shadow: 0 2mm 9mm rgba(11, 19, 36, 0.28); }
+}
+
+/* Cabeçalho e rodapé de página: texto de bula, condensado */
+.cab, .rodape {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 6mm;
+  font-size: 7.4pt;
+  font-stretch: 72%;
+  font-weight: 640;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--tinta-2);
+}
+.cab { padding-bottom: 3.2mm; border-bottom: 0.35mm solid var(--tinta); }
+.cab .num { font-variant-numeric: tabular-nums; color: var(--tinta); }
+.rodape {
+  padding-top: 2.6mm;
+  border-top: 0.2mm solid var(--fio);
+  text-transform: none;
+  letter-spacing: 0.01em;
+  font-stretch: 84%;
+  font-weight: 460;
+  font-size: 7.6pt;
+  color: var(--tinta-3);
+}
+
+.miolo { padding-top: 9mm; min-height: 0; }
+.miolo > * + * { margin-top: 6mm; }
+
+/* ---------- Tipografia ---------- */
+
+.titulo {
+  font-size: 29pt;
+  line-height: 1.04;
+  font-weight: 820;
+  font-stretch: 112%;
+  letter-spacing: -0.022em;
+  text-wrap: balance;
+  max-width: 165mm;
+}
+.titulo--menor { font-size: 22pt; }
+
+.abre {
+  font-size: 13pt;
+  line-height: 1.42;
+  font-weight: 400;
+  color: var(--tinta-2);
+  max-width: 150mm;
+  text-wrap: pretty;
+}
+.abre strong { color: var(--tinta); font-weight: 680; }
+
+h2, .h2 {
+  font-size: 14pt;
+  line-height: 1.2;
+  font-weight: 780;
+  font-stretch: 106%;
+  letter-spacing: -0.008em;
+  text-wrap: balance;
+}
+h3, .h3 { font-size: 10.5pt; line-height: 1.3; font-weight: 740; }
+
+.texto { max-width: 128mm; text-wrap: pretty; }
+.texto + .texto { margin-top: 2.6mm; }
+.menor { font-size: 8.6pt; line-height: 1.45; color: var(--tinta-2); }
+
+/* Rótulo de embalagem: usado dentro de tabelas e faixas, nunca solto acima de um título */
+.rotulo {
+  font-size: 7.4pt;
+  line-height: 1.25;
+  font-stretch: 70%;
+  font-weight: 720;
+  letter-spacing: 0.075em;
+  text-transform: uppercase;
+  color: var(--tinta-2);
+}
+
+/* Número de laudo */
+.valor {
+  font-size: 30pt;
+  line-height: 0.98;
+  font-weight: 840;
+  font-stretch: 118%;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums lining-nums;
+  white-space: nowrap;
+}
+.valor--medio { font-size: 19pt; }
+.valor--gigante { font-size: 62pt; letter-spacing: -0.04em; }
+.valor small {
+  font-size: 0.36em;
+  font-weight: 640;
+  font-stretch: 84%;
+  letter-spacing: 0;
+  margin-left: 0.35em;
+  color: var(--tinta-2);
+  white-space: normal;
+}
+
+/* ---------- Tarjas (status) ---------- */
+
+.tarja {
+  display: inline-block;
+  padding: 1.15mm 2.6mm 1mm;
+  font-size: 7.2pt;
+  line-height: 1.2;
+  font-stretch: 70%;
+  font-weight: 760;
+  letter-spacing: 0.085em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: #fff;
+  background: var(--tinta);
+}
+.tarja--preta { background: var(--tinta); }
+.tarja--vermelha { background: var(--vermelho); }
+.tarja--verde { background: var(--verde); }
+.tarja--hachura {
+  color: var(--tinta);
+  background:
+    repeating-linear-gradient(135deg, rgba(11, 19, 36, 0.2) 0 0.3mm, transparent 0.3mm 1.5mm),
+    var(--folha);
+  box-shadow: inset 0 0 0 0.3mm var(--tinta);
+}
+.tarja--azul { background: var(--azul); }
+
+/* Faixa de página inteira, como a tarja da caixa */
+.faixa {
+  margin-inline: calc(var(--margem) * -1);
+  padding: 4mm var(--margem) 3.6mm;
+  background: var(--tinta);
+  color: #fff;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8mm;
+}
+.faixa--vermelha { background: var(--vermelho); }
+.faixa--verde { background: var(--verde); }
+.faixa .rotulo { color: rgba(255, 255, 255, 0.86); white-space: nowrap; flex: none; }
+.faixa--vermelha .rotulo, .faixa--verde .rotulo { color: #fff; }
+.faixa strong { font-size: 12.5pt; font-weight: 760; font-stretch: 104%; line-height: 1.25; text-wrap: balance; }
+
+/* Legenda das tarjas, para o rodapé da página de resultado */
+.legenda { display: grid; grid-template-columns: repeat(4, auto); justify-content: start; gap: 2mm 9mm; }
+.legenda li { display: flex; flex-direction: column; align-items: flex-start; gap: 1.1mm; font-size: 8pt; line-height: 1.3; color: var(--tinta-2); }
+
+/* ---------- Laudo: parâmetro, valor encontrado, referência, resultado ---------- */
+
+.laudo { width: 100%; border-collapse: collapse; }
+.laudo th {
+  text-align: left;
+  vertical-align: bottom;
+  padding: 0 4mm 2mm 0;
+  border-bottom: 0.35mm solid var(--tinta);
+  font-size: 7.4pt;
+  font-stretch: 70%;
+  font-weight: 720;
+  letter-spacing: 0.075em;
+  text-transform: uppercase;
+  color: var(--tinta-2);
+}
+.laudo td {
+  vertical-align: top;
+  padding: 3mm 4mm 3.1mm 0;
+  border-bottom: 0.2mm solid var(--fio);
+  font-size: 9.6pt;
+  line-height: 1.42;
+}
+.laudo tr:last-child td { border-bottom: 0.35mm solid var(--tinta); }
+.laudo td:last-child, .laudo th:last-child { padding-right: 0; }
+.laudo .param { width: var(--coluna-rotulo); font-size: 10.5pt; font-weight: 740; line-height: 1.28; }
+.laudo .param small { display: block; margin-top: 1mm; font-size: 8pt; font-weight: 440; color: var(--tinta-3); line-height: 1.35; }
+.laudo .res { width: 1%; white-space: nowrap; text-align: right; }
+.laudo .enc { width: 35mm; color: var(--tinta-2); }
+.laudo .ref strong { font-weight: 700; }
+.laudo--denso td { padding-block: 2.6mm; font-size: 9.4pt; line-height: 1.42; }
+
+/* ---------- Faixa de referência (régua do laudo) ---------- */
+
+.regua { position: relative; padding: 9mm 0 9mm; }
+.regua .trilho {
+  position: relative;
+  height: 3.2mm;
+  background:
+    repeating-linear-gradient(90deg, var(--fio) 0 0.25mm, transparent 0.25mm 2.5%),
+    var(--folha);
+  box-shadow: inset 0 0 0 0.25mm var(--fio);
+}
+.regua .zona {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(var(--de) * 1%);
+  width: calc((var(--ate) - var(--de)) * 1%);
+  background: var(--verde);
+}
+.regua .zona--vermelha { background: var(--vermelho); }
+.regua .zona--tinta { background: var(--tinta); }
+.regua .zona--azul { background: var(--azul); }
+.regua .marca {
+  position: absolute;
+  left: calc(var(--em) * 1%);
+  top: -2.6mm;
+  bottom: -2.6mm;
+  width: 0.7mm;
+  margin-left: -0.35mm;
+  background: var(--tinta);
+}
+.regua .marca--vermelha { background: var(--vermelho); }
+.regua .ponto {
+  position: absolute;
+  left: calc(var(--em) * 1%);
+  transform: translateX(-50%);
+  font-size: 7.6pt;
+  line-height: 1.2;
+  font-stretch: 78%;
+  font-weight: 640;
+  white-space: nowrap;
+  color: var(--tinta-2);
+}
+.regua .ponto--cima { bottom: calc(100% - 7.4mm); }
+.regua .ponto--baixo { top: calc(100% - 7.4mm); }
+.regua .ponto b { color: var(--tinta); font-weight: 800; }
+.regua .ponto--esq { transform: none; }
+.regua .ponto--dir { transform: translateX(-100%); }
+
+/* ---------- Cartela (blister): proporção em 100 cápsulas ---------- */
+
+.cartela {
+  display: grid;
+  grid-template-columns: repeat(20, 1fr);
+  gap: 1.1mm;
+  padding: 3mm;
+  background: var(--folha);
+  box-shadow: inset 0 0 0 0.25mm var(--fio);
+  width: 100%;
+}
+.cartela i {
+  display: block;
+  aspect-ratio: 2.1 / 1;
+  border-radius: 99mm;
+  box-shadow: inset 0 0 0 0.3mm var(--fio);
+  background: var(--papel);
+}
+.cartela i.cheio { background: var(--vermelho); box-shadow: none; }
+.cartela--tinta i.cheio { background: var(--tinta); }
+
+/* ---------- Decisões ---------- */
+
+.decisoes { counter-reset: d; border-top: 0.35mm solid var(--tinta); }
+.decisao {
+  counter-increment: d;
+  display: grid;
+  grid-template-columns: 12mm 1fr 58mm;
+  gap: 0 5mm;
+  padding: 3.4mm 0 3.6mm;
+  border-bottom: 0.2mm solid var(--fio);
+  break-inside: avoid;
+}
+.decisao:last-child { border-bottom: 0.35mm solid var(--tinta); }
+.decisao::before {
+  content: counter(d);
+  font-size: 21pt;
+  line-height: 0.95;
+  font-weight: 840;
+  font-stretch: 118%;
+  font-variant-numeric: tabular-nums;
+}
+.decisao h3 { font-size: 11pt; margin-bottom: 1.1mm; }
+.decisao p { font-size: 9.4pt; line-height: 1.42; color: var(--tinta-2); }
+.decisao p strong { color: var(--tinta); }
+.decisao .falta { font-size: 8.6pt; line-height: 1.4; color: var(--tinta-2); }
+.decisao .falta .rotulo { display: block; margin-bottom: 0.8mm; }
+
+/* ---------- Matriz de pilares e receituário ---------- */
+
+.matriz { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.36; }
+.matriz th {
+  text-align: left;
+  vertical-align: bottom;
+  padding: 0 3mm 2mm 0;
+  border-bottom: 0.35mm solid var(--tinta);
+  font-size: 7.4pt;
+  font-stretch: 70%;
+  font-weight: 720;
+  letter-spacing: 0.075em;
+  text-transform: uppercase;
+  color: var(--tinta-2);
+}
+.matriz td { vertical-align: top; padding: 2.8mm 3mm 2.8mm 0; border-bottom: 0.2mm solid var(--fio); }
+.matriz tr:last-child td { border-bottom: 0.35mm solid var(--tinta); }
+.matriz td:first-child { font-weight: 740; white-space: nowrap; }
+.matriz td:last-child, .matriz th:last-child { padding-right: 0; }
+
+.rx {
+  display: inline-block;
+  min-width: 25mm;
+  padding: 1.2mm 2.4mm 1.1mm;
+  font-size: 7.6pt;
+  line-height: 1.25;
+  font-stretch: 74%;
+  font-weight: 720;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--tinta);
+  background: var(--folha);
+  box-shadow: inset 0 0 0 0.3mm var(--tinta);
+}
+.rx--azul { background: var(--azul-rx); }
+.rx--amarela { background: var(--amarelo-rx); }
+.rx--livre { box-shadow: inset 0 0 0 0.3mm var(--fio); color: var(--tinta-2); }
+
+/* ---------- Duas posições lado a lado (divergência) ---------- */
+
+.posicoes { display: grid; grid-template-columns: 1fr 1fr; border: 0.35mm solid var(--tinta); }
+.posicoes > div { padding: 4.4mm 5mm 4.8mm; }
+.posicoes > div + div { border-left: 0.35mm solid var(--tinta); }
+.posicoes .letra { font-size: 21pt; line-height: 1; font-weight: 840; font-stretch: 118%; }
+.posicoes h3 { margin: 1.6mm 0 1.2mm; }
+.posicoes p { font-size: 9.2pt; line-height: 1.42; color: var(--tinta-2); }
+.posicoes .falta {
+  grid-column: 1 / -1;
+  border-left: 0;
+  border-top: 0.35mm solid var(--tinta);
+  background: var(--folha);
+  font-size: 9pt;
+  padding-block: 2.8mm;
+}
+
+/* ---------- Escada de preço ---------- */
+
+.degraus { display: grid; grid-template-columns: repeat(3, 1fr); align-items: end; gap: 0; }
+.degrau { padding: 4mm 4.4mm 4.6mm; background: var(--folha); box-shadow: inset 0 0 0 0.3mm var(--tinta); }
+.degrau + .degrau { margin-left: -0.3mm; }
+.degrau:nth-child(1) { min-height: 34mm; }
+.degrau:nth-child(2) { min-height: 48mm; }
+.degrau:nth-child(3) { min-height: 62mm; background: var(--tinta); color: #fff; }
+.degrau:nth-child(3) p, .degrau:nth-child(3) .rotulo { color: rgba(255, 255, 255, 0.8); }
+.degrau h3 { font-size: 12pt; font-stretch: 106%; font-weight: 780; margin: 1mm 0 1.4mm; }
+.degrau p { font-size: 9pt; line-height: 1.4; color: var(--tinta-2); }
+
+/* ---------- Passos em linha (fluxo do paciente, próximos passos) ---------- */
+
+.passos { counter-reset: p; display: grid; grid-template-columns: repeat(var(--colunas, 3), 1fr); gap: 0; border-top: 0.35mm solid var(--tinta); }
+.passo {
+  counter-increment: p;
+  position: relative;
+  padding: 3.2mm 4mm 4mm 0;
+  border-bottom: 0.2mm solid var(--fio);
+  break-inside: avoid;
+}
+.passo::before {
+  content: counter(p, decimal-leading-zero);
+  display: block;
+  font-size: 8pt;
+  font-weight: 800;
+  font-stretch: 112%;
+  font-variant-numeric: tabular-nums;
+  color: var(--vermelho);
+  margin-bottom: 1.2mm;
+}
+.passo h3 { font-size: 10pt; margin-bottom: 0.8mm; }
+.passo p { font-size: 8.8pt; line-height: 1.4; color: var(--tinta-2); }
+
+/* ---------- Listas ---------- */
+
+.lista li {
+  position: relative;
+  padding: 1.5mm 0 1.5mm 6.4mm;
+  border-bottom: 0.2mm solid var(--fio-2);
+  font-size: 9.6pt;
+  line-height: 1.42;
+}
+.lista li:last-child { border-bottom: 0; }
+.lista li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 2.6mm;
+  width: 3.4mm;
+  height: 3.4mm;
+  background: var(--tinta);
+  -webkit-mask: var(--icone) center / contain no-repeat;
+  mask: var(--icone) center / contain no-repeat;
+}
+.lista--sim { --icone: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2.5 8.5l3.5 3.5 7.5-8'/%3E%3C/svg%3E"); }
+.lista--sim li::before { background: var(--verde); }
+.lista--nao { --icone: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M3.5 3.5l9 9M12.5 3.5l-9 9'/%3E%3C/svg%3E"); }
+.lista--nao li::before { background: var(--vermelho); }
+.lista--seta { --icone: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2.5 8h11M9 3.5L13.5 8 9 12.5'/%3E%3C/svg%3E"); }
+
+/* ---------- Grades ---------- */
+
+.duas { display: grid; grid-template-columns: 1fr 1fr; gap: 8mm; }
+.duas--larga-esq { grid-template-columns: 1.35fr 1fr; }
+.duas--larga-dir { grid-template-columns: 1fr 1.35fr; }
+.tres { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6mm; }
+.rotulada { display: grid; grid-template-columns: var(--coluna-rotulo) 1fr; gap: 0 6mm; }
+.pilha > * + * { margin-top: 3mm; }
+
+/* Campo em destaque: bloco de cor na escala da página, sem borda lateral */
+.campo { padding: 5mm 5.4mm 5.4mm; background: var(--folha); }
+.campo--tinta { background: var(--tinta); color: #fff; }
+.campo--tinta .menor, .campo--tinta .rotulo, .campo--tinta p { color: rgba(255, 255, 255, 0.82); }
+.campo--tinta strong { color: #fff; }
+.campo--vermelho { background: var(--vermelho); color: #fff; }
+.campo--vermelho .menor, .campo--vermelho .rotulo, .campo--vermelho p { color: #fff; }
+.campo--azul { background: var(--azul-rx); }
+.campo--verde { background: var(--verde-claro); }
+
+/* ---------- Imagens ---------- */
+
+.fig { position: relative; overflow: hidden; background: var(--fio-2); }
+.fig img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.fig--sangria { margin-inline: calc(var(--margem) * -1); }
+.fig figcaption {
+  position: absolute;
+  left: var(--margem);
+  bottom: 4mm;
+  max-width: 110mm;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: var(--tinta-2);
+}
+
+/* ---------- Capa ---------- */
+
+.pg--capa { padding: 0; display: block; background: var(--papel); color: var(--tinta); }
+.pg--capa .imagem { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.pg--capa .topo {
+  position: absolute;
+  left: var(--margem);
+  right: var(--margem);
+  top: 14mm;
+  display: flex;
+  justify-content: space-between;
+  font-size: 8pt;
+  font-stretch: 72%;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.pg--capa h1 {
+  position: absolute;
+  left: var(--margem);
+  right: var(--margem);
+  top: 30mm;
+  font-size: 58pt;
+  line-height: 0.93;
+  font-weight: 860;
+  font-stretch: 118%;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+.pg--capa .sub {
+  position: absolute;
+  left: var(--margem);
+  top: 122mm;
+  max-width: 112mm;
+  font-size: 13.5pt;
+  line-height: 1.38;
+  font-weight: 430;
+  color: var(--tinta-2);
+}
+.pg--capa .base {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+.pg--capa .base .faixa { margin: 0; }
+.pg--capa .base .faixa + .faixa { padding-block: 2.4mm 2.2mm; }
+.pg--capa .base .faixa strong { font-size: 10pt; font-stretch: 74%; letter-spacing: 0.09em; text-transform: uppercase; font-weight: 760; }
+
+/* ---------- Abertura de capítulo: campo de cor na página inteira ---------- */
+
+.pg--campo { background: var(--tinta); color: #fff; }
+.pg--campo.vermelho { background: var(--vermelho); }
+.pg--campo .cab { color: rgba(255, 255, 255, 0.78); border-color: #fff; }
+.pg--campo .cab .num { color: #fff; }
+.pg--campo .rodape { color: rgba(255, 255, 255, 0.72); border-color: rgba(255, 255, 255, 0.4); }
+.pg--campo .titulo { font-size: 44pt; line-height: 0.98; max-width: 170mm; }
+.pg--campo .abre { color: rgba(255, 255, 255, 0.86); }
+.pg--campo .abre strong { color: #fff; }
+
+/* ---------- Revisão: aponta página com conteúdo cortado (só com ?revisar=1) ---------- */
+
+.pg.estourou::after {
+  content: "CONTEÚDO CORTADO NESTA PÁGINA";
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 3mm;
+  background: #ff00c8;
+  color: #fff;
+  font-weight: 800;
+  text-align: center;
+  z-index: 99;
+}
+
+/* ---------- Barras horizontais: comparar valores numa mesma escala ---------- */
+
+.barras { display: grid; gap: 0; border-top: 0.35mm solid var(--tinta); }
+.barras li {
+  display: grid;
+  grid-template-columns: var(--coluna-rotulo) 1fr 24mm;
+  align-items: center;
+  gap: 0 4mm;
+  padding: 2.1mm 0;
+  border-bottom: 0.2mm solid var(--fio);
+  font-size: 9.2pt;
+  line-height: 1.3;
+}
+.barras li:last-child { border-bottom: 0.35mm solid var(--tinta); }
+.barras .nome { font-weight: 700; }
+.barras .nome small { display: block; font-size: 7.8pt; font-weight: 440; color: var(--tinta-3); }
+.barras .barra { height: 3.2mm; width: calc(var(--v) * 1%); min-width: 0.7mm; background: var(--tinta); }
+.barras .barra--vermelha { background: var(--vermelho); }
+.barras .barra--verde { background: var(--verde); }
+.barras .barra--azul { background: var(--azul); }
+.barras .num { text-align: right; font-weight: 800; font-stretch: 112%; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.barras li.nosso { background: var(--folha); }
+.barras li.nosso .nome { padding-left: 2mm; }
+
+/* ---------- Jornada em trilho vertical (fluxo do paciente) ---------- */
+
+.trilho-v { counter-reset: t; position: relative; }
+.trilho-v > li {
+  counter-increment: t;
+  position: relative;
+  display: grid;
+  grid-template-columns: 9mm 46mm 1fr;
+  gap: 0 4mm;
+  padding: 2.4mm 0 2.6mm;
+  border-bottom: 0.2mm solid var(--fio);
+  font-size: 9.2pt;
+  line-height: 1.4;
+  break-inside: avoid;
+}
+.trilho-v > li:first-child { border-top: 0.35mm solid var(--tinta); }
+.trilho-v > li:last-child { border-bottom: 0.35mm solid var(--tinta); }
+.trilho-v > li::before {
+  content: counter(t, decimal-leading-zero);
+  font-weight: 840;
+  font-stretch: 116%;
+  font-variant-numeric: tabular-nums;
+  color: var(--vermelho);
+}
+.trilho-v h3 { font-size: 9.8pt; line-height: 1.3; }
+.trilho-v p { color: var(--tinta-2); }
+.trilho-v p strong { color: var(--tinta); }
+
+/* ---------- Nota de certeza, no pé de um bloco ---------- */
+
+.certeza { font-size: 7.8pt; line-height: 1.4; font-stretch: 88%; color: var(--tinta-3); }
+.certeza b { font-weight: 720; color: var(--tinta-2); }

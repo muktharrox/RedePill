@@ -1,0 +1,786 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RedePill · Check-up de lançamento · Edição CTO</title>
+<link rel="stylesheet" href="assets/sistema.css">
+<style>
+/* Edição CTO: ajustes locais. Usam só as variáveis de cor e a fonte do sistema. */
+
+/* Capa: o título cabe no terço vazio da imagem, acima da rede de cápsulas */
+.pg--capa.capa-cto h1 { top: 25mm; font-size: 38pt; }
+.pg--capa.capa-cto .sub { top: 79mm; max-width: 140mm; font-size: 12pt; }
+
+/* Decisões: o resultado fica na linha do título */
+.decisao h3 { display: flex; justify-content: space-between; align-items: center; gap: 3mm; }
+.decisao h3 .tarja { flex: none; }
+
+/* Fluxo: nome da etapa em coluna curta */
+.trilho-v.curto > li { grid-template-columns: 9mm 30mm 1fr; }
+
+/* Blocos da anamnese: número e texto */
+.trilho-v.blocos > li { grid-template-columns: 9mm 1fr; }
+.regra { display: flex; align-items: baseline; gap: 2.4mm; margin-top: 1.3mm; font-size: 8.6pt; line-height: 1.4; }
+.regra .tarja { flex: none; }
+
+/* Lista de apoio, separada por fios */
+.fios > li { padding: 2.2mm 0 2.4mm; border-top: 0.2mm solid var(--fio); }
+.fios > li:first-child { border-top: 0.35mm solid var(--tinta); }
+.fios > li:last-child { border-bottom: 0.35mm solid var(--tinta); }
+.fios h3 { font-size: 9.8pt; }
+.fios p { font-size: 8.8pt; line-height: 1.42; color: var(--tinta-2); }
+
+/* Tabelas com largura de coluna fixa */
+.matriz.fixa, .laudo.fixa { table-layout: fixed; }
+.matriz.receitas { font-size: 8.8pt; }
+.matriz.receitas td { padding-block: 2.1mm; }
+.matriz.receitas .rx { display: block; width: 25mm; min-width: 0; }
+.matriz.receitas .rx + .rx { margin-top: 1mm; }
+.matriz .obs { display: block; margin-top: 1mm; font-size: 7.8pt; line-height: 1.3; color: var(--tinta-3); }
+.matriz td .tarja { vertical-align: top; }
+.laudo.normas .param { font-size: 9.6pt; }
+.laudo.normas td, .laudo.medidas td { font-size: 9pt; }
+.laudo.medidas .param { font-size: 9.6pt; }
+
+/* Texto corrido dentro de campo */
+.corpo { font-size: 9.6pt; line-height: 1.45; }
+.campo--tinta h2, .campo--tinta h3 { color: #fff; }
+.campo--tinta .lista li { border-bottom-color: rgba(255, 255, 255, 0.22); }
+
+/* Lista em duas colunas */
+.lista.dupla { display: grid; grid-template-columns: 1fr 1fr; gap: 0 8mm; }
+
+/* Lista de verificação */
+.checagem { display: grid; grid-template-columns: 1fr 1fr; gap: 0 8mm; border-top: 0.35mm solid var(--tinta); }
+.checagem li { position: relative; padding: 1.9mm 0 2mm 7mm; border-bottom: 0.2mm solid var(--fio); font-size: 9.2pt; line-height: 1.4; }
+.checagem li::before { content: ""; position: absolute; left: 0; top: 2.7mm; width: 3.2mm; height: 3.2mm; background: var(--folha); box-shadow: inset 0 0 0 0.3mm var(--tinta); }
+.checagem small { font-size: 7.8pt; color: var(--tinta-3); white-space: nowrap; }
+
+/* Esquema da tela do caso, no painel do médico */
+.painel { display: grid; grid-template-columns: 53mm 1fr 1fr; background: var(--folha); border: 0.35mm solid var(--tinta); }
+.painel > div { padding: 3.2mm 4mm 3.6mm; min-width: 0; }
+.painel > .col + .col { border-left: 0.2mm solid var(--fio); }
+.painel .rotulo { display: block; margin-bottom: 1.8mm; }
+.painel p, .painel li, .painel dd { font-size: 8.8pt; line-height: 1.4; color: var(--tinta-2); }
+.painel p + p { margin-top: 1.6mm; }
+.painel .ia { background: var(--papel); }
+.painel .fila li { display: grid; grid-template-columns: 5mm 1fr; padding: 1.2mm 0 1.3mm; border-top: 0.2mm solid var(--fio-2); color: var(--tinta); font-weight: 640; }
+.painel .fila li b { font-weight: 840; font-stretch: 116%; }
+.painel .fila ol { margin-bottom: 2mm; border-bottom: 0.2mm solid var(--fio-2); }
+.painel .soap { display: grid; grid-template-columns: 5mm 1fr; gap: 0.9mm 0; margin: 0; }
+.painel .soap dt { font-size: 8.8pt; line-height: 1.4; font-weight: 840; color: var(--tinta); }
+.painel .soap dd { margin: 0; }
+.painel .alerta { margin-top: 2.2mm; padding: 1.2mm 2.4mm 1.1mm; background: var(--vermelho); color: #fff; font-weight: 700; font-size: 8.2pt; }
+.painel .acoes { grid-column: 1 / -1; display: flex; align-items: center; gap: 2.2mm; border-top: 0.35mm solid var(--tinta); padding-block: 2.6mm; }
+.painel .botao { padding: 1.2mm 3mm 1.1mm; box-shadow: inset 0 0 0 0.3mm var(--tinta); font-size: 8.2pt; line-height: 1.3; font-weight: 720; white-space: nowrap; color: var(--tinta); }
+.painel .botao--apoio { box-shadow: inset 0 0 0 0.3mm var(--fio); color: var(--tinta-2); font-weight: 600; }
+.painel .acoes .nota { margin-left: auto; font-size: 7.8pt; line-height: 1.3; color: var(--tinta-3); text-align: right; }
+
+/* Faixas de destino do dado */
+.banda { border-top: 0.35mm solid var(--tinta); padding-top: 3.4mm; }
+.banda h2 { font-size: 12pt; }
+
+/* Conta de referência */
+.conta { display: grid; grid-template-columns: auto auto auto 1fr; align-items: start; gap: 0 9mm; }
+.conta .menor + .menor { margin-top: 1.6mm; }
+
+/* Perguntas numeradas pela lista da advogada */
+.numeradas > li { display: grid; grid-template-columns: 8mm 1fr; gap: 0 2mm; padding: 1.7mm 0 1.8mm; border-bottom: 0.2mm solid var(--fio-2); font-size: 9.2pt; line-height: 1.4; }
+.numeradas > li:last-child { border-bottom: 0; }
+.numeradas b { font-weight: 840; font-stretch: 116%; font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+
+<!-- 1. Capa -->
+<section class="pg pg--capa capa-cto">
+  <img class="imagem" src="assets/img/capa-cto.jpg" alt="">
+  <div class="topo"><span>RedePill</span><span>Check-up de lançamento</span></div>
+  <h1>O que construir<br>para dezembro,<br>e o que deixar<br>para depois</h1>
+  <p class="sub">As 23 referências do grupo, lidas contra o nosso briefing. Seis decisões técnicas, com a recomendação e o que falta em cada uma.</p>
+  <div class="base">
+    <div class="faixa"><strong>Leitura para decisão · Edição CTO</strong><strong>28 nov 2026</strong></div>
+    <div class="faixa faixa--vermelha"><span class="rotulo">Uso interno dos sócios</span><span class="rotulo">Não substitui o parecer da advogada</span></div>
+  </div>
+</section>
+
+<!-- 2. Resultado -->
+<section class="pg">
+  <header class="cab"><span>RedePill · Check-up de lançamento</span><span>Edição CTO</span><span class="num"></span></header>
+  <div class="miolo">
+    <h1 class="titulo">Em dezembro, construir pouco e comprar a receita</h1>
+    <p class="abre">Entram queda capilar e saúde sexual, mais sono e saúde mental sem remédio controlado. <strong>Das seis decisões técnicas, uma trava o lançamento e duas dependem da advogada.</strong></p>
+
+    <div class="decisoes">
+      <article class="decisao">
+        <div><h3>Receita digital <span class="tarja tarja--preta">Trava</span></h3>
+          <p><strong>Contratar um sistema já integrado ao SNCR</strong>, o Sistema Nacional de Controle de Receituários da Anvisa. Cada médico assina com ICP-Brasil, o certificado digital oficial.</p></div>
+        <p class="falta"><span class="rotulo">Falta para fechar</span>Escolher o fornecedor e confirmar que ele emite receita branca 100% digital em todo o país.</p>
+      </article>
+      <article class="decisao">
+        <div><h3>Formato da consulta <span class="tarja tarja--vermelha">Depende de parecer</span></h3>
+          <p><strong>Um formato por pilar.</strong> Até o parecer, contato ao vivo curto na primeira consulta e retornos sem conversa ao vivo. Vídeo sempre que houver testosterona.</p></div>
+        <p class="falta"><span class="rotulo">Falta para fechar</span>Resposta da advogada à pergunta 1 da lista.</p>
+      </article>
+      <article class="decisao">
+        <div><h3>Copiloto <span class="tarja tarja--vermelha">Depende de parecer</span></h3>
+          <p><strong>Só na tela do médico, e com caminho sem IA.</strong> A IA (inteligência artificial) resume a anamnese, o questionário de saúde do paciente. Não fala com ele e não executa ação.</p></div>
+        <p class="falta"><span class="rotulo">Falta para fechar</span>Saber se o copiloto é software médico na Anvisa e qual o nível de risco dele (perguntas 5 e 8).</p>
+      </article>
+      <article class="decisao">
+        <div><h3>Um site ou dois <span class="tarja tarja--verde">Pode fazer</span></h3>
+          <p><strong>Um domínio, com alternador Ele/Ela.</strong> Dois temas de cor sobre a mesma base técnica. Sai mais barato e mais rápido que dois sites.</p></div>
+        <p class="falta"><span class="rotulo">Falta para fechar</span>Nada trava. A escolha é leitura nossa das referências.</p>
+      </article>
+      <article class="decisao">
+        <div><h3>Dado de saúde e anúncio <span class="tarja tarja--verde">Pode fazer</span></h3>
+          <p><strong>Nenhum dado de saúde em ferramenta de anúncio.</strong> O código de rastreamento fica só nas páginas institucionais, com eventos genéricos.</p></div>
+        <p class="falta"><span class="rotulo">Falta para fechar</span>Base legal e texto do consentimento na LGPD, a Lei Geral de Proteção de Dados (pergunta 23).</p>
+      </article>
+      <article class="decisao">
+        <div><h3>Pulseira própria <span class="tarja tarja--hachura">Fora do escopo</span></h3>
+          <p><strong>Fica fora.</strong> Na fase 2, o sistema lê o relógio que o cliente já tem. Pulseira própria só na fase 3, e nunca vendida solta.</p></div>
+        <p class="falta"><span class="rotulo">Falta para fechar</span>Dado da fase 2: quantos conectam um relógio e se cancelam menos.</p>
+      </article>
+    </div>
+
+    <ul class="legenda">
+      <li><span class="tarja tarja--preta">Trava</span>Impede atender</li>
+      <li><span class="tarja tarja--vermelha">Depende de parecer</span>A advogada decide</li>
+      <li><span class="tarja tarja--hachura">Hipótese</span>Sem prova ou não verificado</li>
+      <li><span class="tarja tarja--verde">Pode fazer</span>Dá para construir já</li>
+    </ul>
+  </div>
+  <footer class="rodape"><span>Fonte: compilado-negocio.md, resumo executivo, decisões e seções 6.2, 6.4, 6.5 e 6.6.</span><span>Recomendações jurídicas são leitura de normas, não parecer.</span></footer>
+</section>
+
+<!-- 3. Fluxo do paciente -->
+<section class="pg">
+  <header class="cab"><span>RedePill · Check-up de lançamento</span><span>Edição CTO</span><span class="num"></span></header>
+  <div class="miolo">
+    <h1 class="titulo">O fluxo barra cedo e cobra só depois do médico</h1>
+
+    <figure class="fig fig--sangria" style="height: 64mm"><img src="assets/img/fluxo.jpg" alt="" style="object-position: 50% 48%"></figure>
+
+    <div class="pilha">
+      <ol class="trilho-v curto">
+        <li><h3>Cadastro</h3><p><strong>Documento com foto e CPF</strong> antes de o caso ir ao médico. O quiz de entrada não coleta dado clínico.</p></li>
+        <li><h3>Anamnese</h3><p><strong>Obrigatória para todos.</strong> O resumo da IA é opcional.</p></li>
+        <li><h3>Elegibilidade</h3><p><strong>Recusa antes do pagamento</strong>, pelos critérios publicados no site.</p></li>
+        <li><h3>Exame</h3><p><strong>Obrigatório antes de testosterona e de hormônio feminino.</strong></p></li>
+        <li><h3>Consulta</h3><p><strong>Formato por pilar.</strong> Até o parecer, contato ao vivo curto na primeira consulta e retornos sem conversa ao vivo.</p></li>
+        <li><h3>Prescrição</h3><p><strong>A assinatura não garante receita.</strong> Receita aberta, para qualquer farmácia.</p></li>
+        <li><h3>Renovação</h3><p><strong>O médico assina sempre.</strong> O copiloto só pré-preenche e mostra alertas.</p></li>
+        <li><h3>Cobrança</h3><p><strong>Só depois da aprovação do médico</strong>, por pré-autorização no cartão ou Pix devolvido. Aviso por WhatsApp 3 dias antes de cada renovação.</p></li>
+        <li><h3>Cancelamento</h3><p><strong>Em 1 clique</strong>, no app e no site, sem telefone e sem atendente.</p></li>
+        <li><h3>Reembolso</h3><p><strong>Automático e de 100% se o médico não aprovar</strong>, sem o paciente pedir.</p></li>
+        <li><h3>Entrega</h3><p><strong>A plataforma não vende nem entrega remédio</strong> e não recebe comissão.</p></li>
+        <li><h3>Retorno</h3><p><strong>Próximo retorno sempre marcado, no topo do app.</strong> Doença crônica pede consulta presencial a cada 180 dias, no máximo.</p></li>
+      </ol>
+      <p class="certeza"><b>Certeza:</b> o que as empresas de referência fazem está confirmado nos sites delas. As regras sugeridas para o RedePill são inferência. O reembolso automático e a pré-autorização no cartão vão à advogada (perguntas 17 e 20).</p>
+    </div>
+  </div>
+  <footer class="rodape"><span>Fonte: compilado-negocio.md, seção 3, de 3.1 a 3.12.</span><span>Recomendações jurídicas são leitura de normas, não parecer.</span></footer>
+</section>
+
+<!-- 4. Consulta e receita, pilar por pilar -->
+<section class="pg">
+  <header class="cab"><span>RedePill · Check-up de lançamento</span><span>Edição CTO</span><span class="num"></span></header>
+  <div class="miolo">
+    <figure class="fig fig--sangria" style="height: 55mm; margin-top: -9mm"><img src="assets/img/receitas.jpg" alt=""></figure>
+
+    <h1 class="titulo">O tipo de receita define a ordem dos pilares</h1>
+
+    <div class="pilha">
+    <table class="matriz fixa receitas">
+      <colgroup><col style="width: 28mm"><col style="width: 30mm"><col style="width: 28mm"><col style="width: 28mm"><col style="width: 41mm"><col style="width: 23mm"></colgroup>
+      <thead><tr><th>Pilar</th><th>Remédios citados</th><th>Receita</th><th>A receita exige</th><th>Consulta após o parecer</th><th>Entra</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>Queda capilar</td>
+          <td>Nenhum citado pelo nome</td>
+          <td><span class="rx rx--livre">Sem controle</span></td>
+          <td>Certificado ICP-Brasil</td>
+          <td>Sem conversa ao vivo: fotos e chat com o médico</td>
+          <td><span class="tarja tarja--verde">Dezembro</span></td>
+        </tr>
+        <tr>
+          <td>Saúde sexual</td>
+          <td>Nenhum citado pelo nome</td>
+          <td><span class="rx rx--livre">Sem controle</span></td>
+          <td>Certificado ICP-Brasil</td>
+          <td>Sem conversa ao vivo e chat. Vídeo se houver alerta cardíaco ou nitrato</td>
+          <td><span class="tarja tarja--verde">Dezembro</span></td>
+        </tr>
+        <tr>
+          <td>Sono e saúde<br>mental</td>
+          <td>Zolpidem, alprazolam e antidepressivos</td>
+          <td><span class="rx rx--azul">Azul · B1</span><span class="rx">Branca · C1</span></td>
+          <td>SNCR e ICP-Brasil. Na azul, numeração local</td>
+          <td>Vídeo. Controlados fora da primeira versão</td>
+          <td><span class="tarja tarja--verde">Dezembro</span><span class="obs">sem remédio controlado</span></td>
+        </tr>
+        <tr>
+          <td>Testosterona</td>
+          <td>Testosterona</td>
+          <td><span class="rx">Branca · C5</span></td>
+          <td>SNCR e ICP-Brasil</td>
+          <td>Exame e vídeo na 1ª consulta e sempre que a dose mudar</td>
+          <td><span class="tarja tarja--vermelha">Após parecer</span></td>
+        </tr>
+        <tr>
+          <td>Menopausa</td>
+          <td>Hormônio feminino</td>
+          <td><span class="tarja tarja--hachura">Não detalhado</span></td>
+          <td>Lista não citada nas fontes</td>
+          <td>Vídeo na 1ª consulta, retornos sem conversa ao vivo</td>
+          <td><span class="tarja tarja--vermelha">Após parecer</span></td>
+        </tr>
+        <tr>
+          <td>Emagrecimento</td>
+          <td>Canetas de semaglutida e de tirzepatida</td>
+          <td><span class="rx rx--livre">Sem controle</span></td>
+          <td>Duas vias, retida na farmácia, até 90 dias</td>
+          <td>Sem conversa ao vivo e chat, depois de resolvida a regra das canetas</td>
+          <td><span class="tarja tarja--vermelha">Após parecer</span></td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="certeza"><b>Certeza:</b> queda capilar e saúde sexual ficam fora das listas em princípio, a conferir item a item no anexo da norma.</p>
+    </div>
+
+    <div class="posicoes">
+      <div><p class="letra">A</p><h3>Fica fora só a notificação azul</h3>
+        <p>Zolpidem e ansiolíticos esperam a numeração local. Hormônio, sono, saúde sexual e cabelo entram.</p></div>
+      <div><p class="letra">B</p><h3>Fica fora tudo o que está nas listas</h3>
+        <p>Só entra remédio fora da Portaria 344/98. Saem também testosterona e antidepressivos.</p></div>
+      <div class="falta"><strong>Falta para decidir:</strong> a resposta da advogada sobre controlados em teleconsulta e a confirmação do sistema de receita.</div>
+    </div>
+  </div>
+  <footer class="rodape"><span>Fonte: compilado-negocio.md, seções 3.5, 3.6, 7.6, 7.7 e 8.4.</span><span>Recomendações jurídicas são leitura de normas, não parecer.</span></footer>
+</section>
+
+<!-- 5. Anamnese padrão -->
+<section class="pg">
+  <header class="cab"><span>RedePill · Check-up de lançamento</span><span>Edição CTO</span><span class="num"></span></header>
+  <div class="miolo">
+    <h1 class="titulo">A anamnese padrão tem dez blocos e recusa cedo</h1>
+    <p class="abre">A proposta junta o que Form Health, Brello e Doctronic fazem. <strong>Uma pergunta por tela, botões grandes e opções clicáveis no lugar de texto livre.</strong></p>
+
+    <div class="duas duas--larga-esq">
+      <ol class="trilho-v blocos">
+        <li><div><p><strong>Motivação.</strong> Objetivo principal na língua do paciente, em 1 tela, sem citar nome de remédio.</p>
+          <p class="regra"><span class="tarja tarja--preta">Recusa</span><span>Pedido de ganho de massa, performance ou anabolizante para estética.</span></p></div></li>
+        <li><div><p><strong>Elegibilidade básica.</strong> Idade, estado, sexo biológico, gestação ou amamentação.</p>
+          <p class="regra"><span class="tarja tarja--preta">Recusa</span><span>Menor de 18 anos. Gestante ou amamentando, em vários pilares, com encaminhamento.</span></p></div></li>
+        <li><div><p><strong>Contato.</strong> WhatsApp e e-mail, com consentimento específico para dado de saúde.</p></div></li>
+        <li><div><p><strong>Medidas.</strong> Peso e altura, com o IMC (índice de massa corporal) calculado na hora. Pressão, se o paciente souber.</p></div></li>
+        <li><div><p><strong>Bloco do pilar.</strong> Perguntas próprias de cada pilar, na coluna ao lado.</p>
+          <p class="regra"><span class="tarja tarja--preta">Exclui</span><span>Cada pilar tem regras de exclusão e mensagem de encaminhamento.</span></p></div></li>
+        <li><div><p><strong>Medicamentos e alergias.</strong> Com envio da receita atual ou de foto da embalagem.</p></div></li>
+        <li><div><p><strong>Exames recentes.</strong> Envio de arquivo ou foto.</p></div></li>
+        <li><div><p><strong>Sinais de alarme.</strong> Dor no peito, falta de ar, ideação suicida.</p>
+          <p class="regra"><span class="tarja tarja--preta">Para o fluxo</span><span>Na hora, com orientação de emergência e o telefone 192 do SAMU.</span></p></div></li>
+        <li><div><p><strong>Identidade.</strong> Documento com foto.</p></div></li>
+        <li><div><p><strong>Consentimentos.</strong> Termo de telemedicina, aviso de uso de IA com opção de recusar e termo de dados pessoais.</p></div></li>
+      </ol>
+
+      <div class="pilha">
+        <h2>O bloco 5 muda por pilar</h2>
+        <ul class="fios">
+          <li><h3>Emagrecimento</h3><p>Corte de IMC, pancreatite, tireoide e transtorno alimentar.</p></li>
+          <li><h3>Testosterona e menopausa</h3><p>Exames hormonais recentes, sintomas, câncer dependente de hormônio e trombose.</p></li>
+          <li><h3>Sono e saúde mental</h3><p>Questionários padronizados de depressão e de ansiedade (PHQ-9 e GAD-7), a validar. Rastreio de risco de suicídio, que leva a encaminhamento imediato.</p></li>
+          <li><h3>Saúde sexual</h3><p>Uso de nitratos e doença cardíaca.</p></li>
+          <li><h3>Queda capilar</h3><p>Padrão da queda e desejo de ter filhos.</p></li>
+        </ul>
+        <div class="campo">
+          <h3>Menos texto livre, menos risco</h3>
+          <p class="menor">Opções clicáveis ajudam quem tem vergonha de escrever. Também reduzem o risco de alguém escrever uma ordem para a IA no meio da resposta (página 7).</p>
+        </div>
+        <p class="certeza"><b>Certeza:</b> a estrutura é inferência das análises, e o ganho de segurança também. As perguntas clínicas finais e o corte de IMC vêm do médico de referência.</p>
+      </div>
+    </div>
+  </div>
+  <footer class="rodape"><span>Fonte: compilado-negocio.md, seções 2.5, 3.3 e 6.1.</span><span>Recomendações jurídicas são leitura de normas, não parecer.</span></footer>
+</section>
+
+<!-- 6. Copiloto -->
+<section class="pg">
+  <header class="cab"><span>RedePill · Check-up de lançamento</span><span>Edição CTO</span><span class="num"></span></header>
+  <div class="miolo">
+    <h1 class="titulo">A IA prepara, o médico decide</h1>
+    <p class="abre">O copiloto resume a anamnese para o médico decidir mais rápido. <strong>Ele não fala com o paciente e não executa nenhuma ação.</strong></p>
+
+    <div class="duas">
+      <div class="pilha">
+        <h2>O que faz</h2>
+        <ul class="lista lista--sim">
+          <li>Entrega ao médico a nota SOAP em 1 tela: queixa, dados, avaliação e plano.</li>
+          <li>Destaca em vermelho os alertas de contraindicação.</li>
+          <li>Marca cada sugestão como “sugestão da IA”.</li>
+          <li>Grava o tempo por revisão, a decisão do médico e o motivo de cada recusa.</li>
+        </ul>
+      </div>
+      <div class="pilha">
+        <h2>O que não faz</h2>
+        <ul class="lista lista--nao">
+          <li>Não fala de diagnóstico, prognóstico ou conduta com o paciente.</li>
+          <li>Não prescreve nem renova receita sozinho.</li>
+          <li>Não se passa por médico.</li>
+          <li>Não muda dose nem envia mensagem ao paciente.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="campo campo--tinta">
+      <div class="duas">
+        <div class="pilha">
+          <h3>Como aparece para o paciente</h3>
+          <p class="corpo"><strong>“Nosso assistente organiza suas respostas. Quem decide é sempre um médico com CRM.”</strong></p>
+          <p class="menor">A IA tem nome próprio e se chama assistente, nunca doutor. CRM é o registro do médico no Conselho Regional de Medicina.</p>
+        </div>
+        <div class="pilha">
+          <h3>Quem recusa a IA segue no fluxo</h3>
+          <p class="corpo">Esse paciente não pode ser recusado como cliente. Um botão claro manda as respostas direto ao médico, sem resumo.</p>
+          <p class="menor">A recusa aparece no painel do médico e fica no prontuário.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="pilha">
+      <h2>O que a Resolução 2.454/2026 do CFM exige, item por item</h2>
+      <ul class="checagem">
+        <li>A decisão é sempre do médico, com supervisão humana. <small>arts. 4º, 15 e 18</small></li>
+        <li>O paciente é avisado do uso de IA e pode recusar. <small>arts. 5º e 11</small></li>
+        <li>A IA não comunica diagnóstico, prognóstico nem decisão terapêutica. <small>art. 5º, §2º</small></li>
+        <li>O uso da IA fica registrado no prontuário. <small>art. 4º, V</small></li>
+        <li>Só o estritamente necessário é compartilhado com a IA. <small>arts. 6º e 16</small></li>
+        <li>Avaliação preliminar de risco, com o nível informado ao usuário. <small>arts. 12 e 13</small></li>
+        <li>Auditoria e monitoramento contínuos, com avaliação de impacto documentada. <small>arts. 9º e 14</small></li>
+        <li>Nenhuma meta que subordine a conduta do médico. <small>art. 19, §2º</small></li>
+        <li>Indicadores de acurácia comprovados e explicados em linguagem simples. <small>art. 1º, §3º</small></li>
+        <li>Comissão de IA e Telemedicina, se o sistema de IA for próprio. <span class="tarja tarja--vermelha">Depende de parecer</span></li>
+      </ul>
+      <p class="certeza"><b>Certeza:</b> a norma é do Conselho Federal de Medicina (CFM), vale desde 26/08/2026 e foi lida por inteiro. O enquadramento do copiloto como risco médio é inferência: a classificação vai à advogada (pergunta 5).</p>
+    </div>
+  </div>
+  <footer class="rodape"><span>Fonte: compilado-negocio.md, seções 2.5, 3.2, 6.2 e 7.2.</span><span>Recomendações jurídicas são leitura de normas, não parecer.</span></footer>
+</section>
+
+<!-- 7. Segurança da IA e painel do médico -->
+<section class="pg">
+  <header class="cab"><span>RedePill · Check-up de lançamento</span><span>Edição CTO</span><span class="num"></span></header>
+  <div class="miolo">
+    <h1 class="titulo">O resumo da IA nunca chega sozinho ao médico</h1>
+    <p class="abre">Injeção de prompt é quando alguém escreve um texto que a IA confunde com uma ordem. <strong>O texto do paciente é dado, nunca instrução.</strong></p>
+
+    <div class="duas duas--larga-dir">
+      <div class="campo campo--tinta pilha">
+        <h2>O caso Doctronic</h2>
+        <p class="corpo">Em 03/03/2026, a empresa de segurança Mindgard fez o chat da Doctronic revelar as instruções internas e aceitar ordens falsas. Bastou dizer que “a sessão ainda não tinha começado”.</p>
+        <p class="corpo">As notas manipuladas seguem para o médico e entram no prontuário permanente. A Mindgard diz que a falha continua.</p>
+      </div>
+      <div class="pilha">
+        <h2>Cinco defesas no desenho</h2>
+        <ul class="lista lista--sim">
+          <li>O médico vê sempre as respostas originais ao lado do resumo, nunca só o resumo.</li>
+          <li>Texto livre e arquivos enviados, como exames e fotos, são tratados como dado.</li>
+          <li>A IA não executa ação: não prescreve, não muda dose, não envia mensagem ao paciente.</li>
+          <li>Registro completo de cada atendimento e revisão por amostra.</li>
+          <li>Teste de ataque simulado antes do lançamento.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="pilha">
+      <h2>A tela do caso, no painel do médico</h2>
+      <div class="painel">
+        <div class="col fila">
+          <span class="rotulo">Fila por prioridade</span>
+          <ol>
+            <li><b>1</b>Alertas e controlados</li>
+            <li><b>2</b>Renovações vencendo</li>
+            <li><b>3</b>Casos simples</li>
+          </ol>
+          <p>Nenhuma meta de aprovação imposta ao médico.</p>
+        </div>
+        <div class="col">
+          <span class="rotulo">Respostas originais do paciente</span>
+          <p>Como foram escritas, com os exames em cores e os arquivos enviados.</p>
+          <p>Se o paciente recusou a IA, a tela avisa e só esta coluna aparece.</p>
+        </div>
+        <div class="col ia">
+          <span class="rotulo">Nota SOAP · sugestão da IA</span>
+          <dl class="soap">
+            <dt>S</dt><dd>Queixa e objetivo</dd>
+            <dt>O</dt><dd>Peso, IMC e exames</dd>
+            <dt>A</dt><dd>Hipóteses e alertas</dd>
+            <dt>P</dt><dd>Sugestões</dd>
+          </dl>
+          <p class="alerta">Alerta de contraindicação</p>
+        </div>
+        <div class="acoes">
+          <span class="botao">Aceito</span><span class="botao">Edito</span><span class="botao">Rejeito, com motivo</span>
+          <span class="botao botao--apoio">Pedir vídeo</span><span class="botao botao--apoio">Pedir exame</span>
+          <span class="nota">Cada decisão vai para o prontuário, com o registro do uso da IA.</span>
+        </div>
+      </div>
+      <p class="menor">Aceitar, editar e rejeitar têm o mesmo peso na tela: recusar a sugestão precisa ser tão fácil quanto aceitar. É esse registro que mede a concordância entre o médico e o copiloto.</p>
+    </div>
+
+    <div class="faixa">
+      <strong>Antes do lançamento: teste de ataque simulado e avaliação de risco escrita.</strong>
+      <span class="rotulo">Seções 6.7 e 7.2</span>
+    </div>
+
+    <p class="certeza"><b>Certeza:</b> o caso vem de matéria do The Register. O relato original da Mindgard não foi aberto. Tratar arquivos enviados como risco e proibir ações da IA são inferência a partir da norma. O desenho do painel é inferência.</p>
+  </div>
+  <footer class="rodape"><span>Fonte: compilado-negocio.md, seções 6.2, 6.3 e 6.7.</span><span>Recomendações jurídicas são leitura de normas, não parecer.</span></footer>
+</section>
+
+<!-- 8. Integrações -->
+<section class="pg">
+  <header class="cab"><span>RedePill · Check-up de lançamento</span><span>Edição CTO</span><span class="num"></span></header>
+  <div class="miolo">
+    <h1 class="titulo">A receita digital se compra pronta</h1>
+    <p class="abre"><strong>Só a receita digital trava o lançamento.</strong> Laboratório e farmácia entram em dezembro sem integração: o paciente leva o pedido de exame e a receita aonde quiser.</p>
+
+    <table class="laudo laudo--denso fixa">
+      <colgroup><col style="width: 36mm"><col><col style="width: 46mm"><col style="width: 31mm"></colgroup>
+      <thead><tr><th>Integração</th><th>Na primeira versão</th><th>Da fase 2 em diante</th><th class="res">Resultado</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="param">Receita digital<small>RDC 1.000/2025, Anvisa</small></td>
+          <td>Contratar um sistema de receita já integrado ao SNCR e exigir a integração comprovada. Não construir.</td>
+          <td class="enc">Mantém.</td>
+          <td class="res"><span class="tarja tarja--preta">Trava</span></td>
+        </tr>
+        <tr>
+          <td class="param">Certificado<small>Res. CFM 2.314/2022</small></td>
+          <td>Certificado ICP-Brasil para cada médico, desde o primeiro dia. A assinatura do gov.br não vale para controlados.</td>
+          <td class="enc">Mantém.</td>
+          <td class="res"><span class="tarja tarja--verde">Pode fazer</span></td>
+        </tr>
+        <tr>
+          <td class="param">Prontuário<small>Res. CFM 2.314 e 2.454</small></td>
+          <td>Sistema no nível de segurança NGS2 (Nível de Garantia de Segurança 2), com registro do uso da IA em cada atendimento.</td>
+          <td class="enc">Mantém.</td>
+          <td class="res"><span class="tarja tarja--verde">Pode fazer</span></td>
+        </tr>
+        <tr>
+          <td class="param">Pagamento<small>Seção 3.8</small></td>
+          <td>Cobrar só depois da aprovação do médico: pré-autorização no cartão ou Pix devolvido automaticamente.</td>
+          <td class="enc">Plano anual parcelado, como teste.</td>
+          <td class="res"><span class="tarja tarja--vermelha">Depende de parecer</span></td>
+        </tr>
+        <tr>
+          <td class="param">Laboratório<small>Seção 3.4</small></td>
+          <td>Pedido de exame assinado pelo médico. O paciente faz pelo plano de saúde ou pelo SUS e envia o resultado.</td>
+          <td class="enc">Laboratório parceiro a preço de custo.</td>
+          <td class="res"><span class="tarja tarja--verde">Pode fazer</span></td>
+        </tr>
+        <tr>
+          <td class="param">Farmácia<small>Código de Ética Médica</small></td>
+          <td>Receita aberta: o paciente escolhe a farmácia. Sem integração comercial e sem comissão.</td>
+          <td class="enc">Desconto para o assinante, sem comissão, depois do parecer.</td>
+          <td class="res"><span class="tarja tarja--verde">Pode fazer</span></td>
+        </tr>
+        <tr>
+          <td class="param">Relógios<small>Seção 10</small></td>
+          <td>Nada.</td>
+          <td class="enc">Ler Apple Health e Google Fit, sem estoque. Pulseira própria só na fase 3.</td>
+          <td class="res"><span class="tarja tarja--hachura">Hipótese</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="campo">
+      <div class="rotulada">
+        <h2>O que pedir ao fornecedor de receita</h2>
+        <div class="duas">
+          <p class="corpo"><strong>Integração comprovada com o SNCR.</strong> A Anvisa já liberou a documentação da API, a interface que liga a plataforma ao sistema, e um ambiente de treinamento.</p>
+          <p class="corpo"><strong>Receita branca 100% digital em todo o país.</strong> É a confirmação que falta para decidir se testosterona e antidepressivos entram.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer class="rodape"><span>Fonte: compilado-negocio.md, seções 3.4, 3.8, 6.5 e 8.4.</span><span>Recomendações jurídicas são leitura de normas, não parecer.</span></footer>
+</section>
+
+<!-- 9. Dados e LGPD -->
+<section class="pg">
+  <header class="cab"><span>RedePill · Check-up de lançamento</span><span>Edição CTO</span><span class="num"></span></header>
+  <div class="miolo">
+    <h1 class="titulo">Nenhum dado de saúde vai para ferramenta de anúncio</h1>
+    <p class="abre">Na LGPD, dado de saúde é dado sensível. <strong>O rastreamento de anúncio fica só nas páginas institucionais, com eventos genéricos como “cadastro iniciado” e “assinatura feita”.</strong></p>
+
+    <div class="campo campo--tinta pilha">
+      <h2>Nunca sai da plataforma para Meta, Google e TikTok</h2>
+      <ul class="lista lista--nao dupla">
+        <li>O pilar ou a condição do paciente</li>
+        <li>Nome de remédio</li>
+        <li>Qualquer resposta da anamnese</li>
+        <li>Resultado de exame</li>
+        <li>Eventos como “aprovado pelo médico” ou “receita emitida”</li>
+        <li>Listas de clientes separadas por condição</li>
+        <li>Endereços de página que revelem a condição, dentro da área logada</li>
+      </ul>
+    </div>
+
+    <div class="banda rotulada">
+      <h2>Precisa de consentimento</h2>
+      <div>
+        <ul class="lista lista--sim">
+          <li><strong>Dado de saúde:</strong> consentimento específico, pedido no bloco 3 da anamnese.</li>
+          <li><strong>Telemedicina:</strong> termo de consentimento, que faz parte do prontuário.</li>
+          <li><strong>IA:</strong> aviso de uso, com opção de recusar.</li>
+          <li><strong>Dados pessoais:</strong> termo próprio.</li>
+        </ul>
+        <p class="regra"><span class="tarja tarja--hachura">Não verificado</span><span>A base legal e a forma do consentimento não foram pesquisadas. É a pergunta 23 para a advogada.</span></p>
+      </div>
+    </div>
+
+    <div class="banda rotulada">
+      <h2>Vai para o prontuário</h2>
+      <div>
+        <ul class="lista lista--sim">
+          <li>O termo de consentimento do paciente.</li>
+          <li>O registro de que a IA foi usada como apoio, em cada atendimento.</li>
+          <li>A recusa da IA pelo paciente, quando houver.</li>
+          <li>A decisão do médico sobre cada sugestão: aceita, edita ou rejeita, com o motivo.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="banda rotulada">
+      <h2>Sai só o mínimo</h2>
+      <div class="duas">
+        <div><h3>Para a IA</h3><p class="menor">Só os campos de que o copiloto precisa. O fornecedor de IA passa pelo mesmo crivo de segurança do prontuário.</p></div>
+        <div><h3>Para empresas e academias</h3><p class="menor">Só a faixa e o engajamento de cada pessoa. O dado de saúde chega agregado, em grupos de 10 ou mais.</p></div>
+      </div>
+    </div>
+  </div>
+  <footer class="rodape"><span>Fonte: compilado-negocio.md, seções 6.1, 6.3, 6.6, 7.1, 7.2 e 7.9.</span><span>Recomendações jurídicas são leitura de normas, não parecer.</span></footer>
+</section>
+
+<!-- 10. Normas -->
+<section class="pg">
+  <header class="cab"><span>RedePill · Check-up de lançamento</span><span>Edição CTO</span><span class="num"></span></header>
+  <div class="miolo">
+    <figure class="fig fig--sangria" style="height: 60mm; margin-top: -9mm"><img src="assets/img/trava.jpg" alt="" style="object-position: 50% 78%"></figure>
+
+    <h1 class="titulo">Cada norma vira uma regra no código</h1>
+
+    <table class="laudo laudo--denso fixa normas">
+      <colgroup><col style="width: 40mm"><col><col><col style="width: 31mm"></colgroup>
+      <thead><tr><th>Norma</th><th>O que exige</th><th>O que muda no produto</th><th class="res">Resultado</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="param">Res. CFM 2.314/2022<small>Telemedicina</small></td>
+          <td>Consentimento no prontuário e receita com ICP-Brasil.</td>
+          <td>Termo e aviso de limites no fluxo. Formato por pilar.</td>
+          <td class="res"><span class="tarja tarja--vermelha">Depende de parecer</span></td>
+        </tr>
+        <tr>
+          <td class="param">Res. CFM 2.454/2026<small>IA na medicina</small></td>
+          <td>IA só apoia. Paciente avisado e livre para recusar.</td>
+          <td>Caminho sem IA, registro no prontuário e avaliação de risco.</td>
+          <td class="res"><span class="tarja tarja--verde">Confirmado</span></td>
+        </tr>
+        <tr>
+          <td class="param">Res. CFM 2.333/2023<small>Anabolizantes</small></td>
+          <td>Testosterona só com deficiência comprovada em exame.</td>
+          <td>Exame antes da receita. Quiz sem opção de ganho de massa.</td>
+          <td class="res"><span class="tarja tarja--verde">Confirmado</span></td>
+        </tr>
+        <tr>
+          <td class="param">Res. CFM 2.336/2023<small>Publicidade médica</small></td>
+          <td>Veda prometer resultado e anunciar serviço médico gratuito.</td>
+          <td>Rodapé com o diretor técnico. Sem “1ª consulta grátis”.</td>
+          <td class="res"><span class="tarja tarja--verde">Confirmado</span></td>
+        </tr>
+        <tr>
+          <td class="param">Código de Ética<small>Res. CFM 2.217/2018</small></td>
+          <td>Veda vantagem pela prescrição e dependência de farmácia.</td>
+          <td>Receita aberta, sem comissão e sem integração comercial.</td>
+          <td class="res"><span class="tarja tarja--vermelha">Depende de parecer</span></td>
+        </tr>
+        <tr>
+          <td class="param">RDC 1.000/2025<small>Anvisa, receita eletrônica</small></td>
+          <td>Controlado só em sistema ligado ao SNCR, com ICP-Brasil.</td>
+          <td>Sistema de receita contratado. CPF obrigatório no cadastro.</td>
+          <td class="res"><span class="tarja tarja--preta">Trava</span></td>
+        </tr>
+        <tr>
+          <td class="param">Portaria 344/98<small>Listas de controlados</small></td>
+          <td>Cada lista tem a sua receita: amarela, azul ou branca.</td>
+          <td>A lista do remédio define quando o pilar entra.</td>
+          <td class="res"><span class="tarja tarja--verde">Confirmado</span></td>
+        </tr>
+        <tr>
+          <td class="param">Parecer CFM 15/2026<small>Estabelecimento médico</small></td>
+          <td>Diretor técnico médico e inscrição no CRM antes de atender.</td>
+          <td>Nome e CRM dele no site. Ele responde por prontuário e sigilo.</td>
+          <td class="res"><span class="tarja tarja--preta">Trava</span></td>
+        </tr>
+        <tr>
+          <td class="param">LGPD<small>Proteção de dados</small></td>
+          <td>Dado de saúde é dado sensível. O resto não foi pesquisado.</td>
+          <td>Consentimento específico. Anúncio sem dado de saúde.</td>
+          <td class="res"><span class="tarja tarja--hachura">Não verificado</span></td>
+        </tr>
+        <tr>
+          <td class="param">Caso Voy na Anvisa<small>RDC 657/2022</small></td>
+          <td>Software que recomenda tratamento é dispositivo médico.</td>
+          <td>Copiloto só na tela do médico, sem recomendar dose.</td>
+          <td class="res"><span class="tarja tarja--vermelha">Depende de parecer</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <footer class="rodape"><span>Fonte: compilado-negocio.md, seção 7, de 7.1 a 7.10.</span><span>Recomendações jurídicas são leitura de normas, não parecer.</span></footer>
+</section>
+
+<!-- 11. Capacidade e indicadores -->
+<section class="pg">
+  <header class="cab"><span>RedePill · Check-up de lançamento</span><span>Edição CTO</span><span class="num"></span></header>
+  <div class="miolo">
+    <h1 class="titulo">A meta de pacientes por médico ainda é hipótese</h1>
+    <p class="abre">O briefing fala em 1 médico para 1.500 a 2.000 pacientes. <strong>Só quem atende por chat ou sem conversa ao vivo chega perto.</strong> Onde há hormônio, todos exigem vídeo de 10 a 45 min.</p>
+
+    <div class="campo">
+      <div class="conta">
+        <div><p class="valor valor--medio">2.000</p><p class="menor">pacientes por médico</p></div>
+        <div><p class="valor valor--medio">≈ 670</p><p class="menor">revisões por mês</p></div>
+        <div><p class="valor valor--medio">≈ 30</p><p class="menor">revisões por dia útil</p></div>
+        <div>
+          <p class="menor"><span class="tarja tarja--hachura">Inferência</span></p>
+          <p class="menor">Conta nossa: 2.000 ÷ 3 ≈ 670 e 670 ÷ 22 ≈ 30. Supõe um contato a cada 3 meses, a cadência da Voy e da Hone. Ficam de fora primeiras consultas, chat e vídeos de testosterona.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="pilha">
+      <table class="laudo laudo--denso fixa medidas">
+        <colgroup><col style="width: 40mm"><col><col><col style="width: 26mm"></colgroup>
+        <thead><tr><th>O sistema registra</th><th>Como medir</th><th>Referência de mercado</th><th class="res">Certeza</th></tr></thead>
+        <tbody>
+          <tr>
+            <td class="param">Tempo de revisão por caso</td>
+            <td>Minutos do médico por revisão, pelo registro do sistema.</td>
+            <td>Vídeo de 10 a 45 min nas referências.</td>
+            <td class="res"><span class="tarja tarja--verde">Confirmado</span></td>
+          </tr>
+          <tr>
+            <td class="param">Decisão do médico</td>
+            <td>Sugestões aceitas, editadas e rejeitadas, com o motivo da recusa.</td>
+            <td>Doctronic divulga 99,2%. Análise independente: 91%. Estudo de 500 consultas: 80%.</td>
+            <td class="res"><span class="tarja tarja--hachura">Não verificado</span></td>
+          </tr>
+          <tr>
+            <td class="param">Tempo até a aprovação</td>
+            <td>Horas entre o fim da anamnese e a decisão do médico.</td>
+            <td>De 5 min por vídeo a 1 dia útil. Meta sugerida: menos de 24 h úteis.</td>
+            <td class="res"><span class="tarja tarja--hachura">Inferência</span></td>
+          </tr>
+          <tr>
+            <td class="param">Pacientes ativos por médico</td>
+            <td>Ativos ÷ médicos. Revisões e consultas feitas por médico no mês.</td>
+            <td>A Counsel Health alega mais de 25 mil, sem validação independente.</td>
+            <td class="res"><span class="tarja tarja--hachura">Não verificado</span></td>
+          </tr>
+          <tr>
+            <td class="param">Renovação no prazo</td>
+            <td>Receitas renovadas antes de acabar o remédio, em %.</td>
+            <td>Sem número. É queixa recorrente na Form e na Joi + Blokes.</td>
+            <td class="res"><span class="tarja tarja--hachura">Sem referência</span></td>
+          </tr>
+          <tr>
+            <td class="param">Recusa, reembolso e contestação</td>
+            <td>Recusados ÷ avaliados, por pilar. Reembolsos e contestações ÷ cobranças.</td>
+            <td>Sem número público nas referências.</td>
+            <td class="res"><span class="tarja tarja--hachura">Sem referência</span></td>
+          </tr>
+          <tr>
+            <td class="param">Retenção por turma de entrada</td>
+            <td>Quem segue pagando em 1, 3, 6 e 12 meses, por pilar e por canal.</td>
+            <td>Hims: 82% em 3 meses, dado de terceiro e sem método.</td>
+            <td class="res"><span class="tarja tarja--hachura">Não verificado</span></td>
+          </tr>
+          <tr>
+            <td class="param">Cancelamento mensal e motivo</td>
+            <td>Cancelados ÷ ativos no início do mês. Separar quem sai no 1º mês.</td>
+            <td>Hims, nas canetas: 13% saem depois do 1º mês, dado de terceiro.</td>
+            <td class="res"><span class="tarja tarja--hachura">Não verificado</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="certeza"><b>Para que serve:</b> os três primeiros registros atendem à Resolução CFM 2.454/2026, sustentam a meta de pacientes por médico e servem a um futuro investidor. A revisão é semanal no primeiro trimestre.</p>
+    </div>
+  </div>
+  <footer class="rodape"><span>Fonte: compilado-negocio.md, seções 8.1 e 12.</span><span>Recomendações jurídicas são leitura de normas, não parecer.</span></footer>
+</section>
+
+<!-- 12. Depois do lançamento e próximos passos -->
+<section class="pg">
+  <header class="cab"><span>RedePill · Check-up de lançamento</span><span>Edição CTO</span><span class="num"></span></header>
+  <div class="miolo">
+    <h1 class="titulo">Relógio antes de pulseira.<br>Advogada antes do copiloto</h1>
+
+    <div class="pilha">
+      <table class="matriz fixa">
+        <colgroup><col style="width: 22mm"><col><col style="width: 60mm"></colgroup>
+        <thead><tr><th>Fase</th><th>O que fazer com relógios e pulseiras</th><th>Gatilho para subir</th></tr></thead>
+        <tbody>
+          <tr><td>Fase 2</td><td>Ler Apple Health, Health Connect (Android), Garmin, Oura e Whoop. Os dados entram no relatório do copiloto.</td><td>Copiloto estável.</td></tr>
+          <tr><td>Fase 3a</td><td>Indicar ou revender relógio já homologado, sem marca própria.</td><td>Uma parcela relevante conecta o relógio e cancela menos, com medição.</td></tr>
+          <tr><td>Fase 3b</td><td>Pulseira própria sem tela, sem oxigenação do sangue nem pressão, dentro do plano anual ou liberada no 3º mês.</td><td>A fase 3a pagou a conta. Cotação e Anatel resolvidas.</td></tr>
+        </tbody>
+      </table>
+      <p class="menor">O gatilho do briefing, de 1.000 a 3.000 usuários, tende a ser trocado por dado medido. Pela Nota Técnica 12/2024 da Anvisa, aparelho que mede oxigenação do sangue, pressão, eletrocardiograma ou glicemia é dispositivo médico, mesmo vendido como bem-estar. A Anatel (Agência Nacional de Telecomunicações) exige homologação de aparelho com Bluetooth.</p>
+    </div>
+
+    <div class="duas">
+      <div class="pilha">
+        <h2>Quatro riscos técnicos</h2>
+        <ul class="lista lista--seta">
+          <li><strong>Copiloto lido como software médico.</strong> Fica só na tela do médico e nunca recomenda dose ao paciente.</li>
+          <li><strong>Nota manipulada no prontuário.</strong> Respostas originais ao lado do resumo e teste de ataque.</li>
+          <li><strong>Dado de saúde em anúncio.</strong> Rastreamento só nas páginas institucionais.</li>
+          <li><strong>Receita de controlado sem validade.</strong> Sistema de receita já integrado ao SNCR.</li>
+        </ul>
+      </div>
+      <div class="pilha">
+        <h2>Perguntas que travam o código</h2>
+        <ol class="numeradas">
+          <li><b>1</b><span>Formulário, revisão médica e chat valem como consulta para prescrever?</span></li>
+          <li><b>5</b><span>Em que nível de risco da norma de IA fica o copiloto?</span></li>
+          <li><b>8</b><span>O copiloto é software médico? A empresa precisa de AFE, a Autorização de Funcionamento de Empresa da Anvisa?</span></li>
+          <li><b>12</b><span>Quais listas de controlados podem sair de teleconsulta?</span></li>
+        </ol>
+      </div>
+    </div>
+
+    <ol class="passos" style="--colunas: 4">
+      <li class="passo"><h3>Escolher o sistema de receita</h3><p>Já integrado ao SNCR, com ICP-Brasil para cada médico.</p></li>
+      <li class="passo"><h3>Fechar os pilares</h3><p>Com a resposta da advogada sobre controlados.</p></li>
+      <li class="passo"><h3>Montar a anamnese</h3><p>Com um médico de referência, a partir dos dez blocos.</p></li>
+      <li class="passo"><h3>Testar antes de abrir</h3><p>Avaliação de risco escrita e teste de ataque simulado.</p></li>
+    </ol>
+
+    <div class="pilha">
+      <div class="faixa faixa--vermelha">
+        <strong>Nesta semana: enviar as 25 perguntas à advogada e levantar o prazo real do sistema de receita.</strong>
+        <span class="rotulo">Decisões 2 e 5 da edição CEO</span>
+      </div>
+      <p class="menor">O detalhe e a fonte de cada item estão em <strong>compilado-negocio.md</strong>. As decisões de negócio, o preço e os canais estão na <strong>edição CEO</strong> deste check-up.</p>
+    </div>
+  </div>
+  <footer class="rodape"><span>Fonte: compilado-negocio.md, seções 7.12, 10, 11 e 13.6.</span><span>Recomendações jurídicas são leitura de normas, não parecer.</span></footer>
+</section>
+
+<script src="assets/sistema.js"></script>
+</body>
+</html>

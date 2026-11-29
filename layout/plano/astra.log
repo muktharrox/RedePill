@@ -1,0 +1,678 @@
+Reading additional input from stdin...
+OpenAI Codex v0.171.0-alpha.13.2
+--------
+workdir: C:\Projetos\RedePill
+model: gpt-6.2-astra
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: high
+reasoning summaries: none
+session id: 01a21fcb-a525-7ce2-b787-89e95d61db90
+--------
+user
+Você é o Astra 6.2. Leia layout/plano/briefing.md e siga exatamente o que ele pede. Leia também os arquivos indicados nele. Não altere nenhum arquivo. Sua resposta final é a proposta completa em Markdown, em português do Brasil, começando com o título '# Proposta Astra 6.2: site do MVP RedePill'.
+codex
+Vou ler o briefing e os arquivos que ele indicar para elaborar a proposta em Markdown, sem alterar o repositório.
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding utf8 -LiteralPath 'layout/plano/briefing.md'" in C:\Projetos\RedePill
+ succeeded in 74ms:
+. : O arquivo C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 n�o pode ser carregado porque 
+a execu��o de scripts foi desabilitada neste sistema. Para obter mais informa��es, consulte about_Execution_Policies 
+em https://go.microsoft.com/fwlink/?LinkID=135170.
+No linha:1 caractere:3
++ . 'C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_pro ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ErrodeSeguran�a: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+# Briefing para planejar o site do MVP RedePill
+
+Você é um de três planejadores (Astra 6.2 da OpenAI, Claude Fable 5.2 e Gemini 4 Carbon). Cada um escreve a sua proposta sem ver as outras. Depois o Claude Opus junta as três num plano final, e o Gemini 4 Neon gera imagens conceituais do layout a partir dele.
+
+**Esta rodada é só de planejamento. Não crie código e não altere arquivos fora do que for pedido.**
+
+## Leia antes
+
+1. `layout/00-apanhado.md`: resumo do negócio, limites jurídicos e sites de referência (com links).
+2. `docs/briefing.md`: briefing completo da reunião de fundação.
+3. Se tiver acesso à web, abra os sites de referência (Hims, Hers, Manual, Omens, Growth) para ver estrutura e tom. Se não tiver, use o que sabe e diga isso.
+
+## O que é o site
+
+O site de lançamento de uma telemedicina por assinatura brasileira. Ele vende a assinatura e leva o visitante até a anamnese online. É uma plataforma com **duas linhas: Ele e Ela**. A base é a mesma, mas a linguagem é diferente.
+
+- **Ele:** 25 a 45 anos, academia, compra suplemento da Growth, segue Renato Cariani e Toguro. Quer energia, libido, cabelo, emagrecer, dormir melhor.
+- **Ela:** 40 a 55 anos, perimenopausa ou menopausa: libido baixa, ganho de peso, sono ruim. Sente que ninguém a escuta.
+- **Classe média e popular.** Visual acessível, colorido, fitness. **Nada de luxo.** Referências de marca: Fit Feed, Growth Supplements, Hims & Hers.
+
+## Restrições reais
+
+1. **Prazo:** lançamento na 2ª quinzena de dezembro/2026. O site + funil precisa ficar pronto em cerca de 1 a 2 semanas, feito por um dev (Hélio) com agentes de IA.
+2. **Nome e logo provisórios.** "RedePill" é nome de trabalho. A designer (Malu) ainda vai criar a marca. O layout precisa aceitar troca de nome, logo e cores sem refazer.
+3. **Preço em aberto** (R$ 90, R$ 120 ou R$ 150 por mês).
+4. **Formato da consulta em aberto** (vídeo, chat ou assíncrona: depende da advogada). O site diz "consulta online com médico" sem prometer o formato.
+5. **Jurídico e CFM:**
+   - Proibido prometer anabolizante, "shape", ganho de massa ou estética de físico (Res. CFM 2.333/2023). Falar de saúde, energia, sono, libido, hormônio com indicação clínica.
+   - A IA não pode se passar por médico. Mensagem: "assistente de IA organiza o seu caso, médico responsável decide".
+   - Publicidade médica: sem promessa de resultado e sem antes/depois sensacionalista. CRM do diretor técnico no rodapé.
+   - LGPD: dado de saúde é sensível. Consentimento explícito antes da anamnese.
+6. **Imagens:** fotos e ilustrações saem de gerador de imagem (máx. 1536 px por lado). Vídeo gerado por IA é pago e só com autorização.
+7. **Celular primeiro:** a maior parte do tráfego virá de Instagram, TikTok e anúncios. Precisa abrir rápido em 4G.
+
+## O que entregar (em português, em Markdown)
+
+### A. Arquitetura
+1. Mapa de páginas do MVP: o que é página, o que é seção, como Ele e Ela se separam (domínio, subpasta, alternador, duas landings?). Justifique.
+2. O funil, do anúncio até a anamnese e o pagamento: cada passo, em uma linha. Onde entra o consentimento LGPD e o pagamento.
+3. Para cada página principal, a lista de seções em ordem, com o objetivo de cada uma (1 linha) e o texto do título principal (headline) em português.
+
+### B. Direção visual
+1. **Duas ou três direções de arte** com nome curto. Para cada uma: paleta (hex), tipografia (fontes do Google Fonts), tipo de fotografia ou ilustração, um elemento gráfico próprio, e como fica a diferença entre Ele e Ela.
+2. Diga qual direção você recomenda e por quê.
+
+### C. Conteúdo e conversão
+1. As 5 objeções mais prováveis do visitante e como o site responde a cada uma.
+2. Prova e confiança que dá para ter no lançamento sem inventar depoimento (o produto ainda não tem clientes).
+
+### D. Tecnologia
+1. Stack recomendada para site + anamnese + pagamento recorrente + área do paciente mínima, que um dev entregue em 1 a 2 semanas. Cite hospedagem, gateway de pagamento brasileiro com recorrência e Pix, e onde fica o dado de saúde.
+2. O que fica **fora** do MVP.
+
+### E. Telas para imagem conceitual
+Liste de **5 a 7 telas** que valem uma imagem conceitual (ex.: home Ele no celular, home Ela no desktop, passo da anamnese, preço). Para cada tela, escreva um **prompt em inglês** pronto para um gerador de imagem, descrevendo o mockup de interface: dispositivo, proporção, layout, cores em hex, tipografia, fotos, e os textos visíveis **em português** entre aspas (curtos, no máximo 6 palavras por bloco, para o gerador acertar as letras).
+
+Seja concreto. Prefira tabelas e listas curtas. No fim, liste em até 5 itens o que você faria diferente dos outros planejadores e por quê.
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Get-Content -Raw -Encoding utf8 -LiteralPath 'docs/briefing.md'" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Get-Content -Raw -Encoding utf8 -LiteralPath 'layout/00-apanhado.md'" in C:\Projetos\RedePill
+ succeeded in 26ms:
+# RedePill: briefing da reunião de alinhamento
+
+> Fonte: transcrição em [reuniao.md](reuniao.md). A transcrição troca os nomes dos falantes com frequência. Por isso, este documento atribui as falas por contexto e não pelo "Speaker N".
+> Os dados de mercado citados na conversa (valores de aquisições, números de concorrentes) **não foram verificados**.
+
+---
+
+## 1. Resumo em 5 linhas
+
+1. **O que é:** uma plataforma de telemedicina por assinatura (web + app) que conecta a pessoa a um médico. O médico prescreve tratamentos de saúde e performance que o plano de saúde não costuma prescrever.
+2. **Para quem:** um público B2C de classe média/popular que quer hormônio, emagrecedor, remédio para sono/ansiedade, queda de cabelo ou libido e esbarra no médico do plano ou na consulta particular de R$ 700 a R$ 1.500.
+3. **Como ganha dinheiro:** mensalidade recorrente (faixa discutida: R$ 90 a R$ 150). Depois vem a receita de marketplace (farmácias, manipulação), os planos superiores (personal, nutri) e, numa fase futura, o wearable.
+4. **Modelo de referência:** Hims & Hers (EUA). Mesma estrutura, com marcas/sites separados para homem e mulher.
+5. **Meta:** MVP simples e lançamento na **segunda quinzena de dezembro**. O foco está no marketing, com a tecnologia enxuta.
+
+---
+
+## 2. Pessoas e papéis
+
+| Pessoa | Papel | Participação |
+|---|---|---|
+| **Renato** | Idealizador e mentor. Vai tocar o dia a dia, é o rosto da marca (founder-led growth) e já produz conteúdo de wellness | 50% |
+| **Ederson** | Sócio. Cuida da estruturação do negócio e da modelagem financeira | 50% (junto com Hélio) |
+| **Hélio** | Sócio de tecnologia. Constrói o MVP ("em uma semana, se o escopo vier detalhado") | 50% (junto com Ederson) |
+| **Malu** | Designer. Cuida do nome, da logo e da identidade visual | externa |
+| **Capitol** | Contabilidade e financeiro | externa |
+| **Fernanda** (+ advogado da área médica, contato do Renato) | Validação jurídica | externa |
+
+**Sociedade:** 50/50 (Renato / Ederson + Hélio). O investimento também é dividido 50/50.
+
+---
+
+## 3. Problema e público
+
+### A dor
+- **O médico do plano não prescreve.** Ele segue a faixa de referência do exame ("tua testosterona deu 500, está normal") e evita o risco de prescrever.
+- **A consulta particular é cara.** Custa de R$ 700 a R$ 1.500 só para conseguir a receita.
+- **O plano não integra os cuidados.** Sono, hormônios, metabolismo e saúde sexual ficam espalhados entre endócrino, uro e gineco, e cada especialista trata o pedido como "firula".
+- **O mercado negro é o atalho atual.** O Paraguai tem esteroides sem controle sanitário. Na conversa foram citados lotes contaminados e um caso de queda de cabelo irreversível depois de 15 dias de uso.
+
+### O público
+- **Ele:** compra suplemento da Growth e da Max Titanium e segue Renato Cariani, Júlio Balestrin e Toguro.
+- **Ela:** está na perimenopausa ou na menopausa, com baixa libido, ganho de peso, sono ruim.
+- **Perfil econômico:** em geral, classe média/popular. A pessoa pode seguir só parte da prescrição, por exemplo comprar só o fármaco principal e pular os manipulados.
+- **Também é público:** quem sofre com ansiedade, depressão ou insônia e não tem acesso a receita.
+
+---
+
+## 4. Pilares de tratamento (o que a plataforma resolve)
+
+| Pilar | Exemplos citados |
+|---|---|
+| Reposição hormonal (TRT / menopausa) | Testosterona (Deposteron, Durateston), estradiol, hormônios manipulados |
+| Emagrecimento / metabólico | Agonistas de GLP-1 (canetas) |
+| Saúde mental e sono | Ansiolíticos, antidepressivos (ISRS), indutores de sono |
+| Saúde sexual | Libido, disfunção erétil, ejaculação precoce (homem e mulher) |
+| Queda capilar | Prescrição para calvície masculina |
+
+A proposta é ter **dois grandes recortes, homem e mulher**, sobre a mesma plataforma. É o modelo Hims / Hers.
+
+---
+
+## 5. Produto
+
+### V1 (MVP): "faca na boca", sem firula
+1. **Cadastro + anamnese padrão.** É um questionário fixo com os objetivos do paciente, montado a partir do procedimento de um médico de referência (pagar a hora de consultoria de um médico do esporte para definir as perguntas).
+2. **Copiloto médico.** O sistema cruza as respostas e gera um **relatório resumido** para o médico decidir rápido (idade, peso, altura, objetivo, histórico). Isso é o que permite a meta de 1 médico para 1.500 a 2.000 pacientes por mês.
+3. **Consulta.** É a etapa de telemedicina, e o formato depende da resposta jurídica: vídeo, chat ou assíncrona.
+4. **Prescrição digital** com registro, CID e receita com QR code.
+5. **Web + app.**
+
+**Decisão sobre a anamnese:** a primeira anamnese é **padrão** (o "chassi"). Campos extras opcionais podem vir depois. O médico complementa por chat. Hélio propôs formulário livre por profissional, como fez no projeto Evo. O grupo preferiu começar padronizado.
+
+### Fase 2 em diante (depois de tracionar)
+- **Marketplace** de farmácias, indústria e farmácias de manipulação, com dispensação e entrega. Referência: a Manual, que tem parceria com farmácias de manipulação próximas do cliente e entrega em cerca de 3 dias.
+- **Plano avançado** com personal trainer (treino) e nutricionista (dieta). A IA gera o plano e um profissional parceiro revisa e assina.
+- **Integração com wearables** via API: Apple Watch, Samsung, Garmin, Fitbit, Withings.
+- **Wearable próprio** (anel/pulseira) com fornecedor da China. Renato tem importadora. Só depois de **1.000 a 3.000 usuários**.
+- **Motivação visual:** foto do paciente + imagem gerada por IA de "como você vai ficar".
+- **Programa de indicação** (ver seção 7).
+
+---
+
+## 6. Modelo de negócio e monetização
+
+### Receitas
+| Fonte | Quando | Observação |
+|---|---|---|
+| Assinatura mensal (consulta + prescrição) | V1 | Núcleo do negócio: receita recorrente |
+| Planos superiores (personal, nutri) | Fase 2 | Upsell |
+| Marketplace / farmácias / manipulação | Fase 2 (2–3 meses) | Comissão/rebate citado como "30% ou mais". **Ver riscos jurídicos** |
+| Wearable (venda ou comodato + assinatura) | Fase 3 | Modelos Whoop (dá o aparelho, cobra assinatura) vs. Oura (vende o aparelho) |
+| B2B2C (empresas e academias) | Futuro | Modelo Gympass/Wellhub e TotalPass. Canal de aquisição, não substitui o B2C |
+
+### Preço: **em aberto**
+| Posição | Argumento |
+|---|---|
+| **R$ 90 a R$ 100** (Ederson) | Com 1 médico atendendo 1.500 a 2.000 pacientes, já dá alta rentabilidade. Depois sobe para R$ 150 a R$ 200 com o cliente já fidelizado |
+| **R$ 150** (Renato, Hélio) | Subir depois faz o cliente "se sentir lesado". Também não queremos aviltar o valor da consulta médica. "Se for pra errar, erra pra cima" |
+| **R$ 120** (sugestão) | Um pouco abaixo do concorrente brasileiro que cobra R$ 150 |
+
+**Argumento de venda (vindo da Hims):** custar **cerca de 1/4 de uma consulta tradicional**. Nos EUA: consulta de US$ 600 contra US$ 150 na plataforma. No Brasil: consulta de R$ 600 contra R$ 150.
+
+Ideia descartada: desconto para quem já tem plano de saúde. O grupo concluiu que o plano é outro produto.
+
+### Remuneração do médico
+- Cerca de **R$ 10 por paciente ativo por mês**, recorrente, **independente de o paciente consultar naquele mês**.
+- Exemplo: 2.000 pacientes dão R$ 20 mil por mês. É atrativo para médico recém-formado ("sem plantão").
+- Só funciona com o copiloto. Atendimento no formato de consultório tradicional não chega a esse volume.
+
+---
+
+## 7. Go-to-market e aquisição
+
+1. **Founder-led growth.** Renato abre as redes e grava conteúdo de wellness. Já tem videomaker e a equipe de conteúdo do Fit Feed contratada (R$ 4.500/mês).
+2. **Tráfego pago + inbound** (conteúdo).
+3. **Influenciadores** via agências, com foco no público fitness/suplementos.
+4. **Indicação.** Exemplo da Manual: cada indicação dá 50% de desconto no mês seguinte.
+5. **Afiliados.** Comissão para quem divulga ativamente.
+6. **Outbound / automação comercial.** Empresa terceirizada de ligações para formar massa crítica (meta: os primeiros 1.000 a 3.000 usuários).
+7. **Parcerias com redes de academia.** Citadas: Cellfit (Itapema, cliente do Hélio/Ederson) e Pratique. A Cellfit ainda está fora do Gympass e do TotalPass.
+
+**Princípio:** "É muito menos a tecnologia e muito mais o marketing." Lançar rápido, testar e corrigir.
+
+---
+
+## 8. Referências citadas
+
+### Modelo de negócio
+| Referência | O que é | O que aproveitar |
+|---|---|---|
+| **Hims & Hers** (EUA) | Telemedicina D2C por assinatura, com marcas separadas para homem e mulher | O modelo inteiro. Também o argumento "1/4 do preço da consulta" |
+| **Manual** (BR) | Saúde masculina, capilar | Rede pulverizada de farmácias de manipulação, entrega em 3 dias, indicação com 50% de desconto |
+| **Counsel Health** | Telemedicina com IA. Segundo a conversa, foi comprada pela Oura por US$ 625 mi | 1 médico para 25 mil pacientes, contra a média de 1:1.500 |
+| **Gympass/Wellhub, TotalPass** | Benefício corporativo de academia | Canal B2B2C futuro |
+| **Natural Cycles** | App de ciclo menstrual que lançou pulseira | Primeiro cresceu no software, depois lançou o hardware |
+| **App do Fábio Gurgel** (Alliance Jiu-Jitsu) | Dois apps, um B2C com pulseira e um corporativo | Renato vai mandar o link |
+| **Médico brasileiro com "franquia" de clínicas** | Sistema de gestão + pulseira para medicina do esporte/integrativa | Renato mandou no grupo |
+| **Concorrente brasileiro a R$ 150/mês** | Nome não citado na conversa | Benchmark de preço |
+
+### Wearables (fase futura)
+Oura Ring, Whoop, Apple Watch, Garmin, Fitbit, Withings, **Halo** (anel brasileiro por menos de R$ 300, parceria com influenciadoras de Jurerê).
+
+### Design e marca
+| Referência | Por quê |
+|---|---|
+| **Fit Feed** | Maior portal de wellness do Brasil (300 mil+ seguidores, 30 a 40 mi de views/mês). Estética colorida, acessível |
+| **Wellness Builders Club** | Clube de empreendedores de wellness (do ecossistema de Rony Meisler, da Reserva) |
+| **Growth Supplements** (Tijucas/SC) | Marca de suplemento que conversa com o mesmo público |
+
+**Direção:** visual **acessível, colorido, fitness**, e **não luxo**. O público é popular.
+
+---
+
+## 9. Decisões tomadas
+
+- [x] Sociedade 50/50 (Renato / Ederson + Hélio), investimento 50/50
+- [x] Modelo inicial: B2C por assinatura, inspirado em Hims & Hers
+- [x] Recortes separados para homem e mulher (mesma plataforma, comunicação diferente)
+- [x] V1 simples: anamnese padrão + copiloto + consulta + prescrição
+- [x] Wearable só depois de tracionar (1.000 a 3.000 usuários), sem estoque no início
+- [x] Médico primeiro. Personal e nutri entram em plano superior, depois
+- [x] Contabilidade com a Capitol, marca com a Malu
+
+## 10. Em aberto
+
+- [ ] **Preço** da assinatura: R$ 90, R$ 120 ou R$ 150
+- [ ] **Nome** da marca (a Malu pode ajudar)
+- [ ] **Formato legal da consulta** (ver seção 11)
+- [ ] O que entra no plano básico: 1 consulta/mês? Chat ilimitado?
+- [ ] Médico de referência para montar a anamnese padrão
+- [ ] Quais pilares entram na V1 e quais ficam para depois
+
+---
+
+## 11. Riscos jurídicos: levar para a advogada **antes** de construir
+
+Algumas ideias da reunião podem esbarrar em regras do CFM, da ANVISA e da LGPD. Estes pontos precisam de parecer de um advogado da área médica. A lista abaixo é de perguntas, não de conclusões:
+
+1. **Formato da consulta.** O que a telemedicina exige para valer como consulta e permitir prescrição (Resolução CFM 2.314/2022)? Pode ser só chat? Assíncrona? Precisa de vídeo? Tem duração mínima?
+2. **Chat com IA "como se fosse humano".** Foi sugerido que o paciente pense que fala com o médico enquanto é uma IA. Isso tende a ser enganoso para o paciente e pode ser vedado. É mais seguro deixar explícito: "assistente de IA + médico responsável revisa".
+3. **Anabolizantes com fim estético/performance.** O CFM tem resolução que veda a prescrição de esteroides androgênicos para fins estéticos ou de ganho de performance (Res. 2.333/2023). Isso afeta diretamente oxandrolona, oximetolona e afins citados. A TRT com indicação clínica é outro caso.
+4. **Controlados (benzodiazepínicos, zolpidem, antidepressivos).** Quais listas da Portaria 344/98 aceitam receita digital? A notificação de receita (lista B) tem regras próprias.
+5. **Rebate de farmácia/manipulação.** O Código de Ética Médica proíbe o médico de lucrar com a venda do que prescreve e de ter vínculo com farmácia. É preciso saber se uma plataforma que recebe comissão e direciona a farmácia entra nisso.
+6. **Remuneração do médico por paciente ativo.** Confirmar se o modelo é aceito e como formalizar (PJ, contrato).
+7. **LGPD.** Dados de saúde são dados sensíveis: consentimento, armazenamento, prontuário eletrônico.
+8. **Registro da empresa.** Uma plataforma de telemedicina precisa de diretor técnico médico e de registro no CRM?
+
+> Por que isso vem antes do MVP: a resposta da advogada define o fluxo do produto (vídeo ou chat, quais remédios entram, como o marketplace ganha dinheiro). Construir antes pode significar refazer.
+
+---
+
+## 12. Próximos passos
+
+| # | Ação | Responsável | Prazo |
+|---|---|---|---|
+| 1 | Colocar o Hélio no grupo do WhatsApp e reencaminhar os áudios/insights | Ederson | já |
+| 2 | Escrever o detalhamento do negócio (fluxos, regras) | Renato (com apoio do Ederson) | fim de semana |
+| 3 | Mandar referências no grupo (Fit Feed, app do Fábio Gurgel, concorrente R$ 150) | Renato | fim de semana |
+| 4 | Perguntas jurídicas (seção 11) para a Fernanda / advogado médico | Renato + Ederson | início da semana |
+| 5 | Assinar contrato societário e abrir a empresa (Capitol) | Todos | segunda/terça |
+| 6 | Reunião de briefing com a Malu (nome + logo) | Todos | terça |
+| 7 | Definir preço | Todos | antes do MVP |
+| 8 | MVP (cerca de 1 semana depois do escopo detalhado) | Hélio | para lançar na 2ª quinzena de dezembro |
+
+---
+
+## 13. Briefing para a designer (Malu)
+
+- **Negócio:** telemedicina por assinatura para saúde hormonal, emagrecimento, sono/saúde mental, saúde sexual e capilar.
+- **Duas linhas:** uma masculina e uma feminina, com a mesma base e linguagens diferentes. Comunicar com o "bombado" é diferente de comunicar com a mulher de 47 anos na perimenopausa.
+- **Público:** classe média/popular, que consome suplemento e segue influenciadores fitness.
+- **Tom:** acessível, direto, confiável (é saúde e prescrição), sem cara de luxo.
+- **Referências visuais:** Fit Feed (colorido), Growth Supplements, Hims & Hers.
+- **Entregas:** sugestões de nome, logo e identidade básica para site e app.
+
+
+ succeeded in 15ms:
+# RedePill: apanhado do briefing e sites de referência
+
+Fonte: [docs/Briefing-RedePill.pdf](../docs/Briefing-RedePill.pdf) (11 páginas, V1, nov/2026), gerado a partir de [docs/briefing.md](../docs/briefing.md) e da transcrição [docs/reuniao.md](../docs/reuniao.md).
+
+## 1. O negócio em 6 linhas
+
+1. **Produto:** telemedicina por assinatura (web + app). Um médico prescreve o que o plano de saúde costuma negar.
+2. **Cinco pilares:** reposição hormonal, metabólico/emagrecimento (GLP-1), mente e sono, saúde sexual, capilar.
+3. **Duas marcas, um chassi:** linha **Ele** (público de suplemento e academia) e linha **Ela** (40 a 55 anos, perimenopausa e menopausa).
+4. **Preço:** mensalidade de R$ 90, R$ 120 ou R$ 150 (em aberto). Argumento de venda: cerca de 1/4 de uma consulta particular (R$ 600 a R$ 1.500).
+5. **V1 (MVP):** cadastro + anamnese padrão → copiloto médico (relatório resumido) → consulta (formato depende do jurídico) → receita digital com QR code.
+6. **Prazo:** lançamento na 2ª quinzena de dezembro/2026. Princípio: "muito menos tecnologia, muito mais marketing".
+
+## 2. O que o site do MVP precisa fazer
+
+- Vender a assinatura para dois públicos diferentes, com a mesma base técnica.
+- Levar o visitante até a anamnese com pouco atrito (é o começo do funil).
+- Passar confiança: é prescrição médica, com dado sensível (LGPD).
+- Ter visual **acessível, colorido e fitness**, sem cara de luxo (referências: Fit Feed, Growth, Hims & Hers).
+
+## 3. Pontos do briefing que limitam o site
+
+| Ponto | Efeito no site |
+|---|---|
+| Nome e logo ainda não existem (Malu vai criar) | O layout usa "RedePill" como nome provisório. A identidade precisa ser fácil de trocar |
+| Formato da consulta depende da advogada | O site não promete "vídeo" nem "chat" até o parecer sair. Usar "consulta online com médico" |
+| CFM veda anabolizante para estética (Res. 2.333/2023) | Nada de "ganhe massa", "shape", antes/depois de físico. Falar de saúde, energia, sono, libido |
+| IA "como se fosse humano" é arriscado | Dizer com clareza: "assistente de IA organiza, médico responsável decide" |
+| Publicidade médica tem regras do CFM | Sem promessa de resultado. Nome do diretor técnico e CRM no rodapé |
+| Preço em aberto | A seção de preço precisa aceitar R$ 90, R$ 120 ou R$ 150 sem refazer o layout |
+
+## 4. Sites de referência
+
+Pesquisa de 27/11/2026. Os endereços das marcas são os domínios oficiais conhecidos e não foram abertos um a um. Fatos novos trazem a fonte ao lado.
+
+### Modelo de negócio
+
+| Referência | Link | O que olhar no site |
+|---|---|---|
+| Hims (EUA, linha masculina) | https://www.hims.com | Home por categoria de problema, quiz de entrada, preço por mês em destaque, tom direto |
+| Hers (EUA, linha feminina) | https://www.forhers.com | Mesma estrutura da Hims com outra linguagem: prova de que um chassi atende as duas marcas |
+| Manual (BR, saúde masculina e capilar) | https://www.manual.com.br | Questionário online de ~5 min com foto, médico + farmácia de manipulação parceira, entrega |
+| Counsel Health (EUA, IA + médico) | https://www.counselhealth.com | Como explicar "IA + médico" de forma transparente. Oura anunciou a compra por US$ 625 mi em 10/11/2026 ([anúncio da Oura](https://ouraring.com/blog/oura-to-acquire-counsel-health/)) |
+| Wellhub (ex-Gympass) | https://wellhub.com | Canal B2B2C futuro |
+| TotalPass | https://totalpass.com | Canal B2B2C futuro |
+| Natural Cycles | https://www.naturalcycles.com | Software primeiro, hardware depois |
+
+### Concorrentes e similares no Brasil (não citados na reunião, achados na pesquisa)
+
+| Empresa | Link | Por que olhar |
+|---|---|---|
+| Omens | https://www.omens.com.br | Saúde masculina por telemedicina (urologia, dermato, psicologia). Recebeu aporte de R$ 10 mi ([Startupi](https://startupi.com.br/omens-recebe-aporte-de-r-10-milhoes/)) |
+| Telemedicina Morsch (GLP-1) | https://telemedicinamorsch.com.br/tratamento-com-caneta-emagrecedora | Benchmark de preço: R$ 80 a teleconsulta e R$ 80/mês a renovação de receita |
+| Oya Care | https://oya.care | Clínica virtual de saúde feminina, referência de tom para a linha Ela |
+
+> O "concorrente brasileiro a R$ 150/mês" citado na reunião continua sem nome. A pesquisa não achou um serviço com esse preço exato. O Renato ficou de mandar o link.
+
+### Design e marca
+
+| Referência | Link | O que olhar |
+|---|---|---|
+| Fit Feed | https://www.instagram.com/fitfeed (perfil não confirmado) | Cores fortes, linguagem de feed, público popular. Mídia: [kit para anunciantes](https://tally.so/r/Y5v8jq) |
+| Growth Supplements | https://www.gsuplementos.com.br | Fala com o mesmo público "Ele". Ofertas e prova social em destaque |
+| Wellness Builders Club | link não encontrado | A pesquisa não achou o clube do Rony Meisler. Pedir o link ao Renato |
+
+### Wearables (fase 3)
+
+[Oura](https://ouraring.com) · [Whoop](https://www.whoop.com) · [Garmin](https://www.garmin.com) · [Withings](https://www.withings.com). O anel brasileiro **Halo** não apareceu na pesquisa. Um similar nacional é o Lity Connect Ring ([Tecnoblog](https://tecnoblog.net/noticias/smart-ring-economico-chega-ao-brasil/)).
+
+## 5. Links pendentes com o Renato
+
+1. App do Fábio Gurgel (Alliance Jiu-Jitsu)
+2. Concorrente brasileiro a R$ 150/mês
+3. Wellness Builders Club
+4. Perfil oficial do Fit Feed
+5. Halo (anel brasileiro)
+
+
+web search: 
+web search: 
+web search: https://www.hims.com
+web search: site:docs.asaas.com assinaturas Pix Automático autorização recorrência cartão webhook checkout ...
+web search: 
+web search: 
+web search: site:hims.com men's health hair weight browse treatments Hims start online visit site:hims.com ...
+web search: site:docs.asaas.com/docs assinaturas link fatura cartão de crédito pix assinaturas cobranças Asaas ...
+web search: 
+web search: 
+codex
+As referências apontam duas escolhas para a proposta. Ele e Ela podem falar de queixas diferentes e compartilhar o mesmo fluxo de atendimento. A mensalidade e as condições da assinatura devem aparecer antes de qualquer pergunta de saúde.
+web search: 
+web search: Brasil prontuário anamnese pré consulta paciente questionário antes consulta prescrição digital QR code IA resumo anamnese telemedicina plataforma site:feegowclinic.com.br OR site:iclinic.com.br OR site:amplimed.com.br OR site:clinux.com.br ...
+web search: 
+web search: "pré-consulta" "paciente" questionário prontuário site:suporte.iclinic.com.br OR site:iclinic.com.br OR site:amplimed.com.br OR site:ajuda.feegow.com OR site:feegowclinic.com.br ...
+codex
+# Proposta Astra 6.2: site do MVP RedePill
+
+Quem chega por um anúncio da linha **Ele** sobre cansaço deve encontrar essa conversa logo na primeira tela. Quem chega pela linha **Ela** precisa reconhecer uma experiência que costuma ser pouco ouvida, como acordar várias vezes à noite na perimenopausa. As duas entradas levam à mesma assinatura e à mesma consulta online com médico.
+
+Minha recomendação é **um domínio, duas páginas de entrada e uma única área do paciente**. O visitante vê o preço antes de criar conta, entende quem vai ler suas respostas antes de autorizar o uso dos dados e só começa a anamnese depois da confirmação do pagamento. Assim, quem desiste ao ver a mensalidade pode sair sem entregar seu histórico de saúde.
+
+## A. Arquitetura
+
+### Páginas, seções e chamadas principais
+
+| Página | Título principal | Seções em ordem e objetivo |
+|---|---|---|
+| `/` · Entrada geral | **Por onde você quer começar?** | 1. Apresentação em uma frase para explicar a consulta por assinatura. 2. Duas entradas com foto e descrição para escolher Ele ou Ela. 3. Como funciona para mostrar o percurso até o médico. 4. Mensalidade para informar o custo. 5. Equipe e rodapé para identificar o serviço. |
+| `/ele` · Landing Ele | **Cansado mesmo depois de dormir?** | 1. Chamada, foto e botão **Ver assinatura** para dar continuidade ao anúncio. 2. **O que anda pegando?** para apresentar sono, energia, cabelo, libido e peso conforme a cobertura aprovada. 3. **Como funciona** para explicar questionário, médico e consulta. 4. **Quem atende** para mostrar as credenciais. 5. **Assinatura mensal** para decidir com o preço à vista. 6. Dúvidas e rodapé para resolver a última objeção. |
+| `/ela` · Landing Ela | **O que mudou na sua rotina?** | 1. Chamada, retrato e botão **Ver assinatura**. 2. **Sono, desejo e menopausa** para nomear experiências da peri e da menopausa, inclusive mudanças de peso. 3. **O que você quer contar ao médico?** para mostrar que a pessoa poderá indicar sua prioridade. 4. Como funciona e quem atende para apresentar o cuidado. 5. Assinatura mensal para explicar valor e condições. 6. Dúvidas e rodapé. |
+| `/conta` · Cadastro e retorno | **Acesse sua conta** | 1. E-mail para identificar a conta. 2. Código de acesso para confirmar a identidade. 3. Continuar de onde parou para recuperar uma assinatura ou um cadastro iniciado. |
+| `/consentimento` · Etapa privada | **Quem pode ler suas respostas?** | 1. Finalidade e acesso para explicar o uso dos dados e o papel da IA. 2. Termos completos e canal de privacidade para consulta. 3. Aceites explícitos e separados para registrar a escolha. 4. **Continuar para pagamento** ou **Sair**. |
+| `/assinatura` · Revisão e pagamento | **Revise sua assinatura** | 1. Valor mensal, primeira cobrança e próxima data para conferir o compromisso. 2. Cobertura, limites e cancelamento para revisar o contrato. 3. Cartão ou Pix para pagar. 4. Estado da cobrança para orientar quem pagou, quem aguarda e quem precisa tentar novamente. |
+| `/anamnese` · Entrada privada do questionário | **O que você quer conversar com o médico?** | 1. Prioridade para começar pelo motivo da consulta. 2. Histórico e rotina para dar contexto. 3. Medicamentos e alergias para completar a ficha padrão. 4. Revisão e envio para corrigir respostas antes da leitura médica. |
+| `/minha-conta` · Área do paciente | **Seu atendimento** | 1. Próxima ação para retomar o questionário ou acessar a consulta. 2. Andamento para distinguir respostas recebidas de consulta concluída. 3. Orientações e documentos liberados pelo médico. 4. Assinatura, cancelamento e suporte. |
+
+**Um domínio e duas subpastas.** Instagram, TikTok, influenciadores e anúncios apontam diretamente para `/ele` ou `/ela`. A página `/` atende à busca pela marca e aos links genéricos do Renato. Um alternador textual **Ele | Ela** permite trocar de linha em um toque. A escolha muda a comunicação. Dados clínicos relevantes são perguntados diretamente na anamnese, quando necessários.
+
+**Seções compartilhadas.** Como funciona, equipe, preço e perguntas frequentes são blocos reutilizáveis. **Ver assinatura** rola até o preço na própria página. Só o botão **Começar cadastro**, dentro desse bloco, abre o funil. Termos e privacidade têm URLs próprias, acessíveis também no pagamento. O rodapé de todas as páginas públicas identifica o estabelecimento e o diretor técnico, com os registros reais.
+
+### Funil do anúncio à consulta
+
+1. **Anúncio → landing.** A primeira dobra retoma o assunto do anúncio e identifica o serviço como “consulta online com médico”.
+2. **Landing → oferta.** A pessoa vê a mensalidade, o que está incluído, a frequência de cobrança e como cancelar.
+3. **Oferta → cadastro.** Informa o e-mail e confirma o acesso, ainda sem responder perguntas de saúde.
+4. **Cadastro → consentimento.** Lê quem usará os dados e para quê. Autoriza expressamente o tratamento dos dados de saúde e, em aceite distinto, o atendimento por telemedicina. Pode sair antes de pagar.
+5. **Consentimento → pagamento.** Revisa valor e condições, escolhe cartão ou Pix e confirma a primeira mensalidade.
+6. **Pagamento confirmado → anamnese.** O botão **Responder questionário** abre a ficha padrão. Pix pendente mostra **Aguardando pagamento** e permite retomar a mesma cobrança.
+7. **Anamnese enviada → revisão médica.** O assistente de IA organiza as respostas em um rascunho. O médico confere o resumo junto à ficha original.
+8. **Revisão → consulta online com médico.** A área do paciente informa o próximo passo pelo formato aprovado. Após a consulta, apresenta orientações e eventual receita digital assinada, com QR de validação, quando houver indicação e a modalidade for permitida.
+
+### O que aproveitar das referências
+
+| Referência | Aplicação na RedePill |
+|---|---|
+| Hims e Hers | A Hims permite entrar por uma preocupação específica. A página de menopausa da Hers começa reconhecendo os sintomas. Para a RedePill, isso vira uma entrada direta para Ele e espaço de escuta para Ela, com o mesmo percurso até o atendimento. [Hims](https://www.hims.com/hair-loss) · [Hers](https://www.forhers.com/menopause) |
+| Manual e Omens | A Manual torna visível a sequência entre questionário e avaliação. A Omens dá nomes compreensíveis a queixas íntimas e apresenta médicos com CRM e RQE. São duas maneiras de tornar concreto um serviço que o visitante ainda não conhece. [Manual](https://www.manual.com.br/) · [Omens](https://omens.com.br/) |
+| Growth | Categorias fáceis de percorrer, preço visível e destaque para a ação de compra funcionam para quem chega do feed. A adaptação para saúde é uma oferta mensal legível, com espaço para ler as condições antes de avançar. [Growth Supplements](https://www.gsuplementos.com.br/) |
+
+## B. Direção visual
+
+| Direção | Paleta e fontes do Google Fonts | Fotografia e elemento gráfico | Ele e Ela |
+|---|---|---|---|
+| **Quadra de bairro** | Papel `#FFF8EC`, tinta `#182622`, verde-quadra `#14604F`, lima `#D6F45B`, goiaba `#FF997F`. **Barlow Condensed** semibold nos títulos e **DM Sans** no corpo. | Fotografia documental em luz natural. Praça, pista de caminhada, saída da academia e mesa de cozinha. Uma linha pintada de quadra faz uma curva no limite da foto e reaparece como indicador de progresso. | **Ele** usa verde e lima, enquadramento em movimento e frases diretas. **Ela** usa papel e goiaba, retratos na altura dos olhos e mais espaço para a fala. Ambos usam o mesmo botão verde com texto branco. |
+| **Cartaz de feira** | Creme `#FFF1D6`, carvão `#26221F`, azul `#244BA8`, manga `#FFBD42`, tomate `#D85B47`. **Archivo Black** nos títulos e **Atkinson Hyperlegible Next** no corpo. | Retratos recortados sobre campos de cor chapada. Uma faixa horizontal com borda de papel rasgado acomoda uma pergunta ou o preço por mês. | **Ele** combina azul e manga em composições compactas. **Ela** combina creme e tomate com retratos maiores. Nas telas privadas, a faixa sai e o formulário ganha fundo claro. |
+
+**Recomendo Quadra de bairro.** A linha pintada cria uma ligação reconhecível entre o anúncio, a landing e o questionário. A direção funciona com uma foto por página, cabe no orçamento de dados do celular e permite representar tanto um homem saindo da academia quanto uma mulher de 50 anos tomando café depois de uma noite interrompida. A atividade física aparece como parte da vida cotidiana.
+
+**Regras de produção.** Gerar fotos e ilustrações estáticas com até 1536 px por lado e recortes próprios para celular. Manter textos em HTML. Usar corpo de pelo menos 16 px, botões com área de toque de 48 px e rótulos escritos em todos os estados. Lima e goiaba recebem texto escuro. Nome, logo, fontes e cores ficam em uma configuração comum às duas linhas, pronta para a identidade da Malu. Vídeo gerado por IA fica fora do orçamento de lançamento e exigiria autorização específica.
+
+## C. Conteúdo e conversão
+
+### As cinco objeções mais prováveis
+
+| O que o visitante pensa | Onde e como responder |
+|---|---|
+| **“Vou pagar quanto? E no mês seguinte?”** | No bloco de assinatura, colocar **R$ [valor] por mês** em uma linha. Logo abaixo, explicar o que a mensalidade cobre, eventuais despesas à parte e como cancelar. No checkout, mostrar a próxima data de cobrança. R$ 90, R$ 120 e R$ 150 são opções internas. O público vê apenas o preço aprovado. |
+| **“Quem vai me ouvir? É um robô?”** | Ao lado de **Quem atende**, usar “O assistente de IA organiza seu caso. O médico responsável lê suas respostas e decide os próximos passos.” Mostrar a identidade do responsável e como conferir o CRM. |
+| **“Será que vão levar isso a sério?”** | Em Ele, dizer “Você pode falar de cansaço, sono ou libido com o médico”. Em Ela, dizer “Se seu sono, seu desejo ou seu peso mudaram, conte o que mais incomoda você”. A primeira pergunta da anamnese retoma essa escolha. |
+| **“Se eu assinar, vou receber uma receita?”** | Responder antes do pagamento. “A assinatura dá acesso à avaliação médica. Na consulta, o médico pode orientar, pedir exames, indicar atendimento presencial ou prescrever, conforme o seu caso.” Publicar apenas os temas que a equipe estiver preparada para atender. |
+| **“Quem vê meu histórico? Posso parar?”** | Antes da cobrança, explicar quem acessa as respostas e para qual finalidade. Na área privada, oferecer **Gerenciar assinatura** e **Falar sobre meus dados**. Explicar em linguagem comum a diferença entre cancelar cobranças, revogar um consentimento e solicitar acesso aos registros. |
+
+### Prova que existe desde o primeiro dia
+
+- **Identidade verificável.** Publicar nome e registro do estabelecimento, nome do diretor técnico e CRM/UF no rodapé. Na apresentação de quem atende, exibir RQE quando a especialidade for anunciada e registrada. O cartão do profissional pode ser tipográfico até a equipe fornecer material autorizado. [CFM, publicidade médica](https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2023/2336_2023.pdf)
+- **Uma amostra do serviço.** Mostrar uma pergunta ilustrativa e um trecho de resumo identificado como **Exemplo fictício**. A pessoa consegue ver o que escreveria e o que o médico receberia. Retratos gerados ilustram o cotidiano e ficam fora dos cartões de profissionais e de qualquer relato de paciente.
+- **Responsáveis com papéis claros.** Renato pode assinar um texto curto sobre a origem do projeto. O diretor técnico identificado responde pelo conteúdo clínico. O posicionamento público fala de sono, saúde sexual, cabelo, metabolismo e avaliação hormonal com indicação clínica. [CFM, terapias hormonais](https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2023/2333_2023.pdf)
+- **Condições conferíveis.** Antes de pagar, o visitante consegue consultar o preço integral, a cobertura, o cancelamento, o canal de suporte e os termos. Isso sustenta a oferta desde o primeiro cliente, sem depender de avaliações, números de pacientes ou comparações de economia ainda sem comprovação.
+
+## D. Tecnologia e entrega
+
+### Stack para um desenvolvedor
+
+| Peça | Escolha para o MVP |
+|---|---|
+| **Site e hospedagem** | Next.js e TypeScript em um único projeto na Vercel. Pré-renderizar `/`, `/ele` e `/ela`. O mesmo modelo recebe texto, foto e cor da linha. Entregar imagem principal em WebP ou AVIF no tamanho do aparelho, carregar as demais sob demanda e hospedar as fontes junto do site. Meta de aceite em 4G simulado, em Android intermediário, de até 2,5 segundos para o maior elemento da primeira dobra aparecer. |
+| **Conta e assinatura** | Supabase Auth e PostgreSQL na região de São Paulo para identidade, versão da oferta contratada, referência do pagamento, registro dos aceites e estado administrativo. Políticas de acesso limitam cada paciente à própria conta. O valor publicado, o valor enviado ao gateway e o valor confirmado na tela vêm da mesma oferta versionada. [Regiões do Supabase](https://supabase.com/docs/guides/platform/regions) |
+| **Cobrança brasileira** | Asaas com fatura hospedada. Cartão com recorrência mensal e Pix com cobrança a cada ciclo. Na opção Pix, escrever **Você paga o Pix a cada mês**. Débito por Pix Automático pode entrar quando a conta estiver habilitada e a autorização bancária estiver implementada. O servidor valida a notificação do Asaas, confere assinatura, valor e situação, e processa cada evento uma vez. Reabrir a página ou receber duas notificações deve levar à mesma assinatura. [Assinaturas Asaas](https://docs.asaas.com/docs/assinaturas) · [FAQ de recorrência](https://docs.asaas.com/docs/faq-assinaturas) |
+| **Anamnese, consulta e prontuário** | Usar um sistema de registro eletrônico de saúde já operado pela clínica. Minha primeira opção para homologação é a Amplimed, que documenta questionários e envio de documentos clínicos. Configurar uma ficha padrão, aprovada pelo médico de referência. Respostas, histórico, resumo revisado, consentimento assistencial e documentos assinados ficam no prontuário. O portal abre a etapa clínica por acesso individual e guarda apenas o identificador e o andamento necessários. Confirmar com o fornecedor região de armazenamento, suboperadores, controles de acesso, exportação e recuperação de backup. [Amplimed, questionários e documentos](https://conhecimento.amplimed.com.br/mensagens) · [CFM, telemedicina e prontuário](https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2022/2314) |
+| **Copiloto e receita** | Homologar o resumo assistido com uma ficha fictícia no primeiro dia. O médico vê lado a lado respostas originais e rascunho, corrige e aprova. Uma falha do assistente deixa a ficha original disponível para a consulta. A emissão e a assinatura da eventual receita ocorrem no sistema clínico. Testar a abertura pelo paciente e a validação do QR antes de ativar a oferta. |
+| **Privacidade e mensuração** | Aceites desmarcados por padrão, com texto, finalidade, versão, data e titular registrados. Autorização de marketing é independente. Usar autenticação reforçada para a equipe, trilha de acesso e conexões cifradas. Acompanhar em agregado quantas pessoas viram a oferta, pagaram e concluíram a ficha. Manter queixas, respostas e documentos fora do gateway, das URLs, dos logs de aplicação e das plataformas de anúncio. [LGPD, texto compilado](https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm) |
+| **Área mínima do paciente** | Uma tela autenticada com próxima ação, acesso ao atendimento, documentos disponibilizados, mensalidade, próxima cobrança, cancelamento e suporte. O cancelamento informa a data de término e interrompe a renovação no gateway. O acesso aos registros clínicos segue o fluxo próprio do prontuário. |
+
+**Dependência crítica do prazo.** Questionário, resumo da primeira anamnese e receita com QR precisam funcionar juntos na configuração contratada. A documentação pública da Amplimed sustenta a escolha para homologação. Ela não confirma esse percurso completo na conta da RedePill. Hélio e o diretor técnico devem percorrê-lo com um paciente fictício no primeiro dia. Se a API de integração atrasar, a equipe pode liberar um acesso individual ao ambiente clínico e atualizar o andamento manualmente no piloto. A coleta continua no prontuário.
+
+### Janela de lançamento
+
+| Período | Entrega e critério de aceite |
+|---|---|
+| **Dias úteis 1–2** | Ederson e Renato fecham preço, cobertura e cancelamento. O diretor técnico aprova pilares e ficha padrão. Fernanda valida formato de consulta, textos e consentimentos. Hélio testa o percurso clínico e o gateway com dados fictícios. |
+| **Dias 3–5** | Publicar em homologação as duas landings e concluir cadastro, consentimento, pagamento e entrada na anamnese. Trocar marca e testar os três preços internos para verificar que oferta e cobrança permanecem coerentes. |
+| **Dias 6–8** | Concluir área do paciente, cancelamento e retorno ao fluxo após interrupção. Testar cartão recusado, Pix pendente, confirmação duplicada, falha do resumo e acesso aos documentos pelo paciente correto. |
+| **Dias 9–10** | Fazer um ensaio de ponta a ponta com a equipe médica e um teste em celular no 4G. Abrir as campanhas na **segunda quinzena de dezembro de 2026**, com o preço, o atendimento e os responsáveis efetivamente definidos. |
+
+**Fora do MVP.** Apps nativos, construtor de formulários por médico, chat ou vídeo desenvolvidos pela RedePill, marketplace e entrega de medicamentos, personal e nutri, afiliados e indicação, wearables e integrações com academias. O navegador do celular cobre o primeiro lançamento. A equipe usa o formato de consulta aprovado no sistema clínico contratado.
+
+## E. Telas para imagem conceitual
+
+Seis telas da direção **Quadra de bairro**. Os prompts descrevem recortes de interface. Os **R$ 120** da quarta tela servem apenas para testar a composição com um dos valores discutidos.
+
+### 1. Entrada geral · celular
+
+> Create a flat, front-facing mobile website screenshot, 720 × 1440 px, 1:2 portrait, edge to edge. Use warm paper #FFF8EC, dark ink #182622, court green #14604F, lime #D6F45B and guava #FF997F. Use Barlow Condensed Semibold headings and DM Sans controls. Place a small text wordmark and account link above a large question. Stack two wide editorial cards. The first shows a Brazilian man in his thirties leaving a neighborhood gym. The second shows a Brazilian woman around fifty pausing on a morning walk. Give both portraits equal visual weight. Use one painted court line around the photo edges. Set only this visible Portuguese copy, exactly as quoted: “RedePill”, “Entrar”, “Por onde você quer começar?”, “Consulta online com médico”, “Ele”, “Conhecer a linha Ele”, “Ela”, “Conhecer a linha Ela”.
+
+### 2. Landing Ele · celular vindo do anúncio
+
+> Design a mobile landing page screenshot, 720 × 1280 px, 9:16 portrait. Warm paper #FFF8EC background, ink #182622 headline, green #14604F full-width button with white text, lime #D6F45B photo accent. Use Barlow Condensed Semibold and DM Sans. Start with a compact wordmark and a small two-option line switcher showing Ele selected. Put the headline and button above a documentary photograph of a Brazilian man around 35 sitting outside a modest gym after work, gym bag beside him, natural late-afternoon light. Frame the photo with one curved painted court line. Show the beginning of the next section. Visible Portuguese text only: “RedePill”, “Ele”, “Ela”, “Cansado mesmo depois de dormir?”, “Consulta online com médico”, “Ver assinatura”, “O que anda pegando?”, “Sono”, “Libido”, “Cabelo”.
+
+### 3. Landing Ela · desktop
+
+> Create a flat desktop website screenshot, 1440 × 900 px, 16:10 landscape. Use warm paper #FFF8EC, ink #182622, court green #14604F and a broad guava #FF997F photo edge. Barlow Condensed Semibold headings, DM Sans body. Build a compact horizontal header with Ela selected. Place a spacious left-aligned question and a dark green button in the left column. On the right, show a documentary portrait of a Brazilian woman around 49, with natural skin texture and a few gray curls, holding a coffee mug by an ordinary kitchen window. Her expression is attentive and self-possessed. Below, show three simple topic links. Visible Portuguese text only: “RedePill”, “Ele”, “Ela”, “Entrar”, “O que mudou na sua rotina?”, “Perimenopausa e menopausa”, “Consulta online com médico”, “Ver assinatura”, “Sono”, “Desejo”, “Mudanças de peso”.
+
+### 4. Seção de preço · celular
+
+> Design a cropped mobile subscription pricing section, 720 × 1280 px, 9:16 portrait, flat screenshot. Use warm paper #FFF8EC around one white offer card with dark ink #182622 and green #14604F. Use Barlow Condensed Semibold for the price and DM Sans for terms. Make the monthly price the largest item. Place the service description directly below it. Show two clearly tappable disclosure rows, then a single green button with white lettering. Use one small lime #D6F45B painted line near the top. Keep the screen free of photography, discount badges and countdowns. Visible Portuguese text only: “Assinatura mensal”, “R$ 120 por mês”, “Consulta online com médico”, “O que está incluído”, “Como cancelar”, “Começar cadastro”.
+
+### 5. Consentimento · celular
+
+> Create an accessible mobile consent screen, 720 × 1440 px, 1:2 portrait. Use warm paper #FFF8EC, dark ink #182622, white panels and court green #14604F links. Set the heading in Barlow Condensed Semibold and labels in DM Sans. Use a narrow single column with generous spacing. Show a question, two short explanatory lines, and a details link. Place two large unchecked square checkboxes on separate rows. Show a visibly inactive payment button and a separate exit link. Use typography and simple borders, with no photograph. Render only this Portuguese copy: “Quem pode ler suas respostas?”, “A IA organiza suas respostas”, “O médico avalia seu caso”, “Ler termos completos”, “Autorizo o uso descrito”, “Concordo com a telemedicina”, “Continuar para pagamento”, “Sair”.
+
+### 6. Anamnese padrão · celular
+
+> Create a flat mobile medical questionnaire screenshot, 720 × 1280 px, 9:16 portrait. Use warm paper #FFF8EC, ink #182622, court green #14604F and lime #D6F45B for a short progress line. Use Barlow Condensed Semibold for one prominent question and DM Sans for controls. Place a back link and progress label at the top. Stack five large radio options. Show the sleep option selected with a filled radio dot and a dark border, then a green primary button with white lettering. Keep photography out of the form. Render only this Portuguese copy: “Voltar”, “Etapa 1 de 4”, “Qual é sua prioridade hoje?”, “Sono e disposição”, “Saúde sexual”, “Mudanças de peso”, “Queda de cabelo”, “Outro assunto”, “Continuar”.
+
+## O que eu faria diferente nesta rodada
+
+1. **Daria à linha Ela uma pergunta própria.** “O que mudou na sua rotina?” permite falar de menopausa sem presumir qual sintoma mais incomoda aquela mulher.
+2. **Colocaria o preço antes do cadastro e o consentimento antes da cobrança.** A pessoa pode desistir pelo custo ou pelo uso dos dados sem pagar nem entregar seu histórico.
+3. **Usaria o primeiro dia para testar a primeira consulta inteira.** Um paciente fictício percorrendo ficha, resumo, revisão médica e documento revela cedo se a operação cabe nas duas semanas.
+4. **Mostraria uma amostra do trabalho médico.** Uma pergunta e um resumo fictício explicam melhor o papel da IA do que um selo genérico de confiança.
+5. **Faria a tela de retorno com o mesmo cuidado da landing.** Quem fecha o navegador para pagar o Pix precisa voltar, reconhecer o pagamento e encontrar **Responder questionário** sem refazer o caminho.
+tokens used
+43.324
+# Proposta Astra 6.2: site do MVP RedePill
+
+Quem chega por um anúncio da linha **Ele** sobre cansaço deve encontrar essa conversa logo na primeira tela. Quem chega pela linha **Ela** precisa reconhecer uma experiência que costuma ser pouco ouvida, como acordar várias vezes à noite na perimenopausa. As duas entradas levam à mesma assinatura e à mesma consulta online com médico.
+
+Minha recomendação é **um domínio, duas páginas de entrada e uma única área do paciente**. O visitante vê o preço antes de criar conta, entende quem vai ler suas respostas antes de autorizar o uso dos dados e só começa a anamnese depois da confirmação do pagamento. Assim, quem desiste ao ver a mensalidade pode sair sem entregar seu histórico de saúde.
+
+## A. Arquitetura
+
+### Páginas, seções e chamadas principais
+
+| Página | Título principal | Seções em ordem e objetivo |
+|---|---|---|
+| `/` · Entrada geral | **Por onde você quer começar?** | 1. Apresentação em uma frase para explicar a consulta por assinatura. 2. Duas entradas com foto e descrição para escolher Ele ou Ela. 3. Como funciona para mostrar o percurso até o médico. 4. Mensalidade para informar o custo. 5. Equipe e rodapé para identificar o serviço. |
+| `/ele` · Landing Ele | **Cansado mesmo depois de dormir?** | 1. Chamada, foto e botão **Ver assinatura** para dar continuidade ao anúncio. 2. **O que anda pegando?** para apresentar sono, energia, cabelo, libido e peso conforme a cobertura aprovada. 3. **Como funciona** para explicar questionário, médico e consulta. 4. **Quem atende** para mostrar as credenciais. 5. **Assinatura mensal** para decidir com o preço à vista. 6. Dúvidas e rodapé para resolver a última objeção. |
+| `/ela` · Landing Ela | **O que mudou na sua rotina?** | 1. Chamada, retrato e botão **Ver assinatura**. 2. **Sono, desejo e menopausa** para nomear experiências da peri e da menopausa, inclusive mudanças de peso. 3. **O que você quer contar ao médico?** para mostrar que a pessoa poderá indicar sua prioridade. 4. Como funciona e quem atende para apresentar o cuidado. 5. Assinatura mensal para explicar valor e condições. 6. Dúvidas e rodapé. |
+| `/conta` · Cadastro e retorno | **Acesse sua conta** | 1. E-mail para identificar a conta. 2. Código de acesso para confirmar a identidade. 3. Continuar de onde parou para recuperar uma assinatura ou um cadastro iniciado. |
+| `/consentimento` · Etapa privada | **Quem pode ler suas respostas?** | 1. Finalidade e acesso para explicar o uso dos dados e o papel da IA. 2. Termos completos e canal de privacidade para consulta. 3. Aceites explícitos e separados para registrar a escolha. 4. **Continuar para pagamento** ou **Sair**. |
+| `/assinatura` · Revisão e pagamento | **Revise sua assinatura** | 1. Valor mensal, primeira cobrança e próxima data para conferir o compromisso. 2. Cobertura, limites e cancelamento para revisar o contrato. 3. Cartão ou Pix para pagar. 4. Estado da cobrança para orientar quem pagou, quem aguarda e quem precisa tentar novamente. |
+| `/anamnese` · Entrada privada do questionário | **O que você quer conversar com o médico?** | 1. Prioridade para começar pelo motivo da consulta. 2. Histórico e rotina para dar contexto. 3. Medicamentos e alergias para completar a ficha padrão. 4. Revisão e envio para corrigir respostas antes da leitura médica. |
+| `/minha-conta` · Área do paciente | **Seu atendimento** | 1. Próxima ação para retomar o questionário ou acessar a consulta. 2. Andamento para distinguir respostas recebidas de consulta concluída. 3. Orientações e documentos liberados pelo médico. 4. Assinatura, cancelamento e suporte. |
+
+**Um domínio e duas subpastas.** Instagram, TikTok, influenciadores e anúncios apontam diretamente para `/ele` ou `/ela`. A página `/` atende à busca pela marca e aos links genéricos do Renato. Um alternador textual **Ele | Ela** permite trocar de linha em um toque. A escolha muda a comunicação. Dados clínicos relevantes são perguntados diretamente na anamnese, quando necessários.
+
+**Seções compartilhadas.** Como funciona, equipe, preço e perguntas frequentes são blocos reutilizáveis. **Ver assinatura** rola até o preço na própria página. Só o botão **Começar cadastro**, dentro desse bloco, abre o funil. Termos e privacidade têm URLs próprias, acessíveis também no pagamento. O rodapé de todas as páginas públicas identifica o estabelecimento e o diretor técnico, com os registros reais.
+
+### Funil do anúncio à consulta
+
+1. **Anúncio → landing.** A primeira dobra retoma o assunto do anúncio e identifica o serviço como “consulta online com médico”.
+2. **Landing → oferta.** A pessoa vê a mensalidade, o que está incluído, a frequência de cobrança e como cancelar.
+3. **Oferta → cadastro.** Informa o e-mail e confirma o acesso, ainda sem responder perguntas de saúde.
+4. **Cadastro → consentimento.** Lê quem usará os dados e para quê. Autoriza expressamente o tratamento dos dados de saúde e, em aceite distinto, o atendimento por telemedicina. Pode sair antes de pagar.
+5. **Consentimento → pagamento.** Revisa valor e condições, escolhe cartão ou Pix e confirma a primeira mensalidade.
+6. **Pagamento confirmado → anamnese.** O botão **Responder questionário** abre a ficha padrão. Pix pendente mostra **Aguardando pagamento** e permite retomar a mesma cobrança.
+7. **Anamnese enviada → revisão médica.** O assistente de IA organiza as respostas em um rascunho. O médico confere o resumo junto à ficha original.
+8. **Revisão → consulta online com médico.** A área do paciente informa o próximo passo pelo formato aprovado. Após a consulta, apresenta orientações e eventual receita digital assinada, com QR de validação, quando houver indicação e a modalidade for permitida.
+
+### O que aproveitar das referências
+
+| Referência | Aplicação na RedePill |
+|---|---|
+| Hims e Hers | A Hims permite entrar por uma preocupação específica. A página de menopausa da Hers começa reconhecendo os sintomas. Para a RedePill, isso vira uma entrada direta para Ele e espaço de escuta para Ela, com o mesmo percurso até o atendimento. [Hims](https://www.hims.com/hair-loss) · [Hers](https://www.forhers.com/menopause) |
+| Manual e Omens | A Manual torna visível a sequência entre questionário e avaliação. A Omens dá nomes compreensíveis a queixas íntimas e apresenta médicos com CRM e RQE. São duas maneiras de tornar concreto um serviço que o visitante ainda não conhece. [Manual](https://www.manual.com.br/) · [Omens](https://omens.com.br/) |
+| Growth | Categorias fáceis de percorrer, preço visível e destaque para a ação de compra funcionam para quem chega do feed. A adaptação para saúde é uma oferta mensal legível, com espaço para ler as condições antes de avançar. [Growth Supplements](https://www.gsuplementos.com.br/) |
+
+## B. Direção visual
+
+| Direção | Paleta e fontes do Google Fonts | Fotografia e elemento gráfico | Ele e Ela |
+|---|---|---|---|
+| **Quadra de bairro** | Papel `#FFF8EC`, tinta `#182622`, verde-quadra `#14604F`, lima `#D6F45B`, goiaba `#FF997F`. **Barlow Condensed** semibold nos títulos e **DM Sans** no corpo. | Fotografia documental em luz natural. Praça, pista de caminhada, saída da academia e mesa de cozinha. Uma linha pintada de quadra faz uma curva no limite da foto e reaparece como indicador de progresso. | **Ele** usa verde e lima, enquadramento em movimento e frases diretas. **Ela** usa papel e goiaba, retratos na altura dos olhos e mais espaço para a fala. Ambos usam o mesmo botão verde com texto branco. |
+| **Cartaz de feira** | Creme `#FFF1D6`, carvão `#26221F`, azul `#244BA8`, manga `#FFBD42`, tomate `#D85B47`. **Archivo Black** nos títulos e **Atkinson Hyperlegible Next** no corpo. | Retratos recortados sobre campos de cor chapada. Uma faixa horizontal com borda de papel rasgado acomoda uma pergunta ou o preço por mês. | **Ele** combina azul e manga em composições compactas. **Ela** combina creme e tomate com retratos maiores. Nas telas privadas, a faixa sai e o formulário ganha fundo claro. |
+
+**Recomendo Quadra de bairro.** A linha pintada cria uma ligação reconhecível entre o anúncio, a landing e o questionário. A direção funciona com uma foto por página, cabe no orçamento de dados do celular e permite representar tanto um homem saindo da academia quanto uma mulher de 50 anos tomando café depois de uma noite interrompida. A atividade física aparece como parte da vida cotidiana.
+
+**Regras de produção.** Gerar fotos e ilustrações estáticas com até 1536 px por lado e recortes próprios para celular. Manter textos em HTML. Usar corpo de pelo menos 16 px, botões com área de toque de 48 px e rótulos escritos em todos os estados. Lima e goiaba recebem texto escuro. Nome, logo, fontes e cores ficam em uma configuração comum às duas linhas, pronta para a identidade da Malu. Vídeo gerado por IA fica fora do orçamento de lançamento e exigiria autorização específica.
+
+## C. Conteúdo e conversão
+
+### As cinco objeções mais prováveis
+
+| O que o visitante pensa | Onde e como responder |
+|---|---|
+| **“Vou pagar quanto? E no mês seguinte?”** | No bloco de assinatura, colocar **R$ [valor] por mês** em uma linha. Logo abaixo, explicar o que a mensalidade cobre, eventuais despesas à parte e como cancelar. No checkout, mostrar a próxima data de cobrança. R$ 90, R$ 120 e R$ 150 são opções internas. O público vê apenas o preço aprovado. |
+| **“Quem vai me ouvir? É um robô?”** | Ao lado de **Quem atende**, usar “O assistente de IA organiza seu caso. O médico responsável lê suas respostas e decide os próximos passos.” Mostrar a identidade do responsável e como conferir o CRM. |
+| **“Será que vão levar isso a sério?”** | Em Ele, dizer “Você pode falar de cansaço, sono ou libido com o médico”. Em Ela, dizer “Se seu sono, seu desejo ou seu peso mudaram, conte o que mais incomoda você”. A primeira pergunta da anamnese retoma essa escolha. |
+| **“Se eu assinar, vou receber uma receita?”** | Responder antes do pagamento. “A assinatura dá acesso à avaliação médica. Na consulta, o médico pode orientar, pedir exames, indicar atendimento presencial ou prescrever, conforme o seu caso.” Publicar apenas os temas que a equipe estiver preparada para atender. |
+| **“Quem vê meu histórico? Posso parar?”** | Antes da cobrança, explicar quem acessa as respostas e para qual finalidade. Na área privada, oferecer **Gerenciar assinatura** e **Falar sobre meus dados**. Explicar em linguagem comum a diferença entre cancelar cobranças, revogar um consentimento e solicitar acesso aos registros. |
+
+### Prova que existe desde o primeiro dia
+
+- **Identidade verificável.** Publicar nome e registro do estabelecimento, nome do diretor técnico e CRM/UF no rodapé. Na apresentação de quem atende, exibir RQE quando a especialidade for anunciada e registrada. O cartão do profissional pode ser tipográfico até a equipe fornecer material autorizado. [CFM, publicidade médica](https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2023/2336_2023.pdf)
+- **Uma amostra do serviço.** Mostrar uma pergunta ilustrativa e um trecho de resumo identificado como **Exemplo fictício**. A pessoa consegue ver o que escreveria e o que o médico receberia. Retratos gerados ilustram o cotidiano e ficam fora dos cartões de profissionais e de qualquer relato de paciente.
+- **Responsáveis com papéis claros.** Renato pode assinar um texto curto sobre a origem do projeto. O diretor técnico identificado responde pelo conteúdo clínico. O posicionamento público fala de sono, saúde sexual, cabelo, metabolismo e avaliação hormonal com indicação clínica. [CFM, terapias hormonais](https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2023/2333_2023.pdf)
+- **Condições conferíveis.** Antes de pagar, o visitante consegue consultar o preço integral, a cobertura, o cancelamento, o canal de suporte e os termos. Isso sustenta a oferta desde o primeiro cliente, sem depender de avaliações, números de pacientes ou comparações de economia ainda sem comprovação.
+
+## D. Tecnologia e entrega
+
+### Stack para um desenvolvedor
+
+| Peça | Escolha para o MVP |
+|---|---|
+| **Site e hospedagem** | Next.js e TypeScript em um único projeto na Vercel. Pré-renderizar `/`, `/ele` e `/ela`. O mesmo modelo recebe texto, foto e cor da linha. Entregar imagem principal em WebP ou AVIF no tamanho do aparelho, carregar as demais sob demanda e hospedar as fontes junto do site. Meta de aceite em 4G simulado, em Android intermediário, de até 2,5 segundos para o maior elemento da primeira dobra aparecer. |
+| **Conta e assinatura** | Supabase Auth e PostgreSQL na região de São Paulo para identidade, versão da oferta contratada, referência do pagamento, registro dos aceites e estado administrativo. Políticas de acesso limitam cada paciente à própria conta. O valor publicado, o valor enviado ao gateway e o valor confirmado na tela vêm da mesma oferta versionada. [Regiões do Supabase](https://supabase.com/docs/guides/platform/regions) |
+| **Cobrança brasileira** | Asaas com fatura hospedada. Cartão com recorrência mensal e Pix com cobrança a cada ciclo. Na opção Pix, escrever **Você paga o Pix a cada mês**. Débito por Pix Automático pode entrar quando a conta estiver habilitada e a autorização bancária estiver implementada. O servidor valida a notificação do Asaas, confere assinatura, valor e situação, e processa cada evento uma vez. Reabrir a página ou receber duas notificações deve levar à mesma assinatura. [Assinaturas Asaas](https://docs.asaas.com/docs/assinaturas) · [FAQ de recorrência](https://docs.asaas.com/docs/faq-assinaturas) |
+| **Anamnese, consulta e prontuário** | Usar um sistema de registro eletrônico de saúde já operado pela clínica. Minha primeira opção para homologação é a Amplimed, que documenta questionários e envio de documentos clínicos. Configurar uma ficha padrão, aprovada pelo médico de referência. Respostas, histórico, resumo revisado, consentimento assistencial e documentos assinados ficam no prontuário. O portal abre a etapa clínica por acesso individual e guarda apenas o identificador e o andamento necessários. Confirmar com o fornecedor região de armazenamento, suboperadores, controles de acesso, exportação e recuperação de backup. [Amplimed, questionários e documentos](https://conhecimento.amplimed.com.br/mensagens) · [CFM, telemedicina e prontuário](https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2022/2314) |
+| **Copiloto e receita** | Homologar o resumo assistido com uma ficha fictícia no primeiro dia. O médico vê lado a lado respostas originais e rascunho, corrige e aprova. Uma falha do assistente deixa a ficha original disponível para a consulta. A emissão e a assinatura da eventual receita ocorrem no sistema clínico. Testar a abertura pelo paciente e a validação do QR antes de ativar a oferta. |
+| **Privacidade e mensuração** | Aceites desmarcados por padrão, com texto, finalidade, versão, data e titular registrados. Autorização de marketing é independente. Usar autenticação reforçada para a equipe, trilha de acesso e conexões cifradas. Acompanhar em agregado quantas pessoas viram a oferta, pagaram e concluíram a ficha. Manter queixas, respostas e documentos fora do gateway, das URLs, dos logs de aplicação e das plataformas de anúncio. [LGPD, texto compilado](https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm) |
+| **Área mínima do paciente** | Uma tela autenticada com próxima ação, acesso ao atendimento, documentos disponibilizados, mensalidade, próxima cobrança, cancelamento e suporte. O cancelamento informa a data de término e interrompe a renovação no gateway. O acesso aos registros clínicos segue o fluxo próprio do prontuário. |
+
+**Dependência crítica do prazo.** Questionário, resumo da primeira anamnese e receita com QR precisam funcionar juntos na configuração contratada. A documentação pública da Amplimed sustenta a escolha para homologação. Ela não confirma esse percurso completo na conta da RedePill. Hélio e o diretor técnico devem percorrê-lo com um paciente fictício no primeiro dia. Se a API de integração atrasar, a equipe pode liberar um acesso individual ao ambiente clínico e atualizar o andamento manualmente no piloto. A coleta continua no prontuário.
+
+### Janela de lançamento
+
+| Período | Entrega e critério de aceite |
+|---|---|
+| **Dias úteis 1–2** | Ederson e Renato fecham preço, cobertura e cancelamento. O diretor técnico aprova pilares e ficha padrão. Fernanda valida formato de consulta, textos e consentimentos. Hélio testa o percurso clínico e o gateway com dados fictícios. |
+| **Dias 3–5** | Publicar em homologação as duas landings e concluir cadastro, consentimento, pagamento e entrada na anamnese. Trocar marca e testar os três preços internos para verificar que oferta e cobrança permanecem coerentes. |
+| **Dias 6–8** | Concluir área do paciente, cancelamento e retorno ao fluxo após interrupção. Testar cartão recusado, Pix pendente, confirmação duplicada, falha do resumo e acesso aos documentos pelo paciente correto. |
+| **Dias 9–10** | Fazer um ensaio de ponta a ponta com a equipe médica e um teste em celular no 4G. Abrir as campanhas na **segunda quinzena de dezembro de 2026**, com o preço, o atendimento e os responsáveis efetivamente definidos. |
+
+**Fora do MVP.** Apps nativos, construtor de formulários por médico, chat ou vídeo desenvolvidos pela RedePill, marketplace e entrega de medicamentos, personal e nutri, afiliados e indicação, wearables e integrações com academias. O navegador do celular cobre o primeiro lançamento. A equipe usa o formato de consulta aprovado no sistema clínico contratado.
+
+## E. Telas para imagem conceitual
+
+Seis telas da direção **Quadra de bairro**. Os prompts descrevem recortes de interface. Os **R$ 120** da quarta tela servem apenas para testar a composição com um dos valores discutidos.
+
+### 1. Entrada geral · celular
+
+> Create a flat, front-facing mobile website screenshot, 720 × 1440 px, 1:2 portrait, edge to edge. Use warm paper #FFF8EC, dark ink #182622, court green #14604F, lime #D6F45B and guava #FF997F. Use Barlow Condensed Semibold headings and DM Sans controls. Place a small text wordmark and account link above a large question. Stack two wide editorial cards. The first shows a Brazilian man in his thirties leaving a neighborhood gym. The second shows a Brazilian woman around fifty pausing on a morning walk. Give both portraits equal visual weight. Use one painted court line around the photo edges. Set only this visible Portuguese copy, exactly as quoted: “RedePill”, “Entrar”, “Por onde você quer começar?”, “Consulta online com médico”, “Ele”, “Conhecer a linha Ele”, “Ela”, “Conhecer a linha Ela”.
+
+### 2. Landing Ele · celular vindo do anúncio
+
+> Design a mobile landing page screenshot, 720 × 1280 px, 9:16 portrait. Warm paper #FFF8EC background, ink #182622 headline, green #14604F full-width button with white text, lime #D6F45B photo accent. Use Barlow Condensed Semibold and DM Sans. Start with a compact wordmark and a small two-option line switcher showing Ele selected. Put the headline and button above a documentary photograph of a Brazilian man around 35 sitting outside a modest gym after work, gym bag beside him, natural late-afternoon light. Frame the photo with one curved painted court line. Show the beginning of the next section. Visible Portuguese text only: “RedePill”, “Ele”, “Ela”, “Cansado mesmo depois de dormir?”, “Consulta online com médico”, “Ver assinatura”, “O que anda pegando?”, “Sono”, “Libido”, “Cabelo”.
+
+### 3. Landing Ela · desktop
+
+> Create a flat desktop website screenshot, 1440 × 900 px, 16:10 landscape. Use warm paper #FFF8EC, ink #182622, court green #14604F and a broad guava #FF997F photo edge. Barlow Condensed Semibold headings, DM Sans body. Build a compact horizontal header with Ela selected. Place a spacious left-aligned question and a dark green button in the left column. On the right, show a documentary portrait of a Brazilian woman around 49, with natural skin texture and a few gray curls, holding a coffee mug by an ordinary kitchen window. Her expression is attentive and self-possessed. Below, show three simple topic links. Visible Portuguese text only: “RedePill”, “Ele”, “Ela”, “Entrar”, “O que mudou na sua rotina?”, “Perimenopausa e menopausa”, “Consulta online com médico”, “Ver assinatura”, “Sono”, “Desejo”, “Mudanças de peso”.
+
+### 4. Seção de preço · celular
+
+> Design a cropped mobile subscription pricing section, 720 × 1280 px, 9:16 portrait, flat screenshot. Use warm paper #FFF8EC around one white offer card with dark ink #182622 and green #14604F. Use Barlow Condensed Semibold for the price and DM Sans for terms. Make the monthly price the largest item. Place the service description directly below it. Show two clearly tappable disclosure rows, then a single green button with white lettering. Use one small lime #D6F45B painted line near the top. Keep the screen free of photography, discount badges and countdowns. Visible Portuguese text only: “Assinatura mensal”, “R$ 120 por mês”, “Consulta online com médico”, “O que está incluído”, “Como cancelar”, “Começar cadastro”.
+
+### 5. Consentimento · celular
+
+> Create an accessible mobile consent screen, 720 × 1440 px, 1:2 portrait. Use warm paper #FFF8EC, dark ink #182622, white panels and court green #14604F links. Set the heading in Barlow Condensed Semibold and labels in DM Sans. Use a narrow single column with generous spacing. Show a question, two short explanatory lines, and a details link. Place two large unchecked square checkboxes on separate rows. Show a visibly inactive payment button and a separate exit link. Use typography and simple borders, with no photograph. Render only this Portuguese copy: “Quem pode ler suas respostas?”, “A IA organiza suas respostas”, “O médico avalia seu caso”, “Ler termos completos”, “Autorizo o uso descrito”, “Concordo com a telemedicina”, “Continuar para pagamento”, “Sair”.
+
+### 6. Anamnese padrão · celular
+
+> Create a flat mobile medical questionnaire screenshot, 720 × 1280 px, 9:16 portrait. Use warm paper #FFF8EC, ink #182622, court green #14604F and lime #D6F45B for a short progress line. Use Barlow Condensed Semibold for one prominent question and DM Sans for controls. Place a back link and progress label at the top. Stack five large radio options. Show the sleep option selected with a filled radio dot and a dark border, then a green primary button with white lettering. Keep photography out of the form. Render only this Portuguese copy: “Voltar”, “Etapa 1 de 4”, “Qual é sua prioridade hoje?”, “Sono e disposição”, “Saúde sexual”, “Mudanças de peso”, “Queda de cabelo”, “Outro assunto”, “Continuar”.
+
+## O que eu faria diferente nesta rodada
+
+1. **Daria à linha Ela uma pergunta própria.** “O que mudou na sua rotina?” permite falar de menopausa sem presumir qual sintoma mais incomoda aquela mulher.
+2. **Colocaria o preço antes do cadastro e o consentimento antes da cobrança.** A pessoa pode desistir pelo custo ou pelo uso dos dados sem pagar nem entregar seu histórico.
+3. **Usaria o primeiro dia para testar a primeira consulta inteira.** Um paciente fictício percorrendo ficha, resumo, revisão médica e documento revela cedo se a operação cabe nas duas semanas.
+4. **Mostraria uma amostra do trabalho médico.** Uma pergunta e um resumo fictício explicam melhor o papel da IA do que um selo genérico de confiança.
+5. **Faria a tela de retorno com o mesmo cuidado da landing.** Quem fecha o navegador para pagar o Pix precisa voltar, reconhecer o pagamento e encontrar **Responder questionário** sem refazer o caminho.
