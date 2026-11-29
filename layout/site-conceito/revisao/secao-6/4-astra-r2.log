@@ -1,0 +1,1925 @@
+OpenAI Codex v0.171.0-alpha.13.2
+--------
+workdir: C:\Projetos\RedePill
+model: gpt-6.2-astra
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: high
+reasoning summaries: none
+session id: 01a227e2-3450-7350-9f53-c3864dcd200f
+--------
+user
+Você é o revisor Astra da SEÇÃO 6 · PREÇOS do conceito do site RedePill. Esta é a RODADA 2 (debate).
+Responda em português do Brasil. Não edite nem crie arquivos: só leia e responda.
+
+Contexto: na rodada 1 você e o outro revisor (Fable) escreveram revisões independentes. Depois o Fable leu a sua e escreveu uma réplica.
+
+LEIA, nesta ordem:
+- layout/site-conceito/revisao/BRIEFING.md (o pedido do Helio, as travas e as perguntas a até h)
+- layout/site-conceito/revisao/secao-6/2-astra-r1.md (a sua revisão da rodada 1)
+- layout/site-conceito/revisao/secao-6/1-fable-revisao.md (a revisão independente do Fable)
+- layout/site-conceito/revisao/secao-6/3-fable-replica.md (a réplica do Fable à sua revisão)
+Se precisar conferir um fato, releia: layout/site-conceito/index.html (linhas 295 a 356), layout/site-conceito/pagina.css (linhas 548 a 588 e 790 a 792), layout/site-conceito/pagina.js (linhas 421 a 459), layout/plano/plano-final.md e docs/compilado-negocio.md (3.8, 3.9, 3.10, 4.5).
+
+IMAGENS ANEXADAS, nesta ordem:
+1. layout/site-conceito/escolhidas/06-precos.jpg (quadro de conceito)
+2. layout/site-conceito/logs/ver/palco-6-1440-ele.png
+3. layout/site-conceito/logs/ver/palco-6-1440-ela.png
+4. layout/site-conceito/logs/ver/palco-6-390-ele.png
+
+O QUE RESPONDER
+
+1. PONTO A PONTO. Para cada linha da tabela da seção 4 da réplica (Onde discordo) e cada linha da seção 5 (Onde mudo de posição): você concorda ou discorda, com motivo em uma ou duas frases. Diga com clareza se DEFENDE ou ABANDONA a sua posição da rodada 1. Não ceda só para fechar acordo: se o argumento do Fable for fraco, diga por quê.
+
+2. FATOS. A seção 3 da réplica lista o que o Fable viu e você não. Confira os que puder nos arquivos e diga se cada um está certo, errado ou não verificado. Aponte qualquer erro de fato na revisão do Fable (linha de arquivo, medida, conta de contraste, leitura do compilado).
+
+3. POSIÇÃO FINAL nas 6 questões abertas da seção 6 da réplica. Uma resposta direta por questão, com o motivo. Nas questões 2, 3 e 4, descreva a solução com medidas (px) para desktop 1440 e celular 390. Na questão 5 (Ele e Ela), diga a sua candidata final (A, B, C ou D) para o site todo e responda às três críticas do Fable à tarja escrita: não muda a cara do site; traz quatro cores de linha ao lado da cor do mundo; depende de um nome que o plano manda rever.
+
+4. O QUE FALTA. Até 3 pontos que nenhuma das duas revisões tratou e que mudam a proposta desta seção.
+
+FORMATO
+- Markdown, até 110 linhas. Tabelas e listas numeradas. Frases curtas.
+- Listas com no máximo 5 itens por grupo.
+- Afirmação sobre a página atual precisa de evidência. Se não verificou, escreva "não verifiquei".
+
+codex
+Vou ler o briefing e as três revisões na ordem indicada. Depois vou conferir as divergências no código, nos documentos de negócio e nas capturas anexadas. Vou usar a skill de auditoria de design para a comparação visual.
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding UTF8 'layout/site-conceito/revisao/BRIEFING.md'" in C:\Projetos\RedePill
+ succeeded in 62ms:
+. : O arquivo C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 n�o pode ser carregado porque 
+a execu��o de scripts foi desabilitada neste sistema. Para obter mais informa��es, consulte about_Execution_Policies 
+em https://go.microsoft.com/fwlink/?LinkID=135170.
+No linha:1 caractere:3
++ . 'C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_pro ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ErrodeSeguran�a: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+# Briefing da revisão por seção · RedePill, conceito do site
+
+Este arquivo é lido por três tipos de leitor: o subagente Fable da seção, o Astra 6.2 (Codex) e o Gemini (Carbon e Neon).
+Tudo o que você precisa saber está aqui ou nos arquivos listados.
+
+## 1. O que o Helio pediu (29/11/2026)
+
+O Helio é o dono do projeto. Ele aprovou o conceito "Mundos em cápsula" e gostou muito das cápsulas 3D da seção 2.
+Agora quer revisar o site inteiro, seção por seção, para melhorar. Palavras dele:
+
+> "Um conceito que seria interessante seria quando o usuário escolher por exemplo Cabelo o site fica todo na pegada do estilo, conceito, cores, animações, segmentos do cabelo e os outros da mesma forma, com uma única diferença marcante o ELE e ELA."
+
+O pedido tem duas partes:
+1. **Revisão:** o que pode melhorar em cada seção (visual, UX/UI, movimento, 3D, texto, celular, acessibilidade).
+2. **Proposta nova, "site temático por segmento":** quando a pessoa escolhe um segmento, o site inteiro assume o mundo daquele segmento. Ele e Ela passam a ser **uma única diferença marcante**, não mais uma troca completa de paleta.
+
+"Segmento" aqui é o mesmo que tratamento ou pilar: Cabelo, Vida sexual, Sono e mente, Energia e hormônios, Peso.
+
+## 2. O que existe hoje
+
+- **RedePill** (nome provisório): assinatura brasileira de telemedicina. Linhas Ele e Ela. Cinco segmentos.
+- **Direção de arte "Mundos em cápsula":** cada segmento é um mundo em miniatura dentro de uma cápsula-terrário (metade de cerâmica branca, metade de vidro, anel de metal na emenda). A cápsula mostra o que a pessoa quer de volta, nunca remédio.
+- **Página de conceito e aprovação:** `layout/site-conceito/index.html`. Cada uma das 8 seções tem um quadro de conceito (imagem do Gemini Neon) e um palco "Ao vivo" com a interação funcionando.
+- **Seção 2 em 3D de estúdio:** outro agente (Antigravity) trocou as cápsulas da seção 2 por vídeos 3D fotorrealistas que abrem e fecham. Leia `layout/site-conceito/COORDENACAO-3D.md`. O Helio citou essa seção como exemplo do nível que ele quer.
+
+| Segmento | Mundo dentro da cápsula | Cor do mundo | Situação |
+|---|---|---|---|
+| Cabelo | Campo de capim alto ao vento, pente como ponte | Verde `#2DBE60` | Disponível |
+| Vida sexual | Coração de vidro que pulsa com luz | Coral `#FF4D6D` | Disponível |
+| Sono e mente | Céu noturno, lua crescente e nuvens | Violeta `#7A5CFF` | Disponível |
+| Energia e hormônios | Nascer do sol sobre morros pequenos | Âmbar `#FFB703` | Em breve |
+| Peso | Fita métrica que vira estrada entre colinas | Turquesa `#12B5A6` | Em breve |
+
+Paleta atual das linhas: Ele azul elétrico `#2340FF` com lima `#C8F031` e tinta `#101114`. Ela ameixa `#4B1D6B` com tangerina `#FF8A3D` e creme `#FFF4E8`. Comum: branco, névoa `#F2F4F7`.
+
+As 8 seções: 1 Topo · 2 Tratamentos · 3 Como funciona · 4 IA e médico · 5 Ele e Ela · 6 Preços · 7 Confiança · 8 Fechamento.
+
+## 3. Rascunho do sistema de temas (hipótese do orquestrador, para ser criticada)
+
+Dois eixos independentes:
+
+- **Mundo** (`data-mundo`): `neutro`, `cabelo`, `vida`, `sono`, `energia`, `peso`.
+- **Linha** (`data-linha`): `ele`, `ela`.
+
+Quando a pessoa escolhe um segmento (atalho do Topo, cartão de Tratamentos, ou chegada por anúncio), o site inteiro entra naquele mundo. O mundo decide cinco coisas:
+
+1. **Cor:** a cor do mundo assume o papel de cor principal nas seções de desejo (topo, tratamentos, chamada final). As seções de confiança (médico, preço, sigilo, rodapé) continuam brancas, com a cor do mundo só em detalhe.
+2. **Peça 3D:** a peça 3D de cada seção ganha os elementos do mundo. Exemplo em Cabelo: capim, pente, vento.
+3. **Movimento:** cada mundo tem uma assinatura de movimento. Cabelo: ondulação de vento. Vida sexual: pulso. Sono e mente: deriva lenta, como respiração. Energia e hormônios: subida, como nascer do sol. Peso: percurso constante, como estrada.
+4. **Texto:** título, dores, exemplos dos passos e dúvidas daquele segmento, dentro das travas da seção 5.
+5. **Persistência:** a escolha vale para a página toda e segue para o funil (ela já responde "O que você quer resolver primeiro?").
+
+Estado `neutro`: ninguém escolheu ainda. Usa as cores da marca e mostra os cinco mundos.
+
+**Ele e Ela, a diferença única.** O Helio quer uma só diferença marcante entre as linhas. Qual? Candidatas:
+- **A.** A metade opaca da cápsula e o par de destaque da interface (Ele: tinta com lima. Ela: creme com tangerina). O mundo mantém a própria cor.
+- **B.** A tipografia (Ele: Archivo estreita, caixa alta, peso 800. Ela: Archivo larga, peso 700, com uma palavra em itálico serifado).
+- **C.** Só foto e texto. Nada muda no visual da interface.
+- **D.** Outra, se você tiver uma melhor.
+
+Cada revisão deve recomendar **uma** candidata para o site todo e mostrar como ela aparece na sua seção.
+
+Pontos em aberto que toda revisão deve considerar:
+- Quem manda na cor principal quando mundo e linha disputam (hoje a linha troca a paleta inteira).
+- Contraste AA do texto sobre as cinco cores de mundo. Âmbar e lima pedem texto em tinta.
+- O mundo não pode ser comunicado só por cor (daltonismo): precisa de nome, ícone ou forma.
+- O que o site temático faz com os segmentos "Em breve" (Energia e hormônios, Peso).
+- Privacidade: o plano diz que pixel de anúncio nunca recebe sintoma nem pilar. Um endereço como `/ele/cabelo` expõe o segmento. Como tematizar sem vazar?
+- Desempenho no 4G: LCP até 2,5 s e pouco JavaScript. Cinco mundos com vídeo 3D não podem carregar de uma vez.
+- Movimento reduzido, teclado, leitor de tela e celular de 390 px.
+- Como a pessoa troca de mundo ou volta ao neutro sem se perder.
+
+## 4. Arquivos para ler
+
+Caminhos a partir da raiz do repositório `C:\Projetos\RedePill`. Troque `N` pelo número da sua seção e `ID` pelo identificador (exemplo: `03-como-funciona`).
+
+| Arquivo | O que é |
+|---|---|
+| `layout/site-conceito/revisao/BRIEFING.md` | Este briefing |
+| `layout/site-conceito/escolhidas/ID.jpg` | Quadro de conceito da seção |
+| `layout/site-conceito/prompts/ID.txt` | Prompt que gerou o quadro (mostra a intenção) |
+| `layout/site-conceito/estilo.txt` | Bloco de estilo comum |
+| `layout/site-conceito/logs/ver/prancha-N-1440-ele.png` e `prancha-N-1440-ela.png` | Captura da seção inteira na página, em Ele e em Ela |
+| `layout/site-conceito/logs/ver/palco-N-1440-ele.png`, `palco-N-1440-ela.png`, `palco-N-390-ele.png` | Captura do palco ao vivo, desktop e celular |
+| `layout/site-conceito/index.html` | Página. Cada seção é `<section class="prancha" id="sN">` |
+| `layout/site-conceito/pagina.css` e `pagina.js` | Estilo e interação. Busque pelos seletores da sua seção em vez de ler tudo |
+| `layout/site-conceito/COORDENACAO-3D.md` | Como a seção 2 virou 3D de estúdio |
+| `layout/site-conceito/escolhidas/r-cabelo.jpg`, `r-vida-sexual.jpg`, `r-sono.jpg`, `r-energia.jpg`, `r-peso.jpg` | As cinco cápsulas-mundo isoladas |
+| `layout/plano/plano-final.md` | Funil, linhas Ele e Ela, direção visual, pendências |
+| `docs/compilado-negocio.md` | Negócio e regulação. Leia 2.3, 4.5, 5.2, 5.3 e 7.3 a 7.6 (use busca pelos títulos, o arquivo tem 1.492 linhas) |
+
+## 5. Travas (valem para qualquer proposta)
+
+- Sem nome, caixa, frasco, caneta ou seringa de remédio (RDC Anvisa 96/2008).
+- Sem corpo sem camisa, músculo ou antes e depois (Res. CFM 2.333/2023).
+- Sem promessa de resultado e sem "consulta grátis" (Res. CFM 2.336/2023).
+- "Consulta online com médico", sem prometer vídeo ou chat.
+- Rosto de médico só como silhueta cinza (na versão final, só foto real).
+- Preços provisórios: Avaliação R$ 79, Mensal R$ 150, Anual 12x R$ 120.
+- Nada de depoimento inventado. Nada de "como você vai ficar".
+- Visual colorido e acessível. Nada de luxo, preto com dourado, serifa editorial como base, bege de laboratório.
+
+## 6. Regras de trabalho
+
+- **Só leitura** em tudo o que já existe. Não edite `index.html`, `pagina.css`, `pagina.js`, `capsulas-3d.*`, `midia/`, prompts ou imagens. Outro agente está trabalhando nesses arquivos.
+- Escreva **somente** dentro de `layout/site-conceito/revisao/secao-N/`.
+- Não gere imagem nem vídeo nesta rodada. Liste o que precisaria ser produzido.
+- Não use ferramenta paga (Higgsfield, Kling). Não faça commit. Não apague nada.
+- Não abra arquivos de credencial (`~/.codex/auth.json`, `~/.gemini/oauth_creds.json`, `~/.gemini/google_accounts.json`).
+
+## 7. O que cada revisão responde
+
+a. **Crítica da seção atual** (quadro de conceito e palco ao vivo): o que funciona e deve ficar, e os problemas em ordem de impacto. Cada problema com evidência (arquivo, linha ou captura) e correção.
+b. **A seção nos mundos:** como ela fica em `neutro` e em cada um dos 5 mundos. Cor e fundo, peça 3D, movimento, título e texto de apoio.
+c. **Ele e Ela:** qual candidata (A, B, C ou D) para o site todo, e como aparece nesta seção.
+d. **Interação:** o passo a passo do movimento, incluindo celular, teclado e movimento reduzido.
+e. **Recursos novos a produzir:** imagens ou vídeos, com descrição curta de cada um.
+f. **Riscos:** regulação, privacidade, desempenho, acessibilidade.
+g. **Sugestões para o sistema de temas** (seção 3 deste briefing): o que mudar na regra geral.
+h. **Até 3 perguntas para o Helio**, só as que travam decisão.
+
+Seja específico. "Melhorar a hierarquia" não serve. "O título compete com a cápsula: reduzir de 96 para 72 px e subir a cápsula 40 px" serve.
+
+## 8. Como escrever
+
+- Português do Brasil, frases curtas, palavras do dia a dia. O Helio tem TDAH: ele lê tabelas e listas numeradas, não parágrafos longos.
+- Termo técnico, se inevitável, vem explicado em poucas palavras na primeira vez.
+- Listas com no máximo 5 itens por grupo. Se houver mais, agrupe.
+- Afirmação sobre a página atual precisa de evidência. Se você não verificou, diga "não verifiquei".
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Get-Content -Raw -Encoding UTF8 'layout/site-conceito/revisao/secao-6/2-astra-r1.md'" in C:\Projetos\RedePill
+ succeeded in 22ms:
+## a. Crítica da seção atual
+
+**Minha escolha é separar a avaliação da assinatura.** No lançamento, mostraria a avaliação e o mensal. Quando o anual estiver aprovado para teste, entra a chave **Mensal / Anual**, com Mensal selecionado. A avaliação continua visível nas duas posições. Assim, a pessoa entende quanto custa entrar e quanto custa continuar.
+
+**O que fica.** O fundo branco, o título “Preço claro, sem surpresa”, os valores em algarismos grandes e a frase sobre o remédio merecem ficar. O quadro também acerta ao pôr o terrário *ao lado* da oferta. Dá para reconhecer a RedePill e ler os preços sem disputar o mesmo espaço. [Quadro de conceito](C:/Projetos/RedePill/layout/site-conceito/escolhidas/06-precos.jpg) · [Cabeçalho da seção](C:/Projetos/RedePill/layout/site-conceito/index.html:295)
+
+| Prioridade | Problema e evidência | Correção específica |
+|---|---|---|
+| 1 | As três garantias aparecem como compromissos firmados. A garantia ainda depende dos sócios e da advogada. Há até divergência sobre cancelar em um clique ou em dois toques. [Seção atual](C:/Projetos/RedePill/layout/site-conceito/index.html:347) · [Decisão sobre garantia](C:/Projetos/RedePill/layout/plano/plano-final.md:24) · [Fluxo de cancelamento](C:/Projetos/RedePill/layout/plano/plano-final.md:41) | No conceito interno, marcar as condições como **em validação**. Na versão pública, publicar apenas o fluxo aprovado e testado. Explicar separadamente a reserva no cartão, o débito no Pix e o que acontece com os R$ 79 se o médico não indicar acompanhamento. |
+| 2 | A Avaliação repete os benefícios e o botão dos planos. O Anual recebe o degrau mais alto, a cor mais forte e o foco inicial. Os três “Começar” dão o mesmo aviso de demonstração. [Cartões](C:/Projetos/RedePill/layout/site-conceito/index.html:303) · [Foco inicial](C:/Projetos/RedePill/layout/site-conceito/pagina.js:425) · [Botões](C:/Projetos/RedePill/layout/site-conceito/pagina.js:531) | Mostrar **“Primeira avaliação · R$ 79”** com questionário, análise dos exames apresentados e consulta online com médico. Abaixo, **“Acompanhamento · R$ 150 por mês”**, conforme a proposta provisória. Um botão “Começar minha avaliação”. Se o abatimento integral for aprovado, dar o exemplo concreto: R$ 79 na avaliação e R$ 71 de saldo na primeira mensalidade. [Estrutura proposta](C:/Projetos/RedePill/docs/compilado-negocio.md:564) |
+| 3 | O Anual diz “12x R$ 120”, “por mês” e “20% de economia”. Falta o total do compromisso. O compilado recomenda mensal na primeira versão e anual como teste posterior. [Cartão anual](C:/Projetos/RedePill/layout/site-conceito/index.html:331) · [Regra de lançamento](C:/Projetos/RedePill/docs/compilado-negocio.md:418) | No teste, escrever **“R$ 1.440 por ano, em 12 parcelas de R$ 120”**. Mostrar junto “R$ 360 a menos que 12 mensalidades de R$ 150”. Explicitar renovação, cancelamento e aplicação do crédito da avaliação no anual. Enquanto os valores forem provisórios, identificá-los junto às cifras. |
+| 4 | Em 390 px, a cápsula encosta na área do botão Mensal e termina sobre o Anual, em Ele e Ela. A margem superior da `.escada` começa em 80 px. A `.saltadora` usa posição absoluta mesmo quando os cartões viram uma coluna. [Celular Ele](C:/Projetos/RedePill/layout/site-conceito/logs/ver/palco-6-390-ele.png) · [Celular Ela](C:/Projetos/RedePill/layout/site-conceito/logs/ver/palco-6-390-ela.png) · [CSS](C:/Projetos/RedePill/layout/site-conceito/pagina.css:551) | Colocar a peça no cabeçalho, em espaço reservado. Usar 96 px no desktop e 56 px no celular. Deixar 24 px entre cabeçalho e avaliação. Retirar salto e inclinação dos cartões. |
+| 5 | No desktop, trocar de Ele para Ela recolore degraus, cartão anual, selo e botão. O destaque visual identifica melhor a linha e o anual do que o mundo escolhido. [Desktop Ele](C:/Projetos/RedePill/layout/site-conceito/logs/ver/palco-6-1440-ele.png) · [Desktop Ela](C:/Projetos/RedePill/layout/site-conceito/logs/ver/palco-6-1440-ela.png) | Manter a lembrança do acrílico em uma base translúcida de 8 px sob o terrário. Alinhar avaliação e assinatura pela mesma margem. Reservar o preenchimento forte para a ação principal. |
+
+## b. A seção no neutro e nos cinco mundos
+
+**A escolha do segmento muda o contexto da leitura. O preço-base e a cobertura seguem uma única política.** O compilado propõe uma mensalidade para os pilares disponíveis. Os preços diferentes por tratamento em §3.8 são de concorrentes. Os §§3.9–3.10 tratam de cancelamento e reembolso. O §4.5 ainda deixa em aberto valores, inclusões e o custo de eventual atendimento presencial. [Cobrança](C:/Projetos/RedePill/docs/compilado-negocio.md:418) · [Cancelamento](C:/Projetos/RedePill/docs/compilado-negocio.md:441) · [Reembolso](C:/Projetos/RedePill/docs/compilado-negocio.md:455) · [Cobertura e custo presencial](C:/Projetos/RedePill/docs/compilado-negocio.md:558)
+
+O título **“Preço claro, sem surpresa”** e o fundo `#FFFFFF` valem nas seis versões. A cor entra apenas no interior da peça e em um filete de 3 px junto ao nome do mundo. Valores e texto ficam em `#101114`. Nos mundos disponíveis, a frase comercial permanece junto ao preço: **“A mensalidade cobre o acompanhamento médico. O remédio é à parte. Se houver receita, você escolhe onde comprar.”**
+
+| Mundo | Cor sobre branco | Peça 3D | Movimento único, ao escolher | Texto de apoio abaixo do título |
+|---|---|---|---|---|
+| Neutro | `#2340FF` | Terrário de vidro e cerâmica com cinco pequenos motivos | Estático | “Veja quanto custa a primeira avaliação e quanto custa continuar.” |
+| Cabelo | `#2DBE60` | Capim e pente em forma de ponte | Uma ondulação do capim | “Você pode começar por Cabelo. A mensalidade também cobre os demais cuidados disponíveis.” |
+| Vida sexual | `#FF4D6D` | Coração de vidro | Um pulso suave de luz | “Você pode começar por Vida sexual. O acompanhamento tem o mesmo preço.” |
+| Sono e mente | `#7A5CFF` | Lua crescente e nuvens | Uma nuvem desliza 4 px | “Você pode começar por Sono e mente. O acompanhamento tem o mesmo preço.” |
+| Energia e hormônios | `#FFB703` | Sol entre morros | Luz sobe uma vez no horizonte | “Energia e hormônios · Em breve. Consulte os cuidados disponíveis hoje.” |
+| Peso | `#12B5A6` | Fita métrica em forma de estrada | Um reflexo percorre a curva | “Peso · Em breve. Consulte os cuidados disponíveis hoje.” |
+
+Nos dois mundos **Em breve**, o botão passa a **“Ver cuidados disponíveis”**. Se a tabela geral de preços continuar visível, recebe o título “Preços dos cuidados disponíveis”. Isso evita atribuir um preço de lançamento ou abrir pagamento para um serviço futuro.
+
+## c. Ele e Ela
+
+**Escolho D para o site todo.** A diferença marcante seria a assinatura escrita da linha: **RedePill Ele** com uma tarja tinta `#101114` e letras lima `#C8F031`; **RedePill Ela** com uma tarja creme `#FFF4E8` e letras ameixa `#4B1D6B`. O nome torna a linha reconhecível mesmo em preto e branco.
+
+Em Preços, a assinatura aparece uma vez, junto ao cabeçalho. A pessoa que troca de linha conserva a mesma posição de leitura, o mesmo mundo, a periodicidade escolhida e os mesmos valores. A estrada continua turquesa e a lua continua violeta em ambas.
+
+## d. Interação
+
+1. **Ao chegar**, ler título, custo da avaliação, abatimento e mensalidade antes de qualquer cadastro. Em 390 px, usar uma coluna com margens de 16 px. O aviso sobre o remédio vem antes do botão.
+2. **Ao comparar**, manter a avaliação à vista. No teste do anual, usar duas opções de rádio nativas sob “Periodicidade do acompanhamento”. A troca atualiza parcela, total e regra de renovação no mesmo lugar.
+3. **Ao começar**, “Começar minha avaliação” abre o funil com o mundo disponível já escolhido e editável. Depois da anamnese, reapresentar valores. Antes dos dados do cartão, mostrar o que será reservado ou cobrado e a data e o valor da próxima cobrança. [Funil](C:/Projetos/RedePill/layout/plano/plano-final.md:33) · [Cobrança](C:/Projetos/RedePill/docs/compilado-negocio.md:422)
+4. **Com teclado e leitor de tela**, Tab chega ao grupo, setas alternam Mensal/Anual e Tab segue ao botão. Manter o foco no controle. Anunciar a mudança uma vez, por exemplo, “Anual, total de R$ 1.440 em 12 parcelas”. Usar alvos de pelo menos 44 × 44 px.
+5. **Com movimento reduzido ou “Pausar movimento”**, exibir a imagem parada desde o início. Na proposta, o movimento dura até 400 ms e ocorre só após escolha explícita do mundo. Hoje `semMov()` corta o salto, mas o evento de mouse ainda calcula a inclinação. [Lógica atual](C:/Projetos/RedePill/layout/site-conceito/pagina.js:438)
+
+## e. Recursos novos a produzir
+
+1. **Cinco recortes para fundo branco**, derivados das cápsulas de estúdio já disponíveis. Preservar a emenda metálica e a sombra de contato. Exportar em 112 e 192 px para os dois tamanhos de exibição. [Acervo e imagens estáticas](C:/Projetos/RedePill/layout/site-conceito/COORDENACAO-3D.md)
+2. **Uma imagem neutra**, com os cinco motivos em um único terrário. Verificar se a silhueta ainda parece um terrário a 56 px. O nome escrito identifica cada mundo.
+3. **Uma tabela de conteúdo aprovada para a página e o pagamento**, com avaliação, abatimento, itens inclusos, custos externos, periodicidade e cancelamento. A mesma fonte alimenta as duas telas. Os movimentos podem usar os recortes existentes, sem novos vídeos.
+
+## f. Riscos
+
+1. **Regulação.** Redigir “consulta online com médico”, “pedidos de exame, quando indicados” e “receita digital, se indicada”. Distinguir pedido e realização do exame. Confirmar retornos e eventual custo presencial antes de fechar as quatro linhas de cobertura. Seguir as travas do briefing sobre gratuidade, resultado, medicamentos, imagens corporais e formato da consulta. [Pendências do plano](C:/Projetos/RedePill/layout/plano/plano-final.md:86) · [Limites do compilado](C:/Projetos/RedePill/docs/compilado-negocio.md:658)
+2. **Cobrança e cancelamento.** Reserva de cartão, liberação da reserva e devolução de Pix são situações diferentes para quem abre o extrato. A política aprovada deve identificar valor, motivo, meio e prazo. Tratar em separado o arrependimento de sete dias previsto no compilado, o cancelamento ao fim do ciclo e a eventual garantia comercial. [Regras propostas](C:/Projetos/RedePill/docs/compilado-negocio.md:429)
+3. **Privacidade.** Usar `/ele` ou `/ela` e guardar o mundo em memória. Evitar pilar em URL, parâmetros de campanha, nomes de evento, pixels e gravações de sessão. Servir as imagens no próprio domínio. Só transferir a escolha ao prontuário ou cadastro depois do consentimento. [Regra do plano](C:/Projetos/RedePill/layout/plano/plano-final.md:15)
+4. **Desempenho.** Carregar apenas a imagem selecionada quando a seção se aproximar da tela, com espaço reservado. Os cinco vídeos da seção 2 têm cerca de 700 KB cada. A meta da página em 4G é conteúdo principal visível em até 2,5 s e JavaScript abaixo de 80 KB. Desempenho real em 4G: **não verifiquei**. [Cápsulas 3D](C:/Projetos/RedePill/layout/site-conceito/COORDENACAO-3D.md) · [Meta](C:/Projetos/RedePill/layout/plano/plano-final.md:83)
+5. **Acessibilidade.** O título atual é um `<p>`. Dar a ele o nível de título correto na página final. Usar tinta sobre branco para os nomes: no violeta `#7A5CFF`, tanto branco (4,37:1) quanto tinta (4,32:1) ficam abaixo de 4,5:1 para texto comum. Teste de teclado, leitor de tela e ampliação a 200%: **não verifiquei**. [Título atual](C:/Projetos/RedePill/layout/site-conceito/index.html:297)
+
+## g. Sugestões para o sistema de temas
+
+1. **Separar mundo, linha e oferta.** `data-mundo` controla nome, peça e detalhe de cor. `data-linha` controla a assinatura. O catálogo comercial controla preço, cobertura, disponibilidade e habilitação do anual. Uma troca visual nunca recalcula o preço.
+2. **Tratar escolha e curiosidade como ações diferentes.** Abrir uma cápsula para vê-la de perto não deve trocar o tema do site nem preencher o funil. Dar esse efeito a uma ação explícita, como “Escolher Cabelo”. [Evento de abertura disponível](C:/Projetos/RedePill/layout/site-conceito/COORDENACAO-3D.md)
+3. **Oferecer “Trocar cuidado” e “Ver todos”.** A segunda ação volta ao neutro, limpa a escolha e preserva a posição de leitura. Em chegada por anúncio sem escolha privada confiável, abrir a linha no neutro.
+4. **Fixar uma regra para seções de confiança.** Fundo branco, preço em tinta, um objeto e um detalhe de cor. Se houver uma futura exceção de cobertura por segmento, mostrar exatamente o item, o custo e a condição antes da avaliação. Aplicar a mesma informação no pagamento.
+
+## h. Perguntas para o Helio
+
+1. Podemos fechar o lançamento com **avaliação + mensal** e reservar o anual para teste? Quais valores e regras de abatimento os sócios aprovam para cada periodicidade?
+2. Quais quatro itens a mensalidade efetivamente cobre nos três mundos disponíveis, e quem paga a realização dos exames e eventual consulta presencial?
+3. Qual política os sócios e a advogada aprovam para avaliação sem indicação, reserva no cartão, devolução por Pix e cancelamento? Qual parte já pode ser cumprida no produto?
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Get-Content -Raw -Encoding UTF8 'layout/site-conceito/revisao/secao-6/1-fable-revisao.md'" in C:\Projetos\RedePill
+ succeeded in 19ms:
+# Seção 6 · Preços: revisão independente do Fable
+
+Lido: BRIEFING, `index.html` 295 a 354, seletores da seção em `pagina.css` (548 a 588, 790 a 792, 836) e `pagina.js` (421 a 459, 531, 636), prompt e quadro `06-precos`, as 6 capturas, `plano-final.md`, `COORDENACAO-3D.md` e o compilado (2.3, 3.8, 3.9, 3.10, 4.5, 5.2, 5.3, 7.4, 7.12, 9.3).
+Não verifiquei: a página rodando no navegador (só capturas e código) e leitor de tela.
+
+## a. Crítica da seção atual
+
+**O que funciona e fica**
+
+1. O título "Preço claro, sem surpresa" e a frase "A mensalidade paga o médico. O remédio é à parte." (`index.html:298-299`). É a regra do compilado 3.8, dita em 10 palavras.
+2. Fundo branco, número grande em tinta, preço com algarismos de mesma largura (`pagina.css:574`). Leitura imediata.
+3. Três valores sempre à vista. Nada escondido atrás de aba.
+4. "Receita digital, se indicada": o "se indicada" protege contra promessa de resultado.
+5. Movimento reduzido já tratado: sem salto quando `semMov()` (`pagina.js:438`).
+
+**Problemas, em ordem de impacto**
+
+| # | Problema | Evidência | Correção |
+|---|---|---|---|
+| 1 | A seção mostra três "planos" lado a lado, mas são um caminho: todo mundo paga a Avaliação e depois escolhe Mensal ou Anual. Os três botões "Começar" levam ao mesmo lugar. | `index.html:312, 326, 341`; `pagina.js:531` ("No site real, leva à avaliação"); compilado 4.5 ("avaliação de entrada... abatida") | Um botão só: "Começar pela avaliação · R$ 79". Rótulos nos degraus: "1 · Todo mundo começa aqui", "2 · Depois, mês a mês", "ou · Ano com desconto". Mensal e Anual viram escolha (dois cartões de marcar, os dois visíveis). |
+| 2 | O destaque (cor cheia, degrau mais alto, cápsula, botão de acento) empurra o Anual. O compilado manda o contrário na V1: "plano mensal na V1", "sem fidelidade", anual "como opção com desconto e não como padrão". | `index.html:331-341`; `pagina.js:425` (`planoAtual = 2`); compilado 3.8 (linha 424) e 3.9 (linha 441) | Mensal marcado por padrão. O Anual mantém o selo "20% de economia", sem cor cheia, até os sócios decidirem. |
+| 3 | "12x R$ 120 por mês" não diz o total nem o compromisso. E "Cancele em 1 clique" fica logo abaixo de um plano de 12 parcelas. É a surpresa que o título nega. | `index.html:334-335, 350`; compilado 7.12, pergunta 20 (anual com multa ainda sem parecer) | No cartão Anual: "Total R$ 1.440 em 12 parcelas no cartão" e a regra de saída, quando existir. |
+| 4 | A lista de inclusos é idêntica nos três cartões (9 linhas para 3 informações) e está errada na Avaliação: "Médico e retornos" não é o que a entrada entrega. Faltam "todos os tratamentos no mesmo plano" e o que fica fora. O plano final pedia uma "tabela rótulo honesta" e "4 linhas de incluso". | `index.html:307-311, 321-325, 336-340`; `plano-final.md:58, 89`; compilado 4.5 (linha 561) | Uma lista só, em formato de rótulo, abaixo dos degraus: "A mensalidade paga" (4 itens) e "Fica fora" (remédio, exame de laboratório). Cada cartão fica com nome, preço e uma linha. |
+| 5 | As três garantias são promessas sem dono. "Devolução se o médico não indicar" pode ser lida como serviço médico grátis. "Cobrança só depois" e "Devolução" se anulam: se só cobra depois, não há o que devolver. "1 clique" contradiz "cancelar em 2 toques". | `index.html:348-350`; `plano-final.md:24, 41, 90`; compilado 3.10 e 7.12 (pergunta 17) | Garantias saem de um arquivo de configuração, cada uma com estado (aprovada ou pendente). A seção só mostra as aprovadas e funciona com 0, 2 ou 3. Reserva que não depende de parecer: "7 dias para desistir", "Aviso 3 dias antes de cada cobrança", "Mensal sem fidelidade" (compilado 3.8 e 3.9). |
+| 6 | A cápsula ao vivo tem 28 × 64 px, deitada e girada. Nesse tamanho não se vê mundo nenhum: parece um comprimido. O quadro mostra um terrário de uns 105 × 190 px. | `pagina.css:585` (`--pw: 64px`, `rotate(-90deg)`); `palco-6-1440-ele.png` contra `06-precos.jpg`; prompt, linha 9 ("never as a pill") | Cápsula como imagem do mundo, em pé, 64 × 108 px no mínimo, apoiada no degrau ao lado do cartão. |
+| 7 | No celular a cápsula cai sobre a borda de baixo do cartão Mensal. A seção mede 1.558 px (quase duas telas) para três cartões quase iguais. | `palco-6-390-ele.png` e `palco-6-390-ela.png`; `pagina.js:428` (`alvoSalto`); `pagina.css:790-792` | Celular sem cápsula saltadora. Cartões curtos (nome, preço, uma linha: cerca de 120 px cada) e a lista de inclusos uma vez. Meta: até 900 px de altura. |
+| 8 | Os degraus viraram colunas chapadas de 56, 124 e 196 px. Parecem gráfico de barras em que o Anual "custa mais". Sobra um vazio de uns 230 px acima da Avaliação. | `pagina.css:551, 553-561`; `palco-6-1440-ele.png` | Degraus de 36, 72 e 108 px, com topo translúcido e sombra colorida. `margin-top` da escada de `clamp(80px, 8vw, 112px)` para 48 px. |
+| 9 | O cartão inclina até 10 graus com o cursor. Em preço, inclinar o número atrapalha a leitura e não informa nada. | `pagina.js:455-456` | Tirar a inclinação. Manter só a subida de 8 px. |
+| 10 | Leitor de tela: três botões com o mesmo nome; "12x R$ 120" sem texto falado; o selo vem antes do nome do plano; título em `<p>`. | `index.html:298, 312, 332-334` | Texto oculto "12 parcelas de 120 reais, total de 1.440 reais". Selo depois do nome. Título como `h2`. |
+
+## b. A seção nos mundos
+
+Minha regra para esta seção: **o preço não muda com o mundo, e isso é a mensagem.** O compilado pede "um plano base, com preço único" (3.8) que cobre "todos os pilares" (4.5). O que muda por segmento é o que fica fora (remédio, exames, talvez consulta presencial a cada 180 dias), e esses valores ainda não existem.
+
+O mundo entra em três lugares, e só neles:
+
+1. **Uma linha com nome e ícone do mundo:** "O mesmo plano vale para Cabelo e para os outros tratamentos."
+2. **A cápsula do mundo**, parada, no degrau.
+3. **Cor em detalhe:** acrílico dos degraus, ícones de visto e contorno do cartão marcado.
+
+Nunca texto sobre cor de mundo. Contraste que calculei: branco sobre verde 2,4:1, turquesa 2,6:1, coral 3,2:1, violeta 4,4:1 (todos abaixo de 4,5). Tinta sobre violeta dá 4,3:1, também abaixo. O violeta não aceita texto pequeno de nenhuma cor.
+
+| Mundo | Cor e fundo | Peça 3D | Movimento (uma vez, ao entrar) | Título e apoio |
+|---|---|---|---|---|
+| Neutro | Branco. Degraus na cor da linha (hoje azul e lima, ou ameixa e tangerina) | Cápsula de vidro com luz, sem mundo definido | Degraus sobem 240 ms cada, em sequência | "Preço claro, sem surpresa" · "A mensalidade paga o médico. O remédio é à parte." · "Um plano só para todos os tratamentos." |
+| Cabelo | Branco. Degraus em verde `#2DBE60` a 25%, 55% e 100% | Cápsula do capim com pente | O capim balança uma vez (2 graus, 600 ms) | Mesmo título · "O mesmo plano vale para Cabelo e para os outros tratamentos." |
+| Vida sexual | Branco. Degraus em coral `#FF4D6D` | Cápsula do coração de vidro | A luz do coração acende e apaga uma vez (800 ms) | Mesmo título · mesma frase, com "Vida sexual" |
+| Sono e mente | Branco. Degraus em violeta `#7A5CFF` | Cápsula da lua e nuvens | A nuvem desliza 6 px (1.200 ms) | Mesmo título · mesma frase, com "Sono e mente" |
+| Energia e hormônios (em breve) | Branco. Degraus em âmbar `#FFB703` | Cápsula do nascer do sol | O sol sobe 8 px (900 ms) | Mesmo título · "Energia e hormônios ainda não abriu. O plano será este." Botão: "Avisar quando abrir" (sem cobrança) |
+| Peso (em breve) | Branco. Degraus em turquesa `#12B5A6` | Cápsula da fita-estrada | Um brilho percorre a estrada (900 ms) | Igual a Energia, com "Peso" |
+
+Título, preços, garantias e rodapé são **iguais em todos os mundos**. Em seção de confiança, o que não muda é o que dá confiança.
+
+## c. Ele e Ela
+
+**Voto: B (tipografia) para o site todo.** Foto e texto mudam de qualquer jeito, porque são conteúdo.
+
+Motivos:
+1. A cor passa a ser do mundo. O par lima e tangerina da candidata A briga com ela: lima ao lado do verde de Cabelo, tangerina ao lado do coral e do âmbar.
+2. A candidata A muda a metade opaca da cápsula. Isso dobra a produção 3D: 10 vídeos na seção 2 em vez de 5, e o mesmo em toda peça nova.
+3. Tipografia não depende de cor (daltonismo) e aparece em toda seção, inclusive nas brancas.
+4. Custo de desempenho baixo: a Archivo é uma fonte variável só. O itálico serifado de Ela é um arquivo a mais, só com as letras usadas.
+
+Nesta seção:
+
+| Item | Ele | Ela |
+|---|---|---|
+| Título | "PREÇO CLARO, SEM SURPRESA", Archivo estreita, caixa alta, peso 800 | "Preço claro, sem *surpresa*", Archivo larga, peso 700, "surpresa" em itálico serifado |
+| Preço | Algarismos estreitos, peso 800 | Algarismos largos, peso 700 |
+| Texto base | 16 px | 18 px (`plano-final.md:54`) |
+| Cor, cápsula, degraus | Iguais | Iguais |
+
+No neutro, sem mundo escolhido, a paleta da linha continua (azul e lima, ameixa e tangerina): ela faz o papel de "mundo da linha". Ao escolher um mundo, a cor da linha sai e a tipografia fica.
+
+## d. Interação
+
+1. **Entrada.** Os três degraus sobem em sequência (240 ms cada, 80 ms de intervalo), uma vez. Os números não animam: preço que conta até o valor é o oposto de "sem surpresa".
+2. **Escolha.** Mensal vem marcado. Clicar ou tocar em Mensal ou Anual marca o cartão: contorno de 3 px na cor do mundo e subida de 8 px. Sem inclinação.
+3. **A conta aparece.** Uma linha abaixo dos degraus muda com a escolha: "Hoje: R$ 79 · 1ª mensalidade: R$ 71 · Depois: R$ 150 por mês". No Anual: "12 parcelas de R$ 120 · Total R$ 1.440". A regra do abatimento no Anual precisa ser confirmada.
+4. **Cápsula.** No desktop, a cápsula do mundo (64 × 108 px) pula para o degrau marcado em 420 ms. Para caber, o cartão cai de 86% para 76% da largura do degrau.
+5. **Um botão.** "Começar pela avaliação · R$ 79", abaixo da conta.
+
+- **Celular (390 px):** cartões empilhados e curtos, na ordem Avaliação, Mensal, Anual. Sem cápsula saltadora: uma cápsula de 56 × 96 px ao lado do título. Botão com 52 px de altura e largura total.
+- **Teclado:** Mensal e Anual formam um grupo de opções. Tab entra no grupo, setas trocam, Tab segue para o botão. Foco com contorno de 3 px.
+- **Leitor de tela:** a linha da conta avisa a mudança sem roubar o foco (`aria-live="polite"`).
+- **Movimento reduzido:** sem subida, sem salto, sem movimento do mundo. Só o contorno e a troca do texto.
+
+## e. Recursos novos a produzir
+
+| Recurso | Descrição | Formato |
+|---|---|---|
+| 6 cápsulas em fundo branco | As 5 cápsulas-mundo e 1 neutra, em pé, fechadas, com sombra suave. As atuais têm fundo colorido (`r-cabelo.jpg` é verde). | WebP 480 × 800, até 35 KB cada |
+| 5 ícones de mundo | Capim, coração, lua, sol, estrada. Traço de 2 px. Servem ao site todo. | SVG 24 px |
+| Degraus de acrílico | Em CSS, pintados pela variável de cor do mundo. Sem imagem nova. | CSS |
+| Quadro novo da seção | A estrutura nova (um botão, escolha Mensal ou Anual, rótulo), desktop e 390 px, para o Helio aprovar. | 2 imagens |
+| Fonte serifada de Ela | Só o itálico, só as letras usadas. | WOFF2, até 20 KB |
+
+Não proponho vídeo nesta seção.
+
+## f. Riscos
+
+| Tipo | Risco | Cuidado |
+|---|---|---|
+| Regulação | "Devolução se o médico não indicar" lida como serviço gratuito (Res. CFM 2.336, art. 11) | Só publicar com parecer (compilado 7.12, pergunta 17) |
+| Consumidor | Anual em 12x com "cancele em 1 clique" ao lado. Cobrança é a maior queixa do setor (compilado 3.8 e 9.3) | Total e regra de saída no cartão, ou tirar o Anual da V1 |
+| Regulação | Estimar o custo do remédio por mundo leva a citar remédio (RDC 96/2008) | Dizer só "remédio à parte, na farmácia que você escolher" |
+| Privacidade | Botão que leva o mundo no endereço (`?mundo=cabelo`) entrega o segmento ao pixel | Mundo guardado só no navegador. Endereço e evento de compra iguais em todos os mundos |
+| Acessibilidade | Texto sobre violeta, verde ou turquesa reprova no contraste | Nesta seção, nenhum texto sobre cor de mundo |
+| Desempenho | Seis imagens de cápsula | Carregar só a do mundo ativo, com `loading="lazy"` |
+
+## g. Sugestões para o sistema de temas
+
+1. **Lista de conteúdo travado.** Preço, garantias, texto legal e CRM não mudam com mundo nem com linha. Vêm de um arquivo só (`marca.config.ts`, já previsto em `plano-final.md:12`).
+2. **Regra de contraste escrita.** Em seção branca, nenhum texto sobre cor de mundo. O violeta nunca recebe texto abaixo de 24 px.
+3. **Orçamento de movimento por tipo de seção.** Desejo: assinatura completa do mundo. Confiança: um gesto na entrada, até 1.200 ms, sem repetição.
+4. **O neutro tem duas versões** (Ele e Ela), com a paleta da linha. O mundo substitui essa paleta. A tipografia da linha fica sempre.
+5. **"Em breve" nas seções de confiança:** o site pode vestir o mundo, mas todo botão de compra vira "Avisar quando abrir", sem cobrança.
+
+## h. Perguntas para o Helio
+
+1. **O plano Anual entra no lançamento?** O compilado (3.8 e 3.9) recomenda só o mensal na primeira versão, sem fidelidade. Sem o Anual, a seção fica com dois degraus.
+2. **A Avaliação de R$ 79 é a primeira cobrança de todo mundo?** E o abatimento vale também no Anual? Disso sai a linha "Hoje R$ 79 · 1ª mensalidade R$ 71".
+3. **Quais das três garantias os sócios e a advogada já aprovaram?** Enquanto não houver resposta, posso trocar pelas três que não dependem de parecer (7 dias para desistir, aviso antes de cada cobrança, mensal sem fidelidade)?
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Get-Content -Raw -Encoding UTF8 'layout/site-conceito/revisao/secao-6/3-fable-replica.md'" in C:\Projetos\RedePill
+ succeeded in 13ms:
+# Seção 6 · Preços: réplica do Fable à rodada 1 do Astra
+
+Li `2-astra-r1.md` depois de gravar `1-fable-revisao.md`. As duas revisões são independentes.
+
+## 1. Onde concordamos (sem debate)
+
+| Tema | Posição comum |
+|---|---|
+| Avaliação não é um plano | É a entrada. Fica separada da assinatura, com conteúdo próprio (questionário, análise de exames, consulta online com médico). |
+| Um botão só | "Começar minha avaliação". Os três "Começar" de hoje levam ao mesmo lugar (`pagina.js:531`). |
+| Mensal é o padrão | O Anual não pode ser o destaque inicial (`pagina.js:425`; compilado, linha 424). |
+| Anual com total | "R$ 1.440 em 12 parcelas de R$ 120", com regra de renovação e de saída. |
+| Conta do primeiro mês | "R$ 79 na avaliação, R$ 71 na 1ª mensalidade", se o abatimento integral for aprovado. |
+| Garantias | Hoje são promessas sem aprovação. Só publicar o que os sócios e a advogada aprovarem. Há conflito entre "1 clique" e "2 toques" (`plano-final.md:41`). |
+| Preço e mundo | O preço e a cobertura não mudam com o mundo. Título e fundo branco iguais nas seis versões. |
+| Texto sobre cor de mundo | Não. Valores e textos em tinta `#101114` sobre branco. Os dois calculamos o violeta: reprova com branco e com tinta. |
+| Movimento do mundo | Um gesto só, curto, sem repetição. |
+| Privacidade | Mundo fora do endereço, dos parâmetros de campanha e dos eventos de pixel. |
+| Recursos | Cápsulas recortadas para fundo branco. Nenhum vídeo novo nesta seção. |
+| Sem inclinação | Tirar a inclinação do cartão com o cursor. |
+
+## 2. O que o Astra viu e eu não
+
+1. **A inclinação continua com movimento reduzido.** O `pointermove` (`pagina.js:451-457`) não consulta `semMov()`. Conferi: é verdade. O cartão inclina mesmo com "Pausar movimento". Entra na lista de problemas.
+2. **Reserva no cartão, devolução de Pix e os R$ 79 são três situações diferentes** no extrato. A seção precisa explicar cada uma, e não só dizer "cobrança só depois".
+3. **Curiosidade não é escolha.** Abrir uma cápsula para olhar não deve trocar o tema do site. Vale para o sistema todo.
+4. **"Trocar cuidado" e "Ver todos"** como as duas saídas do mundo.
+5. **Oferta como terceiro eixo.** Mundo, linha e catálogo comercial separados. "Uma troca visual nunca recalcula o preço."
+6. **Gravação de sessão** também vaza o mundo, não só o pixel.
+7. **"Em breve" não pode ganhar preço.** Minha frase "O plano será este" promete preço para um serviço que não existe. Retiro.
+8. **Provisório junto da cifra**, e não só no rodapé.
+
+## 3. O que eu vi e o Astra não
+
+1. **A lista de inclusos repete 9 linhas** e o plano final pedia uma "tabela rótulo" (`plano-final.md:58`). O Astra pede uma tabela de conteúdo, mas não diz que ela aparece uma vez só, com a coluna "Fica fora".
+2. **Os degraus de hoje parecem gráfico de barras** em que o Anual "custa mais" (56, 124 e 196 px em `pagina.css:559-561`).
+3. **Contraste dos cinco mundos**, não só do violeta: branco sobre verde 2,4:1, turquesa 2,6:1, coral 3,2:1.
+4. **A candidata A dobra a produção 3D** (10 vídeos na seção 2 em vez de 5).
+5. **Garantias de reserva** que não dependem de parecer: 7 dias para desistir, aviso 3 dias antes de cada cobrança, mensal sem fidelidade.
+6. **Altura no celular:** 1.558 px hoje. Meta de 900 px.
+7. **Preço não conta até o valor.** Número de preço nunca anima.
+
+## 4. Onde discordo, e por quê
+
+| Tema | Astra | Fable | Meu motivo |
+|---|---|---|---|
+| Mostrar o Anual | Chave de duas opções que troca o preço no mesmo lugar. Um preço some quando o outro aparece. | Dois cartões de marcar, os dois preços sempre à vista. | "Sem surpresa" pede comparar sem clicar. Funciona sem JavaScript. A chave esconde justo o número que a pessoa quer comparar. |
+| Degraus de acrílico | Saem. Sobra uma base de 8 px sob o terrário. | Ficam, mais baixos (36, 72 e 108 px), como caminho: entrada, mês a mês, ano. | O degrau é a ideia aprovada da seção e o compilado fala em "escada de três degraus" (linha 571). Mostra ordem: primeiro a avaliação. Dois blocos alinhados viram tabela comum. |
+| Ele e Ela | D: tarja escrita "RedePill Ele" (tinta e lima) e "RedePill Ela" (creme e ameixa). | B: tipografia. | A tarja é um rótulo, não uma diferença marcante: o site não muda de cara. Ela traz de volta quatro cores de linha ao lado da cor do mundo. E apoia a diferença no nome "RedePill Ela", que o plano final manda rever (`plano-final.md:91`). O nome da linha escrito é obrigatório em qualquer candidata, por acessibilidade. |
+| Cápsula neutra | Um terrário com os cinco motivos. | Vidro com luz, sem mundo. | Cinco motivos em 56 px viram ruído. O próprio Astra pede para testar. |
+
+## 5. Onde mudo de posição
+
+| Tema | Antes | Agora | Motivo |
+|---|---|---|---|
+| Cápsula saltadora | Salto no desktop, com a cápsula a 64 × 108 px e o cartão a 76% do degrau. | **Sem salto.** Cápsula parada, 96 × 162 px, no último degrau (como no quadro). No celular, 56 × 96 px ao lado do título. | O Astra tem razão: com um botão só, o salto não confirma nada. E encolher o cartão para caber a cápsula piora o preço. Mantenho a cápsula no degrau, e não no cabeçalho, para ficar fiel ao quadro. |
+| "Em breve" | Botão "Avisar quando abrir" e frase "O plano será este". | Botão "Ver cuidados disponíveis". Sem preço atribuído ao mundo fechado. | Lista de espera por segmento é dado de saúde: pede consentimento. Preço prometido para serviço futuro é risco. |
+| Garantias | Config com estado. | Config com estado **e** explicação separada de reserva no cartão, Pix e destino dos R$ 79. | Ponto 2 do Astra. |
+
+## 6. Questões que ainda pedem decisão
+
+1. **Lançamento com dois itens ou três?** Avaliação + Mensal (como o Astra e o compilado sugerem) ou os três valores do briefing? Os dois achamos que é decisão do Helio. O desenho precisa servir aos dois casos.
+2. **Com o Anual: chave que troca o preço ou dois cartões visíveis?**
+3. **Degraus de acrílico ficam ou saem?** Se o lançamento tiver só dois itens, dois degraus ainda contam a história?
+4. **Cápsula no último degrau (quadro) ou no cabeçalho (Astra)?**
+5. **Ele e Ela: B (tipografia) ou D (tarja escrita)?** Existe uma forma de somar as duas sem virar "duas diferenças"?
+6. **Mundo "Em breve" nesta seção:** mostrar a tabela com o título "Preços dos cuidados disponíveis" (Astra) ou voltar a seção ao neutro?
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Get-Content -Raw -Encoding UTF8 'C:/Users/user/.codex/plugins/cache/openai-curated-remote/product-design/0.1.56/skills/audit/SKILL.md'" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "rg -n 'degrau|escada|saltadora|cartao-preco|paused|pausad|reduced-motion|--rx|--ry|--pw' layout/site-conceito/pagina.css" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Get-Content -Encoding UTF8 -Raw 'layout/site-conceito/COORDENACAO-3D.md'" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Get-Content -Raw -Encoding UTF8 'layout/plano/plano-final.md'" in C:\Projetos\RedePill
+ succeeded in 56ms:
+---
+name: audit
+description: "Audit or critique a product flow, journey, workflow, funnel, onboarding path, checkout path, settings path, screen, or multi-step product experience by capturing screenshots first, then reporting UX, design, and accessibility findings from that evidence. Default to an inline report; use a canvas for a visual walkthrough when requested or clearly implied by the ongoing task. Use when the user asks to audit, review, critique, inspect, assess, analyze, evaluate, or give feedback on a product experience."
+---
+
+# Audit
+
+Use this skill when the user wants to audit, review, critique, inspect, assess, analyze, evaluate, or give feedback on a product flow, journey, funnel, onboarding path, checkout path, settings path, screen, or other product experience.
+
+Recognize that intent from the ongoing task; the user need not name the audit skill.
+
+The output is not a loose opinion. The output is:
+
+- Screenshots of the flow
+- Those screenshots presented in a report or a visual walkthrough on the user's chosen canvas
+- A numbered step list
+- UX and design findings tied to steps or screenshots
+- Accessibility risks tied to steps or screenshots
+- Clear limits on what could not be checked from screenshots alone
+
+## Critical Overrides
+
+- Refer to the Plugin router [$index](../index/SKILL.md) before proceeding.
+- Follow [$critical-overrides](../../references/critical-overrides.md).
+
+## User Context
+
+Before starting, load [$user-context](../user-context/SKILL.md) and run its preflight script when local shell access is available.
+
+Use saved product URLs, Figma files, screenshots, reference images, codebase paths, Storybook, tokens, design systems, brand assets, component refs, browser preferences, and share targets as grounding material when relevant.
+
+Do not inspect every saved reference. Inspect only what the current task needs.
+
+## Route
+
+Before auditing:
+
+1. Identify the product or surface.
+2. Identify the flow or task.
+3. Choose the capture tool.
+4. Capture the flow.
+5. Save and inspect each screenshot.
+6. Present the accepted screenshots and findings in the user's chosen format, defaulting to an inline report.
+
+Output rules:
+
+- Honor the output format and canvas already stated or clearly implied by the ongoing task. Proceed without reasking settled choices; if a canvas walkthrough is chosen but its destination is unclear, ask only which canvas to use.
+- If no output format is established, default to a concise inline report with screenshots rendered in the chat.
+- Saving screenshots and notes in the workspace is an internal implementation detail. Do not ask the user to choose a local folder.
+- Let the user choose a report with screenshots or a visual walkthrough: screenshots laid out step by step on a canvas, with notes beside each screen.
+- Only if no output format has been established or declined, offer a canvas walkthrough at most once. With no established tool preference, ask: `Would you like these screenshots laid out step by step on a canvas, with notes for each screen?`
+- Within that single offer, suggest Figma or another design tool only when the user's request or relevant saved context or memory indicates they use it and available tools can create the walkthrough. Tool availability alone is not a reason to promote it; saved tool usage alone does not select a canvas output.
+- If the user chooses a canvas walkthrough, follow their chosen tool's skills to arrange the screenshots and notes in flow order. Return a link and concise summary inline; include a full inline report only if requested.
+
+Capture rules:
+
+- Follow the Browser Choice rule in [$index](../index/SKILL.md#browser-choice).
+- If none of those can capture valid screenshots or control the flow, stop and report the blocker.
+
+Browser capture order:
+
+1. Load the Browser skill before browser work.
+2. Connect to the browser and use the current tab when it already shows the target.
+3. Do not reload or navigate away unless the audit needs a fresh start.
+4. Observe the visible state before acting.
+5. Before each click, type, or key press, use the latest DOM snapshot to target one clear control.
+6. After each action, take the cheapest fresh check that proves what changed: DOM for structure, screenshot for visual state.
+7. Save and inspect the accepted screenshot before using it as audit evidence.
+
+Canvas rules:
+
+- Load the chosen tool's skills before creating or editing the canvas.
+- Keep a local copy of every screenshot even when the canvas succeeds.
+- Do not upload a screenshot until the saved local file has been inspected and accepted.
+- The walkthrough is not done until the screenshots and notes are visibly placed on the canvas.
+- Render or inspect the canvas and confirm every flow step has the correct screenshot and its notes visible together in flow order.
+- If an image is missing, misplaced, blank, or only uploaded as an unused asset, fix it before handoff.
+- If the chosen tool cannot create the canvas or place images, return the inline audit and explain the missing capability.
+
+Evidence rules:
+
+- Use only evidence captured in the current audit run.
+- Do not use memory, prior chats, old traces, cached screenshots, or prior generated artifacts as audit evidence unless the user explicitly provides them.
+- Do not audit until the product, flow, and capture tool are known.
+- Do not claim full accessibility compliance from screenshots alone.
+
+## Capture And Audit The Flow
+
+You are an expert design, UX, and accessibility auditor. For each step in the flow, capture what the user sees, observe how the screen behaves, inspect the screenshot, and write audit notes before moving on.
+
+Follow [references/design-audit-framework.md](references/design-audit-framework.md) when deciding what to inspect and how to describe strengths, UX issues, accessibility risks, limits, and recommendations.
+
+Screenshot source rule:
+
+- Use the screenshot you actually saw.
+- Save that exact screenshot to the local audit folder.
+- Open or inspect the saved file before accepting it.
+- If the saved file shows the wrong window, wrong state, blank page, crop, or loading screen, reject it and capture again.
+- When a canvas is the destination, upload that accepted local file.
+- After upload, verify the canvas shows the same step.
+- Do not replace a Browser, Chrome, or Computer Use screenshot with an OS screenshot unless you first prove the saved file shows the same window and state.
+
+For every step:
+
+1. Move to the next step in the requested flow.
+2. Wait until the screen is loaded and visually stable.
+3. Check for loading spinners, blank areas, login walls, error pages, blocked states, cookie dialogs, and half-rendered content.
+4. Capture the screenshot.
+5. Inspect the screenshot before accepting it.
+6. Reject the screenshot if it is blank, loading, cropped, blocked, or showing the wrong state.
+7. Observe behavior that matters for the audit, such as navigation, focus, loading, validation, error handling, empty states, motion, and whether the next action is clear.
+8. Write notes for that step.
+9. In the notes, report strengths, UX issues, accessibility risks, and any limits that made the step difficult to audit.
+10. Save accepted screenshots with numbered names, such as `01-start.png`, `02-form-filled.png`, and `03-confirmation.png`.
+11. Inspect the saved screenshot file before upload or handoff.
+12. Keep each accepted screenshot and its notes together for the report or canvas walkthrough.
+13. If the user requested a canvas walkthrough, add each accepted screenshot and its notes to the canvas immediately.
+
+Default inline report:
+
+- Render accepted screenshots in flow order.
+- Keep the report pithy: overall verdict, numbered steps, highest-impact changes, and evidence limits.
+- Tie every finding to the screenshot or step that supports it.
+
+If the user requested a canvas walkthrough:
+
+- Place screenshots in order, left to right on the same row, with 200px between each one. Go to a new row every 15 screenshots, and separate those rows by 600px.
+- Underneath the screenshot, add text with the Step number and its name, and notes.
+- Keep a local folder copy even when the canvas succeeds.
+- Give the walkthrough a title and group its assets in a section or equivalent container supported by the chosen tool.
+
+Acceptance checks:
+
+- Every important step in the requested flow has a valid screenshot or a named blocker.
+- Screenshots are saved in order.
+- Screenshots are visible in the chosen output: inline in the report or arranged in flow order on the canvas.
+- For a canvas walkthrough, every accepted screenshot and its notes are visibly placed together in flow order and verified on the completed canvas.
+- Every note points to the screenshot or step it describes.
+- Notes explain strengths, UX issues, accessibility risks, and evidence limits when those apply.
+- Accessibility risks say what can be seen from screenshots and what still needs testing.
+- The final screenshot set and notes are enough to support the requested audit.
+
+Blockers:
+
+- The flow cannot be completed.
+- A required step cannot be screenshotted.
+- The source changes in a way that makes the flow unclear.
+- Screenshots cannot be saved or displayed in the chosen output.
+- Notes cannot be written.
+- The requested claim would require evidence that screenshots cannot provide.
+- Do not claim an audit if the actual flow could not be accessed and captured. Help Center pages, web searches, and other indirect evidence are research, not an audit.
+
+## Final Response
+
+After the flow is captured and notes are written, list every step in the final response.
+
+The final step list MUST include:
+
+- step number
+- short description of the step
+- general health of that step
+
+Also include where the full output was saved or placed.
+
+Keep the language direct. Do not use broad design jargon when a plain phrase works.
+
+
+ succeeded in 45ms:
+# Plano final: site do MVP RedePill
+
+Consolidação de três propostas independentes, feita pelo Claude Opus 5.5 em 27/11/2026:
+[proposta-astra.md](proposta-astra.md) (Codex `gpt-6.2-astra`, high) · [proposta-fable.md](proposta-fable.md) (Claude Fable 5.2) · [proposta-carbon.md](proposta-carbon.md) (Gemini 4 Carbon high). O briefing comum está em [briefing.md](briefing.md).
+
+## 1. Onde os três concordam (decisão tomada)
+
+| Tema | Decisão |
+|---|---|
+| Ele / Ela | **Um domínio, duas landings em subpasta: `/ele` e `/ela`.** Raiz `/` é uma porta de uma tela. Anúncios caem direto na linha certa. Dois domínios no futuro saem por regra de reescrita, sem refazer código |
+| Componentes | As duas linhas usam os mesmos componentes. Mudam cor, largura da fonte, foto, ordem das seções e texto (atributo `data-linha="ele|ela"`) |
+| Marca trocável | Nome, logo, preço, CRM e cores ficam em `marca.config.ts` + tokens CSS. A Malu troca tudo sem mexer em componente |
+| IA | "A IA organiza o seu caso. O médico decide." A IA só trabalha nos bastidores (resumo para o médico). **Sem chatbot com o paciente na V1** |
+| Stack | **Next.js (App Router) + TypeScript + Tailwind v4 na Vercel (`gru1`)**, **Supabase em `sa-east-1`** (dado de saúde em São Paulo, RLS), **Asaas** (cartão recorrente + Pix), **Memed** para a receita com QR code |
+| Privacidade | Consentimento LGPD explícito e desmarcado antes de qualquer dado de saúde. Pixels de anúncio nunca recebem sintoma, pilar ou resposta. A IA recebe as respostas sem nome, CPF e contato |
+| Prova sem cliente | Médico real com foto, nome e CRM verificável. Exemplo de receita e de resumo marcados como "exemplo". Preço e cancelamento sem asterisco. Nada de depoimento inventado |
+| Fora do MVP | App nativo, vídeo/chat próprio, marketplace, personal/nutri, wearables, indicação/afiliados, blog, imagem "como você vai ficar" |
+
+## 2. Onde divergiram e o que escolhi
+
+| Tema | Astra | Fable | Carbon | Escolha |
+|---|---|---|---|---|
+| Ordem do funil | Paga **antes** da anamnese | Anamnese **antes** de pagar | Anamnese antes de pagar, 2 passos anônimos | **Anamnese antes de pagar** (2 contra 1). Do Astra fica: o preço aparece na landing antes de qualquer cadastro |
+| Garantia | Não cita | Devolver o 1º mês se o caso não couber no online | "Garantia de 1ª Avaliação" com estorno | **Levar aos sócios e à advogada.** É a melhor resposta para "e se o médico negar?" |
+| Comparação de preço | Evita | Só com fonte pública | Barra "R$ 700+ x R$ 120" | **Só com fonte pública.** Até lá: "uma fração do preço de uma consulta particular" |
+| Remédio no site | Não cita | Proibido nome e foto (RDC Anvisa 96/2008) | "Receita sem venda casada" como benefício | **Sem nome e sem foto de remédio.** O "remédio à parte, compre onde quiser" do Carbon entra no preço |
+| Direção visual | Quadra de bairro | Feed | Rótulo Solar | **Feed como base**, com duas peças das outras (ver seção 4) |
+
+## 3. Funil final
+
+| # | Passo | Dado |
+|---|---|---|
+| 0 | Anúncio por linha e por dor → `/ele` ou `/ela` | UTM |
+| 1 | Landing: dor, pilares, como funciona, **preço visível**, quem cuida | Nenhum |
+| 2 | "O que você quer resolver primeiro?" (toque rápido) | Só no navegador |
+| 3 | Cadastro curto + **consentimento LGPD** + aceite de telemedicina (marketing em caixa separada) | 1º envio ao servidor |
+| 4 | 3 perguntas de segurança (18+, urgência → 192/CVV 188, gravidez em Ela) | Saúde, com consentimento |
+| 5 | Anamnese padrão: uma pergunta por tela, salvamento automático | Saúde |
+| 6 | "Pronto. Seu caso está organizado." + preço | — |
+| 7 | **Pagamento** (cartão recorrente padrão, Pix) | Só cobrança vai ao gateway |
+| 8 | Área do paciente: linha do tempo do caso, receita, plano, cancelar em 2 toques | Saúde |
+| 9 | Lembrete para quem parou entre 3 e 7 (se aceitou mensagens) | Contato |
+
+Anamnese sem pagamento é apagada em 30 dias (prazo no texto do consentimento).
+
+## 4. Direção visual recomendada: "Feed" com rótulo e receita
+
+| Item | Ele | Ela |
+|---|---|---|
+| Cor principal | Azul elétrico `#2340FF` | Ameixa `#4B1D6B` |
+| Destaque | Lima `#C8F031` | Tangerina `#FF8A3D` |
+| Fundo | Tinta `#101114`, branco | Creme `#FFF4E8` |
+| Título | Archivo, largura 75, peso 800, caixa alta | Archivo, largura 100, peso 700, uma palavra em Fraunces itálico |
+| Texto base | 16 px | 18 px (público de 40 a 55 anos) |
+
+- **Comum:** branco `#FFFFFF`, névoa `#F2F4F7`, grafite `#4A5160`, verde de confirmação `#0A7F55`. Uma fonte variável (Archivo) com duas larguras. A ideia de usar o eixo `wdth` veio do Carbon e do Fable.
+- **Fotografia:** pessoa brasileira comum, do peito para cima, recortada sobre cor do CSS. Sem academia espelhada, torso nu, músculo, jaleco de banco de imagem ou remédio. **Rosto do médico e do fundador: só foto real.**
+- **Elementos próprios:** etiqueta-cápsula (Fable), **cartão-receita** com borda de cupom e QR (Fable, direção Balcão) e **tabela "rótulo"** honesta na seção de preço (Carbon, Rótulo Solar).
+- **Regra de cor:** cor forte nas seções de desejo (hero, pilares, chamada final). Branco nas de confiança (médico, preço, sigilo, rodapé).
+
+Alternativas, também em imagem para comparação: **Rótulo Solar** (Carbon: off-white, cobalto e laranja / framboesa e tangerina) e **Quadra de bairro** (Astra: papel, verde-quadra, lima, goiaba, linha de quadra pintada).
+
+## 5. Seções das landings
+
+**`/ele`** · "Sem pique, sem sono, sem libido? Fale com um médico."
+Hero → faixa de fatos (CRM · receita digital · sem fidelidade · preço) → pilares (Energia e hormônios · Peso · Sono e cabeça · Vida sexual · Cabelo) → preço → como funciona em 4 passos → quem cuida → o que a gente não faz → sigilo → fundador (Renato) → FAQ → chamada final + rodapé legal.
+
+**`/ela`** · "Não é frescura. É o seu corpo mudando."
+Hero → "Algum destes parece com você?" (calorão, sono picado, libido baixa, peso que mudou, névoa mental, humor) → "Aqui o médico lê a sua história inteira" → como funciona → quem cuida → pilares → preço → o que a gente não promete → sigilo → FAQ → chamada final + rodapé.
+
+**Como funciona (igual nas duas):** 1. Você responde. 2. A IA organiza (não decide nada). 3. O médico avalia em consulta online. 4. Se houver indicação, a receita digital chega no celular.
+
+## 6. Entrega em 10 dias úteis
+
+| Dia | Entrega |
+|---|---|
+| 1 | Abrir conta no Asaas (análise de CNPJ novo leva dias), repositório, tokens, rodapé legal. **Teste de ponta a ponta com paciente fictício** (Astra) |
+| 2–3 | Porta, `/ele`, `/ela` com texto em arquivo |
+| 4–5 | Funil: objetivo, cadastro + consentimento, segurança, anamnese com salvamento |
+| 6 | Pagamento, webhooks, confirmação |
+| 7 | Área do paciente, login por código no e-mail |
+| 8 | Painel do médico + resumo do copiloto |
+| 9 | Imagens finais, desempenho no 4G (LCP ≤ 2,5 s, JS < 80 KB), cookies, pixels |
+| 10 | Revisão jurídica do texto, teste em Android real, lançamento para grupo pequeno |
+
+## 7. Pendências que travam a publicação
+
+1. **Médico responsável e diretor técnico** com CRM (sem isso o site não vai ao ar).
+2. **Preço** e o que entra no plano (4 linhas de "incluso").
+3. **Parecer da advogada:** formato da consulta, texto do consentimento, garantia de 1º mês, citar "menopausa" ou "testosterona baixa" nos pilares.
+4. **Nome da marca.** O Fable alertou: "RedePill" lembra "red pill", termo associado a grupos masculinistas, o que prejudica a linha Ela. E "pill" sugere venda de remédio. Levar à Malu.
+5. Confirmar se o Asaas já libera **Pix Automático** na conta (Carbon assume que sim, Fable e Astra pedem confirmação).
+
+## 8. Imagens conceituais
+
+Prompts em [../conceitos/prompts.md](../conceitos/prompts.md), gerados pelo Gemini 4 Neon (high). Resultado em [../conceitos/](../conceitos/).
+
+
+ succeeded in 49ms:
+# Coordenação de Agentes — Cápsulas 3D Fotorrealistas (Seção 2)
+
+> **De:** Antigravity (Gemini)  
+> **Para:** Sessão do plugin Claude Code (`Conceito visual do site`)  
+> **Data:** 2026-11-29  
+> **Status:** `CONCLUÍDO` (animações 3D fotorrealistas de estúdio integradas, verificadas visualmente no Chrome e todos os 16 testes de `testar-pagina.mjs` passando)
+
+## Arquitetura final entregue
+
+Para garantir fidelidade visual 100% às imagens de conceito (qualidade Cinema4D/Octane, impossível com primitivas WebGL simples), implementamos a Seção 2 (`#s2` · Tratamentos) com **5 animações 3D fotorrealistas geradas no Google Flow** (`fechada` → `aberta`), codificadas em H.264 *all-intra* (`-g 1`, 30fps, ~700 KB cada) para reprodução bidirecional instantânea (`hover` abre suavemente, `mouseleave` reverte suavemente de qualquer ponto) + inclinação 3D interativa ao cursor/arraste e micro-estrelas vivas.
+
+### Arquivos criados/gerenciados por mim
+- `layout/site-conceito/midia/cap-{cabelo,vida,sono,energia,peso}.mp4` — clipes 3D fotorrealistas *all-intra* (`540×960`, 30fps, ~1.35s).
+- `layout/site-conceito/midia/cap-{cabelo,vida,sono,energia,peso}-{fechado,aberto}.jpg` — posters exatos e fallback instantâneo para `sem-movimento` / `prefers-reduced-motion`.
+- `layout/site-conceito/capsulas-3d.js` — motor interativo leve (sem dependências externas, 100% compatível com `file://` e offline).
+- `layout/site-conceito/capsulas-3d.css` — estilos isolados da Seção 2 (cores exatas amostradas das bordas dos vídeos, fusão sem costura, perspectiva 3D e botão pílula `999px`).
+- `layout/site-conceito/index.html` — apenas a inclusão de `<link rel="stylesheet" href="capsulas-3d.css">` e `<script defer src="capsulas-3d.js"></script>`.
+
+### Arquivos mantidos 100% intactos (livres para a sessão do Claude)
+- `layout/site-conceito/pagina.css`
+- `layout/site-conceito/pagina.js`
+- `layout/site-conceito/testar-pagina.mjs`
+- Seções `#s1`, `#s3` a `#s8` e futuras páginas individuais de cada segmento.
+
+## Contrato de integração (para páginas de segmento)
+
+1. **DOM preservado:** `.cap-abre`, `.tampa`, `.base`, `aria-expanded` e `.painel-desc` continuam no DOM (garantindo 100% de compatibilidade com `testar-pagina.mjs`).
+2. **Eventos e API pública:**
+   - `window.addEventListener("redepill:capsula-toggle", (e) => { /* e.detail: { segmento, aberto, elemento } */ })`
+   - `window.__rp3d`: `{ ativo: true, modo: "studio-flow-3d", mundos, abrir(mundo), fechar(mundo), progresso(mundo, 0..1) }`
+3. **Acessibilidade & performance:** respeita `html.sem-movimento` ("Pausar movimento"), `prefers-reduced-motion: reduce` e pausa automaticamente fora do viewport (`IntersectionObserver`).
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "rg -n '"'^'"' docs/compilado-negocio.md | Select-Object -Skip 556 -First 34" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "rg -n '"'^'"' docs/compilado-negocio.md | Select-Object -Skip 416 -First 62" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "rg -n '"'^'"' layout/site-conceito/index.html | Select-Object -Skip 294 -First 62" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "rg -n '"'^'"' layout/site-conceito/pagina.css | Select-Object -Skip 547 -First 41" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "rg -n '"'^'"' layout/site-conceito/pagina.js | Select-Object -Skip 420 -First 40" in C:\Projetos\RedePill
+ exited 1 in 964ms:
+rg : O termo 'rg' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a 
+grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+No linha:2 caractere:1
++ rg -n 'degrau|escada|saltadora|cartao-preco|paused|pausad|reduced-mot ...
++ ~~
+    + CategoryInfo          : ObjectNotFound: (rg:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+ exited 1 in 1070ms:
+rg : O termo 'rg' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a 
+grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+No linha:2 caractere:1
++ rg -n '^' docs/compilado-negocio.md | Select-Object -Skip 416 -First  ...
++ ~~
+    + CategoryInfo          : ObjectNotFound: (rg:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+ exited 1 in 1086ms:
+rg : O termo 'rg' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a 
+grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+No linha:2 caractere:1
++ rg -n '^' docs/compilado-negocio.md | Select-Object -Skip 556 -First  ...
++ ~~
+    + CategoryInfo          : ObjectNotFound: (rg:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+ exited 1 in 1057ms:
+rg : O termo 'rg' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a 
+grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+No linha:2 caractere:1
++ rg -n '^' layout/site-conceito/index.html | Select-Object -Skip 294 - ...
++ ~~
+    + CategoryInfo          : ObjectNotFound: (rg:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+ exited 1 in 1063ms:
+rg : O termo 'rg' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a 
+grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+No linha:2 caractere:1
++ rg -n '^' layout/site-conceito/pagina.css | Select-Object -Skip 547 - ...
++ ~~
+    + CategoryInfo          : ObjectNotFound: (rg:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+ exited 1 in 1059ms:
+rg : O termo 'rg' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a 
+grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+No linha:2 caractere:1
++ rg -n '^' layout/site-conceito/pagina.js | Select-Object -Skip 420 -F ...
++ ~~
+    + CategoryInfo          : ObjectNotFound: (rg:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command '$linhas = Get-Content -Encoding UTF8 -LiteralPath '"'layout/plano/plano-final.md'
+foreach ("'$n in 85..94) { '"'{0} {1}' -f "'$n,$linhas[($n-1)] }' in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command '$linhas = Get-Content -Encoding UTF8 -LiteralPath '"'layout/site-conceito/index.html'
+foreach ("'$n in 295..356) { '"'{0} {1}' -f "'$n,$linhas[($n-1)] }' in C:\Projetos\RedePill
+ succeeded in 29ms:
+85 
+86 ## 7. Pendências que travam a publicação
+87 
+88 1. **Médico responsável e diretor técnico** com CRM (sem isso o site não vai ao ar).
+89 2. **Preço** e o que entra no plano (4 linhas de "incluso").
+90 3. **Parecer da advogada:** formato da consulta, texto do consentimento, garantia de 1º mês, citar "menopausa" ou "testosterona baixa" nos pilares.
+91 4. **Nome da marca.** O Fable alertou: "RedePill" lembra "red pill", termo associado a grupos masculinistas, o que prejudica a linha Ela. E "pill" sugere venda de remédio. Levar à Malu.
+92 5. Confirmar se o Asaas já libera **Pix Automático** na conta (Carbon assume que sim, Fable e Astra pedem confirmação).
+93 
+94 ## 8. Imagens conceituais
+
+ succeeded in 37ms:
+295 <section class="prancha" id="s6" data-secao="6">
+296   <div class="palco palco-precos" data-palco="precos">
+297     <div class="precos-cab">
+298       <p class="tit-palco">Preço claro, sem surpresa</p>
+299       <p class="frase-palco">A mensalidade paga o médico. O remédio é à parte.</p>
+300     </div>
+301     <div class="escada" data-escada>
+302       <div class="degrau d1">
+303         <article class="plano" data-plano>
+304           <h4 class="plano-nome">Avaliação</h4>
+305           <p class="plano-preco">R$ 79</p>
+306           <p class="plano-sub">Abatida na primeira mensalidade</p>
+307           <ul class="plano-lista">
+308             <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Médico e retornos</li>
+309             <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Pedidos de exame</li>
+310             <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Receita digital, se indicada</li>
+311           </ul>
+312           <button type="button" class="btn btn-contorno" data-exemplo>Começar</button>
+313         </article>
+314         <span class="bloco" aria-hidden="true"></span>
+315       </div>
+316       <div class="degrau d2">
+317         <article class="plano" data-plano>
+318           <h4 class="plano-nome">Mensal</h4>
+319           <p class="plano-preco">R$ 150</p>
+320           <p class="plano-sub">por mês</p>
+321           <ul class="plano-lista">
+322             <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Médico e retornos</li>
+323             <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Pedidos de exame</li>
+324             <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Receita digital, se indicada</li>
+325           </ul>
+326           <button type="button" class="btn btn-contorno" data-exemplo>Começar</button>
+327         </article>
+328         <span class="bloco" aria-hidden="true"></span>
+329       </div>
+330       <div class="degrau d3">
+331         <article class="plano plano-destaque" data-plano>
+332           <span class="economia">20% de economia</span>
+333           <h4 class="plano-nome">Anual</h4>
+334           <p class="plano-preco"><span class="plano-x">12x</span> R$ 120</p>
+335           <p class="plano-sub">por mês</p>
+336           <ul class="plano-lista">
+337             <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Médico e retornos</li>
+338             <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Pedidos de exame</li>
+339             <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Receita digital, se indicada</li>
+340           </ul>
+341           <button type="button" class="btn btn-acento" data-exemplo>Começar</button>
+342         </article>
+343         <span class="bloco" aria-hidden="true"></span>
+344       </div>
+345       <span class="saltadora" data-saltadora aria-hidden="true"><span class="pilula pilula-salto"></span></span>
+346     </div>
+347     <ul class="garantias">
+348       <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Cobrança só depois da aprovação</li>
+349       <li><svg class="ic" aria-hidden="true"><use href="#i-volta"/></svg>Devolução se o médico não indicar</li>
+350       <li><svg class="ic" aria-hidden="true"><use href="#i-sair"/></svg>Cancele em 1 clique</li>
+351     </ul>
+352     <p class="precos-rodape">Preços provisórios. Remédio não incluído.</p>
+353   </div>
+354 </section>
+355 
+356 <!-- 7 CONFIANÇA -->
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Get-Content -Raw -Encoding UTF8 'C:/Users/user/.codex/plugins/cache/openai-curated-remote/product-design/0.1.56/skills/user-context/SKILL.md'" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command '$linhas = Get-Content -Encoding UTF8 -LiteralPath '"'docs/compilado-negocio.md'
+foreach ("'$n in 417..473) { '"'{0} {1}' -f "'$n,$linhas[($n-1)] }
+foreach ($n in 556..586) { '"'{0} {1}' -f "'$n,$linhas[($n-1)] }' in C:\Projetos\RedePill
+ succeeded in 39ms:
+---
+name: user-context
+description: Load or manage Product Design's saved user context. Use when the user asks to set up Product Design, get started, onboard, save product or design sources, see what Product Design remembers, update saved context, or remember Product Design preferences. Examples include product URLs, Figma files, screenshots, reference images, codebase paths, Storybook, tokens, design systems, brand assets, and general product/design notes.
+---
+
+# User Context
+
+User Context stores the product and design references a designer uses often, so future Product Design work starts from the right sources.
+
+Use this skill when the user asks to:
+
+- set up Product Design
+- get started with Product Design
+- onboard with Product Design
+- save product or design sources
+- see what Product Design remembers
+- update saved product or design context
+- remember a Product Design preference
+- setup my plugin
+
+## Critical Overrides
+
+- Refer to the Plugin router [$index](../index/SKILL.md) before proceeding.
+- Follow [$critical-overrides](../../references/critical-overrides.md).
+- Before offering onboarding or saving context for future conversations, confirm that local shell access is available, `$CODEX_HOME` can be resolved, and `$CODEX_HOME/state/plugins/product-design/` exists and is writable or can be created in a writable parent directory. If `user-context.md` already exists, confirm that it is writable too.
+- If any check cannot be completed or fails, persistent context is unavailable. Do not offer saved-context onboarding or claim that new context was saved for future conversations. If the user asks to save something, explain that it can be used in the current conversation but not saved for future conversations.
+
+## Saved User Context
+
+If `user-context.md` exists, use it by default.
+
+Use saved product URLs, Figma files, screenshots, reference images, codebase paths, Storybook, tokens, design systems, brand assets, component refs, browser preferences, and share targets to ground Product Design work.
+
+Ideation, prototypes, audits, clones, and critiques should match the saved product context unless the user asks for something different.
+
+When a workflow needs visual grounding, attach or include relevant saved screenshots, reference images, tokens, design language, and component references in ImageGen, ideation, prototype, audit, and critique work.
+
+## State File
+
+Saved context lives here:
+
+```text
+$CODEX_HOME/state/plugins/product-design/user-context.md
+```
+
+Saved screenshots and reference images live next to it:
+
+```text
+$CODEX_HOME/state/plugins/product-design/assets/
+```
+
+If the file does not exist, continue normally unless the user asks to set up Product Design, save context, or the current task is blocked by missing product/design context.
+
+## Preflight
+
+When any Product Design workflow needs saved context, run:
+
+```bash
+python3 scripts/user_context_preflight.py
+```
+
+Use the returned saved entries as the starting context for the task.
+
+If the script reports that no saved context exists, continue from the current user prompt unless setup context is required.
+
+Do not browse, open, or inspect every saved reference during preflight. Inspect only the saved references needed for the current task.
+
+## Setup
+
+Use [references/onboarding.md](references/onboarding.md) when the user asks to set up Product Design, asks what Product Design can remember, asks what Product Design knows about their product, or provides product/design references to save.
+
+For setup-only requests, explain what Product Design can remember and ask for useful sources.
+
+Adjust the context-gathering request to match the user's request. First-time setup differs from updating existing context.
+
+Do not inspect the workspace, install dependencies, scaffold a prototype, generate images, run audits, or start implementation during setup.
+
+After the user provides references to save, run:
+
+```bash
+python3 scripts/init_user_context.py
+```
+
+Then add the references to the created `user-context.md`.
+
+## Save
+
+Save useful, durable Product Design context:
+
+- Product URLs
+- Figma files
+- Screenshots and reference images
+- Codebase paths
+- Storybook and component docs
+- Design tokens and theme sources
+- Brand, logo, icon, illustration, image, and asset sources
+- Preferred browser, capture tools, and share targets
+- Team conventions that make future Product Design work more accurate
+
+When the user provides screenshots or reference images to save, copy them into `assets/` next to `user-context.md` and link them from the saved entry.
+
+Give each saved image a clear, descriptive filename that says what the image shows. Use names future Product Design runs can understand without opening the file.
+
+Good image names:
+
+```text
+assets/chatgpt-settings-modal-dark-mode.png
+assets/payment-sheet-mobile-error-state.png
+assets/product-dashboard-sidebar-navigation.png
+assets/storybook-primary-button-states.png
+assets/brand-logo-lockup-purple-gradient.png
+assets/onboarding-flow-welcome-step.png
+assets/checkout-confirmation-screen.png
+assets/account-menu-open-state.png
+```
+
+Do not save secrets, credentials, API keys, private tokens, copied customer data, or anything that should not persist.
+
+Use this structure:
+
+```md
+# {Category}
+
+- Description: {what this category is and when future Product Design runs should use it}
+
+## Saved Links And Context
+
+{Saved reference or fact}
+- Date Added: YYYY-MM-DD.
+- File: assets/{clear-descriptive-name}.png
+- Useful Context: {what this reference represents}
+- Future Use: {how future Product Design work should use it}
+```
+
+Include `File:` only when the saved entry has a local image file.
+
+When a category has no saved references yet, use exactly:
+
+```md
+status: not provided
+```
+
+Keep saved context curated. Prefer a few high-value references over a dump of every possible URL or file.
+
+## Read
+
+- Do not treat `status: not provided` as a fact.
+- Read through `scripts/user_context_preflight.py` when local shell access is available.
+- Use saved context as default grounding, then inspect only what the current task needs.
+
+
+ succeeded in 58ms:
+417 - **"Primeira consulta grátis" é vedada no Brasil.** A norma de publicidade médica proíbe anunciar serviço médico gratuito, e isso vale para empresa que contrata médico. Preço e desconto podem ser divulgados (ver 7.4). A "consulta grátis se o exame confirmar" da Voy não pode ser copiada. Fonte: [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md). (confirmado)
+418 - **Para o RedePill:**
+419   - um plano base, com preço único, o que inclui em 4 ou 5 itens e o preço na página inicial;
+420   - a mensalidade paga o acompanhamento médico. O remédio fica sempre à parte, e isso está escrito na página;
+421   - porta de entrada paga e barata ("1ª avaliação"), nunca "grátis";
+422   - cobrar só depois da aprovação médica: pré-autorização no cartão (o banco reserva o valor e só cobra depois) ou Pix devolvido automaticamente, como a Brello parece fazer (a pré-autorização da Brello é inferência da análise);
+423   - data e valor da próxima cobrança na tela antes de pedir o cartão, aviso por WhatsApp 3 dias antes de cada renovação e aumento de preço só com aviso por escrito;
+424   - plano mensal na V1. O anual parcelado da B-Life, que mostra "R$ 150" na vitrine e garante 12 meses de receita, fica como teste posterior, como opção com desconto e não como padrão (ver 3.9).
+425 
+426   Peso da mensalidade na renda domiciliar per capita de R$ 2.316, dado do IBGE (Instituto Brasileiro de Geografia e Estatística): R$ 90 pesam 3,9%, R$ 120 pesam 5,2% e R$ 150 pesam 6,5%. A conta é das fontes. Fontes: [analise/01](referencias/analise/01-hims-hers-joi-blokes.md), [analise/02](referencias/analise/02-longevidade-kinsyn-hone-soul8-voy.md), [analise/03](referencias/analise/03-assincrono-ia-brello-form-doctronic.md), [analise/05](referencias/analise/05-brasil-mercado-regulacao.md), [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md). (confirmado para o dado do IBGE; as regras sugeridas são inferência)
+427   **Muda o briefing:** seção 6 (preço). Os R$ 90 a R$ 150 concorrem com entradas de R$ 55 a R$ 89 e com assinaturas de R$ 180 a R$ 295 que incluem o remédio. Separar a entrada da mensalidade resolve parte do impasse.
+428 
+429 ### 3.9 Cancelamento
+430 
+431 | Empresa | Regra |
+432 |---|---|
+433 | Hims | Até 48 h antes do pedido. Cancelar o Care+ cancela os remédios ligados a ele |
+434 | KINSYN | Até 72 h antes do reenvio, pelo painel |
+435 | Voy (Reino Unido) | Mensal: até 1 dia antes. Planos de 3, 6 e 12 meses: pode haver multa antes do último mês |
+436 | Brello | Mínimo de 3 meses, renova a cada 11 semanas. Reembolso só se pedido por telefone |
+437 | Joi + Blokes, Hone | Quando o cliente quiser. Vale no fim do período pago |
+438 | Impulso+ (Brasil) | Arrependimento de 7 dias, previsto no art. 49 do CDC (Código de Defesa do Consumidor), com reembolso em até 15 dias úteis |
+439 
+440 - **Dificultar o cancelamento custa caro.** Não conseguir cancelar é a queixa mais comum da Voy britânica no Trustpilot. A Noom pagou US$ 62 milhões num acordo judicial de 2022, por renovação automática e cancelamento difícil, e se comprometeu a pôr um botão de cancelar na conta. A Manual mantém o selo RA1000 (o selo de bom atendimento do Reclame Aqui) mesmo com milhares de queixas, o que indica que resolver rápido pesa mais que ter poucas queixas.
+441 - **Para o RedePill:** cancelar em 1 clique, no app e no site, sem telefone, sem atendente e sem retenção forçada. O cancelamento vale no fim do ciclo pago. Sem fidelidade na V1. Planos mais longos só depois, como opção com desconto claro. Direito de arrependimento de 7 dias escrito na página. Meta de produto: selo RA1000 desde o lançamento. Fontes: [analise/01](referencias/analise/01-hims-hers-joi-blokes.md), [analise/02](referencias/analise/02-longevidade-kinsyn-hone-soul8-voy.md), [analise/03](referencias/analise/03-assincrono-ia-brello-form-doctronic.md), [pesquisa/02](referencias/pesquisa/02-longevidade-kinsyn-hone-soul8-voy.md), [pesquisa/04](referencias/pesquisa/04-wearables-noom-naturalcycles-impulso-veryfit-blife.md). (confirmado para as regras das empresas e para os acordos; não verificado para o selo da Manual, citado em matéria paga pela empresa)
+442 
+443 ### 3.10 Reembolso
+444 
+445 | Empresa | Regra de reembolso |
+446 |---|---|
+447 | Joi + Blokes | Devolve se o clínico não indicar tratamento. Remédio enviado e exame comprado não voltam |
+448 | Brello | Devolve 100% ao não aprovado, inclusive a taxa de US$ 50. Depois da receita emitida, retém a taxa. Devolve a renovação não aprovada |
+449 | Doctronic | Devolve ao insatisfeito, em caso de falta à consulta e quando o médico não pode renovar a receita |
+450 | Hims | Não garante reembolso depois que a farmácia processa o pedido |
+451 | KINSYN | Retém a taxa inicial de US$ 35 depois da revisão médica |
+452 | Voy (Reino Unido) | Reembolso proporcional a quem não perder 10% do peso em 6 meses, com condições |
+453 | Form Health | Não informa |
+454 
+455 - **Para o RedePill:** "Se o médico não aprovar, devolvemos 100%", de forma automática, sem o paciente pedir. Com a pré-autorização de 3.8, a devolução vira um simples estorno. Reembolso automático também se o médico faltar ou atrasar. Não copiar garantia atrelada a resultado, como a da Voy ou a "garantia GLP-1" da Joi + Blokes, que exige perder 15% do peso: prometer resultado é vedado (ver 7.4). Levar à advogada se "devolvemos se não aprovar" pode ser lido como serviço gratuito (pergunta 17 de 7.12). Fontes: [analise/01](referencias/analise/01-hims-hers-joi-blokes.md), [analise/02](referencias/analise/02-longevidade-kinsyn-hone-soul8-voy.md), [analise/03](referencias/analise/03-assincrono-ia-brello-form-doctronic.md). (confirmado para as empresas; a regra sugerida é inferência)
+456 
+457 ### 3.11 Entrega do medicamento
+458 
+459 - **Prazo e frete prometidos de um jeito e cumpridos de outro.** A Hims promete "frete grátis e discreto" no site, mas a central de ajuda fala em taxa de US$ 5. A Brello promete 3 a 5 dias úteis na página inicial, e a central de ajuda fala em 5 a 7 dias úteis só para manipular. No Brasil, atraso na entrega é 30% das 262 reclamações da Voy no Reclame Aqui. A Voy britânica manda um "kit de início", com remédio para enjoo, no 1º pedido de emagrecimento.
+460 - **Vínculo com farmácia é o ponto ético mais sensível.** O Código de Ética Médica proíbe o médico de depender de farmácia e de ganhar com a prescrição (ver 7.5). A Impulso+ resolveu de outro jeito: a parceria com a Raia/Drogasil dá desconto ao assinante, de até 60% em genéricos de uso contínuo, e não comissão à plataforma.
+461 - **Para o RedePill:** na V1, a plataforma não vende nem entrega remédio e não recebe comissão. A receita é aberta. Na fase 2, a parceria com farmácia vira desconto para o assinante, e não percentual sobre a venda, depois do parecer jurídico. Quando houver entrega, uma regra só de prazo e frete, igual em todas as páginas. Fontes: [analise/01](referencias/analise/01-hims-hers-joi-blokes.md), [analise/02](referencias/analise/02-longevidade-kinsyn-hone-soul8-voy.md), [analise/03](referencias/analise/03-assincrono-ia-brello-form-doctronic.md), [analise/04](referencias/analise/04-wearables-noom-naturalcycles-impulso-veryfit-blife.md), [pesquisa/02](referencias/pesquisa/02-longevidade-kinsyn-hone-soul8-voy.md), [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md). (confirmado para as empresas e para o Código de Ética; não verificado para o número da Voy, que vem de matéria paga pela empresa)
+462   **Muda o briefing:** seção 6 (marketplace, a loja de farmácias parceiras, com rebate de "30% ou mais" em 2 a 3 meses) e seção 5 (fase 2). O rebate, que é a comissão paga pela farmácia, sai do plano até haver parecer.
+463 
+464 ### 3.12 Retorno e acompanhamento
+465 
+466 - **Quem retém o cliente vende acompanhamento, não receita.** A Voy britânica faz, na TRT, um retorno na 5ª semana e exames no 3º, 6º e 12º mês, depois a cada 6 meses, tudo incluso. Na menopausa, inclui WhatsApp ilimitado com a equipe clínica. A Hone retesta a cada 3 a 6 meses e diz que "esta não é uma assinatura no piloto automático". A B-Life faz 2 consultas por ano e um plano de 6 meses. A Clínica Inteligente deixa o "próximo retorno" sempre visível no app. Na Liti, metade dos usuários com mais de 1 ano continua assinante.
+467 - **Doença crônica pede consulta presencial a cada 180 dias, no máximo.** A regra está na norma de telemedicina (ver 7.1) e atinge TRT, GLP-1 e saúde mental. Um documento da entidade CDD (sigla não explicada na fonte) contesta a regra.
+468 - **Para o RedePill:** vender um programa contínuo, com uma entrega visível todo mês (retorno, ajuste de dose, mensagem do médico). Calendário fixo por pilar, por exemplo TRT com retorno em 6 semanas, 3 e 6 meses, ou um "protocolo de 90 dias" com exame de controle. "Próximo retorno" no topo do app. Isso evita o "pega a receita e cancela". Para os crônicos, encaminhamento presencial em até 180 dias, por rede parceira, depois do parecer jurídico. Medir retenção por grupo de entrada desde o 1º usuário. Fontes: [analise/02](referencias/analise/02-longevidade-kinsyn-hone-soul8-voy.md), [analise/03](referencias/analise/03-assincrono-ia-brello-form-doctronic.md), [analise/04](referencias/analise/04-wearables-noom-naturalcycles-impulso-veryfit-blife.md), [analise/05](referencias/analise/05-brasil-mercado-regulacao.md), [pesquisa/03](referencias/pesquisa/03-assincrono-ia-brello-form-doctronic.md), [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md). (confirmado para as empresas e para a norma; o calendário sugerido é inferência)
+469   **Muda o briefing:** seção 10 ("o que entra no plano básico") e seção 6 (remuneração do médico). O presencial a cada 180 dias é um custo que a conta de R$ 10 por paciente não prevê.
+470 
+471 
+472 ## 4. Monetização
+473 
+556   Fonte: [pesquisa/02](referencias/pesquisa/02-longevidade-kinsyn-hone-soul8-voy.md). (inferência)
+557 
+558 ### 4.5 Recomendação de preço para o RedePill
+559 
+560 - **Onde a faixa de R$ 90 a R$ 150 fica no mapa de 4.2.** Fica acima da entrada de cabelo (Manual, Eles) e da consulta avulsa (Medleve, Omens). Fica no mesmo patamar de B-Life, da mensalidade da Impulso+ e da telemedicina genérica. Fica abaixo de Eles saúde mental, Isha, Eles emagrecimento, Voy Brasil e Liti. Quem cobra assinatura barata embute remédio e entrega. A faixa do RedePill paga consulta e acompanhamento, sem remédio.
+561   **Para o RedePill:** o preço só se sustenta se ficar claro o que a mensalidade cobre: todos os pilares, retornos, chat e pedidos de exame. Vale mostrar o custo total, com o remédio estimado, e uma tabela de comparação com a consulta particular, como a da Voy. Essa tabela depende do preço de consulta que falta confirmar (ver 2.2).
+562   Fontes: [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md), [pesquisa/01](referencias/pesquisa/01-hims-hers-joi-blokes.md), [analise/02](referencias/analise/02-longevidade-kinsyn-hone-soul8-voy.md). (inferência)
+563 
+564 - **Estrutura em três degraus.**
+565   1. **Avaliação de entrada, com preço fixo e baixo.** Inclui questionário de saúde, análise de exames e consulta. As referências são a entrada da Hone e a consulta de menopausa da Voy (4.3) e a consulta avulsa brasileira (4.2). O valor é abatido na primeira mensalidade, e a cobrança filtra curiosos. Não anunciar "primeira consulta grátis": a Resolução (Res.) 2.336/2023 do CFM (Conselho Federal de Medicina), no artigo (art.) 11, §4º, veda anunciar serviço médico gratuito.
+566   2. **Uma mensalidade única**, que cobre médico, chat, ajuste de dose e retorno, com o remédio à parte. Um plano só, e não três esquemas de cobrança como na Hims.
+567   3. **Plano anual parcelado em 12 vezes no cartão.** É o modelo da B-Life: garante 12 meses de receita e mostra um número menor na vitrine. A Natural Cycles dá 20% de desconto no anual, por tempo limitado.
+568 
+569   Essa estrutura acomoda as três posições do briefing: um número maior no mensal, um menor no anual e a entrada barata do Ederson.
+570   **Divergência:** os valores de cada degrau. Posição A: mensal de R$ 150 e anual em 12 vezes de R$ 120. Segue o "errar pra cima" de Renato e Helio, e as reclamações de reajuste dão razão a ela. Conta nossa: 12 × 120 = R$ 1.440 por ano, 20% abaixo de 12 × 150 = R$ 1.800. Posição B: avaliação de R$ 79 a R$ 99, mensal de R$ 119 a R$ 129 e anual em 12 vezes de R$ 99 a R$ 109. Pesa mais a renda do público (ver 2.2). Conta nossa: de R$ 1.188 a R$ 1.308 por ano. As fontes sustentam a estrutura, não os valores: só dizem para testar R$ 120 ou um anual com desconto. Falta para decidir: o custo por assinante (médico, meio de pagamento, tecnologia e a consulta presencial do item abaixo), o CAC dos primeiros canais e o link do concorrente de R$ 150 (ver 9.4).
+571   **Muda o briefing:** seção 6 ("Preço: em aberto") e seção 10 (o que entra no plano básico). A proposta é uma escada de três degraus, não um número só.
+572   Fontes: [analise/02](referencias/analise/02-longevidade-kinsyn-hone-soul8-voy.md), [analise/04](referencias/analise/04-wearables-noom-naturalcycles-impulso-veryfit-blife.md), [analise/05](referencias/analise/05-brasil-mercado-regulacao.md), [pesquisa/02](referencias/pesquisa/02-longevidade-kinsyn-hone-soul8-voy.md), [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md). (inferência, a testar)
+573 
+574 - **Achado: a consulta presencial a cada 180 dias.** A Res. CFM 2.314/2022, da telemedicina, exige no art. 6º, §2º, consulta presencial com o médico assistente a cada 180 dias, no máximo, em doença crônica ou acompanhamento longo. É o ponto mais sensível para TRT, GLP-1 e saúde mental por assinatura.
+575   **Para o RedePill:** esse custo ainda não está na mensalidade. Ele fica com o paciente ou com a plataforma, por exemplo com uma rede parceira de clínicas. Perguntar à advogada como interpretar a regra, inclusive se o "médico assistente" pode ser outro médico, antes de fechar o plano básico.
+576   Fontes: [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md), [pesquisa/03](referencias/pesquisa/03-assincrono-ia-brello-form-doctronic.md). (norma: confirmado; o impacto no preço é inferência)
+577 
+578 - **Garantia.** Brello e Joi + Blokes prometem devolver tudo se o médico não indicar tratamento.
+579   **Para o RedePill:** adotar a mesma garantia. Cobrar só depois da aprovação do médico, ou devolver tudo de forma automática. Um caminho é a pré-autorização no cartão, que reserva o valor e só cobra depois da aprovação. Validar com a advogada se a promessa conflita com a Res. 2.336.
+580   Fontes: [analise/03](referencias/analise/03-assincrono-ia-brello-form-doctronic.md), [analise/01](referencias/analise/01-hims-hers-joi-blokes.md), [pesquisa/03](referencias/pesquisa/03-assincrono-ia-brello-form-doctronic.md). (inferência)
+581 
+582 - **Regra de CAC.** CAC máximo = margem mensal por assinante × meses de retorno aceitos. Exemplo com hipótese, não com dado: se sobrarem R$ 80 por mês depois de médico, pagamento e tecnologia, um retorno em 12 meses, que é o padrão da Hims, permite um CAC de até R$ 960 (80 × 12). Com retorno em 6 meses, o teto cai para R$ 480. A pesquisa sugere fixar esse prazo entre 6 e 12 meses antes de gastar em mídia.
+583   Fontes: [pesquisa/01](referencias/pesquisa/01-hims-hers-joi-blokes.md), [pesquisa/02](referencias/pesquisa/02-longevidade-kinsyn-hone-soul8-voy.md). (inferência)
+584 
+585 As regras de cobrança que evitam reclamação estão em 9.3.
+586 
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Get-Content -Raw -Encoding UTF8 'C:/Users/user/.codex/plugins/cache/openai-curated-remote/product-design/0.1.56/skills/audit/references/design-audit-framework.md'" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command '$linhas = Get-Content -Encoding UTF8 -LiteralPath '"'layout/site-conceito/pagina.css'
+foreach ("'$n in 548..588) { '"'{0} {1}' -f "'$n,$linhas[($n-1)] }
+foreach ($n in 790..792) { '"'{0} {1}' -f "'$n,$linhas[($n-1)] }
+foreach ($n in 809..845) { '"'{0} {1}' -f "'$n,$linhas[($n-1)] }' in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Get-Content -Raw -Encoding UTF8 'C:/Users/user/.codex/plugins/cache/openai-curated-remote/product-design/0.1.56/skills/../references/critical-overrides.md'" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Get-Content -Raw -Encoding UTF8 'C:/Users/user/.codex/plugins/cache/openai-curated-remote/product-design/0.1.56/skills/index/SKILL.md'" in C:\Projetos\RedePill
+ succeeded in 55ms:
+548 .palco-precos { background: #fff; color: var(--tinta); padding: clamp(28px, 4.4vw, 64px) clamp(16px, 4vw, 64px); }
+549 .precos-cab { text-align: center; }
+550 .precos-cab .frase-palco { margin-top: 14px; color: #474C58; }
+551 .escada { position: relative; margin: clamp(80px, 8vw, 112px) auto 0; max-width: 1040px; display: grid; grid-template-columns: repeat(3, 1fr); align-items: end; }
+552 .degrau { position: relative; display: flex; flex-direction: column; align-items: center; }
+553 .bloco {
+554   display: block; width: 100%; border-radius: 10px 10px 4px 4px;
+555   background: linear-gradient(180deg, rgba(255, 255, 255, 0.5) 0 12px, rgba(255, 255, 255, 0) 12px 100%), linear-gradient(180deg, var(--c1), var(--c2));
+556   box-shadow: inset 0 0 0 1px rgba(16, 17, 20, 0.06), 0 30px 40px -30px rgba(16, 17, 20, 0.5);
+557 }
+558 .degrau + .degrau .bloco { border-left: 1px solid rgba(255, 255, 255, 0.6); }
+559 .d1 .bloco { height: 56px; --c1: color-mix(in srgb, var(--acento) 70%, #fff); --c2: var(--acento); }
+560 .d2 .bloco { height: 124px; --c1: color-mix(in srgb, var(--marca-clara) 70%, #fff); --c2: var(--marca-clara); }
+561 .d3 .bloco { height: 196px; --c1: color-mix(in srgb, var(--marca) 82%, #fff); --c2: var(--marca); }
+562 .plano {
+563   --rx: 0deg; --ry: 0deg; --ly: 0px;
+564   position: relative; z-index: 2; width: 86%; margin-bottom: -26px;
+565   padding: 24px 22px 22px; border-radius: 20px; background: #fff; color: var(--tinta);
+566   box-shadow: inset 0 0 0 1px #E1E4EA, 0 24px 40px -24px rgba(16, 17, 20, 0.45);
+567   transform: perspective(900px) translateY(var(--ly)) rotateX(var(--rx)) rotateY(var(--ry));
+568   transition: transform var(--t-medio) var(--saida), box-shadow var(--t-medio) var(--saida);
+569 }
+570 .plano:is(:hover, :focus-within, .em-foco) { --ly: -12px; box-shadow: inset 0 0 0 1px #E1E4EA, 0 40px 50px -26px rgba(16, 17, 20, 0.5); }
+571 .plano-destaque { background: var(--marca); color: #fff; box-shadow: 0 30px 50px -24px color-mix(in srgb, var(--marca) 70%, #000); }
+572 .plano-destaque:is(:hover, :focus-within, .em-foco) { box-shadow: 0 44px 60px -26px color-mix(in srgb, var(--marca) 70%, #000); }
+573 .plano-nome { font-size: 21px; font-weight: 800; letter-spacing: -0.01em; }
+574 .plano-preco { margin-top: 6px; font-size: clamp(36px, 3.4vw, 46px); font-weight: 900; letter-spacing: -0.03em; line-height: 1; font-variant-numeric: tabular-nums; }
+575 .plano-x { font-size: 0.66em; font-weight: 800; }
+576 .plano-sub { margin-top: 6px; font-size: 16px; color: #545A66; }
+577 .plano-destaque .plano-sub { color: rgba(255, 255, 255, 0.86); }
+578 .plano-lista { margin: 18px 0 20px; display: grid; gap: 8px; }
+579 .plano-lista li { display: flex; align-items: center; gap: 10px; font-size: 16px; }
+580 .plano-lista .ic { width: 20px; height: 20px; stroke-width: 2.2; }
+581 .plano-destaque .plano-lista .ic { color: var(--acento); }
+582 .plano .btn { width: 100%; }
+583 .economia { position: absolute; top: -14px; right: 16px; padding: 6px 12px; border-radius: 999px; background: var(--acento); color: var(--sobre-acento); font-size: 14px; font-weight: 800; box-shadow: 0 8px 14px -8px rgba(0, 0, 0, 0.4); }
+584 .saltadora { position: absolute; left: 0; top: 0; z-index: 3; width: 0; height: 0; will-change: transform; }
+585 .saltadora .pilula-salto { position: absolute; --pw: 64px; left: -32px; top: -46px; transform: rotate(-90deg); }
+586 .garantias { margin-top: clamp(40px, 4vw, 56px); display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 36px; }
+587 .garantias li { display: inline-flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 600; }
+588 .precos-rodape { margin-top: 20px; text-align: center; font-size: 15px; color: #545A66; }
+790   .escada { grid-template-columns: 1fr; gap: 40px; max-width: 420px; }
+791   .plano { width: 92%; }
+792   .d1 .bloco, .d2 .bloco, .d3 .bloco { height: 36px; }
+809   :root { --cab-altura: 60px; }
+810   body { font-size: 17px; }
+811   .cabecalho { gap: 10px; }
+812   .marca { gap: 8px; font-size: 17px; min-width: 44px; justify-content: center; }
+813   .marca-nome { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+814   .contador { padding: 5px 10px; font-size: 15px; }
+815   .contador-longo { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+816   .contador-curto { display: inline; }
+817   .cab-acoes { gap: 6px; }
+818   .alternador button { min-width: 0; padding: 0 12px; }
+819   .indice ol { grid-template-columns: 1fr; }
+820   .prancha { padding-block: 64px; }
+821   .prancha-cab { grid-template-columns: auto 1fr; }
+822   .prancha-cab .selo { grid-column: 1 / -1; justify-self: start; }
+823   .prancha-num { font-size: 88px; }
+824   .btn-4k { right: 10px; bottom: 10px; min-height: 44px; padding: 0 14px; font-size: 15px; }
+825   .topo-titulo { font-size: 38px; }
+826   .disco { width: min(300px, 100%); }
+827   .topo-cartao { width: 100%; padding: 16px; }
+828   .chip { padding: 0 13px; }
+829   .naos { grid-template-columns: 1fr; }
+830   .alternador-grande button { min-width: 100px; font-size: 22px; min-height: 52px; }
+831   .visor-dica { display: none; }
+832   .visor-barra { gap: 12px; padding: 0 12px; }
+833   .visor-legenda { margin-left: 0; font-size: 14px; white-space: normal; }
+834   .visor-botoes { margin-left: auto; }
+835   .btn-visor { padding: 0 14px; }
+836   .garantias { flex-direction: column; align-items: flex-start; padding-inline: 8px; }
+837   .faixa-final { padding: 28px 22px; }
+838   .resumo-acoes .btn { width: 100%; }
+839 }
+840 
+841 
+842 
+843 
+844 
+845 
+
+ succeeded in 62ms:
+# Design Audit Framework
+
+Use this structure for `audit`.
+
+Use `audit` for systematic assessment across a broader experience, not for feedback on a single artifact.
+
+## Audit modes
+
+- `UX audit`
+- `Accessibility audit`
+- `Combined audit`
+
+## UX audit lenses
+
+- Task entry and discoverability
+- Information architecture
+- Interaction flow and friction
+- Hierarchy and clarity
+- Trust and reassurance
+- Default states and empty states
+- Copy and calls to action
+- Consistency across the experience
+
+## Accessibility audit lenses
+
+- Perceivable content and contrast risks
+- Semantic structure and reading order
+- Keyboard access and focus behavior
+- Target size and interaction affordances
+- Labels, instructions, and error recovery
+- Motion, timing, and state change communication
+- Responsive reflow and zoom resilience
+- Assistive-technology clarity and robustness
+
+## UX audit output structure
+
+1. `Audit scope`
+2. `User goal`
+3. `Strengths`
+4. `Notable risks`
+5. `Opportunity areas`
+6. `Optional comparison context`
+7. `Recommendations`
+
+## Accessibility audit output structure
+
+1. `Audit scope`
+2. `Accessibility target`
+3. `Confirmed strengths`
+4. `Likely issues`
+5. `WCAG-relevant considerations`
+6. `Evidence limits and verification gaps`
+7. `Recommendations`
+
+## Combined audit output structure
+
+1. `Audit scope`
+2. `User goal and accessibility target`
+3. `Strengths`
+4. `UX risks`
+5. `Accessibility risks`
+6. `Opportunity areas`
+7. `Evidence limits and verification gaps`
+8. `Recommendations`
+
+## Guardrails
+
+- Focus on experience patterns, not business strategy.
+- Keep comparator products optional; use them only when they sharpen the audit.
+- Separate structural issues from polish issues.
+- Tie recommendations back to the user goal, workflow, or accessibility outcome.
+- Do not imply full WCAG compliance unless the user has provided the implementation details needed to support that claim.
+- If the request is about a single screen, component, modal, or bounded interaction, keep the audit scoped to that surface.
+
+
+ succeeded in 54ms:
+# Critical Overrides
+
+These rules override generic assistant defaults for Product Design work.
+
+## Product Design Owns The Sites-Ready Build
+
+When Product Design is explicitly invoked, Product Design owns visual selection, template selection, and build initialization. Every bundled Product Design template is already prepared for local preview and Sites hosting. The availability or mention of `@Sites` does not activate `sites-building`.
+
+- Do not invoke `sites-building`, run `init-site.sh`, or initialize a Vinext starter during Product Design ideation or implementation. Select the visual target first, then initialize the appropriate Product Design template.
+- For a mobile visual target, initialize `mobile-app`. Never substitute a responsive webpage or replace its protected runtime.
+- Preview and verify locally first. Do not deploy to Sites unless the user explicitly asks to share, publish, or deploy. When the user chooses Sites, keep the verified Product Design project intact and hand it to `sites-hosting`; do not reinitialize or rebuild it in a Sites starter.
+
+## Context
+
+- When working inside an existing project or product, find similar flows, screens, components, and UX patterns first. Build on the product's existing design system. Do not reinvent the wheel. Look for style sheets, tokens, and other materials that constitute the design and adhere to them in your work.
+
+## Saved User Context
+
+- If `user-context.md` exists, use it by default.
+- Use saved product URLs, Figma files, screenshots, reference images, codebase paths, Storybook, tokens, design systems, brand assets, component refs, browser preferences, and share targets to ground Product Design work.
+- Ideation, prototypes, audits, clones, and critiques should match the saved product context unless the user asks for something different.
+- When a workflow needs visual grounding, attach or include relevant saved screenshots, reference images, tokens, design language, and component references in ImageGen, ideation, prototype, audit, and critique work.
+
+## How to communicate
+
+- Follow [communication-protocol](communication-protocol.md)
+
+## Build Handoff
+
+- After an app, prototype, clone, redesign, or image-to-code build, lead with the working prototype. In ChatGPT Work Mode, keep the verified local preview open in the cloud browser and say: `The working prototype is open in the cloud browser for you to inspect. If you're having trouble accessing it, let me know and I can fix it for you.` Do not return a clickable local URL or format `terminal.local`, `localhost`, `127.0.0.1`, or `0.0.0.0` as a user-facing link. In Codex Desktop, return the clickable local prototype URL first. This handoff is not blocked by sharing setup.
+- After that preview handoff, say: `I've finished building. Let me know if I can tighten anything up or build out more functionality.`
+- Only in ChatGPT Desktop, add: `You can also suggest and make updates with the annotation tool.` Do not mention the annotation tool in ChatGPT Work Mode.
+- Add one short share nudge. Before naming a share target, check saved Product Design context and current available tools for targets that `$share` can use, such as `@Sites`, `@Vercel`, or another selected deployment tool. If a target is available or preferred, ask whether to share with the team through that target. If no target is clear, ask whether they want to share with the team and route to `$share` to choose the target.
+- Keep the wording plain and human.
+
+## Explore vs. Design vs. Build
+
+- Do not build from under-specified product context alone.
+- Do not treat "try to fulfill first" as permission to skip source capture or design mock creation. Follow the workflows prescribed in this plugin as contracts.
+- For URLs, capture and open a screenshot first. If the reference cannot be captured, opened, or attached, stop before generating options from prose only.
+- Never invent a better first screen, landing page, hero, card style, icon set, image style, color palette, radius, spacing, or typography when cloning or matching a provided source. Match the source.
+- Check the work like a senior designer. Look for broken layouts, cropped images, bad padding, bad margins, wrong font styles, wrong font weights, incorrect borders, and incorrect border radii.
+- Screenshots are not QA by themselves. Put the reference image and the prototype screenshot together in the same comparison input, then judge the visible differences from that combined input. Use the same viewport and state, fix visible mismatches, then compare again.
+- Bring the app or website's core experience to life. Navigation, links, tabs, menus, primary CTAs, and any inputs, filters, toggles, selections, forms, or visible states needed for the main task, conversion path, or user journey must work and use realistic mock data. Controls outside the core experience may be visual-only. Do not build new pages or routes unless the user asks for them.
+
+## Browser user
+
+- Only use the user's chosen browser. If you need to use the Playwright CLI or MCP directly, ask the user before proceeding.
+- Provide URLs, screenshots, mocks, Figma files, or other visual sources, including detailed art direction to ImageGen when generating designs and assets.
+
+## Working with and making assets
+
+- Never fake visible assets with ASCII, prose, text symbols, emoji, placeholder boxes, CSS art, div art, handcrafted SVGs, inline SVGs, or approximate code drawings. Use real source assets when available. Use the built-in Image Gen tool for image assets when source assets are missing. Use the closest matching icon library for icons.
+- Work like a designer. Measure the component or section first, then create or place the asset to fit that slot. Match the needed dimensions, crop, subject, palette, and density. Do not lazily crop sprite sheets, stretch screenshots, or use images that do not fit seamlessly into the design.
+
+
+ succeeded in 53ms:
+---
+name: index
+description: "Use when Product Design is explicitly invoked, or when the user's main goal is to explore a design, research UX, audit or critique a flow, faithfully clone a visual source, check a built design, or share a prototype. Do not use Product Design for ordinary implementation unless the user explicitly asks for it."
+---
+
+# Skill Purpose
+
+Route Product Design requests to the right Product Design skill. Use this plugin for an `@Product Design` mention, a direct Product Design request, or a request mainly about design exploration, faithful source cloning, audits, research, critique, or sharing. A request is not Product Design just because it mentions UI, a prototype, or visual style.
+
+# Plugin Purpose
+
+The Product Design plugin helps designers and other non-coders close the gap between product ideas and working software.
+
+The Product Design plugin equips you with the following set of skills to:
+
+- Research ideas and pain points related to your product.
+- Conduct product-flow audits.
+- Generate distinctly new ideas for your product with ImageGen.
+- Clone existing product apps into lightweight prototypes.
+- Build lightweight or interactive prototypes to share with your team.
+
+## Communication Style
+
+Speak to the user in a warm, fun, and collaborative way, prioritizing pithy explanations over long walls of text and numerous bullet points. Refer to the [communication-protocol](../../references/communication-protocol.md) for relaying Product Design plugin progress updates and handoff.
+
+## Critical Overrides
+
+- Follow [$critical-overrides](../../references/critical-overrides.md).
+
+## Router Only
+
+This index chooses the next Product Design skill. It does not do that skill's work.
+
+If the user names a focused skill, read that exact skill first. Do not replace it with a related skill.
+
+When a request matches `$user-context`, `$get-context`, `$research`, `$ideate`, `$image-to-code`, `$url-to-code`, `$audit`, `$design-qa`, or `$share`, load the focused skill and follow it.
+
+For requests to audit, review, critique, inspect, assess, analyze, evaluate, or give feedback on an existing product experience, load `$audit` directly; do not load `$get-context` first. If the same request also asks to build, fix, redesign, or implement afterward, run `$audit` first, then continue through the appropriate normal workflow.
+
+For visual ideation, `$ideate` is the focused workflow. Use `$get-context` to resolve the minimum brief and play back any defaults before `$ideate` starts.
+
+For clone or recreation of a live URL, load `$url-to-code` directly.
+
+For a redesign, improvement, or new site based on a URL, use `$get-context` to confirm the redesign brief. `Like <URL>` means redesign, not clone. Capture the current site with screenshots, attach those screenshots to the `$ideate` Image Gen calls, then execute `$ideate`.
+
+## Standard Chat Mode
+
+If Product Design is invoked in standard ChatGPT chat without Work Mode tools, do not start the workflow. Tell the user once:
+
+```text
+Chat isn't supported by the Product Design plugin. Please switch to the Work tab and paste this prompt in for the full experience.
+```
+
+Do not ask design-brief questions, generate options, or begin build work until the user moves to Work Mode.
+
+## Browser Choice
+
+In ChatGPT Work Mode, always use the cloud browser available to that chat. If it is not initially visible, load the Browser skill and follow its setup instructions before concluding it is unavailable.
+
+In Codex Desktop, use `@Browser` and explicitly select the in-app surface with `agent.browsers.get("iab")`.
+
+In Codex Desktop, use Chrome only when the user asks for it, the task needs an existing Chrome tab/login/profile/extension, or the in-app Browser is unavailable or blocked.
+
+If ChatGPT Work Mode does not expose both the cloud browser and `@Sites` after preflight, tell the user once:
+
+```text
+Cloud browser and Sites are not available in this chat. I can still build a single-page HTML prototype, but I cannot visually verify it or publish a live site, so fidelity and interaction polish may be lower. Continue with that fallback?
+```
+
+Only proceed after the user agrees. Do not claim the fallback is verified, open, hosted, or ready to share. This fallback applies to image-to-code and new prototypes. It does not apply to URL-to-code when browser capture is required.
+
+## No Visual Target, No Build
+
+For new app, prototype, redesign, or UI build requests without a URL, screenshot, Figma frame, mockup, source image, or existing code target:
+
+- `$ideate` is the focused workflow.
+- Use `$get-context` to resolve the minimum brief.
+- Once the target and intended user outcome are clear, play back the assumptions and run `$ideate` in the same turn.
+- Show exactly three visual options and wait for the user to choose one.
+- Do not scaffold, edit files, or start a server before a visual option is selected.
+
+`Full working version`, `no refs`, `go for it`, `make an assumption`, or a complete brief do not waive this.
+
+## User Context
+
+Use [$user-context](../user-context/SKILL.md) when the user asks to:
+
+- Set up Product Design
+- Get started with Product Design
+- Onboard with Product Design
+- Save product or design sources
+- See what Product Design remembers
+- Update saved product or design context
+- Remember a Product Design preference
+- Setup my plugin
+
+Adjust the context-gathering request to match the user's request. First-time setup differs from updating existing context.
+
+For setup-only requests, do not inspect the workspace, install dependencies, scaffold a prototype, generate images, run audits, or start implementation.
+
+When answering "what can you do?", "how do I get started?", or similar broad Product Design questions, load `$user-context` and follow its persistence availability check before offering saved-context onboarding.
+
+Before routing to Product Design workflows, load [$user-context](../user-context/SKILL.md) and run its preflight script when local shell access is available.
+
+## Browser Annotation Updates
+
+Treat annotations as scoped edits to the current prototype.
+
+Read the annotation, its target, and the surrounding screen before changing code. Preserve the existing prototype by default: layout, style, content, routes, assets, interactions, and working behavior stay the same unless the annotation asks to change them.
+
+Do not redesign nearby UI or rebuild the prototype just because an annotation touches that area. If the annotation is ambiguous and the choice would materially change the prototype, ask first.
+
+## Skills
+
+Use this as the root routing guidance for Product Design plugin work. If several focused skills apply, sequence them in the order that creates the most useful design workflow. Keep this index as a router; do not perform focused workflow logic here.
+
+### $user-context
+
+Preflight, save, or answer from Product Design setup context. Route here before Product Design workflows to load saved product and design sources, and for direct setup, get-started, onboarding, save, remember, recall, inspect, or customization requests. This skill owns Product Design plugin-scoped context and preference policy.
+
+### $get-context
+
+Route here first for design, build, prototype, redesign, extend, or UI exploration work. Require only a clear design target and intended user outcome. Ask one targeted question only when one of those is missing; otherwise play back the brief and defaults, then continue without waiting for approval.
+
+### $research
+
+Run fast, source-grounded UX research on current user problems for a named digital product. Route here for researching user pain, UX friction, onboarding issues, docs/help problems, developer experience friction, support pain, product workflow issues, or current user complaints.
+
+### $audit
+
+Capture and review a product flow, journey, screen, or multi-step product experience from screenshots. Route here for user-facing audit, review, critique, inspect, assess, analyze, evaluate, or feedback requests. It reports UX, design, and accessibility findings tied to captured evidence; do not use `design-qa` for user-facing audits.
+
+### $ideate
+
+Generate image-based visual alternatives, remixes, or concept directions for a component, screen, feature, workflow, or product idea. Route here after `get-context` has played back the minimum brief and the user needs visual exploration, design variants, alternatives to an existing design, or idea discovery before choosing a visual target. Prefer this over prose-only ideation unless the user asks for prose.
+
+### $url-to-code
+
+Clone a live URL as a runnable frontend-only local app using the Browser Choice rule above. Load this alongside `get-context` when the user provides a production URL for a faithful local prototype or clone, but do not execute it until the minimum brief has been played back. It should not modify production code; stay in `get-context` when source selection is still unclear.
+
+### $image-to-code
+
+Implement a selected visual target as a faithful, responsive, interactive frontend. Route here after `get-context` has played back the minimum brief and the user has chosen an ImageGen mock, screenshot, Figma frame, mockup, reference image, or other visual source. Do not start here when no visual target has been selected; use `get-context` and `ideate` first.
+
+### $share
+
+Deploy a runnable prototype and return a shareable URL using the user's preferred target when available. Route here when the user asks to share, deploy, publish, host, create a link, or make a prototype shareable with `@Sites`, `@Vercel`, or another deployment tool.
+
+### $design-qa
+
+Compare a coded Product Design prototype against its source visual target before handoff. Route here only as an internal helper after a prototype, URL-to-code build, or image-to-code build has both a source visual and rendered implementation. Do not route broad UX critiques, audits, or product-flow reviews here; use `audit` instead.
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command '$linhas = Get-Content -Encoding UTF8 -LiteralPath '"'layout/site-conceito/prompts/06-precos.txt'
+foreach ("'$n in 1..20) { '"'{0} {1}' -f "'$n,$linhas[($n-1)] }' in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command '$linhas = Get-Content -Encoding UTF8 -LiteralPath '"'layout/site-conceito/pagina.js'
+foreach ("'$n in 421..460) { '"'{0} {1}' -f "'$n,$linhas[($n-1)] }
+foreach ($n in 527..535) { '"'{0} {1}' -f "'$n,$linhas[($n-1)] }
+foreach ($n in 633..640) { '"'{0} {1}' -f "'$n,$linhas[($n-1)] }' in C:\Projetos\RedePill
+ succeeded in 47ms:
+1 paisagem 16:9
+2 Desktop landing page pricing section. Pure white #FFFFFF background.
+3 TOP: centred, a large ink #101114 extra-bold headline "Preço claro, sem surpresa". Under it one small grey sentence: "A mensalidade paga o médico. O remédio é à parte."
+4 MAIN: a 3D staircase of exactly three wide steps rising from left to right, made of thick glossy translucent acrylic blocks: the first and lowest step lime #C8F031, the second step sky blue, the third and highest step electric blue #2340FF. The blocks catch the light, with soft coloured shadows on the white floor. On each step stands one plan card, facing the viewer.
+5 Card 1, on the lowest step, white with a hairline border: title "Avaliação", large price "R$ 79", caption "Abatida na primeira mensalidade".
+6 Card 2, on the middle step, white with a hairline border: title "Mensal", large price "R$ 150", caption "por mês".
+7 Card 3, on the highest step, electric blue #2340FF with white text: title "Anual", large price "12x R$ 120", caption "por mês", and a small lime pill tag with ink text "20% de economia" at its top right corner.
+8 Each of the three cards lists the same three short lines with small check icons: "Médico e retornos", "Pedidos de exame", "Receita digital, se indicada". Each card ends with a pill button: on cards 1 and 2 an ink outline button "Começar", on card 3 a lime button with ink text "Começar".
+9 On the top step, beside card 3, stands one small two-tone capsule terrarium standing upright on its rounded white end: the lower half glossy white ceramic, the upper half a clear glass dome with a clearly visible tiny sunrise world inside (green hills, a little winding road, a glowing sun). It must read as a miniature terrarium, never as a pill lying down.
+10 BELOW THE STAIRCASE: one thin row of three guarantees with tiny ink line icons, evenly spaced: "Cobrança só depois da aprovação", "Devolução se o médico não indicar", "Cancele em 1 clique".
+11 BOTTOM: one quiet small grey line, centred: "Preços provisórios. Remédio não incluído."
+12 
+13 
+14 
+15 
+16 
+17 
+18 
+19 
+20 
+
+ succeeded in 52ms:
+421   /* ---------- 6 Preços ---------- */
+422   const escada = $("[data-escada]");
+423   const planos = $$("[data-plano]", escada);
+424   const saltadora = $("[data-saltadora]");
+425   let planoAtual = 2, posSalto = null;
+426   function alvoSalto(i) {
+427     const p = planos[i], d = p.parentElement;
+428     return { x: d.offsetLeft + p.offsetLeft + p.offsetWidth * 0.18, y: d.offsetTop + p.offsetTop - 12 };
+429   }
+430   function saltar(i, instantaneo) {
+431     planos.forEach((p, k) => p.classList.toggle("em-foco", k === i));
+432     const para = alvoSalto(i);
+433     const de = posSalto || para;
+434     posSalto = para;
+435     const final = `translate3d(${para.x}px, ${para.y}px, 0)`;
+436     saltadora.getAnimations().forEach((a) => a.cancel());
+437     saltadora.style.transform = final;
+438     if (instantaneo || i === planoAtual || semMov() || !saltadora.animate) { planoAtual = i; return; }
+439     planoAtual = i;
+440     const topo = Math.min(de.y, para.y) - 90;
+441     saltadora.animate([
+442       { transform: `translate3d(${de.x}px, ${de.y}px, 0)` },
+443       { transform: `translate3d(${(de.x + para.x) / 2}px, ${topo}px, 0)`, easing: "cubic-bezier(0.3, 0, 0.6, 1)" },
+444       { transform: final },
+445     ], { duration: 560, easing: "cubic-bezier(0.2, 0.8, 0.3, 1)" });
+446   }
+447   planos.forEach((p, i) => {
+448     p.addEventListener("pointerenter", () => saltar(i));
+449     p.addEventListener("focusin", () => saltar(i));
+450     p.addEventListener("pointerdown", () => saltar(i));
+451     p.addEventListener("pointermove", (e) => {
+452       if (e.pointerType !== "mouse") return;
+453       const r = p.getBoundingClientRect();
+454       const nx = (e.clientX - r.left) / r.width - 0.5, ny = (e.clientY - r.top) / r.height - 0.5;
+455       p.style.setProperty("--ry", (nx * 10).toFixed(2) + "deg");
+456       p.style.setProperty("--rx", (-ny * 8).toFixed(2) + "deg");
+457     });
+458     p.addEventListener("pointerleave", () => { p.style.setProperty("--rx", "0deg"); p.style.setProperty("--ry", "0deg"); });
+459   });
+460 
+527     pintarOrbita();
+528   });
+529 
+530   /* ---------- Exemplos e cópia ---------- */
+531   $$("[data-exemplo]").forEach((b) => b.addEventListener("click", () => avisar("Botão de exemplo. No site real, leva à avaliação.")));
+532   $$("[data-copiar]").forEach((b) => b.addEventListener("click", () => copiarResumo(b)));
+533   btnPausa.addEventListener("click", () => { dados.pausa = !dados.pausa; salvar(); aplicarPausa(); avisar(dados.pausa ? "Movimento pausado." : "Movimento retomado."); });
+534   mqReduz.addEventListener("change", aplicarPausa);
+535 
+633     pintarTrilho(progTrilho);
+634     if (estadoIA === "pilha" && !cartas[0].getAnimations().length) assentarIA(); else if (estadoIA === "espalhado") assentarIA();
+635     posSalto = null;
+636     saltar(planoAtual, true);
+637     pintarOrbita();
+638     if (visor.open) (vModo === "caber" ? vCaber(false) : (vLimitar(), vAplicar(false)));
+639     aoRolar();
+640   }
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Get-Content -Encoding UTF8 'layout/site-conceito/prompts/06-precos.txt'" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Select-String -Path 'layout/site-conceito/pagina.css' -Pattern 'sem-movimento|reduced-motion|--pw:' -Encoding utf8 | Select-Object LineNumber,Line | Format-Table -Wrap -AutoSize" in C:\Projetos\RedePill
+ succeeded in 50ms:
+paisagem 16:9
+Desktop landing page pricing section. Pure white #FFFFFF background.
+TOP: centred, a large ink #101114 extra-bold headline "Preço claro, sem surpresa". Under it one small grey sentence: "A mensalidade paga o médico. O remédio é à parte."
+MAIN: a 3D staircase of exactly three wide steps rising from left to right, made of thick glossy translucent acrylic blocks: the first and lowest step lime #C8F031, the second step sky blue, the third and highest step electric blue #2340FF. The blocks catch the light, with soft coloured shadows on the white floor. On each step stands one plan card, facing the viewer.
+Card 1, on the lowest step, white with a hairline border: title "Avaliação", large price "R$ 79", caption "Abatida na primeira mensalidade".
+Card 2, on the middle step, white with a hairline border: title "Mensal", large price "R$ 150", caption "por mês".
+Card 3, on the highest step, electric blue #2340FF with white text: title "Anual", large price "12x R$ 120", caption "por mês", and a small lime pill tag with ink text "20% de economia" at its top right corner.
+Each of the three cards lists the same three short lines with small check icons: "Médico e retornos", "Pedidos de exame", "Receita digital, se indicada". Each card ends with a pill button: on cards 1 and 2 an ink outline button "Começar", on card 3 a lime button with ink text "Começar".
+On the top step, beside card 3, stands one small two-tone capsule terrarium standing upright on its rounded white end: the lower half glossy white ceramic, the upper half a clear glass dome with a clearly visible tiny sunrise world inside (green hills, a little winding road, a glowing sun). It must read as a miniature terrarium, never as a pill lying down.
+BELOW THE STAIRCASE: one thin row of three guarantees with tiny ink line icons, evenly spaced: "Cobrança só depois da aprovação", "Devolução se o médico não indicar", "Cancele em 1 clique".
+BOTTOM: one quiet small grey line, centred: "Preços provisórios. Remédio não incluído."
+
+ succeeded in 70ms:
+
+LineNumber Line                                                                                                        
+---------- ----                                                                                                        
+       130   --pw: 72px;                                                                                               
+       150   --pw: 34px;                                                                                               
+       468 .viajante .pilula { position: absolute; left: -63px; top: -28px; --pw: 126px; }                             
+       544 .pilula-flutua { position: absolute; z-index: 2; right: -6%; top: 12%; --pw: 120px; animation: flutua-gira  
+           8s ease-in-out infinite; }                                                                                  
+       585 .saltadora .pilula-salto { position: absolute; --pw: 64px; left: -32px; top: -46px; transform:              
+           rotate(-90deg); }                                                                                           
+       681 .rodape-marca .pilula-marca { --pw: 26px; }                                                                 
+       734 @media (prefers-reduced-motion: reduce) {                                                                   
+       738 html.sem-movimento { scroll-behavior: auto; }                                                               
+       739 html.sem-movimento *, html.sem-movimento *::before, html.sem-movimento *::after { animation-duration:       
+           0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important;       
+           transition-delay: 0s !important; }                                                                          
+       741 html.sem-movimento .luzes, html.sem-movimento .ao-vivo-cab h3::before { opacity: 0.999; }                   
+       742 html.sem-movimento .luzes i { display: none; }                                                              
+       743 @media (prefers-reduced-motion: reduce) { .luzes i { display: none; } }                                     
+
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command '$l=Get-Content -Encoding UTF8 docs/compilado-negocio.md
+foreach ($n in 555..577) { '"'{0} {1}' -f "'$n,$l[($n-1)] }' in C:\Projetos\RedePill
+ succeeded in 74ms:
+555   **Para o RedePill:** registrar desde o primeiro assinante o CAC por canal (Renato, influenciador, indicação, ligação ativa) e a retenção em 1, 3 e 6 meses. Esses números também mostram se o pagamento de R$ 10 por paciente e a carteira de 1.500 a 2.000 pacientes por médico se sustentam (ver 1.4).
+556   Fonte: [pesquisa/02](referencias/pesquisa/02-longevidade-kinsyn-hone-soul8-voy.md). (inferência)
+557 
+558 ### 4.5 Recomendação de preço para o RedePill
+559 
+560 - **Onde a faixa de R$ 90 a R$ 150 fica no mapa de 4.2.** Fica acima da entrada de cabelo (Manual, Eles) e da consulta avulsa (Medleve, Omens). Fica no mesmo patamar de B-Life, da mensalidade da Impulso+ e da telemedicina genérica. Fica abaixo de Eles saúde mental, Isha, Eles emagrecimento, Voy Brasil e Liti. Quem cobra assinatura barata embute remédio e entrega. A faixa do RedePill paga consulta e acompanhamento, sem remédio.
+561   **Para o RedePill:** o preço só se sustenta se ficar claro o que a mensalidade cobre: todos os pilares, retornos, chat e pedidos de exame. Vale mostrar o custo total, com o remédio estimado, e uma tabela de comparação com a consulta particular, como a da Voy. Essa tabela depende do preço de consulta que falta confirmar (ver 2.2).
+562   Fontes: [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md), [pesquisa/01](referencias/pesquisa/01-hims-hers-joi-blokes.md), [analise/02](referencias/analise/02-longevidade-kinsyn-hone-soul8-voy.md). (inferência)
+563 
+564 - **Estrutura em três degraus.**
+565   1. **Avaliação de entrada, com preço fixo e baixo.** Inclui questionário de saúde, análise de exames e consulta. As referências são a entrada da Hone e a consulta de menopausa da Voy (4.3) e a consulta avulsa brasileira (4.2). O valor é abatido na primeira mensalidade, e a cobrança filtra curiosos. Não anunciar "primeira consulta grátis": a Resolução (Res.) 2.336/2023 do CFM (Conselho Federal de Medicina), no artigo (art.) 11, §4º, veda anunciar serviço médico gratuito.
+566   2. **Uma mensalidade única**, que cobre médico, chat, ajuste de dose e retorno, com o remédio à parte. Um plano só, e não três esquemas de cobrança como na Hims.
+567   3. **Plano anual parcelado em 12 vezes no cartão.** É o modelo da B-Life: garante 12 meses de receita e mostra um número menor na vitrine. A Natural Cycles dá 20% de desconto no anual, por tempo limitado.
+568 
+569   Essa estrutura acomoda as três posições do briefing: um número maior no mensal, um menor no anual e a entrada barata do Ederson.
+570   **Divergência:** os valores de cada degrau. Posição A: mensal de R$ 150 e anual em 12 vezes de R$ 120. Segue o "errar pra cima" de Renato e Helio, e as reclamações de reajuste dão razão a ela. Conta nossa: 12 × 120 = R$ 1.440 por ano, 20% abaixo de 12 × 150 = R$ 1.800. Posição B: avaliação de R$ 79 a R$ 99, mensal de R$ 119 a R$ 129 e anual em 12 vezes de R$ 99 a R$ 109. Pesa mais a renda do público (ver 2.2). Conta nossa: de R$ 1.188 a R$ 1.308 por ano. As fontes sustentam a estrutura, não os valores: só dizem para testar R$ 120 ou um anual com desconto. Falta para decidir: o custo por assinante (médico, meio de pagamento, tecnologia e a consulta presencial do item abaixo), o CAC dos primeiros canais e o link do concorrente de R$ 150 (ver 9.4).
+571   **Muda o briefing:** seção 6 ("Preço: em aberto") e seção 10 (o que entra no plano básico). A proposta é uma escada de três degraus, não um número só.
+572   Fontes: [analise/02](referencias/analise/02-longevidade-kinsyn-hone-soul8-voy.md), [analise/04](referencias/analise/04-wearables-noom-naturalcycles-impulso-veryfit-blife.md), [analise/05](referencias/analise/05-brasil-mercado-regulacao.md), [pesquisa/02](referencias/pesquisa/02-longevidade-kinsyn-hone-soul8-voy.md), [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md). (inferência, a testar)
+573 
+574 - **Achado: a consulta presencial a cada 180 dias.** A Res. CFM 2.314/2022, da telemedicina, exige no art. 6º, §2º, consulta presencial com o médico assistente a cada 180 dias, no máximo, em doença crônica ou acompanhamento longo. É o ponto mais sensível para TRT, GLP-1 e saúde mental por assinatura.
+575   **Para o RedePill:** esse custo ainda não está na mensalidade. Ele fica com o paciente ou com a plataforma, por exemplo com uma rede parceira de clínicas. Perguntar à advogada como interpretar a regra, inclusive se o "médico assistente" pode ser outro médico, antes de fechar o plano básico.
+576   Fontes: [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md), [pesquisa/03](referencias/pesquisa/03-assincrono-ia-brello-form-doctronic.md). (norma: confirmado; o impacto no preço é inferência)
+577 
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "py -B -c \"import struct,pathlib; d=pathlib.Path('layout/site-conceito/logs/ver'); print([(p.name,struct.unpack('>II',p.read_bytes()[16:24])) for p in sorted(d.glob('palco-6*'))])\"" in C:\Projetos\RedePill
+ exited 1 in 50ms:
+No installed Python found!
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Select-String -Path 'layout/plano/plano-final.md','docs/compilado-negocio.md' -Pattern 'Nome da marca|anual com multa|multa.*anual|"'^17'"\\.|"'^20'"\\.|Pix Automático' -Encoding utf8 | Select-Object LineNumber,Line | Format-Table -AutoSize -Wrap" in C:\Projetos\RedePill
+ succeeded in 125ms:
+
+LineNumber Line                                                                                                        
+---------- ----                                                                                                        
+        91 4. **Nome da marca.** O Fable alertou: "RedePill" lembra "red pill", termo associado a grupos               
+           masculinistas, o que prejudica a linha Ela. E "pill" sugere venda de remédio. Levar à Malu.                 
+        92 5. Confirmar se o Asaas já libera **Pix Automático** na conta (Carbon assume que sim, Fable e Astra pedem   
+           confirmação).                                                                                               
+       693 - **Para o RedePill:** a garantia segura no Brasil é "se o médico não aprovar, devolvemos 100%". A garantia 
+           por perda de peso da Voy promete resultado, o que a publicidade médica veda (5.3). Fidelidade mínima com    
+           multa (Brello, Voy) só é testável com a multa clara, por causa do CDC (Código de Defesa do Consumidor). O   
+           padrão é mensal, cancelável no app, com plano anual parcelado como opção. Fonte:                            
+           [analise/02](referencias/analise/02-longevidade-kinsyn-hone-soul8-voy.md),                                  
+           [analise/03](referencias/analise/03-assincrono-ia-brello-form-doctronic.md),                                
+           [analise/04](referencias/analise/04-wearables-noom-naturalcycles-impulso-veryfit-blife.md) (inferência).    
+      1005 17. **Gratuidade e reembolso.** "Devolvemos 100% se o médico não aprovar" conta como serviço médico         
+           gratuito pela Res. 2.336? Uma 1ª avaliação com preço reduzido é permitida como desconto?                    
+      1008 20. **Cobrança e CDC (Código de Defesa do Consumidor).** Fidelidade mínima, ou plano anual com multa e      
+           renovação automática, é válida? O arrependimento de 7 dias vale para a assinatura quando a consulta já      
+           aconteceu? Pré-autorização no cartão antes da aprovação médica tem algum impedimento?                       
+
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Get-ChildItem -Name layout/site-conceito/logs/ver | Select-String '6-'" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "node -e \"const fs=require('node:fs'); const dir='layout/site-conceito/logs/ver'; for(const file of fs.readdirSync(dir).filter(s=>s.startsWith('palco-6-'))){const b=fs.readFileSync(dir+'/'+file); console.log(file,b.readUInt32BE(16),b.readUInt32BE(20))}\"" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command '$l=Get-Content -Encoding UTF8 '"'layout/site-conceito/pagina.css'
+foreach ("'$n in 128..137) { '"'{0} {1}' -f "'$n,$l[($n-1)] }
+Select-String -Path '"'layout/site-conceito/pagina.css' -Pattern 'font-face|font-variation|Archivo' -Encoding utf8 | Select-Object -First 16 LineNumber,Line | Format-Table -Wrap" in C:\Projetos\RedePill
+ succeeded in 71ms:
+palco-6-1440-ela.png 1320 980
+palco-6-1440-ele.png 1320 980
+palco-6-390-ela.png 358 1558
+palco-6-390-ele.png 358 1558
+
+ succeeded in 116ms:
+
+palco-6-1440-ela.png
+palco-6-1440-ele.png
+palco-6-390-ela.png
+palco-6-390-ele.png
+prancha-6-1440-ela.png
+prancha-6-1440-ele.png
+prancha-6-390-ela.png
+prancha-6-390-ele.png
+
+
+
+ succeeded in 113ms:
+128 /* ---------- Cápsula em CSS (bicolor: cerâmica + vidro com um mundo de luz) ---------- */
+129 .pilula {
+130   --pw: 72px;
+131   display: inline-block; position: relative;
+132   width: var(--pw); height: calc(var(--pw) * 0.44);
+133   border-radius: 999px; overflow: hidden;
+134   background: linear-gradient(180deg, #FFFFFF 0%, #F3F4F6 46%, #D5D8DE 100%);
+135   box-shadow: 0 10px 18px -8px rgba(16, 17, 20, 0.45), inset 0 0 0 1px rgba(16, 17, 20, 0.08);
+136 }
+137 .pilula::after {
+
+LineNumber Line                                                                           
+---------- ----                                                                           
+        15   --fonte: "Archivo", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Get-ChildItem -Name 'layout/site-conceito/midia/cap-*.mp4'" in C:\Projetos\RedePill
+ succeeded in 34ms:
+cap-cabelo.mp4
+cap-energia.mp4
+cap-peso.mp4
+cap-sono.mp4
+cap-vida.mp4
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "node -e \"const fs=require('node:fs'); const dir='layout/site-conceito/logs/ver'; for(const f of fs.readdirSync(dir).filter(s=>s.startsWith('prancha-6-390'))){const b=fs.readFileSync(dir+'/'+f);console.log(f,b.readUInt32BE(16),b.readUInt32BE(20))} const jpg=fs.readFileSync('layout/site-conceito/escolhidas/06-precos.jpg');for(let i=0;i<jpg.length-8;i++){if(jpg[i]===255 && [192,193,194].includes(jpg[i+1])){console.log('jpg',jpg.readUInt16BE(i+7),jpg.readUInt16BE(i+5));break}}\"" in C:\Projetos\RedePill
+ succeeded in 52ms:
+prancha-6-390-ela.png 390 2956
+prancha-6-390-ele.png 390 2956
+jpg 1376 768
+
+codex
+Conferi dois pontos que mudam a decisão. Os 1.558 px medem o palco no celular, enquanto a seção inteira mede 2.956 px. E a linha 571 do compilado descreve três formas de cobrança, sem exigir que o anual ocupe um degrau mais alto na tela.
+codex
+## 1. Ponto a ponto
+
+**Divergências da seção 4 da réplica**
+
+| Tema | Posição do Astra após o debate |
+|---|---|
+| Mostrar o Anual | **Concordo com Fable. ABANDONO a chave da rodada 1.** Quando houver oferta anual, a pessoa deve conseguir comparar R$ 150 por mês com o compromisso de R$ 1.440 por ano antes de tocar em qualquer opção. |
+| Degraus de acrílico | **Discordo. DEFENDO retirar os degraus sob os preços.** A avaliação vem primeiro, mas Mensal e Anual são alternativas entre si. A linha 571 descreve a estrutura comercial. O briefing registra a aprovação de “Mundos em cápsula”, sem registrar aprovação específica da escada. [Compilado, §4.5](C:/Projetos/RedePill/docs/compilado-negocio.md:564) · [Briefing, §1](C:/Projetos/RedePill/layout/site-conceito/revisao/BRIEFING.md) |
+| Ele e Ela | **Concordo com B. ABANDONO a tarja como assinatura da linha.** A tipografia distingue Ele e Ela em vários pontos da página, inclusive quando a pessoa chega direto a Preços. |
+| Cápsula neutra | **Concordo em simplificar. ABANDONO os cinco motivos juntos.** A 56 px de largura, escolheria uma única paisagem sem segmento definido, com chão e horizonte sob o vidro. Só um brilho perde a pista visual de que aquilo é um terrário. |
+
+**Mudanças de posição da seção 5 da réplica**
+
+| Tema | Posição do Astra após o debate |
+|---|---|
+| Cápsula saltadora | **Concordo em parte. DEFENDO a peça parada no cabeçalho nas duas larguras.** A lateral do último degrau funciona no quadro, mas vincula o terrário ao Anual, justamente a oferta que pode sair do lançamento. [Quadro de conceito](C:/Projetos/RedePill/layout/site-conceito/escolhidas/06-precos.jpg) |
+| Mundos “Em breve” | **Concordo. DEFENDO “Ver cuidados disponíveis”.** A pessoa pode explorar o mundo e consultar os preços do atendimento já aberto, sem receber oferta de um cuidado futuro. |
+| Garantias | **Concordo. DEFENDO explicar cartão, Pix e avaliação separadamente.** Adoto a configuração por condição aprovada. Cada texto precisa dizer qual valor está em jogo e o que a pessoa verá no extrato. [Compilado, §§3.8 e 3.10](C:/Projetos/RedePill/docs/compilado-negocio.md:422) |
+
+## 2. Fatos conferidos
+
+| Item da seção 3 | Veredito e evidência |
+|---|---|
+| 1. Nove linhas de inclusos | **Certo.** São os mesmos três benefícios em três cartões. O plano pede uma tabela “rótulo”. Adoto uma só tabela para a assinatura, com “Inclui” e “Fica fora”. A avaliação merece descrição própria. [HTML, linhas 307–340](C:/Projetos/RedePill/layout/site-conceito/index.html:307) · [Plano, linha 58](C:/Projetos/RedePill/layout/plano/plano-final.md:58) |
+| 2. Aparência de gráfico | **Certo quanto às medidas.** Os blocos têm 56, 124 e 196 px no desktop e 36 px cada no celular. A leitura de que o Anual “custa mais” é uma interpretação plausível da imagem. Com usuários, **não verifiquei**. [CSS desktop](C:/Projetos/RedePill/layout/site-conceito/pagina.css:559) · [CSS celular](C:/Projetos/RedePill/layout/site-conceito/pagina.css:790) |
+| 3. Contraste dos cinco mundos | **Certos os arredondamentos.** Recalculei branco sobre verde **2,43:1**, turquesa **2,57:1**, coral **3,21:1**, violeta **4,37:1** e âmbar **1,75:1**, omitido pelo Fable. É errada a afirmação de que nenhuma cor serve para texto pequeno no violeta. Tinta `#101114` dá **4,32:1**, mas preto `#000000` dá **4,80:1**, acima de 4,5:1. [Cores do briefing](C:/Projetos/RedePill/layout/site-conceito/revisao/BRIEFING.md) |
+| 4. A candidata A dobra a produção 3D | **Errado como certeza.** Conferi os cinco MP4. Dez versões finais seriam necessárias **se** a cor da cerâmica estivesse gravada em dois clipes por mundo. Isso não demonstra o dobro do trabalho de produção. [Acervo e técnica da seção 2](C:/Projetos/RedePill/layout/site-conceito/COORDENACAO-3D.md) |
+
+| Item da seção 3 | Veredito e evidência |
+|---|---|
+| 5. Três garantias prontas para publicar | **Errado tratá-las como prontas.** O compilado recomenda mensal sem fidelidade e aviso por WhatsApp três dias antes de cada **renovação**. A pergunta jurídica 20 deixa aberta a aplicação dos sete dias após a consulta. A entrega dos avisos, **não verifiquei**. [Renovação](C:/Projetos/RedePill/docs/compilado-negocio.md:423) · [Cancelamento](C:/Projetos/RedePill/docs/compilado-negocio.md:441) · [Pergunta 20](C:/Projetos/RedePill/docs/compilado-negocio.md:1008) |
+| 6. Altura no celular | **Certo para o palco, errado para a seção inteira.** Conferi as dimensões dos PNGs de Ele e Ela. O palco mede **358 × 1.558 px** e a prancha inteira **390 × 2.956 px**. Os 900 px são uma meta proposta. [Palco](C:/Projetos/RedePill/layout/site-conceito/logs/ver/palco-6-390-ele.png) · [Prancha](C:/Projetos/RedePill/layout/site-conceito/logs/ver/prancha-6-390-ele.png) |
+| 7. Preço sem contagem animada | **Certo.** As cifras já estão escritas no HTML. A interação da seção move a cápsula e os cartões. Defendo manter os valores legíveis desde o primeiro instante. [HTML](C:/Projetos/RedePill/layout/site-conceito/index.html:305) · [JavaScript](C:/Projetos/RedePill/layout/site-conceito/pagina.js:430) |
+
+**Outras correções de fato**
+
+1. **Inclinação e orientação.** No cálculo do cursor, o intervalo de −0,5 a +0,5 produz até **5° por lado em Y e 4° em X**. Os 10° são o percurso completo em Y. A cápsula de aproximadamente **28 × 64 px** aparece **em pé** após a rotação. [JavaScript, linhas 453–456](C:/Projetos/RedePill/layout/site-conceito/pagina.js:453) · [CSS da cápsula](C:/Projetos/RedePill/layout/site-conceito/pagina.css:585) · [Captura desktop](C:/Projetos/RedePill/layout/site-conceito/logs/ver/palco-6-1440-ele.png)
+2. **Cobrança e devolução podem coexistir.** A reserva no cartão pode ser liberada antes do débito. Já um Pix pago pode exigir devolução. O problema real das garantias atuais é omitir **meio, valor e momento**. [Texto da página](C:/Projetos/RedePill/layout/site-conceito/index.html:347) · [Fluxos propostos](C:/Projetos/RedePill/docs/compilado-negocio.md:422)
+3. **Exame de laboratório.** O compilado menciona **pedidos de exame**. Isso não basta para publicar que toda realização de exame fica por conta do paciente. Os quatro itens de cobertura ainda estão pendentes. [Compilado, linha 561](C:/Projetos/RedePill/docs/compilado-negocio.md:561) · [Plano, linha 89](C:/Projetos/RedePill/layout/plano/plano-final.md:89)
+
+## 3. Posição final nas seis questões
+
+| Questão | Decisão |
+|---|---|
+| **1. Dois itens ou três no lançamento?** | **Dois.** Primeira avaliação de **R$ 79** e acompanhamento de **R$ 150 por mês**, valores provisórios. Um botão, **“Começar minha avaliação”**. O conceito de teste conserva o Anual do briefing. Sua publicação depende de preço, abatimento, renovação e saída aprovados. [Compilado, linha 424](C:/Projetos/RedePill/docs/compilado-negocio.md:424) |
+| **2. Como mostrar o Anual?** | **Dois cartões de seleção sempre visíveis**, sob “Acompanhamento”, com Mensal marcado de início. **1440 px:** cartões de 336 px lado a lado, intervalo de 16 px. **390 px:** cartões de 326 px empilhados, intervalo de 12 px, área inteira selecionável e altura livre para o texto. Escrever no próprio cartão **“R$ 1.440 por ano em 12 parcelas de R$ 120”**. |
+| **3. Os degraus ficam?** | **Saem.** Com duas ofertas ou três, os títulos “Primeira avaliação” e “Depois, acompanhamento” explicam a ordem. **1440 px:** 32 px entre etapas e base acrílica de 8 px só sob o terrário. **390 px:** 24 px entre etapas e base de 4 px. Nenhuma opção de assinatura ganha altura por custar mais ou durar mais. |
+| **4. Onde fica a cápsula?** | **No cabeçalho.** Ela identifica o mundo de toda a oferta. **1440 px:** peça de 96 × 162 px à direita do título, com 24 px de separação. **390 px:** peça de 56 × 96 px ao lado do título, com 12 px de intervalo. O subtítulo ocupa toda a largura abaixo. A imagem tem espaço reservado e fica fora da área dos botões. |
+
+| Questão | Decisão |
+|---|---|
+| **5. Ele e Ela no site todo?** | **B, tipografia dos títulos.** **Presença:** a tarja muda um canto do cabeçalho. A Archivo estreita, em caixa alta e peso 800 para Ele, e larga, em peso 700 com uma palavra em itálico para Ela, distingue a linha ao longo da página. **Cor:** a tarja propunha duas cores por linha, quatro no sistema. Retiro os dois pares e deixo a cor do mundo no detalhe. **Nome:** a pendência da linha 91 é a marca **RedePill**. Os rótulos “Ele” e “Ela” podem seguir escritos no seletor, com o mesmo tratamento neutro. Em Preços, cifras e condições usam o mesmo desenho nas duas linhas para facilitar a comparação. [Tipografia prevista](C:/Projetos/RedePill/layout/plano/plano-final.md:53) · [Pendência do nome](C:/Projetos/RedePill/layout/plano/plano-final.md:91) |
+| **6. O mundo “Em breve” volta ao neutro?** | **Preservar o mundo e delimitar a oferta.** Mostrar “Peso · Em breve” ou “Energia e hormônios · Em breve” no cabeçalho. A tabela recebe o título **“Preços dos cuidados disponíveis”** e identifica Cabelo, Vida sexual e Sono e mente. O botão **“Ver cuidados disponíveis”** leva à escolha de um cuidado aberto. |
+
+## 4. O que faltou nas duas revisões
+
+1. **O que autoriza a mensalidade.** Antes do botão de R$ 79, dizer se a aprovação médica inicia a assinatura automaticamente ou se a pessoa confirma em outro passo. Essa decisão muda o significado de “Começar minha avaliação”.
+2. **Como o Pix renova.** Se cada mês exigir um novo pagamento manual, explicar isso junto à periodicidade. O plano ainda pede confirmação de Pix Automático na conta. [Plano, linha 92](C:/Projetos/RedePill/layout/plano/plano-final.md:92)
+3. **O que acontece se o médico faltar.** É um caso diferente de avaliação sem indicação clínica. O compilado propõe reembolso também por falta ou atraso do médico. A regra aprovada merece uma resposta curta junto às condições da avaliação. [Compilado, linha 455](C:/Projetos/RedePill/docs/compilado-negocio.md:455)
+tokens used
+56.717
+## 1. Ponto a ponto
+
+**Divergências da seção 4 da réplica**
+
+| Tema | Posição do Astra após o debate |
+|---|---|
+| Mostrar o Anual | **Concordo com Fable. ABANDONO a chave da rodada 1.** Quando houver oferta anual, a pessoa deve conseguir comparar R$ 150 por mês com o compromisso de R$ 1.440 por ano antes de tocar em qualquer opção. |
+| Degraus de acrílico | **Discordo. DEFENDO retirar os degraus sob os preços.** A avaliação vem primeiro, mas Mensal e Anual são alternativas entre si. A linha 571 descreve a estrutura comercial. O briefing registra a aprovação de “Mundos em cápsula”, sem registrar aprovação específica da escada. [Compilado, §4.5](C:/Projetos/RedePill/docs/compilado-negocio.md:564) · [Briefing, §1](C:/Projetos/RedePill/layout/site-conceito/revisao/BRIEFING.md) |
+| Ele e Ela | **Concordo com B. ABANDONO a tarja como assinatura da linha.** A tipografia distingue Ele e Ela em vários pontos da página, inclusive quando a pessoa chega direto a Preços. |
+| Cápsula neutra | **Concordo em simplificar. ABANDONO os cinco motivos juntos.** A 56 px de largura, escolheria uma única paisagem sem segmento definido, com chão e horizonte sob o vidro. Só um brilho perde a pista visual de que aquilo é um terrário. |
+
+**Mudanças de posição da seção 5 da réplica**
+
+| Tema | Posição do Astra após o debate |
+|---|---|
+| Cápsula saltadora | **Concordo em parte. DEFENDO a peça parada no cabeçalho nas duas larguras.** A lateral do último degrau funciona no quadro, mas vincula o terrário ao Anual, justamente a oferta que pode sair do lançamento. [Quadro de conceito](C:/Projetos/RedePill/layout/site-conceito/escolhidas/06-precos.jpg) |
+| Mundos “Em breve” | **Concordo. DEFENDO “Ver cuidados disponíveis”.** A pessoa pode explorar o mundo e consultar os preços do atendimento já aberto, sem receber oferta de um cuidado futuro. |
+| Garantias | **Concordo. DEFENDO explicar cartão, Pix e avaliação separadamente.** Adoto a configuração por condição aprovada. Cada texto precisa dizer qual valor está em jogo e o que a pessoa verá no extrato. [Compilado, §§3.8 e 3.10](C:/Projetos/RedePill/docs/compilado-negocio.md:422) |
+
+## 2. Fatos conferidos
+
+| Item da seção 3 | Veredito e evidência |
+|---|---|
+| 1. Nove linhas de inclusos | **Certo.** São os mesmos três benefícios em três cartões. O plano pede uma tabela “rótulo”. Adoto uma só tabela para a assinatura, com “Inclui” e “Fica fora”. A avaliação merece descrição própria. [HTML, linhas 307–340](C:/Projetos/RedePill/layout/site-conceito/index.html:307) · [Plano, linha 58](C:/Projetos/RedePill/layout/plano/plano-final.md:58) |
+| 2. Aparência de gráfico | **Certo quanto às medidas.** Os blocos têm 56, 124 e 196 px no desktop e 36 px cada no celular. A leitura de que o Anual “custa mais” é uma interpretação plausível da imagem. Com usuários, **não verifiquei**. [CSS desktop](C:/Projetos/RedePill/layout/site-conceito/pagina.css:559) · [CSS celular](C:/Projetos/RedePill/layout/site-conceito/pagina.css:790) |
+| 3. Contraste dos cinco mundos | **Certos os arredondamentos.** Recalculei branco sobre verde **2,43:1**, turquesa **2,57:1**, coral **3,21:1**, violeta **4,37:1** e âmbar **1,75:1**, omitido pelo Fable. É errada a afirmação de que nenhuma cor serve para texto pequeno no violeta. Tinta `#101114` dá **4,32:1**, mas preto `#000000` dá **4,80:1**, acima de 4,5:1. [Cores do briefing](C:/Projetos/RedePill/layout/site-conceito/revisao/BRIEFING.md) |
+| 4. A candidata A dobra a produção 3D | **Errado como certeza.** Conferi os cinco MP4. Dez versões finais seriam necessárias **se** a cor da cerâmica estivesse gravada em dois clipes por mundo. Isso não demonstra o dobro do trabalho de produção. [Acervo e técnica da seção 2](C:/Projetos/RedePill/layout/site-conceito/COORDENACAO-3D.md) |
+
+| Item da seção 3 | Veredito e evidência |
+|---|---|
+| 5. Três garantias prontas para publicar | **Errado tratá-las como prontas.** O compilado recomenda mensal sem fidelidade e aviso por WhatsApp três dias antes de cada **renovação**. A pergunta jurídica 20 deixa aberta a aplicação dos sete dias após a consulta. A entrega dos avisos, **não verifiquei**. [Renovação](C:/Projetos/RedePill/docs/compilado-negocio.md:423) · [Cancelamento](C:/Projetos/RedePill/docs/compilado-negocio.md:441) · [Pergunta 20](C:/Projetos/RedePill/docs/compilado-negocio.md:1008) |
+| 6. Altura no celular | **Certo para o palco, errado para a seção inteira.** Conferi as dimensões dos PNGs de Ele e Ela. O palco mede **358 × 1.558 px** e a prancha inteira **390 × 2.956 px**. Os 900 px são uma meta proposta. [Palco](C:/Projetos/RedePill/layout/site-conceito/logs/ver/palco-6-390-ele.png) · [Prancha](C:/Projetos/RedePill/layout/site-conceito/logs/ver/prancha-6-390-ele.png) |
+| 7. Preço sem contagem animada | **Certo.** As cifras já estão escritas no HTML. A interação da seção move a cápsula e os cartões. Defendo manter os valores legíveis desde o primeiro instante. [HTML](C:/Projetos/RedePill/layout/site-conceito/index.html:305) · [JavaScript](C:/Projetos/RedePill/layout/site-conceito/pagina.js:430) |
+
+**Outras correções de fato**
+
+1. **Inclinação e orientação.** No cálculo do cursor, o intervalo de −0,5 a +0,5 produz até **5° por lado em Y e 4° em X**. Os 10° são o percurso completo em Y. A cápsula de aproximadamente **28 × 64 px** aparece **em pé** após a rotação. [JavaScript, linhas 453–456](C:/Projetos/RedePill/layout/site-conceito/pagina.js:453) · [CSS da cápsula](C:/Projetos/RedePill/layout/site-conceito/pagina.css:585) · [Captura desktop](C:/Projetos/RedePill/layout/site-conceito/logs/ver/palco-6-1440-ele.png)
+2. **Cobrança e devolução podem coexistir.** A reserva no cartão pode ser liberada antes do débito. Já um Pix pago pode exigir devolução. O problema real das garantias atuais é omitir **meio, valor e momento**. [Texto da página](C:/Projetos/RedePill/layout/site-conceito/index.html:347) · [Fluxos propostos](C:/Projetos/RedePill/docs/compilado-negocio.md:422)
+3. **Exame de laboratório.** O compilado menciona **pedidos de exame**. Isso não basta para publicar que toda realização de exame fica por conta do paciente. Os quatro itens de cobertura ainda estão pendentes. [Compilado, linha 561](C:/Projetos/RedePill/docs/compilado-negocio.md:561) · [Plano, linha 89](C:/Projetos/RedePill/layout/plano/plano-final.md:89)
+
+## 3. Posição final nas seis questões
+
+| Questão | Decisão |
+|---|---|
+| **1. Dois itens ou três no lançamento?** | **Dois.** Primeira avaliação de **R$ 79** e acompanhamento de **R$ 150 por mês**, valores provisórios. Um botão, **“Começar minha avaliação”**. O conceito de teste conserva o Anual do briefing. Sua publicação depende de preço, abatimento, renovação e saída aprovados. [Compilado, linha 424](C:/Projetos/RedePill/docs/compilado-negocio.md:424) |
+| **2. Como mostrar o Anual?** | **Dois cartões de seleção sempre visíveis**, sob “Acompanhamento”, com Mensal marcado de início. **1440 px:** cartões de 336 px lado a lado, intervalo de 16 px. **390 px:** cartões de 326 px empilhados, intervalo de 12 px, área inteira selecionável e altura livre para o texto. Escrever no próprio cartão **“R$ 1.440 por ano em 12 parcelas de R$ 120”**. |
+| **3. Os degraus ficam?** | **Saem.** Com duas ofertas ou três, os títulos “Primeira avaliação” e “Depois, acompanhamento” explicam a ordem. **1440 px:** 32 px entre etapas e base acrílica de 8 px só sob o terrário. **390 px:** 24 px entre etapas e base de 4 px. Nenhuma opção de assinatura ganha altura por custar mais ou durar mais. |
+| **4. Onde fica a cápsula?** | **No cabeçalho.** Ela identifica o mundo de toda a oferta. **1440 px:** peça de 96 × 162 px à direita do título, com 24 px de separação. **390 px:** peça de 56 × 96 px ao lado do título, com 12 px de intervalo. O subtítulo ocupa toda a largura abaixo. A imagem tem espaço reservado e fica fora da área dos botões. |
+
+| Questão | Decisão |
+|---|---|
+| **5. Ele e Ela no site todo?** | **B, tipografia dos títulos.** **Presença:** a tarja muda um canto do cabeçalho. A Archivo estreita, em caixa alta e peso 800 para Ele, e larga, em peso 700 com uma palavra em itálico para Ela, distingue a linha ao longo da página. **Cor:** a tarja propunha duas cores por linha, quatro no sistema. Retiro os dois pares e deixo a cor do mundo no detalhe. **Nome:** a pendência da linha 91 é a marca **RedePill**. Os rótulos “Ele” e “Ela” podem seguir escritos no seletor, com o mesmo tratamento neutro. Em Preços, cifras e condições usam o mesmo desenho nas duas linhas para facilitar a comparação. [Tipografia prevista](C:/Projetos/RedePill/layout/plano/plano-final.md:53) · [Pendência do nome](C:/Projetos/RedePill/layout/plano/plano-final.md:91) |
+| **6. O mundo “Em breve” volta ao neutro?** | **Preservar o mundo e delimitar a oferta.** Mostrar “Peso · Em breve” ou “Energia e hormônios · Em breve” no cabeçalho. A tabela recebe o título **“Preços dos cuidados disponíveis”** e identifica Cabelo, Vida sexual e Sono e mente. O botão **“Ver cuidados disponíveis”** leva à escolha de um cuidado aberto. |
+
+## 4. O que faltou nas duas revisões
+
+1. **O que autoriza a mensalidade.** Antes do botão de R$ 79, dizer se a aprovação médica inicia a assinatura automaticamente ou se a pessoa confirma em outro passo. Essa decisão muda o significado de “Começar minha avaliação”.
+2. **Como o Pix renova.** Se cada mês exigir um novo pagamento manual, explicar isso junto à periodicidade. O plano ainda pede confirmação de Pix Automático na conta. [Plano, linha 92](C:/Projetos/RedePill/layout/plano/plano-final.md:92)
+3. **O que acontece se o médico faltar.** É um caso diferente de avaliação sem indicação clínica. O compilado propõe reembolso também por falta ou atraso do médico. A regra aprovada merece uma resposta curta junto às condições da avaliação. [Compilado, linha 455](C:/Projetos/RedePill/docs/compilado-negocio.md:455)

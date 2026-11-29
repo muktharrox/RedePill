@@ -1,0 +1,2 @@
+Os dois cards têm o mesmo peso visual, as manchetes seguem os estilos pedidos e todos os textos estão completos e corretos. PNG de 1536 × 1024 salvo em [img-A-t1.png](C:/Projetos/RedePill/layout/site-conceito/revisao/secao-5/img-A-t1.png).  
+Os retratos ficaram ao lado do texto e dos botões, os terrários ficaram grandes demais e o fundo apresentou leves variações de cinza em relação ao `#F2F4F7`.

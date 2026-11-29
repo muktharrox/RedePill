@@ -1,0 +1,21 @@
+Rodada 3 (ratificação) da revisão da SEÇÃO 5 · ELE E ELA do conceito do site RedePill.
+Responda em português do Brasil. Não edite nem crie arquivos: só leia e responda.
+
+Você é o Astra. Depois do debate, o Fable escreveu a proposta combinada.
+
+LEIA:
+1. layout/site-conceito/revisao/secao-5/5-consenso.md (proposta combinada e divergências que sobraram)
+2. Se precisar relembrar: layout/site-conceito/revisao/secao-5/4-astra-r2.md (a sua rodada 2) e layout/site-conceito/revisao/BRIEFING.md
+
+RESPONDA em markdown, com até 40 linhas, nestes três títulos:
+
+## 1. Aceito ou não
+Diga se aceita a proposta combinada. Se o consenso atribuiu a você alguma posição que você não tomou, aponte.
+
+## 2. O que ainda contesto
+Lista curta. Inclua a sua posição final sobre: (a) o Avise-me genérico, sem gravar o segmento; (b) a frase de cada metade da porta, por assunto ou por percurso; (c) o provador na página de aprovação, com 6 botões de mundo acima das duas entradas; (d) a pergunta 3 ao Helio, sobre os títulos falarem de um segmento que está Em breve.
+
+## 3. Os 3 erros mais prováveis da proposta
+Os três pontos em que a proposta tem mais chance de estar errada na prática, em ordem. Para cada um: o erro, por que é provável, e como testar barato antes de construir.
+
+FORMATO: frases curtas e listas numeradas. Não elogie. Não ceda só para fechar acordo.

@@ -1,0 +1,30 @@
+Rodada 2 (debate) da revisão da SEÇÃO 5 · ELE E ELA do conceito do site RedePill.
+Responda em português do Brasil. Não edite nem crie arquivos: só leia e responda.
+
+Você é o Astra. Na rodada 1 você escreveu uma revisão independente. O outro revisor (Fable) escreveu a dele sem ler a sua, e depois escreveu uma réplica.
+
+LEIA, nesta ordem:
+1. layout/site-conceito/revisao/BRIEFING.md (para relembrar o pedido, as candidatas A, B, C, D e as travas)
+2. layout/site-conceito/revisao/secao-5/1-fable-revisao.md (revisão independente do Fable)
+3. layout/site-conceito/revisao/secao-5/2-astra-r1.md (a sua revisão da rodada 1)
+4. layout/site-conceito/revisao/secao-5/3-fable-replica.md (réplica do Fable à sua revisão)
+Se precisar conferir uma evidência, leia também: layout/site-conceito/index.html (linhas 261 a 294), layout/site-conceito/pagina.css, layout/site-conceito/pagina.js, layout/plano/plano-final.md, layout/site-conceito/estilo.txt.
+
+IMAGENS ANEXADAS, nesta ordem: quadro de conceito da seção 5; palco ao vivo 1440 em Ele; palco ao vivo 1440 em Ela; palco ao vivo 390 em Ele.
+
+O QUE RESPONDER, em markdown, até 130 linhas:
+
+## 1. Ponto a ponto
+Uma tabela com uma linha para cada item das partes 3, 4 e 5 da réplica do Fable (o que ele viu e você não; onde ele discorda; onde ele mudou de ideia). Colunas: ponto | concordo ou discordo | motivo em uma frase | evidência, se houver. Confira no código as afirmações do Fable antes de aceitar. Se alguma estiver errada, diga qual e por quê.
+
+## 2. Suas posições da rodada 1
+Para cada posição sua que o Fable contestou (candidata C; superfície clara em vez de cor cheia; uma pergunta só na porta; segmento em breve sem lista de espera): você DEFENDE ou ABANDONA, com o motivo. Não ceda só para fechar acordo. Não insista só por ter dito antes.
+
+## 3. Posição final para cada questão aberta
+Responda as 6 questões da parte 6 da réplica do Fable, uma por uma, com: a sua escolha, o motivo em até 3 linhas, e o que faria você mudar de ideia.
+Na questão 1 (C ou B), responda sem rodeio: a letra do título muda entre Ele e Ela, sim ou não? Se não, diga o que identifica a linha numa seção sem foto (Preços, Como funciona, Dúvidas). Considere o pedido do Helio: uma única diferença, e que ela seja marcante.
+
+## 4. O que os dois deixaram passar
+Até 5 pontos que nenhuma das duas revisões tratou e que importam para esta seção.
+
+FORMATO: frases curtas, tabelas e listas numeradas. Medidas, cores em hexadecimal e linhas de arquivo quando houver. Afirmação sobre a página atual precisa de evidência; se não verificou, escreva "não verifiquei".

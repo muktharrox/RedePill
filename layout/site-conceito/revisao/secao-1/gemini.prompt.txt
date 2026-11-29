@@ -1,0 +1,35 @@
+Você é um avaliador independente da proposta de melhoria da seção 1 · Topo do conceito do site RedePill. Responda em português do Brasil.
+
+Regras de ferramenta: use só a ferramenta de leitura de arquivo; não use terminal, não liste pastas, não crie nem edite arquivos. Sua resposta final em texto é o único resultado.
+
+Leia estes arquivos, nesta ordem. Os caminhos partem da pasta do projeto (C:\Projetos\RedePill):
+
+1. layout/site-conceito/revisao/BRIEFING.md
+2. layout/site-conceito/revisao/secao-1/5-consenso.md
+3. layout/site-conceito/revisao/secao-1/6-astra-r3.md
+4. layout/site-conceito/escolhidas/01-topo.jpg
+5. layout/site-conceito/logs/ver/palco-1-1440-ele.png
+6. layout/site-conceito/logs/ver/palco-1-1440-ela.png
+7. layout/site-conceito/logs/ver/palco-1-390-ele.png
+
+Contexto curto. O arquivo 1 traz o pedido do Helio (dono do projeto), o rascunho do sistema de temas (site temático por segmento), as travas legais e as candidatas A, B, C e D para a diferença entre Ele e Ela. O arquivo 2 é a proposta combinada de dois revisores (Fable e Astra) para a seção 1 · Topo, com as divergências que sobraram. O arquivo 3 é a ratificação do Astra, com os erros que ele acha mais prováveis. O arquivo 4 é o quadro de conceito aprovado. Os arquivos 5, 6 e 7 são capturas do palco ao vivo como ele está hoje (desktop Ele, desktop Ela, celular Ele).
+
+O Topo é onde a pessoa escolhe o mundo pela primeira vez. Por isso a proposta desta seção também define a regra de troca de mundo do site inteiro.
+
+Sua tarefa: avaliar a proposta do arquivo 2 com olhar crítico. Não repita o que ela diz. Aponte o que está fraco, o que falta e o que sobra.
+
+Responda em markdown, com até 120 linhas, nestas seis partes e com estes títulos:
+
+1. Notas. Uma tabela com nota de 0 a 10 e uma linha de motivo para cada critério: clareza, originalidade, viabilidade técnica, acessibilidade e conformidade com as travas.
+
+2. As 5 melhorias de maior impacto, em ordem. Cada uma com o que fazer, com números quando couber (px, ms, cor em hexadecimal, peso de arquivo).
+
+3. O que cortar. O que a proposta tem de mais e pode sair sem perda.
+
+4. Voto na candidata Ele e Ela. Escolha uma: A, B, C ou D. Dê o motivo e diga como ela aparece no Topo. Se escolher D, descreva a sua alternativa.
+
+5. Riscos que ninguém citou. Regulação, privacidade, desempenho, acessibilidade ou produção.
+
+6. Onde você discorda de como a seção fica em cada mundo. Passe por neutro, Cabelo, Vida sexual, Sono e mente, Energia e hormônios e Peso. Em cada um diga se concorda ou o que mudaria em cor e fundo, peça 3D, movimento, título e texto de apoio.
+
+Regras de escrita: frases curtas, palavras do dia a dia, tabelas e listas numeradas. Listas com no máximo 5 itens por grupo. Seja específico. Afirmação sobre a página atual precisa de evidência; se não verificou, escreva: não verifiquei. Respeite as travas da seção 5 do briefing. Não gere imagem nem vídeo.

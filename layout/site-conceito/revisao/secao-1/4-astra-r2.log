@@ -1,0 +1,2052 @@
+OpenAI Codex v0.171.0-alpha.13.2
+--------
+workdir: C:\Projetos\RedePill
+model: gpt-6.2-astra
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: high
+reasoning summaries: none
+session id: 01a227e2-7824-7950-bb73-e6a1b498ac4f
+--------
+user
+Você é o revisor Astra da seção 1 · Topo (ID 01-topo) do conceito do site RedePill. Responda em português do Brasil. Esta é a rodada 2: debate com o revisor Fable.
+
+Trabalho em modo só leitura: não edite, não crie e não apague nenhum arquivo. Sua resposta final (texto em markdown) é o único resultado.
+
+Leia, nesta ordem (caminhos a partir da raiz do repositório C:\Projetos\RedePill):
+
+1. layout/site-conceito/revisao/BRIEFING.md (o pedido do Helio, as travas e as perguntas a até h).
+2. layout/site-conceito/revisao/secao-1/2-astra-r1.md (a sua revisão da rodada 1).
+3. layout/site-conceito/revisao/secao-1/1-fable-revisao.md (a revisão independente do Fable).
+4. layout/site-conceito/revisao/secao-1/3-fable-replica.md (a réplica do Fable à sua revisão).
+
+Se precisar conferir uma evidência, consulte layout/site-conceito/index.html (linhas 101 a 131), layout/site-conceito/pagina.css, layout/site-conceito/pagina.js e layout/plano/plano-final.md.
+
+Imagens anexadas, nesta ordem: 01-topo.jpg (quadro de conceito), palco-1-1440-ele.png, palco-1-1440-ela.png, palco-1-390-ele.png (capturas do palco ao vivo).
+
+Sua tarefa, em quatro partes:
+
+Parte 1. Os 12 problemas e as correções da revisão do Fable (seção a de 1-fable-revisao.md). Para cada um: concorda ou discorda, com motivo em uma linha. Confira as evidências que achar duvidosas e diga se alguma está errada.
+
+Parte 2. As 7 discordâncias da tabela 4 da réplica (Ele e Ela; Em breve; neutro; transição; ilustração no celular; violeta de Sono; chegada por anúncio). Para cada uma: você defende ou abandona a sua posição da rodada 1? Dê o motivo. Se mudar de posição, diga o que o convenceu. Se mantiver, responda ao argumento do Fable, e não só repita o seu.
+
+Parte 3. As 6 questões abertas da seção 5 da réplica. Dê a sua posição final para cada uma, com números (px, ms, hexadecimal) quando couber. Na questão 3, escolha entre (a), (b) e (c), ou proponha uma quarta saída.
+
+Parte 4. O que os dois deixaram passar: até 5 pontos que nenhuma das duas revisões citou e que mudam a proposta da seção 1 ou a regra de troca de mundo do site inteiro.
+
+Regras da resposta:
+- Markdown, até 150 linhas. Frases curtas, tabelas e listas numeradas. Listas com no máximo 5 itens por grupo.
+- Não concorde por educação. Onde o Fable estiver errado, diga onde e por quê. Onde você estava errado, diga também.
+- Afirmação sobre a página atual precisa de evidência (arquivo e linha, ou captura). Se não verificou, escreva "não verifiquei".
+- Respeite as travas da seção 5 do briefing. Não gere imagem nem vídeo.
+
+codex
+Vou ler os quatro documentos na ordem pedida e conferir no código e nas capturas os pontos em disputa. Usarei a skill de auditoria de produto para orientar a leitura visual, em modo só leitura.
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding UTF8 -LiteralPath 'layout/site-conceito/revisao/BRIEFING.md'" in C:\Projetos\RedePill
+ succeeded in 54ms:
+. : O arquivo C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 n�o pode ser carregado porque 
+a execu��o de scripts foi desabilitada neste sistema. Para obter mais informa��es, consulte about_Execution_Policies 
+em https://go.microsoft.com/fwlink/?LinkID=135170.
+No linha:1 caractere:3
++ . 'C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_pro ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ErrodeSeguran�a: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+# Briefing da revisão por seção · RedePill, conceito do site
+
+Este arquivo é lido por três tipos de leitor: o subagente Fable da seção, o Astra 6.2 (Codex) e o Gemini (Carbon e Neon).
+Tudo o que você precisa saber está aqui ou nos arquivos listados.
+
+## 1. O que o Helio pediu (29/11/2026)
+
+O Helio é o dono do projeto. Ele aprovou o conceito "Mundos em cápsula" e gostou muito das cápsulas 3D da seção 2.
+Agora quer revisar o site inteiro, seção por seção, para melhorar. Palavras dele:
+
+> "Um conceito que seria interessante seria quando o usuário escolher por exemplo Cabelo o site fica todo na pegada do estilo, conceito, cores, animações, segmentos do cabelo e os outros da mesma forma, com uma única diferença marcante o ELE e ELA."
+
+O pedido tem duas partes:
+1. **Revisão:** o que pode melhorar em cada seção (visual, UX/UI, movimento, 3D, texto, celular, acessibilidade).
+2. **Proposta nova, "site temático por segmento":** quando a pessoa escolhe um segmento, o site inteiro assume o mundo daquele segmento. Ele e Ela passam a ser **uma única diferença marcante**, não mais uma troca completa de paleta.
+
+"Segmento" aqui é o mesmo que tratamento ou pilar: Cabelo, Vida sexual, Sono e mente, Energia e hormônios, Peso.
+
+## 2. O que existe hoje
+
+- **RedePill** (nome provisório): assinatura brasileira de telemedicina. Linhas Ele e Ela. Cinco segmentos.
+- **Direção de arte "Mundos em cápsula":** cada segmento é um mundo em miniatura dentro de uma cápsula-terrário (metade de cerâmica branca, metade de vidro, anel de metal na emenda). A cápsula mostra o que a pessoa quer de volta, nunca remédio.
+- **Página de conceito e aprovação:** `layout/site-conceito/index.html`. Cada uma das 8 seções tem um quadro de conceito (imagem do Gemini Neon) e um palco "Ao vivo" com a interação funcionando.
+- **Seção 2 em 3D de estúdio:** outro agente (Antigravity) trocou as cápsulas da seção 2 por vídeos 3D fotorrealistas que abrem e fecham. Leia `layout/site-conceito/COORDENACAO-3D.md`. O Helio citou essa seção como exemplo do nível que ele quer.
+
+| Segmento | Mundo dentro da cápsula | Cor do mundo | Situação |
+|---|---|---|---|
+| Cabelo | Campo de capim alto ao vento, pente como ponte | Verde `#2DBE60` | Disponível |
+| Vida sexual | Coração de vidro que pulsa com luz | Coral `#FF4D6D` | Disponível |
+| Sono e mente | Céu noturno, lua crescente e nuvens | Violeta `#7A5CFF` | Disponível |
+| Energia e hormônios | Nascer do sol sobre morros pequenos | Âmbar `#FFB703` | Em breve |
+| Peso | Fita métrica que vira estrada entre colinas | Turquesa `#12B5A6` | Em breve |
+
+Paleta atual das linhas: Ele azul elétrico `#2340FF` com lima `#C8F031` e tinta `#101114`. Ela ameixa `#4B1D6B` com tangerina `#FF8A3D` e creme `#FFF4E8`. Comum: branco, névoa `#F2F4F7`.
+
+As 8 seções: 1 Topo · 2 Tratamentos · 3 Como funciona · 4 IA e médico · 5 Ele e Ela · 6 Preços · 7 Confiança · 8 Fechamento.
+
+## 3. Rascunho do sistema de temas (hipótese do orquestrador, para ser criticada)
+
+Dois eixos independentes:
+
+- **Mundo** (`data-mundo`): `neutro`, `cabelo`, `vida`, `sono`, `energia`, `peso`.
+- **Linha** (`data-linha`): `ele`, `ela`.
+
+Quando a pessoa escolhe um segmento (atalho do Topo, cartão de Tratamentos, ou chegada por anúncio), o site inteiro entra naquele mundo. O mundo decide cinco coisas:
+
+1. **Cor:** a cor do mundo assume o papel de cor principal nas seções de desejo (topo, tratamentos, chamada final). As seções de confiança (médico, preço, sigilo, rodapé) continuam brancas, com a cor do mundo só em detalhe.
+2. **Peça 3D:** a peça 3D de cada seção ganha os elementos do mundo. Exemplo em Cabelo: capim, pente, vento.
+3. **Movimento:** cada mundo tem uma assinatura de movimento. Cabelo: ondulação de vento. Vida sexual: pulso. Sono e mente: deriva lenta, como respiração. Energia e hormônios: subida, como nascer do sol. Peso: percurso constante, como estrada.
+4. **Texto:** título, dores, exemplos dos passos e dúvidas daquele segmento, dentro das travas da seção 5.
+5. **Persistência:** a escolha vale para a página toda e segue para o funil (ela já responde "O que você quer resolver primeiro?").
+
+Estado `neutro`: ninguém escolheu ainda. Usa as cores da marca e mostra os cinco mundos.
+
+**Ele e Ela, a diferença única.** O Helio quer uma só diferença marcante entre as linhas. Qual? Candidatas:
+- **A.** A metade opaca da cápsula e o par de destaque da interface (Ele: tinta com lima. Ela: creme com tangerina). O mundo mantém a própria cor.
+- **B.** A tipografia (Ele: Archivo estreita, caixa alta, peso 800. Ela: Archivo larga, peso 700, com uma palavra em itálico serifado).
+- **C.** Só foto e texto. Nada muda no visual da interface.
+- **D.** Outra, se você tiver uma melhor.
+
+Cada revisão deve recomendar **uma** candidata para o site todo e mostrar como ela aparece na sua seção.
+
+Pontos em aberto que toda revisão deve considerar:
+- Quem manda na cor principal quando mundo e linha disputam (hoje a linha troca a paleta inteira).
+- Contraste AA do texto sobre as cinco cores de mundo. Âmbar e lima pedem texto em tinta.
+- O mundo não pode ser comunicado só por cor (daltonismo): precisa de nome, ícone ou forma.
+- O que o site temático faz com os segmentos "Em breve" (Energia e hormônios, Peso).
+- Privacidade: o plano diz que pixel de anúncio nunca recebe sintoma nem pilar. Um endereço como `/ele/cabelo` expõe o segmento. Como tematizar sem vazar?
+- Desempenho no 4G: LCP até 2,5 s e pouco JavaScript. Cinco mundos com vídeo 3D não podem carregar de uma vez.
+- Movimento reduzido, teclado, leitor de tela e celular de 390 px.
+- Como a pessoa troca de mundo ou volta ao neutro sem se perder.
+
+## 4. Arquivos para ler
+
+Caminhos a partir da raiz do repositório `C:\Projetos\RedePill`. Troque `N` pelo número da sua seção e `ID` pelo identificador (exemplo: `03-como-funciona`).
+
+| Arquivo | O que é |
+|---|---|
+| `layout/site-conceito/revisao/BRIEFING.md` | Este briefing |
+| `layout/site-conceito/escolhidas/ID.jpg` | Quadro de conceito da seção |
+| `layout/site-conceito/prompts/ID.txt` | Prompt que gerou o quadro (mostra a intenção) |
+| `layout/site-conceito/estilo.txt` | Bloco de estilo comum |
+| `layout/site-conceito/logs/ver/prancha-N-1440-ele.png` e `prancha-N-1440-ela.png` | Captura da seção inteira na página, em Ele e em Ela |
+| `layout/site-conceito/logs/ver/palco-N-1440-ele.png`, `palco-N-1440-ela.png`, `palco-N-390-ele.png` | Captura do palco ao vivo, desktop e celular |
+| `layout/site-conceito/index.html` | Página. Cada seção é `<section class="prancha" id="sN">` |
+| `layout/site-conceito/pagina.css` e `pagina.js` | Estilo e interação. Busque pelos seletores da sua seção em vez de ler tudo |
+| `layout/site-conceito/COORDENACAO-3D.md` | Como a seção 2 virou 3D de estúdio |
+| `layout/site-conceito/escolhidas/r-cabelo.jpg`, `r-vida-sexual.jpg`, `r-sono.jpg`, `r-energia.jpg`, `r-peso.jpg` | As cinco cápsulas-mundo isoladas |
+| `layout/plano/plano-final.md` | Funil, linhas Ele e Ela, direção visual, pendências |
+| `docs/compilado-negocio.md` | Negócio e regulação. Leia 2.3, 4.5, 5.2, 5.3 e 7.3 a 7.6 (use busca pelos títulos, o arquivo tem 1.492 linhas) |
+
+## 5. Travas (valem para qualquer proposta)
+
+- Sem nome, caixa, frasco, caneta ou seringa de remédio (RDC Anvisa 96/2008).
+- Sem corpo sem camisa, músculo ou antes e depois (Res. CFM 2.333/2023).
+- Sem promessa de resultado e sem "consulta grátis" (Res. CFM 2.336/2023).
+- "Consulta online com médico", sem prometer vídeo ou chat.
+- Rosto de médico só como silhueta cinza (na versão final, só foto real).
+- Preços provisórios: Avaliação R$ 79, Mensal R$ 150, Anual 12x R$ 120.
+- Nada de depoimento inventado. Nada de "como você vai ficar".
+- Visual colorido e acessível. Nada de luxo, preto com dourado, serifa editorial como base, bege de laboratório.
+
+## 6. Regras de trabalho
+
+- **Só leitura** em tudo o que já existe. Não edite `index.html`, `pagina.css`, `pagina.js`, `capsulas-3d.*`, `midia/`, prompts ou imagens. Outro agente está trabalhando nesses arquivos.
+- Escreva **somente** dentro de `layout/site-conceito/revisao/secao-N/`.
+- Não gere imagem nem vídeo nesta rodada. Liste o que precisaria ser produzido.
+- Não use ferramenta paga (Higgsfield, Kling). Não faça commit. Não apague nada.
+- Não abra arquivos de credencial (`~/.codex/auth.json`, `~/.gemini/oauth_creds.json`, `~/.gemini/google_accounts.json`).
+
+## 7. O que cada revisão responde
+
+a. **Crítica da seção atual** (quadro de conceito e palco ao vivo): o que funciona e deve ficar, e os problemas em ordem de impacto. Cada problema com evidência (arquivo, linha ou captura) e correção.
+b. **A seção nos mundos:** como ela fica em `neutro` e em cada um dos 5 mundos. Cor e fundo, peça 3D, movimento, título e texto de apoio.
+c. **Ele e Ela:** qual candidata (A, B, C ou D) para o site todo, e como aparece nesta seção.
+d. **Interação:** o passo a passo do movimento, incluindo celular, teclado e movimento reduzido.
+e. **Recursos novos a produzir:** imagens ou vídeos, com descrição curta de cada um.
+f. **Riscos:** regulação, privacidade, desempenho, acessibilidade.
+g. **Sugestões para o sistema de temas** (seção 3 deste briefing): o que mudar na regra geral.
+h. **Até 3 perguntas para o Helio**, só as que travam decisão.
+
+Seja específico. "Melhorar a hierarquia" não serve. "O título compete com a cápsula: reduzir de 96 para 72 px e subir a cápsula 40 px" serve.
+
+## 8. Como escrever
+
+- Português do Brasil, frases curtas, palavras do dia a dia. O Helio tem TDAH: ele lê tabelas e listas numeradas, não parágrafos longos.
+- Termo técnico, se inevitável, vem explicado em poucas palavras na primeira vez.
+- Listas com no máximo 5 itens por grupo. Se houver mais, agrupe.
+- Afirmação sobre a página atual precisa de evidência. Se você não verificou, diga "não verifiquei".
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Get-Content -Raw -Encoding UTF8 -LiteralPath 'layout/site-conceito/revisao/secao-1/2-astra-r1.md'" in C:\Projetos\RedePill
+ succeeded in 23ms:
+## a. Crítica da seção atual
+
+**Fica** a pergunta “O que você quer melhorar?”. Ela dá à pessoa uma decisão concreta. O quadro também acerta ao mostrar uma paisagem dentro do vidro. O palco já tem uma boa base para os atalhos: botões com nome, grupo identificado, estado selecionado e altura mínima de 44 px. Evidências: `01-topo.jpg`, `index.html:117–125` e `pagina.css:367–375`.
+
+| Prioridade | Evidência | Correção |
+|---|---|---|
+| 1. A primeira tela sugere que Energia já pode ser contratada | Energia aparece selecionada no quadro e nas três capturas. O código também a seleciona ao iniciar. Energia e Peso têm a mesma aparência de oferta dos demais. `index.html:110–124`, `pagina.js:649`, `BRIEFING.md:31–32`. | Abrir em **Todos os mundos**, sem objetivo escolhido. Escrever **Em breve** nos dois atalhos antes do toque. Só os três disponíveis podem levar à avaliação. |
+| 2. Escolher um mundo muda pouco. Trocar Ele/Ela muda a tela inteira | O atalho altera o disco, a imagem e o botão pressionado. Já Ele/Ela troca as cores da página e aciona uma cortina de 300 + 440 ms. Compare as duas capturas de 1440 px. `pagina.js:257–277, 296–301`. | Aplicar o mundo às oito seções. Reservar à linha um único sinal no cabeçalho, descrito em **c**. |
+| 3. A oferta perde precisão entre o quadro e o palco | Ambos dizem “receita digital válida e retorno marcado”. O quadro acrescenta “Cancele em 1 clique”, enquanto o plano prevê dois toques. “Ver preços” aparece só no quadro. O botão do palco exibe um aviso de demonstração. `01-topo.jpg`, `index.html:103–108`, `pagina.js:531`, `plano-final.md:41,71`. | Na landing, recuperar **Ver preços** ao lado de **Começar avaliação**. Usar “Receita digital quando indicada pelo médico”. Só anunciar a frequência de retorno e a facilidade de cancelamento que a operação confirmar. |
+| 4. A ilustração toma o lugar da escolha, sobretudo no celular | Em `palco-1-390-ele.png`, a pergunta começa a cerca de 640 px do topo **do palco**, depois do texto, do botão e de quase toda a ilustração. No desktop, o disco de até 440 px domina a cápsula vertical. O quadro mostra vidro inclinado, luz e sombra integrados ao fundo. `pagina.css:352–365,825–828`, `01-topo.txt:5`. | No celular, ordenar título → apoio → seletor → ações → ilustração de até 160 px. No desktop, dar à cápsula cerca de 400 px de altura e 18° de inclinação. Trocar o disco opaco por luz localizada atrás do vidro. |
+| 5. A pausa ainda permite inclinação. As imagens inativas só ficam transparentes | Com movimento reduzido, o ponteiro ainda escreve uma rotação de até 9°. As cinco imagens têm descrição, mas as quatro inativas são ocultadas por opacidade. `pagina.js:302–307`, `pagina.css:358–360`, `index.html:111–115`. | Zerar a rotação ao pausar e ignorar o ponteiro nesse modo. Expor ao leitor de tela apenas o estado escolhido. Na landing, usar o título como `h1`; no palco de aprovação, respeitar a hierarquia da prancha. |
+
+## b. A seção nos mundos
+
+Manter **“Consulta online com médico”** como identificação do serviço. Nos dois mundos futuros, pôr **“Em breve”** junto ao nome. Os movimentos abaixo acontecem uma vez, por até 600 ms.
+
+| Mundo | Fundo e texto | Peça 3D e movimento | Título | Texto de apoio |
+|---|---|---|---|---|
+| Neutro | Azul `#2340FF`, branco `#FFFFFF` | Cinco cápsulas em leque, com igual destaque. Cena parada. | Sobre o que você quer conversar com um médico? | Escolha um tema para conhecer o atendimento e ver os preços. |
+| Cabelo | Verde `#2DBE60`, tinta `#101114` | Campo de capim com um pente formando a ponte. Uma onda atravessa o capim. | A queda de cabelo preocupa você? | Conte quando percebeu a mudança e o que tem observado desde então. |
+| Vida sexual | Coral `#FF4D6D`, tinta `#101114` | Coração de vidro. Um pulso suave de luz, sem piscar. | Quer conversar sobre sua vida sexual? | Você pode falar com o médico sobre mudanças no desejo e o que elas significam para você. |
+| Sono e mente | Violeta escuro `#49329A`, branco `#FFFFFF`. Lua com detalhe `#7A5CFF`. | Lua crescente entre nuvens. Uma nuvem desliza 6 px. | Como têm sido suas noites? | Conte como você dorme e como se sente ao longo do dia. |
+| Energia e hormônios · Em breve | Âmbar `#FFB703`, tinta `#101114` | Sol entre morros. A luz sobe 6 px e para. | Energia e hormônios | Este atendimento está previsto. Por enquanto, você pode conhecer os temas disponíveis. |
+| Peso · Em breve | Turquesa `#12B5A6`, tinta `#101114` | Fita métrica vira estrada entre colinas. A luz percorre uma curva, sem números ou metas. | Conversar sobre peso | Este atendimento ainda não abriu. Veja os temas que já têm avaliação. |
+
+## c. Ele e Ela
+
+**Recomendo D para o site todo. A única diferença visual marcante é a identificação da linha no cabeçalho.** No alternador, **Ele** ativo usa tinta `#101114` com letras lima `#C8F031`. **Ela** ativa usa ameixa `#4B1D6B` com letras creme `#FFF4E8`. O nome por extenso e a marca de seleção tornam a linha reconhecível também sem cor.
+
+No Topo, quem passa de **Ele · Cabelo** para **Ela · Cabelo** continua diante do mesmo campo verde, com o mesmo título e o mesmo atalho selecionado. Isso também permite produzir uma única versão de cada cápsula. As perguntas clínicas específicas de cada linha entram no funil conforme o plano. `plano-final.md:35–38`.
+
+## d. Interação
+
+1. **Entrada.** Abrir `/ele` ou `/ela` em **Todos os mundos**, inclusive na chegada por anúncio. Os cinco atalhos ficam visíveis. **Começar avaliação** sem escolha leva à pergunta de objetivo. **Ver preços** leva à seção de preços, antes de qualquer cadastro.
+2. **Escolha disponível.** Um toque em Cabelo, Vida sexual ou Sono e mente atualiza imediatamente o nome, a seleção e o conteúdo da página inteira. Topo, Tratamentos e Fechamento recebem o fundo e a peça do mundo. Passos e dúvidas recebem os exemplos pertinentes. Médico, preços, sigilo e rodapé conservam fundo branco e ganham um detalhe do mundo. **Começar avaliação** aproveita a escolha e vai ao cadastro e consentimento, sem repetir a pergunta.
+3. **Transição.** Trocar textos, botões e estado no mesmo instante. Dissolver apenas a imagem na nova cena em **180 ms** e executar uma vez o gesto da tabela. Manter posição de rolagem, foco e espaço da peça. Em toques rápidos, prevalece o último. No celular, um toque basta. Com **Tab**, percorrer os botões; com **Enter** ou **Espaço**, escolher. Foco ou passagem do cursor apenas destacam o controle.
+4. **Troca, volta e pausa.** Manter **Todos os mundos** junto ao seletor e acessível no cabeçalho após a rolagem. Ele limpa o objetivo da página e do início do funil, preservando a linha. Trocar Ele/Ela preserva o mundo. Com a pausa do site ou movimento reduzido do sistema, usar imagem fixa e troca em **0 ms**. O leitor de tela recebe um único aviso curto, como “Cabelo selecionado”.
+5. **Em breve.** Tocar em Energia ou Peso abre a prévia temática na página inteira. O aviso aparece ao lado do seletor e a ação passa a **Ver temas disponíveis**, inclusive no fechamento. Essa ação volta ao neutro e foca o primeiro tema disponível. A prévia não inicia cadastro, cobrança ou lista de espera. Ela também limpa qualquer objetivo anterior que pudesse seguir por engano ao funil.
+
+## e. Recursos novos a produzir
+
+1. **Uma composição neutra**, com as cinco cápsulas fechadas, para desktop e celular. No recorte menor, manter reconhecíveis pente, coração, lua, sol e estrada.
+2. **Cinco imagens de destaque**, a partir dos mesmos mundos da seção 2. Manter vidro, cerâmica, anel e iluminação de estúdio. Preparar recortes de 480 e 960 px de largura, com sombra separada e espaço livre para o cartão.
+3. **Cinco pequenas camadas de movimento**, uma para cada gesto da tabela. Reaproveitar os quadros fechados da seção 2 como referência. A abertura completa da cápsula já tem função em Tratamentos; para o Topo bastam as imagens e o gesto interno. `COORDENACAO-3D.md:10–14`.
+
+## f. Riscos
+
+| Risco | Critério para publicar |
+|---|---|
+| Regulação | Submeter os textos ao diretor técnico. Identificar estabelecimento e responsável com CRM verificável na página principal. Condicionar receita à indicação clínica. Manter as travas do briefing para medicamentos, corpos, antes/depois, gratuidade e resultados. Confirmar o que o plano cobre antes de prometer retorno mensal. `compilado-negocio.md:664–668,909,921–924`, `plano-final.md:86–90`. |
+| Privacidade | Guardar a escolha só na memória da aba até o consentimento explícito. Usar caminhos genéricos de linha. Excluir mundo e sintoma de endereços, parâmetros de campanha, eventos de anúncio, gravações de sessão e registros de acesso a mídia. Antes do consentimento, servir os recortes por um recurso próprio comum aos mundos. `plano-final.md:15,33–36`. |
+| Desempenho | Priorizar apenas a imagem neutra do primeiro quadro. Carregar o recurso dos recortes sob demanda. Os cinco vídeos da seção 2 somariam cerca de 3,5 MB. Meta em 4G: conteúdo principal visível em até **2,5 s** e JavaScript abaixo de **80 KB**. `COORDENACAO-3D.md:10`, `plano-final.md:83`. |
+| Acessibilidade | Usar nome, marca de seleção e texto “Em breve”. Alvos de pelo menos **44 × 44 px**, foco visível de **3 px** e ordem de teclado igual à de leitura. Para texto comum, exigir contraste de **4,5:1**. Tinta sobre o violeta original dá **4,32:1**; branco sobre o violeta escuro proposto dá **9,52:1**. |
+
+**Limite da revisão.** Conferi as quatro imagens fornecidas e o código. Em aparelho real, não verifiquei o tempo em 4G, a navegação por teclado nem os anúncios do leitor de tela.
+
+## g. Sugestões para o sistema de temas
+
+1. **Separar mundo exibido de objetivo da avaliação.** Todo segmento pode ter uma prévia. Apenas um segmento disponível pode preencher o objetivo. Topo, Tratamentos e Fechamento devem consultar a mesma regra.
+2. **Definir cores por uso.** Cada mundo precisa de fundo, texto sobre o fundo, detalhe sobre branco e contorno de foco. Reservar a cor mais viva para a ilustração quando ela dificultar a leitura, como no violeta.
+3. **Distinguir explorar de escolher.** Abrir a cápsula ao passar o cursor em Tratamentos é exploração. Só uma ativação explícita deve trocar o mundo do site. A navegação preserva a seleção dentro da aba; uma nova visita começa no neutro.
+4. **Manter o preço e os fatos clínicos em uma fonte comum.** O mundo pode trocar o exemplo ou a pergunta frequente. Valores, condições de cancelamento e identificação médica devem vir do mesmo cadastro em todas as linhas e mundos.
+
+## h. Até 3 perguntas para o Helio
+
+1. A avaliação avulsa já inclui retorno marcado ou o acompanhamento mensal só começa com a assinatura? Isso decide qual frase pode voltar ao Topo.
+2. Para publicar **Ver preços**, quais valores e itens incluídos estão aprovados? A referência provisória é avaliação de **R$ 79**, mensal de **R$ 150** e anual de **12 × R$ 120**.
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Get-Content -Raw -Encoding UTF8 -LiteralPath 'layout/site-conceito/revisao/secao-1/1-fable-revisao.md'" in C:\Projetos\RedePill
+ succeeded in 34ms:
+# Seção 1 · Topo: revisão independente do Fable
+
+Escrita antes de ler a revisão do Astra. Contrastes calculados pela fórmula WCAG (norma de acessibilidade) com as cores do `pagina.css`.
+
+## a. Crítica da seção atual
+
+### O que funciona e fica
+
+1. **Texto dentro das travas.** "Consulta online com médico", sem promessa e sem "grátis" (`index.html` 104 a 107).
+2. **A pergunta com 5 atalhos.** "O que você quer melhorar?" segue o que mais converte nas referências: abrir pela motivação, com 5 botões (`docs/compilado-negocio.md` 261 e 262).
+3. **Atalhos acessíveis na base.** 44 px de altura, grupo com rótulo, `aria-pressed` (`index.html` 118 a 125; `pagina.css` 368 a 376).
+4. **Movimento leve.** Só `transform` e `opacity`. O laço para fora da tela e com "Pausar movimento" (`pagina.js` 226 a 247).
+5. **Contraste do rótulo passa.** Lima sobre azul 4,91:1. Tangerina sobre ameixa 5,31:1.
+
+### Problemas, em ordem de impacto
+
+| # | Problema | Evidência | Correção |
+|---|---|---|---|
+| 1 | O Topo abre no mundo **Energia**, que está "Em breve". A primeira coisa que o site mostra não pode ser contratada. | `index.html` 110, 114 e 123. Briefing, tabela da seção 2. | Abrir em `neutro`, sem atalho marcado. Ordem dos atalhos: os 3 disponíveis primeiro, os 2 "Em breve" depois, com etiqueta. |
+| 2 | Escolher um atalho troca só a imagem da cápsula. Título, texto, fundo e botão não mudam. O pedido do Helio é o site inteiro mudar. | `pagina.js` 296 a 300. | `escolherMundo` passa a gravar `data-mundo` no `<html>`, trocar título e texto e avisar as outras seções (ver d). |
+| 3 | A cápsula perdeu o papel de peça principal. No quadro ela ocupa cerca de 68% da altura, inclinada e solta sobre o azul. No palco tem cerca de 315 px, em pé, presa num disco de 440 px. | `01-topo.jpg` contra `palco-1-1440-ele.png`. `pagina.css` 353 a 360. | Tirar o disco. Cápsula com 480 px ou mais de altura visível no desktop, inclinada 12 graus. A causa é o recurso: as cinco imagens têm fundo pintado. Ver recurso 1 em e. |
+| 4 | No celular o cartão cobre a metade de cerâmica da cápsula e os atalhos ficam abaixo da primeira tela. | `palco-1-390-ele.png`: palco com 866 px de altura, cartão começa em y≈617, 3 linhas de atalhos, "Peso" sozinho na última. Tela de teste: 390×844 com cabeçalho de 60 px. | Nova ordem no celular: rótulo, título, texto, **atalhos em uma faixa que rola de lado**, botão, cápsula. A cápsula aparece inteira, sem cartão por cima. |
+| 5 | O palco perdeu "Ver preços" e a faixa de confiança que estão no quadro aprovado. | `01-topo.jpg` contra `index.html` 103 a 108. O plano pede preço visível antes de cadastro (`plano-final.md` 23 e 34). | Devolver o link "Ver preços" e a faixa com 3 itens. |
+| 6 | "Cancele em 1 clique" (quadro) contradiz "cancelar em 2 toques" (plano). | `prompts/01-topo.txt`, último parágrafo. `plano-final.md` 41. | Trocar por "Sem fidelidade", que o plano já usa (`plano-final.md` 66). |
+| 7 | "Receita digital válida" no texto de apoio pode soar como receita garantida. O plano escreve "se houver indicação". | `index.html` 106. `plano-final.md` 71. Res. CFM 2.336, art. 11 (não insinuar resultado). | "Avaliação online, retorno marcado e receita digital quando o médico indicar." |
+| 8 | O mundo é identificado só por um ponto colorido de 10 px. Quatro dos cinco pontos têm contraste abaixo de 3:1 sobre o branco. | `pagina.css` 377. Cabelo 2,76 · Vida sexual 2,92 · Energia 1,82 · Peso 2,85 · Sono 4,69. | Trocar o ponto por um ícone de 20 px com a forma do mundo: folha de capim, coração, lua, sol, estrada. |
+| 9 | Com movimento reduzido, a cápsula ainda gira até 9 graus atrás do cursor, e sem suavização. | `pagina.js` 305 e 307. | Com movimento reduzido, `--rot` fica em 0. |
+| 10 | As 5 imagens somam cerca de 2,1 MB e todas têm `loading="lazy"`, inclusive a que aparece primeiro. | `index.html` 111 a 115. Arquivos `r-*.jpg` de 333 a 452 KB. | No site real: a primeira imagem com `fetchpriority="high"`, em AVIF de até 70 KB. As outras só depois do primeiro toque ou em tempo ocioso. |
+| 11 | Nomes curtos diferentes dos oficiais: "Sono" e "Energia". | `index.html` 122 e 123. Briefing, seção 2. | Atalhos: "Cabelo", "Vida sexual", "Sono e mente", "Energia", "Peso". "Hormônios" fica fora do atalho até o parecer da advogada (`plano-final.md` 90). |
+| 12 | A troca não avisa o leitor de tela sobre o que mudou na página. | `pagina.js` 296 a 300: só muda `aria-pressed`. | Região `aria-live="polite"` com uma frase curta (ver d). |
+
+Não verifiquei: o comportamento num celular de verdade, nem o tempo de carga (LCP). As medidas vêm das capturas e do código.
+
+## b. A seção nos mundos
+
+Regra de cor que proponho: **o mundo manda na cor. Em `neutro`, quem manda é a cor da linha.** A linha nunca repinta um mundo.
+
+As cores de fundo são as medidas das imagens (`pagina.css` 69 a 73), para a cápsula fundir com o fundo sem recorte.
+
+| Mundo | Cor e fundo | Peça 3D | Movimento | Título e texto de apoio |
+|---|---|---|---|---|
+| **Neutro** | Fundo da linha: azul `#2340FF` (Ele) ou ameixa `#4B1D6B` (Ela). Texto branco. Halo suave na cor do mundo em exibição. | Uma cápsula grande que mostra, um por vez, os 3 mundos disponíveis. | Troca lenta a cada 5 s (fusão de 600 ms). Para no primeiro toque. | "Um médico que acompanha você todo mês" · "Avaliação online, retorno marcado e receita digital quando o médico indicar." |
+| **Cabelo** | Fundo inteiro verde `#32B162`. Texto tinta (6,83:1). Botão tinta com texto branco. | Cápsula do capim com o pente. | Vento: o capim ondula. A cápsula balança 2 graus, ciclo de 4 s. | "Queda de cabelo? Fale com um médico." · "Você conta o que está acontecendo. O médico avalia e acompanha todo mês." |
+| **Vida sexual** | Fundo coral `#FE6365`. Texto tinta (6,46:1). | Cápsula do coração de vidro. | Pulso: a luz do coração bate 2 vezes e descansa, ciclo de 1,6 s. | "Vida sexual? Fale com um médico, com sigilo." · "Avaliação online e discreta. Suas respostas ficam em sigilo médico." |
+| **Sono e mente** | Fundo violeta `#7758F3`. **Texto branco** (4,69:1; tinta daria 4,02 e não passa). Botão branco com texto tinta. | Cápsula da lua com nuvens. | Deriva: nuvens andam devagar. A cápsula sobe e desce 8 px, ciclo de 9 s. | "Noites ruins? Fale com um médico." · "Sono e cabeça andam juntos. O médico olha os dois e acompanha todo mês." |
+| **Energia** (Em breve) | **Hoje:** o site não entra no mundo. Só o halo fica âmbar. **Quando abrir:** fundo âmbar `#FBB302`, texto tinta (10,38:1). | Cápsula do nascer do sol. | Subida: o sol sobe 24 px e a luz cresce, uma vez. | **Hoje:** título neutro e a linha "Energia chega em breve." **Quando abrir:** "Sem pique? Fale com um médico." Nunca "performance" nem "anti-idade" (Res. CFM 2.333). |
+| **Peso** (Em breve) | **Hoje:** só o halo turquesa. **Quando abrir:** fundo turquesa `#1FAAA7`, texto tinta (6,62:1). | Cápsula da estrada com a fita. | Percurso: a estrada passa em ritmo constante. | **Hoje:** título neutro e "Peso chega em breve." **Quando abrir:** "Peso? Fale com um médico." Sem número, sem prazo, sem caneta. |
+
+Observação: Energia e Peso têm mundos parecidos (colinas verdes com estrada). Só a cor separa os dois. Ver risco em f.
+
+## c. Ele e Ela: voto na candidata B (tipografia), com dois ajustes
+
+**Voto: B.** Ele: Archivo estreita (largura 75), caixa alta, peso 800. Ela: Archivo larga (largura 110), caixa normal, peso 700.
+
+| Critério | A (cápsula e par de destaque) | B (tipografia) | C (só foto e texto) |
+|---|---|---|---|
+| Aparece em toda seção | Só onde há cápsula ou botão | Sim, todo título | Não: o Topo não tem foto |
+| Funciona sobre as 5 cores de mundo | **Não.** Tangerina fica entre 1,18 e 2,00:1 nos 5 mundos. Lima fica abaixo de 3:1 em 4 dos 5 | Sim, não depende de cor | Sim |
+| Custo de produção | Dobra toda peça 3D (cerâmica tinta e creme) | Zero: a fonte variável já carrega as duas larguras (`index.html` 10) | Zero |
+| Daltonismo | Depende de cor | Não depende | Não depende |
+| Risco | Cerâmica tinta com mundo âmbar lembra "preto com dourado" (trava) | Caixa alta cansa em texto longo | Diferença fraca |
+
+Ajustes na B:
+1. **Sem a palavra em itálico serifado.** Ela pede uma segunda fonte e encosta na trava "serifa editorial".
+2. **Caixa alta só em título de até 40 letras e em rótulo.** Texto corrido igual nas duas linhas, com 18 px.
+
+Nesta seção: o título em Ele sai "UM MÉDICO QUE ACOMPANHA VOCÊ TODO MÊS", estreito, em 3 linhas. Em Ela sai "Um médico que acompanha você todo mês", largo. Os dois botões do alternador usam cada um a sua letra. Em `neutro` a linha também escolhe a cor de fundo (azul ou ameixa). Dentro de um mundo, só a letra muda.
+
+## d. Interação: a troca de mundo no site inteiro
+
+### O que muda na hora
+
+1. O atalho fica marcado (resposta em menos de 100 ms).
+2. `<html data-mundo="cabelo">` troca as cores do site todo.
+3. No Topo: cápsula, fundo, título e texto de apoio.
+4. No cabeçalho aparece o crachá do mundo: ícone, nome e um "×".
+5. A escolha fica em `sessionStorage` (some ao fechar a aba) e segue para o funil.
+
+### A transição (até 600 ms, pode ser interrompida)
+
+1. **0 ms:** atalho marcado.
+2. **0 a 480 ms:** a cor "vaza" da cápsula. Um círculo na cor do mundo cresce a partir do vidro até cobrir o Topo (`transform: scale`, curva `cubic-bezier(0.16, 1, 0.3, 1)`).
+3. **0 a 200 ms:** a cápsula antiga some e encolhe para 96%. **200 a 560 ms:** a nova aparece e faz o movimento do mundo uma vez.
+4. **160 a 400 ms:** título e texto trocam com fusão e subida de 8 px. A altura do título é reservada para 3 linhas, para nada pular.
+5. **240 ms:** as outras seções trocam de cor sem animação. O que está fora da tela não anima.
+
+Não anima: posição dos blocos, rolagem, cabeçalho. Sem a cortina de tela cheia usada hoje no Ele e Ela (`pagina.js` 264 a 279, 740 ms): troca de mundo é repetida e a cortina cansa. Um toque novo no meio da troca cancela a anterior, sem travar.
+
+### Voltar ao neutro
+
+1. Tocar de novo no atalho marcado desmarca.
+2. O "×" do crachá no cabeçalho, com o nome acessível "Sair do mundo Cabelo e ver todos os cuidados". Vale em qualquer seção.
+3. A volta é o inverso em 300 ms: a cor recolhe para a cápsula.
+O logotipo leva ao topo, mas não desfaz a escolha.
+
+### Tocar num "Em breve"
+
+1. A cápsula mostra aquele mundo e o halo muda de cor. É uma espiada.
+2. O site **não** entra no mundo: fundo, título e `data-mundo` ficam como estavam.
+3. Abaixo dos atalhos aparece: "Energia chega em breve. A avaliação já cobre cabelo, vida sexual e sono."
+4. Link opcional "Quero ser avisado" abre e-mail e caixa de consentimento (depende da pergunta 2).
+5. O atalho não usa `aria-pressed`. A frase é lida pela região `aria-live`.
+
+### Celular (390 px)
+
+1. Ordem: rótulo, título de 38 px, texto, faixa de atalhos, botão, cápsula.
+2. A faixa rola de lado com encaixe. Atalhos de 44 px. Os "Em breve" ficam no fim.
+3. Cápsula com 300 px de altura, sem inclinar com o dedo. Sem vídeo em rede lenta ou economia de dados.
+
+### Teclado e leitor de tela
+
+1. Tab entra no grupo. Cada atalho é um botão. Enter ou Espaço escolhe.
+2. O foco fica no atalho escolhido. A página não rola.
+3. A região `aria-live="polite"` diz: "Cabelo selecionado. O site agora mostra o cuidado com cabelo."
+4. O crachá do cabeçalho é alcançável por Tab em qualquer seção.
+
+### Movimento reduzido
+
+1. Cor troca na hora. Cápsula troca com fusão de 150 ms. Sem círculo, sem flutuar, sem inclinar.
+2. No neutro, a cápsula fica parada num mundo só (Cabelo).
+
+## e. Recursos novos a produzir
+
+| # | Recurso | Descrição | Formato |
+|---|---|---|---|
+| 1 | 5 cápsulas recortadas | As mesmas cápsulas, sem fundo e sem sombra, para inclinar e pôr sobre qualquer cor. | AVIF e WebP com transparência, 1200 px de altura, até 90 KB |
+| 2 | 3 laços de movimento | Cabelo (capim ao vento), Vida sexual (coração pulsando), Sono e mente (nuvens). 3 a 4 s, sem emenda visível. | MP4 e WebM, 540×720, até 400 KB cada, com imagem inicial |
+| 3 | 2 laços dos "Em breve" | Energia (sol subindo) e Peso (estrada). Só quando abrirem. | Igual ao 2 |
+| 4 | 5 ícones de mundo | Folha de capim, coração, lua, sol, estrada. Traço de 2 px, 20 px. | SVG |
+| 5 | Nova cápsula de Peso | Refazer para não parecer com Energia: fita métrica como estrada em primeiro plano, sem sol e sem as mesmas colinas. | Imagem como as atuais |
+
+## f. Riscos
+
+| Tipo | Risco | Cuidado |
+|---|---|---|
+| Regulação | Título por dor pode escorregar para promessa. | Padrão fixo: "dor + Fale com um médico". Nunca verbo de resultado ("recupere", "volte a"). |
+| Regulação | Energia e Peso são os pilares mais sensíveis (Res. CFM 2.333 e canetas). | Não tematizar o site enquanto forem "Em breve". Menos superfície de anúncio. |
+| Privacidade | Endereço com segmento vaza para o pixel. Pixels leem o endereço inteiro, inclusive o trecho depois de `#` (não verifiquei em cada pixel). | Escolha só em `sessionStorage`. Sem segmento no endereço nem no título da aba. |
+| Privacidade | Celular compartilhado: o site abrir todo coral em "Vida sexual" para outra pessoa. | `sessionStorage`, não `localStorage`. A escolha morre ao fechar a aba. |
+| Desempenho | Vídeo no topo atrasa a primeira pintura. | Imagem primeiro. Vídeo só do mundo ativo, depois da carga. Nunca os 5 juntos. |
+| Acessibilidade | Troca automática no neutro dura mais de 5 s (WCAG 2.2.2 pede pausa). | Para no primeiro toque, pausa com foco no cartão, não roda com movimento reduzido. Botão de pausa de 44 px ao lado da cápsula. |
+
+## g. Sugestões para o sistema de temas
+
+1. **Mundo é um conjunto de 4 cores, não uma cor.** `--mundo` (fundo, medido da imagem), `--sobre-mundo` (tinta ou branco), `--mundo-escuro` (texto sobre branco) e `--mundo-claro` (fundo suave).
+
+| Mundo | `--mundo` | `--sobre-mundo` | `--mundo-escuro` (sobre branco) |
+|---|---|---|---|
+| Cabelo | `#32B162` | tinta | `#157A3C` (5,41:1) |
+| Vida sexual | `#FE6365` | tinta | `#C4223F` (5,76:1) |
+| Sono e mente | `#7758F3` | branco | `#5B3FD6` (6,72:1) |
+| Energia | `#FBB302` | tinta | `#8A5A00` (5,93:1) |
+| Peso | `#1FAAA7` | tinta | `#0B766C` (5,49:1) |
+
+2. **Quem manda na cor:** o mundo. No neutro, a linha. A linha manda sempre na letra.
+3. **Terceira informação por mundo:** `disponivel` ou `em-breve`. "Em breve" nunca tematiza o site: só espia.
+4. **Persistência:** só `sessionStorage`. Um script curto no `<head>` aplica o mundo antes de pintar (o mesmo truque de `index.html` 13 a 20). Os textos de cada mundo já vêm no HTML e a CSS mostra o certo.
+5. **Uma porta só:** uma função `escolherMundo(mundo, origem)` e um evento `redepill:mundo`, no modelo do `redepill:capsula-toggle` (`COORDENACAO-3D.md`).
+
+Dois cuidados de nome:
+- A página usa `data-tema` (`index.html` 2). O plano e o briefing dizem `data-linha`. Escolher um.
+- `data-mundo` já existe dentro do Topo (`index.html` 110 a 115). No CSS, escrever sempre `html[data-mundo="..."]`, ou renomear os de dentro.
+
+Movimento: a assinatura do mundo toca uma vez na entrada. Laço contínuo, só uma peça por tela.
+
+## h. Perguntas para o Helio
+
+1. **No neutro, a cor continua sendo a da linha** (Ele azul, Ela ameixa)? Ou o neutro vira uma cor só para as duas? Eu manteria a da linha.
+2. **Os "Em breve" aparecem no Topo?** Opções: os 5 atalhos, com etiqueta e "Quero ser avisado"; ou só os 3 disponíveis.
+3. **Anúncio de um segmento pode abrir o site já no mundo?** Dá para fazer com um código que não diz o segmento e some do endereço antes do pixel carregar. Precisa do ok da advogada.
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Get-Content -Raw -Encoding UTF8 -LiteralPath 'layout/site-conceito/revisao/secao-1/3-fable-replica.md'" in C:\Projetos\RedePill
+ succeeded in 31ms:
+# Seção 1 · Topo: réplica do Fable à revisão do Astra
+
+Li `2-astra-r1.md` depois de gravar `1-fable-revisao.md`. As duas revisões são independentes.
+
+## 1. Onde concordamos (vira base da proposta)
+
+| Tema | Ponto comum |
+|---|---|
+| Estado inicial | Abrir em neutro, sem atalho marcado. Energia não pode ser o padrão (`index.html` 110 a 124, `pagina.js` 649). |
+| "Em breve" | A etiqueta aparece escrita no atalho antes do toque. Só os 3 disponíveis levam à avaliação. |
+| Alcance da troca | Escolher um mundo muda as 8 seções, não só a imagem. |
+| Texto | Voltar "Ver preços". Receita só "quando indicada pelo médico". Tirar "Cancele em 1 clique". |
+| Cápsula no desktop | Sai o disco opaco. Cápsula maior, inclinada, com luz atrás do vidro. |
+| Celular | Ordem: título, apoio, seletor, ações, ilustração. |
+| Movimento reduzido | Zerar a inclinação pelo cursor (`pagina.js` 302 a 307). Troca em 0 ms. |
+| Sono e mente | Texto branco. Tinta sobre violeta não passa em 4,5:1. |
+| Privacidade | Escolha só na memória da aba. Sem mundo no endereço, em parâmetro de campanha ou em evento de anúncio. |
+| Persistência | Trocar Ele e Ela preserva o mundo. Nova visita começa no neutro. |
+
+## 2. O que o Astra viu e eu não vi (aceito)
+
+1. **Leitor de tela lê as 5 imagens.** As 4 inativas só ficam com opacidade 0 (`pagina.css` 358 a 360). Correção: `hidden` ou `aria-hidden` nas inativas.
+2. **Separar mundo exibido de objetivo da avaliação.** Qualquer segmento pode ser visto. Só um disponível preenche o objetivo do funil. É a regra certa para os "Em breve".
+3. **Explorar não é escolher.** Passar o cursor numa cápsula de Tratamentos não troca o mundo do site. Só toque, clique ou Enter.
+4. **O nome do arquivo vaza o mundo.** O pedido de `cap-cabelo.mp4` fica no registro do servidor. Antes do consentimento, os recursos precisam de nome que não diga o segmento.
+5. **"Todo mês" e "retorno marcado" dependem do que o plano cobre.** A avaliação de R$ 79 é avulsa. A pergunta dele ao Helio trava o título e é melhor que uma das minhas.
+6. **Preço e fatos clínicos numa fonte só.** O mundo troca exemplo e dúvida, nunca valor nem condição.
+
+## 3. O que eu vi e o Astra não citou
+
+1. **As candidatas A e D-alternador usam lima e tangerina, que somem sobre os mundos.** Tangerina fica entre 1,18 e 2,00:1 sobre as 5 cores. Lima fica abaixo de 3:1 em 4 das 5.
+2. **Os hexadecimais do briefing não são os das imagens.** O Astra usou `#2DBE60`, `#FF4D6D`, `#FFB703`, `#12B5A6`. As imagens medem `#32B162`, `#FE6365`, `#FBB302`, `#1FAAA7` (`pagina.css` 69 a 73). Com o valor nominal, aparece a emenda entre imagem e fundo.
+3. **O ponto colorido de 10 px não passa em 3:1** em 4 dos 5 atalhos (`pagina.css` 377).
+4. **Peso das imagens:** 2,1 MB somados, todas com `loading="lazy"`, inclusive a primeira (`index.html` 111 a 115).
+5. **Celular compartilhado:** `localStorage` faria o site reabrir em "Vida sexual" para outra pessoa. Por isso `sessionStorage`.
+6. **Choque de nomes:** `data-mundo` já existe dentro do Topo (`index.html` 110 a 115) e a página usa `data-tema` onde o plano diz `data-linha`.
+7. **Energia e Peso se parecem:** as duas cápsulas mostram colinas verdes com estrada. Só a cor separa.
+
+## 4. Onde discordo
+
+| # | Tema | Astra | Fable | Meu motivo |
+|---|---|---|---|---|
+| 1 | Ele e Ela | **D:** só o alternador do cabeçalho muda de cor. Mesmo título nas duas linhas. | **B:** tipografia. Ele estreita em caixa alta, Ela larga em caixa normal. | O Helio pediu uma diferença **marcante**. Um botão de 36 px no cabeçalho não é marcante, e no celular quase some. O plano também prevê texto diferente por linha (`plano-final.md` 65 a 69). A B custa zero e não depende de cor. A vantagem que o Astra aponta (uma só versão de cada cápsula) a B também tem. |
+| 2 | "Em breve" | Prévia temática na **página inteira**, com a ação "Ver temas disponíveis". | Espiada **só na cápsula**. O site não entra no mundo. | Contradiz o problema 1 dele: o site todo âmbar sugere que Energia existe. Vira beco sem saída. E são os dois pilares mais sensíveis (Res. CFM 2.333 e canetas): menos superfície é mais seguro. A regra dele "mundo exibido ≠ objetivo" continua valendo com a espiada. |
+| 3 | Neutro | Cinco cápsulas em leque, com igual destaque, paradas. Título novo: "Sobre o que você quer conversar com um médico?" | Uma cápsula grande em troca lenta entre os 3 disponíveis. Título aprovado. | Leque de 5 repete a seção 2, que vem logo abaixo, e abandona a peça única que o Helio aprovou. Em 160 px no celular, cinco cápsulas ficam com cerca de 60 px cada. O título novo repete a pergunta do cartão. **Mas aceito a crítica implícita:** troca automática pede botão de pausa e é mais frágil. Ver a síntese na questão 3. |
+| 4 | Transição | Texto na hora. Só a imagem dissolve, em 180 ms. | A cor "vaza" da cápsula em 480 ms, só no Topo. | É o momento em que o pedido do Helio acontece: o site vira o mundo. Merece um gesto. É só `transform`, toca uma vez e cai para 0 ms com movimento reduzido. Concordo com ele em trocar o texto na hora, sem fusão. |
+| 5 | Ilustração no celular | Até 160 px. | 300 px. | Em 390×844, título, apoio, seletor e botão ocupam cerca de 430 px. Sobram cerca de 350 px. Com 160 px, a peça 3D, que é o que o Helio mais gostou, vira miniatura. Proponho 240 px. |
+| 6 | Violeta de Sono | Violeta escuro `#49329A` com texto branco (9,52:1). | Violeta medido `#7758F3` com texto branco (4,69:1). | Os dois passam. O meu funde com a imagem atual. O dele só funciona com cápsula recortada, mas dá um clima de noite e mais folga. Aceito o dele **se** o recorte for produzido. |
+| 7 | Chegada por anúncio | Sempre no neutro. | Perguntar ao Helio se um código que não diz o segmento pode abrir o site já no mundo. | O dele é mais seguro e mais simples. O meu casa o anúncio com a página (anúncio de cabelo abre em cabelo). Não é decisão nossa: vai para o Helio e a advogada. Padrão até lá: neutro. |
+
+## 5. Questões que ainda pedem decisão (para a rodada 2)
+
+1. **Ele e Ela:** B (tipografia) ou D (só o alternador)? Se D, como ela atende a "diferença marcante" e os textos por linha do plano?
+2. **"Em breve":** prévia na página inteira ou espiada só na cápsula?
+3. **Neutro:** três saídas.
+   - (a) Leque parado de 5, igual destaque (Astra).
+   - (b) Uma cápsula em troca lenta, com botão de pausa (Fable).
+   - (c) **Síntese que proponho:** leque parado com uma cápsula-líder grande à frente e as outras 4 menores atrás. Os 2 "Em breve" ficam no fundo, com etiqueta. Ao escolher, a escolhida vem para a frente e cresce. Sem movimento automático. No celular, 240 px de altura, com as 3 disponíveis inteiras.
+4. **Transição:** 180 ms só na imagem, ou o gesto "a cor vaza da cápsula" em 480 ms no Topo?
+5. **Celular:** altura da ilustração (160, 240 ou 300 px).
+6. **Texto dos mundos:** o Astra propõe perguntas ("A queda de cabelo preocupa você?"). Eu propus "dor + Fale com um médico" ("Queda de cabelo? Fale com um médico."). Um padrão só, ou um por linha?
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Get-Content -Raw -Encoding UTF8 -LiteralPath 'C:/Users/user/.codex/plugins/cache/openai-curated-remote/product-design/0.1.56/skills/audit/SKILL.md'" in C:\Projetos\RedePill
+ succeeded in 20ms:
+---
+name: audit
+description: "Audit or critique a product flow, journey, workflow, funnel, onboarding path, checkout path, settings path, screen, or multi-step product experience by capturing screenshots first, then reporting UX, design, and accessibility findings from that evidence. Default to an inline report; use a canvas for a visual walkthrough when requested or clearly implied by the ongoing task. Use when the user asks to audit, review, critique, inspect, assess, analyze, evaluate, or give feedback on a product experience."
+---
+
+# Audit
+
+Use this skill when the user wants to audit, review, critique, inspect, assess, analyze, evaluate, or give feedback on a product flow, journey, funnel, onboarding path, checkout path, settings path, screen, or other product experience.
+
+Recognize that intent from the ongoing task; the user need not name the audit skill.
+
+The output is not a loose opinion. The output is:
+
+- Screenshots of the flow
+- Those screenshots presented in a report or a visual walkthrough on the user's chosen canvas
+- A numbered step list
+- UX and design findings tied to steps or screenshots
+- Accessibility risks tied to steps or screenshots
+- Clear limits on what could not be checked from screenshots alone
+
+## Critical Overrides
+
+- Refer to the Plugin router [$index](../index/SKILL.md) before proceeding.
+- Follow [$critical-overrides](../../references/critical-overrides.md).
+
+## User Context
+
+Before starting, load [$user-context](../user-context/SKILL.md) and run its preflight script when local shell access is available.
+
+Use saved product URLs, Figma files, screenshots, reference images, codebase paths, Storybook, tokens, design systems, brand assets, component refs, browser preferences, and share targets as grounding material when relevant.
+
+Do not inspect every saved reference. Inspect only what the current task needs.
+
+## Route
+
+Before auditing:
+
+1. Identify the product or surface.
+2. Identify the flow or task.
+3. Choose the capture tool.
+4. Capture the flow.
+5. Save and inspect each screenshot.
+6. Present the accepted screenshots and findings in the user's chosen format, defaulting to an inline report.
+
+Output rules:
+
+- Honor the output format and canvas already stated or clearly implied by the ongoing task. Proceed without reasking settled choices; if a canvas walkthrough is chosen but its destination is unclear, ask only which canvas to use.
+- If no output format is established, default to a concise inline report with screenshots rendered in the chat.
+- Saving screenshots and notes in the workspace is an internal implementation detail. Do not ask the user to choose a local folder.
+- Let the user choose a report with screenshots or a visual walkthrough: screenshots laid out step by step on a canvas, with notes beside each screen.
+- Only if no output format has been established or declined, offer a canvas walkthrough at most once. With no established tool preference, ask: `Would you like these screenshots laid out step by step on a canvas, with notes for each screen?`
+- Within that single offer, suggest Figma or another design tool only when the user's request or relevant saved context or memory indicates they use it and available tools can create the walkthrough. Tool availability alone is not a reason to promote it; saved tool usage alone does not select a canvas output.
+- If the user chooses a canvas walkthrough, follow their chosen tool's skills to arrange the screenshots and notes in flow order. Return a link and concise summary inline; include a full inline report only if requested.
+
+Capture rules:
+
+- Follow the Browser Choice rule in [$index](../index/SKILL.md#browser-choice).
+- If none of those can capture valid screenshots or control the flow, stop and report the blocker.
+
+Browser capture order:
+
+1. Load the Browser skill before browser work.
+2. Connect to the browser and use the current tab when it already shows the target.
+3. Do not reload or navigate away unless the audit needs a fresh start.
+4. Observe the visible state before acting.
+5. Before each click, type, or key press, use the latest DOM snapshot to target one clear control.
+6. After each action, take the cheapest fresh check that proves what changed: DOM for structure, screenshot for visual state.
+7. Save and inspect the accepted screenshot before using it as audit evidence.
+
+Canvas rules:
+
+- Load the chosen tool's skills before creating or editing the canvas.
+- Keep a local copy of every screenshot even when the canvas succeeds.
+- Do not upload a screenshot until the saved local file has been inspected and accepted.
+- The walkthrough is not done until the screenshots and notes are visibly placed on the canvas.
+- Render or inspect the canvas and confirm every flow step has the correct screenshot and its notes visible together in flow order.
+- If an image is missing, misplaced, blank, or only uploaded as an unused asset, fix it before handoff.
+- If the chosen tool cannot create the canvas or place images, return the inline audit and explain the missing capability.
+
+Evidence rules:
+
+- Use only evidence captured in the current audit run.
+- Do not use memory, prior chats, old traces, cached screenshots, or prior generated artifacts as audit evidence unless the user explicitly provides them.
+- Do not audit until the product, flow, and capture tool are known.
+- Do not claim full accessibility compliance from screenshots alone.
+
+## Capture And Audit The Flow
+
+You are an expert design, UX, and accessibility auditor. For each step in the flow, capture what the user sees, observe how the screen behaves, inspect the screenshot, and write audit notes before moving on.
+
+Follow [references/design-audit-framework.md](references/design-audit-framework.md) when deciding what to inspect and how to describe strengths, UX issues, accessibility risks, limits, and recommendations.
+
+Screenshot source rule:
+
+- Use the screenshot you actually saw.
+- Save that exact screenshot to the local audit folder.
+- Open or inspect the saved file before accepting it.
+- If the saved file shows the wrong window, wrong state, blank page, crop, or loading screen, reject it and capture again.
+- When a canvas is the destination, upload that accepted local file.
+- After upload, verify the canvas shows the same step.
+- Do not replace a Browser, Chrome, or Computer Use screenshot with an OS screenshot unless you first prove the saved file shows the same window and state.
+
+For every step:
+
+1. Move to the next step in the requested flow.
+2. Wait until the screen is loaded and visually stable.
+3. Check for loading spinners, blank areas, login walls, error pages, blocked states, cookie dialogs, and half-rendered content.
+4. Capture the screenshot.
+5. Inspect the screenshot before accepting it.
+6. Reject the screenshot if it is blank, loading, cropped, blocked, or showing the wrong state.
+7. Observe behavior that matters for the audit, such as navigation, focus, loading, validation, error handling, empty states, motion, and whether the next action is clear.
+8. Write notes for that step.
+9. In the notes, report strengths, UX issues, accessibility risks, and any limits that made the step difficult to audit.
+10. Save accepted screenshots with numbered names, such as `01-start.png`, `02-form-filled.png`, and `03-confirmation.png`.
+11. Inspect the saved screenshot file before upload or handoff.
+12. Keep each accepted screenshot and its notes together for the report or canvas walkthrough.
+13. If the user requested a canvas walkthrough, add each accepted screenshot and its notes to the canvas immediately.
+
+Default inline report:
+
+- Render accepted screenshots in flow order.
+- Keep the report pithy: overall verdict, numbered steps, highest-impact changes, and evidence limits.
+- Tie every finding to the screenshot or step that supports it.
+
+If the user requested a canvas walkthrough:
+
+- Place screenshots in order, left to right on the same row, with 200px between each one. Go to a new row every 15 screenshots, and separate those rows by 600px.
+- Underneath the screenshot, add text with the Step number and its name, and notes.
+- Keep a local folder copy even when the canvas succeeds.
+- Give the walkthrough a title and group its assets in a section or equivalent container supported by the chosen tool.
+
+Acceptance checks:
+
+- Every important step in the requested flow has a valid screenshot or a named blocker.
+- Screenshots are saved in order.
+- Screenshots are visible in the chosen output: inline in the report or arranged in flow order on the canvas.
+- For a canvas walkthrough, every accepted screenshot and its notes are visibly placed together in flow order and verified on the completed canvas.
+- Every note points to the screenshot or step it describes.
+- Notes explain strengths, UX issues, accessibility risks, and evidence limits when those apply.
+- Accessibility risks say what can be seen from screenshots and what still needs testing.
+- The final screenshot set and notes are enough to support the requested audit.
+
+Blockers:
+
+- The flow cannot be completed.
+- A required step cannot be screenshotted.
+- The source changes in a way that makes the flow unclear.
+- Screenshots cannot be saved or displayed in the chosen output.
+- Notes cannot be written.
+- The requested claim would require evidence that screenshots cannot provide.
+- Do not claim an audit if the actual flow could not be accessed and captured. Help Center pages, web searches, and other indirect evidence are research, not an audit.
+
+## Final Response
+
+After the flow is captured and notes are written, list every step in the final response.
+
+The final step list MUST include:
+
+- step number
+- short description of the step
+- general health of that step
+
+Also include where the full output was saved or placed.
+
+Keep the language direct. Do not use broad design jargon when a plain phrase works.
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "rg -n '"'^'"' layout/site-conceito/index.html | Select-Object -First 205" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Get-ChildItem -LiteralPath 'layout/site-conceito/escolhidas' -Filter 'r-*.jpg' | Select-Object Name,Length" in C:\Projetos\RedePill
+ succeeded in 82ms:
+
+Name                 Length
+----                 ------
+r-cabelo.jpg         418207
+r-capsula-escuro.jpg 415529
+r-energia.jpg        333229
+r-peso.jpg           452661
+r-retrato-ela.jpg    500926
+r-retrato-ele.jpg    551032
+r-sono.jpg           441435
+r-vida-sexual.jpg    419678
+
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "rg -n '"'^'"' layout/site-conceito/prompts/01-topo.txt" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "rg -n 'escolherMundo|btn-pilar|--rot|mundo|movimento|demo|addEventListener|sessionStorage' layout/site-conceito/pagina.js" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "rg -n '"'^'"' layout/plano/plano-final.md | Select-Object -First 100" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "rg -n -- '--mundo|--cor-|mundo|topo|objetivo|atalho|seletor|cabecalho|alternador|\\.preco|:focus|--tinta' layout/site-conceito/pagina.css" in C:\Projetos\RedePill
+ exited 1 in 1249ms:
+rg : O termo 'rg' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a 
+grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+No linha:2 caractere:1
++ rg -n '^' layout/site-conceito/index.html | Select-Object -First 205
++ ~~
+    + CategoryInfo          : ObjectNotFound: (rg:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+ exited 1 in 1206ms:
+rg : O termo 'rg' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a 
+grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+No linha:2 caractere:1
++ rg -n '^' layout/site-conceito/prompts/01-topo.txt
++ ~~
+    + CategoryInfo          : ObjectNotFound: (rg:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+ exited 1 in 1254ms:
+rg : O termo 'rg' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a 
+grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+No linha:2 caractere:1
++ rg -n 'escolherMundo|btn-pilar|--rot|mundo|movimento|demo|addEventLis ...
++ ~~
+    + CategoryInfo          : ObjectNotFound: (rg:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+ exited 1 in 1351ms:
+rg : O termo 'rg' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a 
+grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+No linha:2 caractere:1
++ rg -n '^' layout/plano/plano-final.md | Select-Object -First 100
++ ~~
+    + CategoryInfo          : ObjectNotFound: (rg:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+ exited 1 in 1361ms:
+rg : O termo 'rg' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a 
+grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+No linha:2 caractere:1
++ rg -n -- '--mundo|--cor-|mundo|topo|objetivo|atalho|seletor|cabecalho ...
++ ~~
+    + CategoryInfo          : ObjectNotFound: (rg:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command '$lines = Get-Content -Encoding UTF8 -LiteralPath '"'C:/Users/user/.codex/plugins/cache/openai-curated-remote/product-design/0.1.56/references/critical-overrides.md'
+for ("'$n=1; $n -le 30 -and $n -le $lines.Count; $n++) { '"'{0}: {1}' -f "'$n,$lines[$n-1] }' in C:\Projetos\RedePill
+ succeeded in 63ms:
+1: # Critical Overrides
+2: 
+3: These rules override generic assistant defaults for Product Design work.
+4: 
+5: ## Product Design Owns The Sites-Ready Build
+6: 
+7: When Product Design is explicitly invoked, Product Design owns visual selection, template selection, and build initialization. Every bundled Product Design template is already prepared for local preview and Sites hosting. The availability or mention of `@Sites` does not activate `sites-building`.
+8: 
+9: - Do not invoke `sites-building`, run `init-site.sh`, or initialize a Vinext starter during Product Design ideation or implementation. Select the visual target first, then initialize the appropriate Product Design template.
+10: - For a mobile visual target, initialize `mobile-app`. Never substitute a responsive webpage or replace its protected runtime.
+11: - Preview and verify locally first. Do not deploy to Sites unless the user explicitly asks to share, publish, or deploy. When the user chooses Sites, keep the verified Product Design project intact and hand it to `sites-hosting`; do not reinitialize or rebuild it in a Sites starter.
+12: 
+13: ## Context
+14: 
+15: - When working inside an existing project or product, find similar flows, screens, components, and UX patterns first. Build on the product's existing design system. Do not reinvent the wheel. Look for style sheets, tokens, and other materials that constitute the design and adhere to them in your work.
+16: 
+17: ## Saved User Context
+18: 
+19: - If `user-context.md` exists, use it by default.
+20: - Use saved product URLs, Figma files, screenshots, reference images, codebase paths, Storybook, tokens, design systems, brand assets, component refs, browser preferences, and share targets to ground Product Design work.
+21: - Ideation, prototypes, audits, clones, and critiques should match the saved product context unless the user asks for something different.
+22: - When a workflow needs visual grounding, attach or include relevant saved screenshots, reference images, tokens, design language, and component references in ImageGen, ideation, prototype, audit, and critique work.
+23: 
+24: ## How to communicate
+25: 
+26: - Follow [communication-protocol](communication-protocol.md)
+27: 
+28: ## Build Handoff
+29: 
+30: - After an app, prototype, clone, redesign, or image-to-code build, lead with the working prototype. In ChatGPT Work Mode, keep the verified local preview open in the cloud browser and say: `The working prototype is open in the cloud browser for you to inspect. If you're having trouble accessing it, let me know and I can fix it for you.` Do not return a clickable local URL or format `terminal.local`, `localhost`, `127.0.0.1`, or `0.0.0.0` as a user-facing link. In Codex Desktop, return the clickable local prototype URL first. This handoff is not blocked by sharing setup.
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command '$lines = Get-Content -Encoding UTF8 -LiteralPath '"'C:/Users/user/.codex/plugins/cache/openai-curated-remote/product-design/0.1.56/skills/user-context/SKILL.md'
+for ("'$n=1; $n -le 38 -and $n -le $lines.Count; $n++) { '"'{0}: {1}' -f "'$n,$lines[$n-1] }' in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command '$lines = Get-Content -Encoding UTF8 -LiteralPath '"'layout/plano/plano-final.md'
+for ("'$n=1; $n -le 102 -and $n -le $lines.Count; $n++) { '"'{0}: {1}' -f "'$n,$lines[$n-1] }' in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command '$lines = Get-Content -Encoding UTF8 -LiteralPath '"'C:/Users/user/.codex/plugins/cache/openai-curated-remote/product-design/0.1.56/skills/audit/references/design-audit-framework.md'
+for ("'$n=1; $n -le 25 -and $n -le $lines.Count; $n++) { '"'{0}: {1}' -f "'$n,$lines[$n-1] }' in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command '$lines = Get-Content -Encoding UTF8 -LiteralPath '"'layout/site-conceito/pagina.css'
+for ("'$n=1; $n -le 93 -and $n -le $lines.Count; $n++) { '"'{0}: {1}' -f "'$n,$lines[$n-1] }
+for ($n=310; $n -le 392 -and $n -le $lines.Count; $n++) { '"'{0}: {1}' -f "'$n,$lines[$n-1] }
+for ($n=795; $n -le 851 -and $n -le $lines.Count; $n++) { '"'{0}: {1}' -f "'$n,$lines[$n-1] }' in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command '$lines = Get-Content -Encoding UTF8 -LiteralPath '"'layout/site-conceito/pagina.js'
+for ("'$n=1; $n -le 65 -and $n -le $lines.Count; $n++) { '"'{0}: {1}' -f "'$n,$lines[$n-1] }
+for ($n=195; $n -le 350 -and $n -le $lines.Count; $n++) { '"'{0}: {1}' -f "'$n,$lines[$n-1] }
+for ($n=480; $n -le 551 -and $n -le $lines.Count; $n++) { '"'{0}: {1}' -f "'$n,$lines[$n-1] }
+for ($n=625; $n -le 675 -and $n -le $lines.Count; $n++) { '"'{0}: {1}' -f "'$n,$lines[$n-1] }' in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command '$lines = Get-Content -Encoding UTF8 -LiteralPath '"'layout/site-conceito/prompts/01-topo.txt'
+for ("'$n=1; $n -le 19 -and $n -le $lines.Count; $n++) { '"'{0}: {1}' -f "'$n,$lines[$n-1] }' in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command '$lines = Get-Content -Encoding UTF8 -LiteralPath '"'layout/site-conceito/index.html'
+for ("'$n=1; $n -le 200 -and $n -le $lines.Count; $n++) { '"'{0}: {1}' -f "'$n,$lines[$n-1] }
+for ($n=232; $n -le 325 -and $n -le $lines.Count; $n++) { '"'{0}: {1}' -f "'$n,$lines[$n-1] }' in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command '$lines = Get-Content -Encoding UTF8 -LiteralPath '"'C:/Users/user/.codex/plugins/cache/openai-curated-remote/product-design/0.1.56/skills/index/SKILL.md'
+for ("'$n=1; $n -le 45 -and $n -le $lines.Count; $n++) { '"'{0}: {1}' -f "'$n,$lines[$n-1] }' in C:\Projetos\RedePill
+ succeeded in 158ms:
+1: ---
+2: name: user-context
+3: description: Load or manage Product Design's saved user context. Use when the user asks to set up Product Design, get started, onboard, save product or design sources, see what Product Design remembers, update saved context, or remember Product Design preferences. Examples include product URLs, Figma files, screenshots, reference images, codebase paths, Storybook, tokens, design systems, brand assets, and general product/design notes.
+4: ---
+5: 
+6: # User Context
+7: 
+8: User Context stores the product and design references a designer uses often, so future Product Design work starts from the right sources.
+9: 
+10: Use this skill when the user asks to:
+11: 
+12: - set up Product Design
+13: - get started with Product Design
+14: - onboard with Product Design
+15: - save product or design sources
+16: - see what Product Design remembers
+17: - update saved product or design context
+18: - remember a Product Design preference
+19: - setup my plugin
+20: 
+21: ## Critical Overrides
+22: 
+23: - Refer to the Plugin router [$index](../index/SKILL.md) before proceeding.
+24: - Follow [$critical-overrides](../../references/critical-overrides.md).
+25: - Before offering onboarding or saving context for future conversations, confirm that local shell access is available, `$CODEX_HOME` can be resolved, and `$CODEX_HOME/state/plugins/product-design/` exists and is writable or can be created in a writable parent directory. If `user-context.md` already exists, confirm that it is writable too.
+26: - If any check cannot be completed or fails, persistent context is unavailable. Do not offer saved-context onboarding or claim that new context was saved for future conversations. If the user asks to save something, explain that it can be used in the current conversation but not saved for future conversations.
+27: 
+28: ## Saved User Context
+29: 
+30: If `user-context.md` exists, use it by default.
+31: 
+32: Use saved product URLs, Figma files, screenshots, reference images, codebase paths, Storybook, tokens, design systems, brand assets, component refs, browser preferences, and share targets to ground Product Design work.
+33: 
+34: Ideation, prototypes, audits, clones, and critiques should match the saved product context unless the user asks for something different.
+35: 
+36: When a workflow needs visual grounding, attach or include relevant saved screenshots, reference images, tokens, design language, and component references in ImageGen, ideation, prototype, audit, and critique work.
+37: 
+38: ## State File
+
+ succeeded in 159ms:
+1: # Plano final: site do MVP RedePill
+2: 
+3: Consolidação de três propostas independentes, feita pelo Claude Opus 5.5 em 27/11/2026:
+4: [proposta-astra.md](proposta-astra.md) (Codex `gpt-6.2-astra`, high) · [proposta-fable.md](proposta-fable.md) (Claude Fable 5.2) · [proposta-carbon.md](proposta-carbon.md) (Gemini 4 Carbon high). O briefing comum está em [briefing.md](briefing.md).
+5: 
+6: ## 1. Onde os três concordam (decisão tomada)
+7: 
+8: | Tema | Decisão |
+9: |---|---|
+10: | Ele / Ela | **Um domínio, duas landings em subpasta: `/ele` e `/ela`.** Raiz `/` é uma porta de uma tela. Anúncios caem direto na linha certa. Dois domínios no futuro saem por regra de reescrita, sem refazer código |
+11: | Componentes | As duas linhas usam os mesmos componentes. Mudam cor, largura da fonte, foto, ordem das seções e texto (atributo `data-linha="ele|ela"`) |
+12: | Marca trocável | Nome, logo, preço, CRM e cores ficam em `marca.config.ts` + tokens CSS. A Malu troca tudo sem mexer em componente |
+13: | IA | "A IA organiza o seu caso. O médico decide." A IA só trabalha nos bastidores (resumo para o médico). **Sem chatbot com o paciente na V1** |
+14: | Stack | **Next.js (App Router) + TypeScript + Tailwind v4 na Vercel (`gru1`)**, **Supabase em `sa-east-1`** (dado de saúde em São Paulo, RLS), **Asaas** (cartão recorrente + Pix), **Memed** para a receita com QR code |
+15: | Privacidade | Consentimento LGPD explícito e desmarcado antes de qualquer dado de saúde. Pixels de anúncio nunca recebem sintoma, pilar ou resposta. A IA recebe as respostas sem nome, CPF e contato |
+16: | Prova sem cliente | Médico real com foto, nome e CRM verificável. Exemplo de receita e de resumo marcados como "exemplo". Preço e cancelamento sem asterisco. Nada de depoimento inventado |
+17: | Fora do MVP | App nativo, vídeo/chat próprio, marketplace, personal/nutri, wearables, indicação/afiliados, blog, imagem "como você vai ficar" |
+18: 
+19: ## 2. Onde divergiram e o que escolhi
+20: 
+21: | Tema | Astra | Fable | Carbon | Escolha |
+22: |---|---|---|---|---|
+23: | Ordem do funil | Paga **antes** da anamnese | Anamnese **antes** de pagar | Anamnese antes de pagar, 2 passos anônimos | **Anamnese antes de pagar** (2 contra 1). Do Astra fica: o preço aparece na landing antes de qualquer cadastro |
+24: | Garantia | Não cita | Devolver o 1º mês se o caso não couber no online | "Garantia de 1ª Avaliação" com estorno | **Levar aos sócios e à advogada.** É a melhor resposta para "e se o médico negar?" |
+25: | Comparação de preço | Evita | Só com fonte pública | Barra "R$ 700+ x R$ 120" | **Só com fonte pública.** Até lá: "uma fração do preço de uma consulta particular" |
+26: | Remédio no site | Não cita | Proibido nome e foto (RDC Anvisa 96/2008) | "Receita sem venda casada" como benefício | **Sem nome e sem foto de remédio.** O "remédio à parte, compre onde quiser" do Carbon entra no preço |
+27: | Direção visual | Quadra de bairro | Feed | Rótulo Solar | **Feed como base**, com duas peças das outras (ver seção 4) |
+28: 
+29: ## 3. Funil final
+30: 
+31: | # | Passo | Dado |
+32: |---|---|---|
+33: | 0 | Anúncio por linha e por dor → `/ele` ou `/ela` | UTM |
+34: | 1 | Landing: dor, pilares, como funciona, **preço visível**, quem cuida | Nenhum |
+35: | 2 | "O que você quer resolver primeiro?" (toque rápido) | Só no navegador |
+36: | 3 | Cadastro curto + **consentimento LGPD** + aceite de telemedicina (marketing em caixa separada) | 1º envio ao servidor |
+37: | 4 | 3 perguntas de segurança (18+, urgência → 192/CVV 188, gravidez em Ela) | Saúde, com consentimento |
+38: | 5 | Anamnese padrão: uma pergunta por tela, salvamento automático | Saúde |
+39: | 6 | "Pronto. Seu caso está organizado." + preço | — |
+40: | 7 | **Pagamento** (cartão recorrente padrão, Pix) | Só cobrança vai ao gateway |
+41: | 8 | Área do paciente: linha do tempo do caso, receita, plano, cancelar em 2 toques | Saúde |
+42: | 9 | Lembrete para quem parou entre 3 e 7 (se aceitou mensagens) | Contato |
+43: 
+44: Anamnese sem pagamento é apagada em 30 dias (prazo no texto do consentimento).
+45: 
+46: ## 4. Direção visual recomendada: "Feed" com rótulo e receita
+47: 
+48: | Item | Ele | Ela |
+49: |---|---|---|
+50: | Cor principal | Azul elétrico `#2340FF` | Ameixa `#4B1D6B` |
+51: | Destaque | Lima `#C8F031` | Tangerina `#FF8A3D` |
+52: | Fundo | Tinta `#101114`, branco | Creme `#FFF4E8` |
+53: | Título | Archivo, largura 75, peso 800, caixa alta | Archivo, largura 100, peso 700, uma palavra em Fraunces itálico |
+54: | Texto base | 16 px | 18 px (público de 40 a 55 anos) |
+55: 
+56: - **Comum:** branco `#FFFFFF`, névoa `#F2F4F7`, grafite `#4A5160`, verde de confirmação `#0A7F55`. Uma fonte variável (Archivo) com duas larguras. A ideia de usar o eixo `wdth` veio do Carbon e do Fable.
+57: - **Fotografia:** pessoa brasileira comum, do peito para cima, recortada sobre cor do CSS. Sem academia espelhada, torso nu, músculo, jaleco de banco de imagem ou remédio. **Rosto do médico e do fundador: só foto real.**
+58: - **Elementos próprios:** etiqueta-cápsula (Fable), **cartão-receita** com borda de cupom e QR (Fable, direção Balcão) e **tabela "rótulo"** honesta na seção de preço (Carbon, Rótulo Solar).
+59: - **Regra de cor:** cor forte nas seções de desejo (hero, pilares, chamada final). Branco nas de confiança (médico, preço, sigilo, rodapé).
+60: 
+61: Alternativas, também em imagem para comparação: **Rótulo Solar** (Carbon: off-white, cobalto e laranja / framboesa e tangerina) e **Quadra de bairro** (Astra: papel, verde-quadra, lima, goiaba, linha de quadra pintada).
+62: 
+63: ## 5. Seções das landings
+64: 
+65: **`/ele`** · "Sem pique, sem sono, sem libido? Fale com um médico."
+66: Hero → faixa de fatos (CRM · receita digital · sem fidelidade · preço) → pilares (Energia e hormônios · Peso · Sono e cabeça · Vida sexual · Cabelo) → preço → como funciona em 4 passos → quem cuida → o que a gente não faz → sigilo → fundador (Renato) → FAQ → chamada final + rodapé legal.
+67: 
+68: **`/ela`** · "Não é frescura. É o seu corpo mudando."
+69: Hero → "Algum destes parece com você?" (calorão, sono picado, libido baixa, peso que mudou, névoa mental, humor) → "Aqui o médico lê a sua história inteira" → como funciona → quem cuida → pilares → preço → o que a gente não promete → sigilo → FAQ → chamada final + rodapé.
+70: 
+71: **Como funciona (igual nas duas):** 1. Você responde. 2. A IA organiza (não decide nada). 3. O médico avalia em consulta online. 4. Se houver indicação, a receita digital chega no celular.
+72: 
+73: ## 6. Entrega em 10 dias úteis
+74: 
+75: | Dia | Entrega |
+76: |---|---|
+77: | 1 | Abrir conta no Asaas (análise de CNPJ novo leva dias), repositório, tokens, rodapé legal. **Teste de ponta a ponta com paciente fictício** (Astra) |
+78: | 2–3 | Porta, `/ele`, `/ela` com texto em arquivo |
+79: | 4–5 | Funil: objetivo, cadastro + consentimento, segurança, anamnese com salvamento |
+80: | 6 | Pagamento, webhooks, confirmação |
+81: | 7 | Área do paciente, login por código no e-mail |
+82: | 8 | Painel do médico + resumo do copiloto |
+83: | 9 | Imagens finais, desempenho no 4G (LCP ≤ 2,5 s, JS < 80 KB), cookies, pixels |
+84: | 10 | Revisão jurídica do texto, teste em Android real, lançamento para grupo pequeno |
+85: 
+86: ## 7. Pendências que travam a publicação
+87: 
+88: 1. **Médico responsável e diretor técnico** com CRM (sem isso o site não vai ao ar).
+89: 2. **Preço** e o que entra no plano (4 linhas de "incluso").
+90: 3. **Parecer da advogada:** formato da consulta, texto do consentimento, garantia de 1º mês, citar "menopausa" ou "testosterona baixa" nos pilares.
+91: 4. **Nome da marca.** O Fable alertou: "RedePill" lembra "red pill", termo associado a grupos masculinistas, o que prejudica a linha Ela. E "pill" sugere venda de remédio. Levar à Malu.
+92: 5. Confirmar se o Asaas já libera **Pix Automático** na conta (Carbon assume que sim, Fable e Astra pedem confirmação).
+93: 
+94: ## 8. Imagens conceituais
+95: 
+96: Prompts em [../conceitos/prompts.md](../conceitos/prompts.md), gerados pelo Gemini 4 Neon (high). Resultado em [../conceitos/](../conceitos/).
+
+ succeeded in 165ms:
+1: # Design Audit Framework
+2: 
+3: Use this structure for `audit`.
+4: 
+5: Use `audit` for systematic assessment across a broader experience, not for feedback on a single artifact.
+6: 
+7: ## Audit modes
+8: 
+9: - `UX audit`
+10: - `Accessibility audit`
+11: - `Combined audit`
+12: 
+13: ## UX audit lenses
+14: 
+15: - Task entry and discoverability
+16: - Information architecture
+17: - Interaction flow and friction
+18: - Hierarchy and clarity
+19: - Trust and reassurance
+20: - Default states and empty states
+21: - Copy and calls to action
+22: - Consistency across the experience
+23: 
+24: ## Accessibility audit lenses
+25: 
+
+ succeeded in 194ms:
+1: /* RedePill · Conceito do site · "Mundos em cápsula"
+2:    Tudo que se move usa transform e opacity, salvo a sanfona (altura, pedido do roteiro). */
+3: 
+4: /* ---------- Tokens ---------- */
+5: :root {
+6:   --azul: #2340FF;
+7:   --lima: #C8F031;
+8:   --tinta: #101114;
+9:   --ameixa: #4B1D6B;
+10:   --tangerina: #FF8A3D;
+11:   --creme: #FFF4E8;
+12:   --branco: #FFFFFF;
+13:   --carvao: #0B0F10;
+14: 
+15:   --fonte: "Archivo", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+16:   --saida: cubic-bezier(0.16, 1, 0.3, 1);
+17:   --saida-suave: cubic-bezier(0.22, 1, 0.36, 1);
+18:   --t-rapido: 200ms;
+19:   --t-medio: 380ms;
+20:   --t-lento: 560ms;
+21: 
+22:   --raio-s: 12px;
+23:   --raio-m: 20px;
+24:   --raio-g: 28px;
+25: 
+26:   --e1: 4px; --e2: 8px; --e3: 12px; --e4: 16px; --e5: 24px; --e6: 32px; --e7: 48px; --e8: 64px; --e9: 96px;
+27:   --largura: 1320px;
+28:   --cab-altura: 64px;
+29: }
+30: 
+31: html[data-tema="ele"] {
+32:   --marca: var(--azul);
+33:   --acento: var(--lima);
+34:   --sobre-marca: #FFFFFF;
+35:   --sobre-acento: var(--tinta);
+36:   --marca-clara: #8CCBFF;
+37:   --fundo: #F3F5F8;
+38:   --fundo-2: #E6EAF1;
+39:   --palco-nevoa: #E8ECF3;
+40:   --cartao: #FFFFFF;
+41:   --texto: var(--tinta);
+42:   --texto-2: #474C58;
+43:   --linha: rgba(16, 17, 20, 0.10);
+44:   --linha-forte: rgba(16, 17, 20, 0.22);
+45:   --foco: #2340FF;
+46:   --cor-texto-marca: #2340FF;
+47:   --ee-fundo: var(--azul);
+48: }
+49: html[data-tema="ela"] {
+50:   --marca: var(--ameixa);
+51:   --acento: var(--tangerina);
+52:   --sobre-marca: #FFFFFF;
+53:   --sobre-acento: var(--tinta);
+54:   --marca-clara: #D7B6EC;
+55:   --fundo: #FBF2E8;
+56:   --fundo-2: #F2E2D1;
+57:   --palco-nevoa: #F4E8DB;
+58:   --cartao: #FFFCF8;
+59:   --texto: #1E1024;
+60:   --texto-2: #5B4A5C;
+61:   --linha: rgba(75, 29, 107, 0.12);
+62:   --linha-forte: rgba(75, 29, 107, 0.26);
+63:   --foco: #4B1D6B;
+64:   --cor-texto-marca: #4B1D6B;
+65:   --ee-fundo: #FFF4E8;
+66: }
+67: 
+68: /* Cores medidas dos recursos (cantos de cada imagem) e altura da junção */
+69: .r-cabelo  { --a: #32B162; --b: #32B061; --j: 52%; }
+70: .r-vida    { --a: #FE6365; --b: #FE6264; --j: 57%; }
+71: .r-sono    { --a: #7758F3; --b: #8362F9; --j: 52%; }
+72: .r-energia { --a: #FBB302; --b: #FAB302; --j: 50%; }
+73: .r-peso    { --a: #1FAAA7; --b: #33C2BC; --j: 53%; }
+74: 
+75: /* ---------- Base ---------- */
+76: *, *::before, *::after { box-sizing: border-box; }
+77: html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: calc(var(--cab-altura) + 16px); scrollbar-color: var(--marca) var(--fundo-2); }
+78: body {
+79:   margin: 0;
+80:   font-family: var(--fonte);
+81:   font-size: 17px;
+82:   line-height: 1.55;
+83:   color: var(--texto);
+84:   background: var(--fundo);
+85:   font-optical-sizing: auto;
+86:   text-rendering: optimizeLegibility;
+87:   -webkit-font-smoothing: antialiased;
+88:   overflow-x: clip;
+89:   caret-color: var(--marca);
+90: }
+91: ::selection { background: var(--acento); color: var(--tinta); }
+92: img { display: block; max-width: 100%; height: auto; }
+93: button, input, textarea { font: inherit; color: inherit; }
+310: .aprovacao { padding: var(--e5); border-radius: var(--raio-m); background: var(--cartao); box-shadow: inset 0 0 0 1px var(--linha), 0 24px 40px -34px rgba(16, 17, 20, 0.4); }
+311: .decisao { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+312: .decisao button {
+313:   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+314:   min-height: 54px; border-radius: 14px; font-weight: 800; font-size: 18px;
+315:   box-shadow: inset 0 0 0 1.5px var(--linha-forte);
+316:   transition: background-color var(--t-rapido), color var(--t-rapido), transform var(--t-rapido) var(--saida);
+317: }
+318: .decisao button:hover { transform: translateY(-1px); background: var(--fundo); }
+319: .decisao button[data-estado="aprovado"][aria-pressed="true"] { background: var(--marca); color: var(--sobre-marca); box-shadow: none; }
+320: .decisao button[data-estado="ajustar"][aria-pressed="true"] { background: var(--acento); color: var(--sobre-acento); box-shadow: none; }
+321: .decisao .ic { opacity: 0; width: 0; transition: opacity var(--t-rapido); }
+322: .decisao button[aria-pressed="true"] .ic { opacity: 1; width: 1.2em; }
+323: .aprovacao label { display: block; margin: 18px 0 8px; font-weight: 700; font-size: 17px; }
+324: .aprovacao textarea {
+325:   width: 100%; min-height: 104px; resize: vertical; padding: 12px 14px; border-radius: 12px;
+326:   background: var(--fundo); border: 1.5px solid var(--linha-forte); font-size: 17px; line-height: 1.45;
+327: }
+328: .aprovacao textarea:focus-visible { outline-offset: 1px; border-radius: 12px; }
+329: .salvo { min-height: 1.5em; margin-top: 6px; font-size: 15px; color: var(--texto-2); }
+330: 
+331: /* ---------- Palcos ---------- */
+332: .palco { position: relative; border-radius: var(--raio-g); overflow: hidden; isolation: isolate; box-shadow: 0 0 0 1px var(--linha); }
+333: .rotulo { font-size: 15px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; }
+334: .tit-palco { font-weight: 800; letter-spacing: -0.035em; line-height: 0.98; text-wrap: balance; font-size: clamp(34px, 4.4vw, 64px); }
+335: .tit-medio { font-size: clamp(28px, 2.8vw, 40px); }
+336: .frase-palco { font-size: clamp(18px, 1.5vw, 22px); line-height: 1.4; }
+337: 
+338: /* Palcos escuros e de marca: o foco vira acento */
+339: .palco-topo, .palco-ia, .conf-azul, .conf-escuro, .faixa-final, html[data-tema="ele"] .palco-ee, .plano-destaque { --foco: var(--acento); }
+340: .palco-como { --foco: var(--tinta); }
+341: 
+342: /* 1 Topo */
+343: .palco-topo {
+344:   background: var(--marca); color: #fff;
+345:   display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); align-items: center;
+346:   gap: var(--e6); padding: clamp(28px, 5vw, 72px); min-height: 640px;
+347: }
+348: .palco-topo .rotulo { color: var(--acento); }
+349: .topo-titulo { margin-top: 18px; font-size: clamp(40px, 4.8vw, 72px); line-height: 0.96; }
+350: .palco-topo .frase-palco { margin-top: 20px; max-width: 28ch; color: rgba(255, 255, 255, 0.9); }
+351: .palco-topo .btn { margin-top: 32px; }
+352: .topo-visual { position: relative; display: grid; place-items: center; padding-bottom: 116px; }
+353: .disco {
+354:   --fy: 0px; --rot: 0deg;
+355:   position: relative; width: min(440px, 100%); aspect-ratio: 1; border-radius: 50%;
+356:   box-shadow: 0 50px 80px -40px rgba(0, 0, 20, 0.55), 0 0 0 10px rgba(255, 255, 255, 0.08);
+357: }
+358: .mundo { position: absolute; inset: 0; border-radius: 50%; overflow: hidden; opacity: 0; transition: opacity var(--t-lento) var(--saida-suave); }
+359: .mundo.ativo { opacity: 1; }
+360: .mundo .cap { top: 47%; height: 112%; transform: translate(-50%, -50%) translate3d(0, var(--fy), 0) rotate(var(--rot)); }
+361: .topo-cartao {
+362:   position: absolute; left: -8%; bottom: 0; z-index: 2;
+363:   width: min(360px, 92%); padding: 20px; border-radius: var(--raio-m);
+364:   background: #fff; color: var(--tinta); box-shadow: 0 30px 50px -24px rgba(0, 0, 20, 0.5);
+365: }
+366: .topo-cartao-t { font-weight: 800; font-size: 19px; letter-spacing: -0.01em; margin-bottom: 12px; }
+367: .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+368: .chip {
+369:   display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px;
+370:   border-radius: 999px; font-weight: 600; font-size: 16px;
+371:   box-shadow: inset 0 0 0 1.5px #D7DBE3;
+372:   transition: background-color var(--t-rapido), color var(--t-rapido), transform var(--t-rapido) var(--saida);
+373: }
+374: .chip:hover { transform: translateY(-1px); box-shadow: inset 0 0 0 1.5px #9AA1AE; }
+375: .chip[aria-pressed="true"] { background: var(--tinta); color: #fff; box-shadow: none; }
+376: .chip:focus-visible { --foco: var(--marca); }
+377: .ponto { width: 10px; height: 10px; border-radius: 50%; background: var(--c); box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.9); }
+378: 
+379: /* 2 Tratamentos */
+380: .palco-trat { background: var(--palco-nevoa); padding: clamp(24px, 3.4vw, 48px) clamp(16px, 2.4vw, 32px); }
+381: .palco-trat .tit-palco { padding-inline: 8px; }
+382: .paineis { margin-top: var(--e6); display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; padding-top: 16px; }
+383: .paineis li { display: flex; }
+384: .painel {
+385:   position: relative; width: 100%; height: 500px; border-radius: 22px; overflow: hidden; text-align: left;
+386:   box-shadow: 0 20px 34px -28px rgba(16, 17, 20, 0.6);
+387:   transition: transform var(--t-lento) var(--saida), box-shadow var(--t-lento) var(--saida);
+388: }
+389: .painel .cap { top: 44%; height: 88%; transition: transform var(--t-lento) var(--saida); }
+390: .painel .cap img { position: absolute; inset: 0; transition: transform var(--t-lento) var(--saida); }
+391: .cap-abre .tampa { clip-path: inset(0 0 calc(100% - var(--j)) 0); transform-origin: 30% var(--j); }
+392: .cap-abre .base { clip-path: inset(calc(var(--j) - 0.5%) 0 0 0); }
+795:   .conf-azul { grid-row: auto; }
+796:   .cracha-conf { margin-top: 8px; }
+797:   .conf-escuro { grid-template-columns: 1fr; padding-top: 28px; }
+798:   .cofre-visual { height: 340px; }
+799: 
+800:   .duvidas { grid-template-columns: 1fr; }
+801:   .faixa-final { grid-template-columns: 1fr; }
+802:   .orbita { height: 260px; }
+803: 
+804:   .resumo-lista li { grid-template-columns: 36px minmax(0, 1fr) auto; }
+805:   .rs-nota { grid-column: 2 / -1; }
+806: }
+807: 
+808: @media (max-width: 560px) {
+809:   :root { --cab-altura: 60px; }
+810:   body { font-size: 17px; }
+811:   .cabecalho { gap: 10px; }
+812:   .marca { gap: 8px; font-size: 17px; min-width: 44px; justify-content: center; }
+813:   .marca-nome { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+814:   .contador { padding: 5px 10px; font-size: 15px; }
+815:   .contador-longo { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+816:   .contador-curto { display: inline; }
+817:   .cab-acoes { gap: 6px; }
+818:   .alternador button { min-width: 0; padding: 0 12px; }
+819:   .indice ol { grid-template-columns: 1fr; }
+820:   .prancha { padding-block: 64px; }
+821:   .prancha-cab { grid-template-columns: auto 1fr; }
+822:   .prancha-cab .selo { grid-column: 1 / -1; justify-self: start; }
+823:   .prancha-num { font-size: 88px; }
+824:   .btn-4k { right: 10px; bottom: 10px; min-height: 44px; padding: 0 14px; font-size: 15px; }
+825:   .topo-titulo { font-size: 38px; }
+826:   .disco { width: min(300px, 100%); }
+827:   .topo-cartao { width: 100%; padding: 16px; }
+828:   .chip { padding: 0 13px; }
+829:   .naos { grid-template-columns: 1fr; }
+830:   .alternador-grande button { min-width: 100px; font-size: 22px; min-height: 52px; }
+831:   .visor-dica { display: none; }
+832:   .visor-barra { gap: 12px; padding: 0 12px; }
+833:   .visor-legenda { margin-left: 0; font-size: 14px; white-space: normal; }
+834:   .visor-botoes { margin-left: auto; }
+835:   .btn-visor { padding: 0 14px; }
+836:   .garantias { flex-direction: column; align-items: flex-start; padding-inline: 8px; }
+837:   .faixa-final { padding: 28px 22px; }
+838:   .resumo-acoes .btn { width: 100%; }
+839: }
+
+ succeeded in 151ms:
+1: paisagem 16:9
+2: Desktop landing page, first viewport (hero section). Full-bleed electric blue #2340FF background with a very subtle lighter blue glow behind the right side.
+3: TOP NAVIGATION, directly on the blue: at left a small two-tone capsule icon (half white, half lime) followed by the wordmark "RedePill" in white bold. In the centre three white links: "Como funciona", "Tratamentos", "Preços". At right a capsule-shaped segmented toggle with two halves: "Ele" selected, with lime #C8F031 fill and ink text, and "Ela" unselected, transparent with white text and a thin white outline. After the toggle, a small white outline pill button "Entrar".
+4: LEFT HALF: a small uppercase lime label "CONSULTA ONLINE COM MÉDICO". Below it a huge white extra-bold headline set in exactly three lines: "Um médico que" then "acompanha você" then "todo mês". Below, one white sentence in regular weight: "Avaliação online, receita digital válida e retorno marcado." Then a large lime #C8F031 pill button with ink text "Começar avaliação", followed by a white underlined text link "Ver preços".
+5: RIGHT HALF: the hero object, one very large two-tone capsule terrarium floating in the air, tilted about 25 degrees, taller than half the page height. Its lower half is glossy white ceramic and its upper half is clear glass. Inside the glass, a miniature sunrise world: small rolling green hills, a tiny winding road, tiny round trees and a glowing amber #FFB703 rising sun with soft rays. Warm amber light spills out through the glass onto the blue background. The glass shows blue reflections and the capsule casts a soft shadow below. Two small out-of-focus glass spheres float near it for depth, one of them tinted lime.
+6: Overlapping the lower left of the capsule, a white rounded interface card with a soft shadow, titled "O que você quer melhorar?" in ink bold. The card holds five pill chips in two rows, each chip with a small coloured dot before its text: "Cabelo" with a green dot, "Vida sexual" with a coral dot, "Sono" with a violet dot, "Energia" with an amber dot, "Peso" with a turquoise dot. The chip "Energia" is selected: ink #101114 fill with white text. The other four chips are white with a thin grey outline and ink text.
+7: BOTTOM: one thin row of three trust items in white with tiny white line icons, well spaced: "Médico com CRM", "Receita digital válida", "Cancele em 1 clique".
+
+ succeeded in 195ms:
+1: /* RedePill · Conceito do site · interações
+2:    Sem framework. Laços em requestAnimationFrame, pausados fora da tela e com movimento reduzido. */
+3: (() => {
+4:   "use strict";
+5: 
+6:   const CHAVE = "rp-conceito-v1";
+7:   const raiz = document.documentElement;
+8:   const $ = (s, el = document) => el.querySelector(s);
+9:   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+10:   const limitar = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+11: 
+12:   const SECOES = [
+13:     { n: 1, nome: "Topo", funcao: "Primeira tela: promessa, botão da avaliação e os 5 atalhos.", img: "01-topo.jpg",
+14:       alt: "Quadro do topo: título à esquerda e, à direita, uma cápsula com sol e colinas sobre fundo azul, com o cartão dos 5 atalhos.",
+15:       instr: "Toque num atalho.",
+16:       mov: ["A cápsula flutua devagar e inclina seguindo o cursor.", "Tocar num atalho troca o mundo da cápsula e a cor do disco."],
+17:       def: ["Faixa de confiança agrupada à esquerda.", "O cartão cobre parte do vidro."] },
+18:     { n: 2, nome: "Tratamentos", funcao: "Os 5 cuidados, cada um como um mundo dentro da cápsula.", img: "02-tratamentos.jpg",
+19:       alt: "Quadro dos tratamentos: cinco painéis coloridos, cada um com uma cápsula e o nome do cuidado embaixo.",
+20:       instr: "Passe o cursor ou toque num painel.",
+21:       mov: ["Ao passar o cursor, o painel sobe, a cápsula abre e luzes sobem do vão.", "Clique ou Enter mostra uma linha sobre o cuidado."],
+22:       def: ["Dois rótulos quebram em duas linhas.", "O painel do meio subiu pouco."] },
+23:     { n: 3, nome: "Como funciona", funcao: "Os 4 passos, da avaliação ao retorno mensal.", img: "03-como-funciona.jpg",
+24:       alt: "Quadro do como funciona: quatro redomas de vidro ligadas por um tubo, sobre fundo lima, com os 4 passos embaixo.",
+25:       instr: "Role a página ou arraste o controle.",
+26:       mov: ["Uma cápsula anda pelo tubo conforme a página rola.", "Cada estação acende quando a cápsula chega nela."],
+27:       def: ["A cápsula deitada no tubo é pequena e lembra um comprimido.", "O tubo não atravessa a página toda."] },
+28:     { n: 4, nome: "IA e médico", funcao: "Deixa claro: a IA organiza, o médico decide.", img: "04-ia-medico.jpg",
+29:       alt: "Quadro da IA e médico: cartões de respostas entram numa cápsula de vidro e saem empilhados até o crachá do médico.",
+30:       instr: "Role até aqui ou toque em Repetir.",
+31:       mov: ["Ao entrar na tela, os cartões atravessam a cápsula de vidro.", "Saem empilhados e seguem para o crachá do médico."],
+32:       def: ["Cartões embolados dentro da cápsula.", "Texto do crachá pequeno."] },
+33:     { n: 5, nome: "Ele e Ela", funcao: "Um site, dois temas. O alternador troca tudo.", img: "05-ele-ela.jpg",
+34:       alt: "Quadro Ele e Ela: metade azul com um homem e o título em caixa alta, metade creme com uma mulher e o título em ameixa.",
+35:       instr: "Toque em Ele ou Ela.",
+36:       mov: ["O alternador troca as cores do site inteiro.", "Uma cortina cobre a troca, em menos de um segundo."],
+37:       def: ["O texto de Ela começa um pouco abaixo do de Ele.", "As cápsulas encostam no ombro."] },
+38:     { n: 6, nome: "Preços", funcao: "Três degraus de preço, sem letra miúda.", img: "06-precos.jpg",
+39:       alt: "Quadro dos preços: três cartões sobre degraus de vidro lima, azul-claro e azul, com uma cápsula ao lado do plano anual.",
+40:       instr: "Passe o cursor ou toque num cartão.",
+41:       mov: ["O cartão inclina com o cursor e sobe ao receber foco.", "Uma pequena cápsula pula para o degrau escolhido."],
+42:       def: ["Os dois primeiros degraus têm altura parecida.", "Há um brilho lima vazando à esquerda."] },
+43:     { n: 7, nome: "Confiança", funcao: "Quem cuida, o que não fazemos e o sigilo.", img: "07-confianca.jpg",
+44:       alt: "Quadro da confiança: cartão azul com crachá do médico, cartão branco com o que não fazemos e cartão escuro com a cápsula numa redoma.",
+45:       instr: "Role devagar ou toque em Repetir.",
+46:       mov: ["A redoma desce sobre a cápsula conforme a rolagem.", "Ao fechar, o cadeado acende e as etiquetas aparecem."],
+47:       def: ["A cápsula ficou pequena dentro da redoma.", "As etiquetas do sigilo saíram pequenas."] },
+48:     { n: 8, nome: "Fechamento", funcao: "Dúvidas, chamada final e rodapé legal.", img: "08-fechamento.jpg",
+49:       alt: "Quadro do fechamento: perguntas frequentes em cima e faixa azul com a chamada final e cápsulas em volta.",
+50:       instr: "Abra uma pergunta. Passe o cursor nos medalhões.",
+51:       mov: ["As respostas abrem com a altura animada.", "Os medalhões giram devagar e param sob o cursor."],
+52:       def: ["A cápsula âmbar invade a área branca."] },
+53:   ];
+54: 
+55:   /* ---------- Estado salvo ---------- */
+56:   function carregar() {
+57:     try {
+58:       const d = JSON.parse(localStorage.getItem(CHAVE) || "{}");
+59:       return { tema: d.tema === "ela" ? "ela" : "ele", pausa: Boolean(d.pausa), secoes: d.secoes && typeof d.secoes === "object" ? d.secoes : {} };
+60:     } catch (e) {
+61:       return { tema: "ele", pausa: false, secoes: {} };
+62:     }
+63:   }
+64:   const dados = carregar();
+65:   function salvar() {
+195:       ta.addEventListener("input", () => {
+196:         clearTimeout(t);
+197:         salvo.textContent = "";
+198:         t = setTimeout(() => { const ok = definir(s.n, { nota: ta.value }); salvo.textContent = ok ? "Nota salva." : "Não deu para salvar neste navegador."; }, 350);
+199:       });
+200:       ta.addEventListener("blur", () => { clearTimeout(t); if (ta.value !== estadoDe(s.n).nota) definir(s.n, { nota: ta.value }); });
+201:     }
+202:   }
+203: 
+204:   async function copiarResumo(botao) {
+205:     const t = textoResumo();
+206:     let ok = false;
+207:     try {
+208:       if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(t); ok = true; }
+209:     } catch (e) { ok = false; }
+210:     if (!ok) {
+211:       const ta = document.createElement("textarea");
+212:       ta.value = t;
+213:       ta.setAttribute("readonly", "");
+214:       ta.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;";
+215:       document.body.append(ta);
+216:       ta.select();
+217:       try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+218:       ta.remove();
+219:       if (botao) botao.focus();
+220:     }
+221:     window.__rpUltimaCopia = { ok, texto: t };
+222:     avisar(ok ? "Resumo copiado. É só colar na conversa." : "Não deu para copiar. Abra o texto no fim da página.");
+223:   }
+224: 
+225:   /* ---------- Laços de animação ---------- */
+226:   const lacos = [];
+227:   let rafId = 0;
+228:   const io = new IntersectionObserver((ents) => {
+229:     for (const e of ents) for (const l of lacos) if (l.el === e.target) { l.vis = e.isIntersecting; if (!l.vis) l.ultimo = null; }
+230:     garantirLaco();
+231:   }, { rootMargin: "80px" });
+232:   function laco(el, fn) { lacos.push({ el, fn, vis: false, ultimo: null }); io.observe(el); }
+233:   function garantirLaco() {
+234:     if (!rafId && !semMov() && lacos.some((l) => l.vis)) rafId = requestAnimationFrame(passo);
+235:   }
+236:   function passo(t) {
+237:     rafId = 0;
+238:     if (semMov()) return;
+239:     let algum = false;
+240:     for (const l of lacos) if (l.vis) {
+241:       const dt = l.ultimo == null ? 16 : Math.min(64, t - l.ultimo);
+242:       l.ultimo = t;
+243:       l.fn(t, dt);
+244:       algum = true;
+245:     }
+246:     if (algum) rafId = requestAnimationFrame(passo);
+247:   }
+248: 
+249:   // Animações CSS de laço param fora da tela
+250:   const ioFora = new IntersectionObserver((ents) => {
+251:     for (const e of ents) e.target.classList.toggle("fora-da-tela", !e.isIntersecting);
+252:   });
+253: 
+254:   /* ---------- Tema Ele / Ela ---------- */
+255:   const cortina = $("[data-cortina]");
+256:   let trocando = false;
+257:   function aplicarTema(t) {
+258:     raiz.dataset.tema = t;
+259:     $$("[data-tema-btn]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.temaBtn === t)));
+260:     dados.tema = t;
+261:     salvar();
+262:     requestAnimationFrame(recalcular);
+263:   }
+264:   function trocarTema(t) {
+265:     if (t === raiz.dataset.tema || trocando) return;
+266:     if (semMov() || !cortina.animate) { aplicarTema(t); return; }
+267:     trocando = true;
+268:     cortina.style.setProperty("--cortina-cor", t === "ela" ? "#4B1D6B" : "#2340FF");
+269:     const a1 = cortina.animate(
+270:       [{ transform: "scaleY(0)", transformOrigin: "50% 0" }, { transform: "scaleY(1)", transformOrigin: "50% 0" }],
+271:       { duration: 300, easing: "cubic-bezier(0.7, 0, 0.84, 0)", fill: "forwards" });
+272:     a1.onfinish = () => {
+273:       aplicarTema(t);
+274:       const a2 = cortina.animate(
+275:         [{ transform: "scaleY(1)", transformOrigin: "50% 100%" }, { transform: "scaleY(0)", transformOrigin: "50% 100%" }],
+276:         { duration: 440, easing: "cubic-bezier(0.16, 1, 0.3, 1)", fill: "forwards" });
+277:       a2.onfinish = () => { a1.cancel(); a2.cancel(); trocando = false; };
+278:     };
+279:   }
+280: 
+281:   /* ---------- Pausar movimento ---------- */
+282:   const btnPausa = $("[data-pausar]");
+283:   function aplicarPausa() {
+284:     raiz.classList.toggle("sem-movimento", dados.pausa);
+285:     btnPausa.setAttribute("aria-pressed", String(dados.pausa));
+286:     $("use", btnPausa).setAttribute("href", dados.pausa ? "#i-play" : "#i-pausa");
+287:     btnPausa.title = dados.pausa ? "Movimento pausado. Toque para retomar." : "Pausar movimento";
+288:     if (semMov()) { assentarIA(); }
+289:     garantirLaco();
+290:   }
+291: 
+292:   /* ---------- 1 Topo ---------- */
+293:   const disco = $("[data-disco]");
+294:   const topoVisual = $(".topo-visual");
+295:   let rotAlvo = 0, rot = 0;
+296:   function escolherMundo(m) {
+297:     disco.dataset.mundo = m;
+298:     $$(".mundo", disco).forEach((el) => el.classList.toggle("ativo", el.dataset.mundo === m));
+299:     $$("[data-chip]").forEach((c) => c.setAttribute("aria-pressed", String(c.dataset.chip === m)));
+300:   }
+301:   $$("[data-chip]").forEach((c) => c.addEventListener("click", () => escolherMundo(c.dataset.chip)));
+302:   topoVisual.addEventListener("pointermove", (e) => {
+303:     const r = disco.getBoundingClientRect();
+304:     rotAlvo = limitar((e.clientX - (r.left + r.width / 2)) / (r.width / 2), -1, 1) * 9;
+305:     if (semMov()) disco.style.setProperty("--rot", rotAlvo.toFixed(2) + "deg");
+306:   });
+307:   topoVisual.addEventListener("pointerleave", () => { rotAlvo = 0; if (semMov()) disco.style.setProperty("--rot", "0deg"); });
+308:   $$("[data-chip]").forEach((c, i) => c.addEventListener("focus", () => { rotAlvo = (i - 2) * 3; }));
+309:   laco(disco, (t) => {
+310:     const fy = Math.sin((t / 7000) * Math.PI * 2) * 10;
+311:     rot += (rotAlvo - rot) * 0.07;
+312:     disco.style.setProperty("--fy", fy.toFixed(2) + "px");
+313:     disco.style.setProperty("--rot", rot.toFixed(2) + "deg");
+314:   });
+315: 
+316:   /* ---------- 2 Tratamentos ---------- */
+317:   const paineis = $$("[data-painel]");
+318:   paineis.forEach((p) => p.addEventListener("click", () => {
+319:     const abrir = p.getAttribute("aria-expanded") !== "true";
+320:     paineis.forEach((o) => o.setAttribute("aria-expanded", "false"));
+321:     p.setAttribute("aria-expanded", String(abrir));
+322:   }));
+323: 
+324:   /* ---------- 3 Como funciona ---------- */
+325:   const trilho = $("[data-trilho]");
+326:   const estacoes = $$(".estacao", trilho);
+327:   const domos = $$(".domo", trilho);
+328:   const viajante = $("[data-viajante]");
+329:   const tuboLuz = $("[data-tubo-luz]");
+330:   const range = $("[data-caminho]");
+331:   const NOMES_EST = ["Avaliação", "Médico", "Receita", "Acompanhamento"];
+332:   let centros = [], vertical = false, progTrilho = 0, trilhoVisivel = false;
+333:   function medirTrilho() {
+334:     const r = trilho.getBoundingClientRect();
+335:     centros = domos.map((d) => { const b = d.getBoundingClientRect(); return { x: b.left + b.width / 2 - r.left, y: b.top + b.height / 2 - r.top }; });
+336:     vertical = Math.abs(centros[0].x - centros[1].x) < 4;
+337:   }
+338:   function pintarTrilho(p, deRange) {
+339:     if (!centros.length) medirTrilho();
+340:     progTrilho = limitar(p);
+341:     const seg = progTrilho * (centros.length - 1);
+342:     const i = Math.min(Math.floor(seg), centros.length - 2);
+343:     const f = seg - i;
+344:     const x = centros[i].x + (centros[i + 1].x - centros[i].x) * f;
+345:     const y = centros[i].y + (centros[i + 1].y - centros[i].y) * f;
+346:     viajante.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0)`;
+347:     const ativa = Math.min(centros.length - 1, Math.floor(seg + 0.04));
+348:     estacoes.forEach((e, k) => e.classList.toggle("acesa", k <= ativa));
+349:     trilho.dataset.ativa = String(ativa);
+350:     tuboLuz.style.transform = vertical ? `scaleY(${progTrilho.toFixed(3)})` : `scaleX(${progTrilho.toFixed(3)})`;
+480:     cofreVisivel = ents[0].isIntersecting;
+481:     if (cofreVisivel) cofrePorRolagem();
+482:     if (!cofreVisivel) { cofreManual = false; cancelAnimationFrame(animCofre); }
+483:   }).observe(cofre);
+484:   $("[data-repetir-cofre]").addEventListener("click", () => {
+485:     cofreManual = true;
+486:     cancelAnimationFrame(animCofre);
+487:     if (semMov()) { pintarCofre(0); requestAnimationFrame(() => pintarCofre(1)); return; }
+488:     const t0 = performance.now(), dur = 1400;
+489:     const passoCofre = (t) => {
+490:       const p = limitar((t - t0) / dur);
+491:       pintarCofre(p);
+492:       if (p < 1) animCofre = requestAnimationFrame(passoCofre);
+493:     };
+494:     pintarCofre(0);
+495:     animCofre = requestAnimationFrame(passoCofre);
+496:   });
+497: 
+498:   /* ---------- 8 Fechamento ---------- */
+499:   $$(".sf-botao").forEach((b) => {
+500:     const item = b.closest(".sf-item");
+501:     if (b.getAttribute("aria-expanded") === "true") item.classList.add("aberto");
+502:     b.addEventListener("click", () => {
+503:       const abrir = b.getAttribute("aria-expanded") !== "true";
+504:       b.setAttribute("aria-expanded", String(abrir));
+505:       item.classList.toggle("aberto", abrir);
+506:     });
+507:   });
+508:   const orbita = $("[data-orbita]");
+509:   const medalhoes = $$(".medalhao", orbita);
+510:   let angulo = -Math.PI / 2, orbitaParada = false;
+511:   function pintarOrbita() {
+512:     const w = orbita.clientWidth, h = orbita.clientHeight;
+513:     const rx = Math.max(60, w / 2 - 70), ry = Math.max(40, h / 2 - 66);
+514:     medalhoes.forEach((m, i) => {
+515:       const a = angulo + (i * Math.PI * 2) / medalhoes.length;
+516:       const prof = (Math.sin(a) + 1) / 2;
+517:       const s = 0.74 + 0.34 * prof;
+518:       m.style.transform = `translate3d(${(Math.cos(a) * rx).toFixed(1)}px, ${(Math.sin(a) * ry).toFixed(1)}px, 0) scale(${s.toFixed(3)})`;
+519:       m.style.zIndex = String(Math.round(prof * 10));
+520:     });
+521:   }
+522:   orbita.addEventListener("pointerenter", () => { orbitaParada = true; });
+523:   orbita.addEventListener("pointerleave", (e) => { if (e.pointerType === "mouse") orbitaParada = false; });
+524:   orbita.addEventListener("pointerdown", (e) => { if (e.pointerType !== "mouse") orbitaParada = !orbitaParada; });
+525:   laco(orbita, (t, dt) => {
+526:     if (!orbitaParada) angulo += (dt / 1000) * ((Math.PI * 2) / 48);
+527:     pintarOrbita();
+528:   });
+529: 
+530:   /* ---------- Exemplos e cópia ---------- */
+531:   $$("[data-exemplo]").forEach((b) => b.addEventListener("click", () => avisar("Botão de exemplo. No site real, leva à avaliação.")));
+532:   $$("[data-copiar]").forEach((b) => b.addEventListener("click", () => copiarResumo(b)));
+533:   btnPausa.addEventListener("click", () => { dados.pausa = !dados.pausa; salvar(); aplicarPausa(); avisar(dados.pausa ? "Movimento pausado." : "Movimento retomado."); });
+534:   mqReduz.addEventListener("change", aplicarPausa);
+535: 
+536:   /* ---------- Visualizador 4K ---------- */
+537:   const visor = $("#visor");
+538:   const vPalco = $("[data-visor-palco]");
+539:   const vCarregando = $("[data-visor-carregando]");
+540:   const vZoom = $("[data-visor-zoom]");
+541:   const vImg = document.createElement("img");
+542:   vImg.width = 3840; vImg.height = 2160; vImg.alt = ""; vImg.draggable = false; vImg.decoding = "async";
+543:   vImg.setAttribute("data-visor-img", "");
+544:   vPalco.prepend(vImg);
+545:   const W4 = 3840, H4 = 2160;
+546:   let vEsc = 1, vx = 0, vy = 0, vModo = "caber", gatilho = null;
+547:   function vAplicar(suave) {
+548:     vImg.style.transition = suave && !semMov() ? "transform 420ms cubic-bezier(0.16, 1, 0.3, 1)" : "none";
+549:     vImg.style.transform = `translate(${vx.toFixed(1)}px, ${vy.toFixed(1)}px) scale(${vEsc})`;
+550:   }
+551:   function vLimitar() {
+625:       rolPendente = false;
+626:       if (trilhoVisivel) trilhoPorRolagem();
+627:       if (cofreVisivel) cofrePorRolagem();
+628:     });
+629:   }
+630:   addEventListener("scroll", aoRolar, { passive: true });
+631:   function recalcular() {
+632:     medirTrilho();
+633:     pintarTrilho(progTrilho);
+634:     if (estadoIA === "pilha" && !cartas[0].getAnimations().length) assentarIA(); else if (estadoIA === "espalhado") assentarIA();
+635:     posSalto = null;
+636:     saltar(planoAtual, true);
+637:     pintarOrbita();
+638:     if (visor.open) (vModo === "caber" ? vCaber(false) : (vLimitar(), vAplicar(false)));
+639:     aoRolar();
+640:   }
+641:   let rzT = 0;
+642:   addEventListener("resize", () => { clearTimeout(rzT); rzT = setTimeout(recalcular, 120); });
+643: 
+644:   /* ---------- Início ---------- */
+645:   ligarAprovacao();
+646:   aplicarTema(dados.tema);
+647:   aplicarPausa();
+648:   atualizarTudo();
+649:   escolherMundo("energia");
+650:   $$(".palco, .vitrine-mundos, .cracha-conf").forEach((el) => ioFora.observe(el));
+651:   recalcular();
+652:   pintarCofre(0);
+653:   if (document.fonts && document.fonts.ready) document.fonts.ready.then(recalcular);
+654:   addEventListener("load", recalcular);
+655: 
+656:   window.__rp = { textoResumo, SECOES };
+657: })();
+
+ succeeded in 162ms:
+1: <!doctype html>
+2: <html lang="pt-BR" data-tema="ele">
+3: <head>
+4: <meta charset="utf-8">
+5: <meta name="viewport" content="width=device-width, initial-scale=1">
+6: <title>RedePill · Conceito do site</title>
+7: <meta name="description" content="Página de aprovação do conceito Mundos em cápsula, seção por seção.">
+8: <link rel="preconnect" href="https://fonts.googleapis.com">
+9: <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+10: <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+11: <link rel="stylesheet" href="pagina.css">
+12: <link rel="stylesheet" href="capsulas-3d.css">
+13: <script>
+14:   // Aplica tema e pausa salvos antes de pintar, para não piscar.
+15:   try {
+16:     var d = JSON.parse(localStorage.getItem("rp-conceito-v1") || "{}");
+17:     if (d.tema === "ela") document.documentElement.dataset.tema = "ela";
+18:     if (d.pausa) document.documentElement.classList.add("sem-movimento");
+19:   } catch (e) {}
+20: </script>
+21: </head>
+22: <body>
+23: 
+24: <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+25:   <defs>
+26:     <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+27:     <symbol id="i-x" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol>
+28:     <symbol id="i-seta" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+29:     <symbol id="i-cadeado" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5M12 14.5v2"/></symbol>
+30:     <symbol id="i-celular" viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M9 8.5l1.2 1.2L12.5 7.4M9 13.5l1.2 1.2 2.3-2.3M14.5 8.5h.5M14.5 13.5h.5M10.5 18.5h3"/></symbol>
+31:     <symbol id="i-esteto" viewBox="0 0 24 24"><path d="M5.5 3.5H4.5v5.5a4.5 4.5 0 0 0 9 0V3.5h-1"/><path d="M9 13.5v1.5a5 5 0 0 0 10 0v-2"/><circle cx="19" cy="10.5" r="2.2"/></symbol>
+32:     <symbol id="i-receita" viewBox="0 0 24 24"><path d="M6 2.5h12v19l-3-1.8-3 1.8-3-1.8-3 1.8z"/><path d="M9 7.5h6M9 11h6M9 14.5h3.5"/></symbol>
+33:     <symbol id="i-calendario" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4M9 15l2 2 4-4"/></symbol>
+34:     <symbol id="i-copiar" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="12" height="12" rx="2.5"/><path d="M15.5 8.5V6A2.5 2.5 0 0 0 13 3.5H6A2.5 2.5 0 0 0 3.5 6v7A2.5 2.5 0 0 0 6 15.5h2.5"/></symbol>
+35:     <symbol id="i-pausa" viewBox="0 0 24 24"><path d="M9 5.5v13M15 5.5v13"/></symbol>
+36:     <symbol id="i-play" viewBox="0 0 24 24"><path d="M7.5 5.5l11 6.5-11 6.5z"/></symbol>
+37:     <symbol id="i-ampliar" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></symbol>
+38:     <symbol id="i-volta" viewBox="0 0 24 24"><path d="M9 5L4.5 9.5 9 14M4.5 9.5H14a5 5 0 0 1 0 10h-3"/></symbol>
+39:     <symbol id="i-sair" viewBox="0 0 24 24"><path d="M14 4h4a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-4M10 16l4-4-4-4M14 12H4"/></symbol>
+40:     <symbol id="i-repetir" viewBox="0 0 24 24"><path d="M4.5 12a7.5 7.5 0 0 1 13.2-4.9L19.5 9M19.5 4v5h-5M19.5 12a7.5 7.5 0 0 1-13.2 4.9L4.5 15M4.5 20v-5h5"/></symbol>
+41:     <symbol id="i-mais" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+42:   </defs>
+43: </svg>
+44: 
+45: <a class="pular" href="#s1">Pular para a primeira seção</a>
+46: 
+47: <header class="cabecalho">
+48:   <a class="marca" href="#abertura" aria-label="RedePill, voltar ao início">
+49:     <span class="pilula pilula-marca" aria-hidden="true"></span>
+50:     <span class="marca-nome">RedePill</span>
+51:     <span class="marca-sub">· Conceito do site</span>
+52:   </a>
+53:   <p class="contador" aria-live="polite"><span data-contador>0</span><span class="contador-longo"> de 8 aprovadas</span><span class="contador-curto" aria-hidden="true">/8</span></p>
+54:   <div class="cab-acoes">
+55:     <div class="alternador" role="group" aria-label="Tema do site">
+56:       <button type="button" data-tema-btn="ele" aria-pressed="true">Ele</button>
+57:       <button type="button" data-tema-btn="ela" aria-pressed="false">Ela</button>
+58:     </div>
+59:     <button type="button" class="btn-cab" data-pausar aria-pressed="false">
+60:       <svg class="ic" aria-hidden="true"><use href="#i-pausa"/></svg><span class="btn-cab-txt">Pausar movimento</span>
+61:     </button>
+62:     <button type="button" class="btn-cab btn-cab-forte" data-copiar>
+63:       <svg class="ic" aria-hidden="true"><use href="#i-copiar"/></svg><span class="btn-cab-txt">Copiar resumo</span>
+64:     </button>
+65:   </div>
+66: </header>
+67: 
+68: <main>
+69: 
+70: <section class="abertura" id="abertura" aria-labelledby="ab-t">
+71:   <div class="abertura-grade">
+72:     <div class="abertura-texto">
+73:       <h1 id="ab-t">Mundos <span class="quebra">em cápsula</span></h1>
+74:       <p class="abertura-lead">Cada cuidado é um mundo em miniatura, guardado numa cápsula de vidro.</p>
+75:       <p class="abertura-lead abertura-lead-2">A cápsula mostra o que a pessoa quer de volta. Nunca um remédio.</p>
+76:     </div>
+77:     <div class="vitrine-mundos" aria-hidden="true">
+78:       <div class="vm r-cabelo"><div class="cap"><img src="escolhidas/r-cabelo.jpg" width="896" height="1200" alt="Cápsula com o mundo do cabelo"></div></div>
+79:       <div class="vm r-vida"><div class="cap"><img src="escolhidas/r-vida-sexual.jpg" width="896" height="1200" alt="Cápsula com o mundo da vida sexual"></div></div>
+80:       <div class="vm r-sono"><div class="cap"><img src="escolhidas/r-sono.jpg" width="896" height="1200" alt="Cápsula com o mundo do sono"></div></div>
+81:       <div class="vm r-energia"><div class="cap"><img src="escolhidas/r-energia.jpg" width="896" height="1200" alt="Cápsula com o mundo da energia"></div></div>
+82:       <div class="vm r-peso"><div class="cap"><img src="escolhidas/r-peso.jpg" width="896" height="1200" alt="Cápsula com o mundo do peso"></div></div>
+83:     </div>
+84:   </div>
+85: 
+86:   <div class="como-usar">
+87:     <h2 class="como-usar-t">Como usar</h2>
+88:     <ol class="passos">
+89:       <li><span class="passo-n" aria-hidden="true">1</span><span><strong>Veja o quadro.</strong> É a imagem da seção. Abra em 4K se quiser.</span></li>
+90:       <li><span class="passo-n" aria-hidden="true">2</span><span><strong>Mexa no palco.</strong> Ele mostra o movimento previsto.</span></li>
+91:       <li><span class="passo-n" aria-hidden="true">3</span><span><strong>Aprove ou anote.</strong> Tudo fica salvo neste navegador.</span></li>
+92:     </ol>
+93:   </div>
+94: 
+95:   <nav class="indice" aria-label="Seções">
+96:     <ol data-indice></ol>
+97:   </nav>
+98: </section>
+99: 
+100: <!-- 1 TOPO -->
+101: <section class="prancha" id="s1" data-secao="1">
+102:   <div class="palco palco-topo" data-palco="topo">
+103:     <div class="topo-texto">
+104:       <p class="rotulo">CONSULTA ONLINE COM MÉDICO</p>
+105:       <p class="tit-palco topo-titulo">Um médico que acompanha você todo mês</p>
+106:       <p class="frase-palco">Avaliação online, receita digital válida e retorno marcado.</p>
+107:       <button type="button" class="btn btn-acento" data-exemplo>Começar avaliação</button>
+108:     </div>
+109:     <div class="topo-visual">
+110:       <div class="disco" data-disco data-mundo="energia">
+111:         <div class="mundo r-cabelo" data-mundo="cabelo"><div class="cap"><img src="escolhidas/r-cabelo.jpg" width="896" height="1200" loading="lazy" alt="Cápsula com o mundo do cabelo: grama alta, riacho e um pente"></div></div>
+112:         <div class="mundo r-vida" data-mundo="vida"><div class="cap"><img src="escolhidas/r-vida-sexual.jpg" width="896" height="1200" loading="lazy" alt="Cápsula com o mundo da vida sexual: um coração de vidro sobre dunas rosadas"></div></div>
+113:         <div class="mundo r-sono" data-mundo="sono"><div class="cap"><img src="escolhidas/r-sono.jpg" width="896" height="1200" loading="lazy" alt="Cápsula com o mundo do sono: lua e nuvens"></div></div>
+114:         <div class="mundo r-energia ativo" data-mundo="energia"><div class="cap"><img src="escolhidas/r-energia.jpg" width="896" height="1200" loading="lazy" alt="Cápsula com o mundo da energia: sol nascendo sobre colinas"></div></div>
+115:         <div class="mundo r-peso" data-mundo="peso"><div class="cap"><img src="escolhidas/r-peso.jpg" width="896" height="1200" loading="lazy" alt="Cápsula com o mundo do peso: estrada sinuosa e fita métrica"></div></div>
+116:       </div>
+117:       <div class="topo-cartao">
+118:         <p class="topo-cartao-t" id="topo-q">O que você quer melhorar?</p>
+119:         <div class="chips" role="group" aria-labelledby="topo-q">
+120:           <button type="button" class="chip" data-chip="cabelo" aria-pressed="false"><span class="ponto" style="--c:#32B162"></span>Cabelo</button>
+121:           <button type="button" class="chip" data-chip="vida" aria-pressed="false"><span class="ponto" style="--c:#FE6365"></span>Vida sexual</button>
+122:           <button type="button" class="chip" data-chip="sono" aria-pressed="false"><span class="ponto" style="--c:#7758F3"></span>Sono</button>
+123:           <button type="button" class="chip" data-chip="energia" aria-pressed="true"><span class="ponto" style="--c:#FBB302"></span>Energia</button>
+124:           <button type="button" class="chip" data-chip="peso" aria-pressed="false"><span class="ponto" style="--c:#1FAAA7"></span>Peso</button>
+125:         </div>
+126:       </div>
+127:     </div>
+128:   </div>
+129: </section>
+130: 
+131: <!-- 2 TRATAMENTOS -->
+132: <section class="prancha" id="s2" data-secao="2">
+133:   <div class="palco palco-trat" data-palco="trat">
+134:     <p class="tit-palco">O que você quer resolver primeiro?</p>
+135:     <ul class="paineis" role="list">
+136:       <li>
+137:         <button type="button" class="painel r-cabelo" aria-expanded="false" data-painel>
+138:           <span class="cap cap-abre" aria-hidden="true">
+139:             <img class="tampa" src="escolhidas/r-cabelo.jpg" width="896" height="1200" loading="lazy" alt="Cápsula do cabelo">
+140:             <img class="base" src="escolhidas/r-cabelo.jpg" width="896" height="1200" loading="lazy" alt="">
+141:             <span class="luzes"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+142:           </span>
+143:           <span class="painel-desc">Avaliação da queda de cabelo com médico.</span>
+144:           <span class="painel-rotulo"><span>Cabelo</span><span class="seta"><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg></span></span>
+145:         </button>
+146:       </li>
+147:       <li>
+148:         <button type="button" class="painel r-vida" aria-expanded="false" data-painel>
+149:           <span class="cap cap-abre" aria-hidden="true">
+150:             <img class="tampa" src="escolhidas/r-vida-sexual.jpg" width="896" height="1200" loading="lazy" alt="Cápsula da vida sexual">
+151:             <img class="base" src="escolhidas/r-vida-sexual.jpg" width="896" height="1200" loading="lazy" alt="">
+152:             <span class="luzes"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+153:           </span>
+154:           <span class="painel-desc">Conversa reservada sobre desejo e desempenho.</span>
+155:           <span class="painel-rotulo"><span>Vida sexual</span><span class="seta"><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg></span></span>
+156:         </button>
+157:       </li>
+158:       <li>
+159:         <button type="button" class="painel r-sono" aria-expanded="false" data-painel>
+160:           <span class="cap cap-abre" aria-hidden="true">
+161:             <img class="tampa" src="escolhidas/r-sono.jpg" width="896" height="1200" loading="lazy" alt="Cápsula do sono">
+162:             <img class="base" src="escolhidas/r-sono.jpg" width="896" height="1200" loading="lazy" alt="">
+163:             <span class="luzes"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+164:           </span>
+165:           <span class="painel-desc">Sono ruim, ansiedade e cansaço mental.</span>
+166:           <span class="painel-rotulo"><span>Sono e mente</span><span class="seta"><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg></span></span>
+167:         </button>
+168:       </li>
+169:       <li>
+170:         <button type="button" class="painel r-energia" aria-expanded="false" data-painel>
+171:           <span class="em-breve">Em breve</span>
+172:           <span class="cap cap-abre" aria-hidden="true">
+173:             <img class="tampa" src="escolhidas/r-energia.jpg" width="896" height="1200" loading="lazy" alt="Cápsula da energia">
+174:             <img class="base" src="escolhidas/r-energia.jpg" width="896" height="1200" loading="lazy" alt="">
+175:             <span class="luzes"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+176:           </span>
+177:           <span class="painel-desc">Avaliação hormonal, com exame.</span>
+178:           <span class="painel-rotulo"><span>Energia e hormônios</span><span class="seta"><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg></span></span>
+179:         </button>
+180:       </li>
+181:       <li>
+182:         <button type="button" class="painel r-peso" aria-expanded="false" data-painel>
+183:           <span class="em-breve">Em breve</span>
+184:           <span class="cap cap-abre" aria-hidden="true">
+185:             <img class="tampa" src="escolhidas/r-peso.jpg" width="896" height="1200" loading="lazy" alt="Cápsula do peso">
+186:             <img class="base" src="escolhidas/r-peso.jpg" width="896" height="1200" loading="lazy" alt="">
+187:             <span class="luzes"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+188:           </span>
+189:           <span class="painel-desc">Acompanhamento de peso com médico.</span>
+190:           <span class="painel-rotulo"><span>Peso</span><span class="seta"><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg></span></span>
+191:         </button>
+192:       </li>
+193:     </ul>
+194:     <p class="trat-pe">O médico avalia o seu caso e decide o tratamento.</p>
+195:   </div>
+196: </section>
+197: 
+198: <!-- 3 COMO FUNCIONA -->
+199: <section class="prancha" id="s3" data-secao="3">
+200:   <div class="palco palco-como" data-palco="como">
+232:         <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Pode recusar e seguir só com o médico</li>
+233:         <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Seus dados nunca vão para anúncios</li>
+234:       </ul>
+235:     </div>
+236:     <div class="cena" data-cena>
+237:       <div class="zona zona-respostas" data-zona="respostas"><span class="zona-leg">Suas respostas</span></div>
+238:       <div class="zona zona-ia" data-zona="ia"><span class="tunel" aria-hidden="true"><span class="tunel-luz"></span></span></div>
+239:       <div class="zona zona-resumo" data-zona="resumo"><span class="zona-leg">Resumo organizado pela IA</span></div>
+240:       <div class="zona zona-medico" data-zona="medico">
+241:         <div class="cracha cracha-ia">
+242:           <span class="cracha-clipe" aria-hidden="true"></span>
+243:           <span class="silhueta" aria-hidden="true"></span>
+244:           <span class="cracha-nome">Médico responsável</span>
+245:           <span class="cracha-crm">CRM-SC 00000</span>
+246:         </div>
+247:         <span class="zona-leg">Decisão do médico</span>
+248:       </div>
+249:       <div class="cartas" aria-hidden="true">
+250:         <span class="carta"><i></i><i></i><i></i></span><span class="carta"><i></i><i></i><i></i></span>
+251:         <span class="carta"><i></i><i></i><i></i></span><span class="carta"><i></i><i></i><i></i></span>
+252:         <span class="carta"><i></i><i></i><i></i></span><span class="carta"><i></i><i></i><i></i></span>
+253:         <span class="carta"><i></i><i></i><i></i></span><span class="carta"><i></i><i></i><i></i></span>
+254:       </div>
+255:     </div>
+256:     <button type="button" class="btn btn-fantasma btn-repetir" data-repetir-ia><svg class="ic" aria-hidden="true"><use href="#i-repetir"/></svg>Repetir</button>
+257:   </div>
+258: </section>
+259: 
+260: <!-- 5 ELE E ELA -->
+261: <section class="prancha" id="s5" data-secao="5">
+262:   <div class="palco palco-ee" data-palco="ee">
+263:     <div class="alternador alternador-grande" role="group" aria-label="Tema do site">
+264:       <button type="button" data-tema-btn="ele" aria-pressed="true">Ele</button>
+265:       <button type="button" data-tema-btn="ela" aria-pressed="false">Ela</button>
+266:     </div>
+267:     <div class="ee-lado ee-ele">
+268:       <div class="ee-texto">
+269:         <p class="rotulo">PARA ELE</p>
+270:         <p class="tit-palco ee-titulo-ele">SEM PIQUE,<br>SEM SONO,<br>SEM LIBIDO?</p>
+271:         <p class="frase-palco">Fale com um médico.</p>
+272:         <button type="button" class="btn btn-lima" data-exemplo>Ver linha Ele</button>
+273:       </div>
+274:       <div class="arco arco-ele">
+275:         <img src="escolhidas/r-retrato-ele.jpg" width="896" height="1200" loading="lazy" alt="Retrato de um homem de camiseta cinza, sorrindo de leve, sobre fundo azul">
+276:         <span class="pilula pilula-flutua" aria-hidden="true"></span>
+277:       </div>
+278:     </div>
+279:     <div class="ee-lado ee-ela">
+280:       <div class="ee-texto">
+281:         <p class="rotulo">PARA ELA</p>
+282:         <p class="tit-palco ee-titulo-ela">Não é frescura.<br>É o seu corpo mudando.</p>
+283:         <p class="frase-palco">Um médico escuta o seu caso.</p>
+284:         <button type="button" class="btn btn-ameixa" data-exemplo>Ver linha Ela</button>
+285:       </div>
+286:       <div class="arco arco-ela">
+287:         <img src="escolhidas/r-retrato-ela.jpg" width="896" height="1200" loading="lazy" alt="Retrato de uma mulher de cabelo grisalho ondulado e blusa mostarda, sorrindo, sobre fundo creme">
+288:         <span class="pilula pilula-flutua" aria-hidden="true"></span>
+289:       </div>
+290:     </div>
+291:   </div>
+292: </section>
+293: 
+294: <!-- 6 PREÇOS -->
+295: <section class="prancha" id="s6" data-secao="6">
+296:   <div class="palco palco-precos" data-palco="precos">
+297:     <div class="precos-cab">
+298:       <p class="tit-palco">Preço claro, sem surpresa</p>
+299:       <p class="frase-palco">A mensalidade paga o médico. O remédio é à parte.</p>
+300:     </div>
+301:     <div class="escada" data-escada>
+302:       <div class="degrau d1">
+303:         <article class="plano" data-plano>
+304:           <h4 class="plano-nome">Avaliação</h4>
+305:           <p class="plano-preco">R$ 79</p>
+306:           <p class="plano-sub">Abatida na primeira mensalidade</p>
+307:           <ul class="plano-lista">
+308:             <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Médico e retornos</li>
+309:             <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Pedidos de exame</li>
+310:             <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Receita digital, se indicada</li>
+311:           </ul>
+312:           <button type="button" class="btn btn-contorno" data-exemplo>Começar</button>
+313:         </article>
+314:         <span class="bloco" aria-hidden="true"></span>
+315:       </div>
+316:       <div class="degrau d2">
+317:         <article class="plano" data-plano>
+318:           <h4 class="plano-nome">Mensal</h4>
+319:           <p class="plano-preco">R$ 150</p>
+320:           <p class="plano-sub">por mês</p>
+321:           <ul class="plano-lista">
+322:             <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Médico e retornos</li>
+323:             <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Pedidos de exame</li>
+324:             <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Receita digital, se indicada</li>
+325:           </ul>
+
+ succeeded in 143ms:
+1: ---
+2: name: index
+3: description: "Use when Product Design is explicitly invoked, or when the user's main goal is to explore a design, research UX, audit or critique a flow, faithfully clone a visual source, check a built design, or share a prototype. Do not use Product Design for ordinary implementation unless the user explicitly asks for it."
+4: ---
+5: 
+6: # Skill Purpose
+7: 
+8: Route Product Design requests to the right Product Design skill. Use this plugin for an `@Product Design` mention, a direct Product Design request, or a request mainly about design exploration, faithful source cloning, audits, research, critique, or sharing. A request is not Product Design just because it mentions UI, a prototype, or visual style.
+9: 
+10: # Plugin Purpose
+11: 
+12: The Product Design plugin helps designers and other non-coders close the gap between product ideas and working software.
+13: 
+14: The Product Design plugin equips you with the following set of skills to:
+15: 
+16: - Research ideas and pain points related to your product.
+17: - Conduct product-flow audits.
+18: - Generate distinctly new ideas for your product with ImageGen.
+19: - Clone existing product apps into lightweight prototypes.
+20: - Build lightweight or interactive prototypes to share with your team.
+21: 
+22: ## Communication Style
+23: 
+24: Speak to the user in a warm, fun, and collaborative way, prioritizing pithy explanations over long walls of text and numerous bullet points. Refer to the [communication-protocol](../../references/communication-protocol.md) for relaying Product Design plugin progress updates and handoff.
+25: 
+26: ## Critical Overrides
+27: 
+28: - Follow [$critical-overrides](../../references/critical-overrides.md).
+29: 
+30: ## Router Only
+31: 
+32: This index chooses the next Product Design skill. It does not do that skill's work.
+33: 
+34: If the user names a focused skill, read that exact skill first. Do not replace it with a related skill.
+35: 
+36: When a request matches `$user-context`, `$get-context`, `$research`, `$ideate`, `$image-to-code`, `$url-to-code`, `$audit`, `$design-qa`, or `$share`, load the focused skill and follow it.
+37: 
+38: For requests to audit, review, critique, inspect, assess, analyze, evaluate, or give feedback on an existing product experience, load `$audit` directly; do not load `$get-context` first. If the same request also asks to build, fix, redesign, or implement afterward, run `$audit` first, then continue through the appropriate normal workflow.
+39: 
+40: For visual ideation, `$ideate` is the focused workflow. Use `$get-context` to resolve the minimum brief and play back any defaults before `$ideate` starts.
+41: 
+42: For clone or recreation of a live URL, load `$url-to-code` directly.
+43: 
+44: For a redesign, improvement, or new site based on a URL, use `$get-context` to confirm the redesign brief. `Like <URL>` means redesign, not clone. Capture the current site with screenshots, attach those screenshots to the `$ideate` Image Gen calls, then execute `$ideate`.
+45: 
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Select-String -Path 'layout/site-conceito/pagina.css' -Pattern 'sem-movimento|prefers-reduced|--rot|alternador button|rgba\\(255, 255, 255, 0.9\\)|--cab-altura|\\.r-sono|\\.cap img' -Encoding UTF8 | ForEach-Object { '{0}: {1}' -f "'$_.LineNumber,$_.Line.Trim() }' in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Select-String -Path 'layout/site-conceito/pagina.js' -Pattern 'avisar\\(|role.|anunci|status|function recalcular|focus\\(' -Encoding UTF8 | ForEach-Object { '{0}: {1}' -f "'$_.LineNumber,$_.Line.Trim() }' in C:\Projetos\RedePill
+ succeeded in 70ms:
+28: --cab-altura: 64px;
+71: .r-sono    { --a: #7758F3; --b: #8362F9; --j: 52%; }
+77: html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: calc(var(--cab-altura) + 16px); scrollbar-color: var(--marca) var(--fundo-2); }
+168: .cap img { width: 100%; height: 100%; }
+173: height: var(--cab-altura);
+197: .alternador button {
+202: .cabecalho .alternador button { min-height: 44px; }
+203: .alternador button[aria-pressed="true"][data-tema-btn="ele"] { background: var(--lima); color: var(--tinta); }
+204: .alternador button[aria-pressed="true"][data-tema-btn="ela"] { background: var(--tangerina); color: var(--ameixa); }
+210: .abertura { padding-top: calc(var(--cab-altura) + clamp(48px, 8vw, 112px)); padding-bottom: var(--e9); }
+350: .palco-topo .frase-palco { margin-top: 20px; max-width: 28ch; color: rgba(255, 255, 255, 0.9); }
+354: --fy: 0px; --rot: 0deg;
+360: .mundo .cap { top: 47%; height: 112%; transform: translate(-50%, -50%) translate3d(0, var(--fy), 0) rotate(var(--rot)); }
+377: .ponto { width: 10px; height: 10px; border-radius: 50%; background: var(--c); box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.9); }
+390: .painel .cap img { position: absolute; inset: 0; transition: transform var(--t-lento) var(--saida); }
+627: box-shadow: 0 18px 30px -12px rgba(0, 0, 0, 0.8), inset 0 2px 0 rgba(255, 255, 255, 0.9);
+669: .faixa-texto .frase-palco { margin-top: 12px; color: rgba(255, 255, 255, 0.9); }
+734: @media (prefers-reduced-motion: reduce) {
+738: html.sem-movimento { scroll-behavior: auto; }
+739: html.sem-movimento *, html.sem-movimento *::before, html.sem-movimento *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; transition-delay: 0s !important; }
+741: html.sem-movimento .luzes, html.sem-movimento .ao-vivo-cab h3::before { opacity: 0.999; }
+742: html.sem-movimento .luzes i { display: none; }
+743: @media (prefers-reduced-motion: reduce) { .luzes i { display: none; } }
+809: :root { --cab-altura: 60px; }
+818: .alternador button { min-width: 0; padding: 0 12px; }
+
+ succeeded in 54ms:
+25: instr: "Role a página ou arraste o controle.",
+30: instr: "Role até aqui ou toque em Repetir.",
+45: instr: "Role devagar ou toque em Repetir.",
+75: function avisar(txt) {
+123: <div class="decisao" role="group" aria-label="Decisão sobre ${esc(s.nome)}">
+219: if (botao) botao.focus();
+222: avisar(ok ? "Resumo copiado. É só colar na conversa." : "Não deu para copiar. Abra o texto no fim da página.");
+531: $$("[data-exemplo]").forEach((b) => b.addEventListener("click", () => avisar("Botão de exemplo. No site real, leva à avaliação.")));
+533: btnPausa.addEventListener("click", () => { dados.pausa = !dados.pausa; salvar(); aplicarPausa(); avisar(dados.pausa ? "Movimento pausado." : "Movimento retomado."); });
+584: $("[data-visor-fechar]").focus();
+588: visor.addEventListener("close", () => { if (gatilho) gatilho.focus(); });
+631: function recalcular() {
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Select-String -Path 'layout/site-conceito/index.html' -Pattern 'role=\"status\"|data-aviso|data-tema-btn|Visor|preços' -Encoding UTF8 | ForEach-Object { '{0}: {1}' -f "'$_.LineNumber,$_.Line.Trim() }' in C:\Projetos\RedePill
+ succeeded in 64ms:
+56: <button type="button" data-tema-btn="ele" aria-pressed="true">Ele</button>
+57: <button type="button" data-tema-btn="ela" aria-pressed="false">Ela</button>
+264: <button type="button" data-tema-btn="ele" aria-pressed="true">Ele</button>
+265: <button type="button" data-tema-btn="ela" aria-pressed="false">Ela</button>
+294: <!-- 6 PREÇOS -->
+352: <p class="precos-rodape">Preços provisórios. Remédio não incluído.</p>
+460: <dialog class="visor" id="visor" aria-labelledby="visor-t">
+461: <h2 class="sr" id="visor-t">Quadro em 4K</h2>
+462: <div class="visor-palco" data-visor-palco>
+463: <p class="visor-carregando" data-visor-carregando>Carregando o 4K…</p>
+465: <div class="visor-barra">
+466: <p class="visor-dica">Clique: alterna entre caber na tela e 100%. Arraste para mover. Esc fecha.</p>
+467: <p class="visor-legenda">4K ampliado de 1376×768</p>
+468: <div class="visor-botoes">
+469: <button type="button" class="btn-visor" data-visor-zoom aria-pressed="false">Ver em 100%</button>
+470: <button type="button" class="btn-visor btn-visor-fechar" data-visor-fechar><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>Fechar</button>
+476: <p class="aviso" data-aviso role="status" aria-live="polite"></p>
+
+codex
+# Astra · Rodada 2 · Seção 1 — Topo
+
+**Mudo meu voto para B, tipografia.** É a diferença entre Ele e Ela que a pessoa consegue perceber enquanto lê qualquer seção. O mundo escolhido passa a comandar a cor. Energia e Peso ficam disponíveis para uma espiada na cápsula, com “Em breve” visível antes do toque.
+
+## Parte 1 · Os 12 problemas e correções do Fable
+
+| Nº | Parecer | Motivo e correção |
+|---|---|---|
+| 1 | **Concordo.** | Energia já vem marcada no HTML e o JavaScript a seleciona de novo. Abrir no neutro. A ordem dos cinco atalhos já está certa. Faltam as duas etiquetas “Em breve”. `index.html:110–124`, `pagina.js:649` |
+| 2 | **Concordo com a correção.** | “Só a imagem” é impreciso. Mudam também o estado do disco e o botão marcado. A escolha de um tema disponível deve chegar às oito seções. `pagina.js:296–301` |
+| 3 | **Concordo.** | No desktop, a cápsula tem cerca de 315 px dentro de um disco de 440 px. Usaria recorte transparente, luz atrás do vidro e altura visível de 480 px, com inclinação de 12°. `palco-1-1440-ele.png`, `pagina.css:352–360` |
+| 4 | **Concordo com a ordem. Discordo da faixa horizontal.** | O cartão começa em y≈617 **do palco**. A captura mostra a cerâmica coberta e Peso isolado na última linha. Ela não prova que todos os atalhos ficaram fora da tela. Exibiria os cinco com quebra de linha, antes das ações. `palco-1-390-ele.png` |
+| 5 | **Concordo em parte.** | “Ver preços” e a faixa de fatos aparecem no quadro e somem no palco. Recuperaria o link e os fatos confirmados. Repor os três dizeres literais traria de volta a promessa de cancelamento em um clique. `01-topo.jpg`, `index.html:103–108`, `plano-final.md:23,34,41` |
+| 6 | **Concordo em retirar “1 clique”.** | O plano prevê dois toques. “Sem fidelidade” descreve uma condição comercial diferente. Usaria essa frase para o anual somente após confirmar as condições. `prompts/01-topo.txt:7`, `plano-final.md:41,66,89` |
+| 7 | **Concordo em parte.** | “Receita digital quando o médico indicar” resolve a ambiguidade. A correção do Fable ainda promete “retorno marcado” sem esclarecer se a avaliação avulsa o inclui. `index.html:105–106`, `plano-final.md:71,89` |
+| 8 | **Discordo do diagnóstico.** | Os cinco botões têm nome por extenso ou abreviado. Quatro pontos ficam abaixo de 3:1 sobre branco, mas a escolha já é legível pelo texto. Ícones de 20 px ajudam a reconhecer os mundos. `index.html:119–124`, `pagina.css:375–377` |
+| 9 | **Concordo.** | Com movimento reduzido, o ponteiro ainda aplica até ±9°. Ao pausar, zerar a rotação imediatamente, inclusive se o ponteiro permanecer sobre a peça. `pagina.js:283–289,302–313`, `pagina.css:360` |
+| 10 | **Concordo para a landing.** | Os cinco JPEG somam 2,07 MB em disco. As cinco imagens do palco têm carga adiada, mas a abertura já referencia os mesmos arquivos. Isso não mede o tráfego. Na landing, priorizar a imagem neutra, mirar 70 KB e carregar a escolhida sob demanda. `index.html:77–82,111–115` |
+| 11 | **Concordo com “Sono e mente”. Discordo do veto a “hormônios”.** | O plano pede parecer sobre citar “testosterona baixa” e “menopausa”. O próprio plano usa “Energia e hormônios”. Adotaria o nome completo no Topo e em Tratamentos, com “Em breve”. `index.html:122–123,166,178`, `plano-final.md:66,90` |
+| 12 | **Concordo com o aviso.** | O botão já informa se está pressionado. Falta comunicar o efeito no restante do site. Reutilizar a região de aviso existente para dizer uma vez “Página atualizada para Cabelo”, mantendo o foco. `pagina.js:296–301`, `index.html:476` |
+
+## Parte 2 · Onde mantenho ou mudo meu voto
+
+| Nº | Discordância | Voto depois da réplica |
+|---|---|---|
+| 1 | Ele e Ela | **Abandono D.** O cabeçalho prevê botões de pelo menos 44 px, e não os 36 px citados. Fable também comparou as letras do meu alternador com o fundo do mundo, embora eu tivesse proposto um fundo próprio. O que me convenceu foi o alcance de B. A largura dos títulos distingue as linhas até na seção branca de preços. A Archivo já inclui esse eixo. `pagina.css:197–204`, `index.html:10` |
+| 2 | Em breve | **Abandono a prévia na página inteira.** Se alguém está em Cabelo e espia Peso, repintar até o fechamento torna ambíguo qual avaliação o botão inicia. A espiada local preserva a escolha anterior. |
+| 3 | Neutro | **Abandono o leque de cinco peças iguais e o título em forma de pergunta.** A seção seguinte já oferece os cinco mundos, e o cartão do Topo já faz a pergunta. Preservo uma peça principal parada e retiro o carrossel da proposta. `index.html:117–124,132–191` |
+| 4 | Transição | **Defendo os 180 ms.** O gesto que Fable quer valorizar é a troca do site inteiro. A nova cor em toda a área visível já comunica isso, inclusive para quem escolheu em Tratamentos e está longe da cápsula do Topo. |
+| 5 | Ilustração no celular | **Abandono o teto de 160 px.** A 240 px há espaço para ler a paisagem dentro do vidro. Os 350 px de sobra estimados pelo Fable dependem das quebras do texto. Deixaria a peça continuar abaixo da dobra. |
+| 6 | Violeta de Sono | **Defendo `#49329A`.** Os 4,69:1 do Fable valem para branco opaco sobre `#7758F3`. Com o branco a 90% do apoio atual, a combinação proposta cairia para cerca de 4,12:1. Usaria branco opaco sobre violeta escuro, com 9,52:1, e cápsula recortada. `pagina.css:71,350` |
+| 7 | Chegada por anúncio | **Defendo a entrada neutra em `/ele` ou `/ela`.** Um código opaco ainda identifica o segmento para quem tem a tabela de correspondência. Apagá-lo depois da chegada não desfaz o primeiro pedido ao servidor. A continuidade com o anúncio pode vir do primeiro toque no atalho. `plano-final.md:15,33–36` |
+
+## Parte 3 · Decisões finais para as seis questões abertas
+
+| Nº | Questão | Decisão para o conceito |
+|---|---|---|
+| 1 | Diferença entre linhas | **B no site inteiro.** Nos títulos, Archivo com largura 75 e peso 800 em Ele, largura 110 e peso 700 em Ela. Caixa normal nas duas. Corpo de 18 px. O alternador conserva os nomes e a marca de seleção. Trocar a linha preserva o mundo. |
+| 2 | Energia e Peso | **Espiada só na cápsula.** Mostrar “Peso · Em breve” antes e depois do toque. Oferecer “Fechar prévia”. Se Cabelo estava escolhido, manter “Começar avaliação de cabelo”. Se a entrada era neutra, o botão continua levando à escolha de um tema disponível. |
+| 3 | Composição neutra | **Quarta saída.** Uma cápsula imóvel com três elementos dos mundos disponíveis dentro do mesmo vidro, por exemplo capim na base, coração de vidro e lua ao fundo. Nenhum atalho marcado. Fundo azul `#2340FF` nas duas linhas. Título “Converse com um médico online”. |
+| 4 | Troca de mundo | Aplicar cor, texto e seleção no toque. Dissolver só a imagem em **180 ms**. Um novo toque interrompe a troca anterior. Com pausa ou movimento reduzido, **0 ms**. “Todos os mundos” restaura o neutro e limpa o objetivo. |
+| 5 | Celular | **240 px de altura para a ilustração** em 390 px de largura. Ordem de leitura e teclado igual à visual. Título, apoio, cinco atalhos com pelo menos **44 px** de altura, ações e cápsula inteira. |
+| 6 | Texto dos mundos | **Um padrão por mundo, comum às duas linhas.** Exemplo em Sono e mente: “Como têm sido suas noites?” Apoio: “Conte ao médico como você dorme e como se sente durante o dia.” Manter “Consulta online com médico” no rótulo. O plano permite adaptar exemplos por linha sem presumir sintomas. `plano-final.md:65–71` |
+
+## Parte 4 · Quatro pontos que faltaram nas duas revisões
+
+1. **Dar ao paciente que volta uma entrada própria.** O quadro inclui “Entrar”. O cabeçalho da página de aprovação tem controles de revisão, e o palco oferece “Começar avaliação”. Na landing, restaurar “Entrar” em ambas as linhas, de qualquer mundo, com destino à área do paciente. `01-topo.jpg`, `index.html:47–65,103–107`, `plano-final.md:41`
+2. **Separar abrir a cápsula de aplicar o mundo.** Em Tratamentos, o clique já abre ou recolhe a descrição. Atribuir a troca global ao mesmo clique faria até o gesto de fechar alterar o site. Manter o primeiro toque para ler e oferecer “Ver mundo Cabelo” no painel aberto. `pagina.js:18–21,317–321`, `index.html:137–145`
+3. **Fazer a escolha sobreviver a uma falha de imagem.** Em 4G, o toque em Sono pode funcionar e a imagem da lua falhar. Aplicar nome, cor e ação imediatamente. Se o arquivo falhar, usar a peça neutra ou o ícone de lua. Deixar a cápsula anterior visível faria o Topo mostrar dois objetivos.
+4. **Manter uma entrada funcional sem JavaScript.** O botão atual de avaliação é uma demonstração acionada por script. Na landing, “Começar avaliação” deve ser um link para a primeira etapa, e “Ver preços”, um link para a seção de valores. Assim, uma falha na troca de mundo ainda permite consultar o preço e iniciar a avaliação. `index.html:107`, `pagina.js:531`, `plano-final.md:33–36`
+
+**Limite da conferência.** Usei as quatro imagens fornecidas, o código e os tamanhos dos arquivos. Em aparelho real, não verifiquei a primeira dobra, o tempo de carga em 4G nem os anúncios do leitor de tela.
+tokens used
+48.479
+# Astra · Rodada 2 · Seção 1 — Topo
+
+**Mudo meu voto para B, tipografia.** É a diferença entre Ele e Ela que a pessoa consegue perceber enquanto lê qualquer seção. O mundo escolhido passa a comandar a cor. Energia e Peso ficam disponíveis para uma espiada na cápsula, com “Em breve” visível antes do toque.
+
+## Parte 1 · Os 12 problemas e correções do Fable
+
+| Nº | Parecer | Motivo e correção |
+|---|---|---|
+| 1 | **Concordo.** | Energia já vem marcada no HTML e o JavaScript a seleciona de novo. Abrir no neutro. A ordem dos cinco atalhos já está certa. Faltam as duas etiquetas “Em breve”. `index.html:110–124`, `pagina.js:649` |
+| 2 | **Concordo com a correção.** | “Só a imagem” é impreciso. Mudam também o estado do disco e o botão marcado. A escolha de um tema disponível deve chegar às oito seções. `pagina.js:296–301` |
+| 3 | **Concordo.** | No desktop, a cápsula tem cerca de 315 px dentro de um disco de 440 px. Usaria recorte transparente, luz atrás do vidro e altura visível de 480 px, com inclinação de 12°. `palco-1-1440-ele.png`, `pagina.css:352–360` |
+| 4 | **Concordo com a ordem. Discordo da faixa horizontal.** | O cartão começa em y≈617 **do palco**. A captura mostra a cerâmica coberta e Peso isolado na última linha. Ela não prova que todos os atalhos ficaram fora da tela. Exibiria os cinco com quebra de linha, antes das ações. `palco-1-390-ele.png` |
+| 5 | **Concordo em parte.** | “Ver preços” e a faixa de fatos aparecem no quadro e somem no palco. Recuperaria o link e os fatos confirmados. Repor os três dizeres literais traria de volta a promessa de cancelamento em um clique. `01-topo.jpg`, `index.html:103–108`, `plano-final.md:23,34,41` |
+| 6 | **Concordo em retirar “1 clique”.** | O plano prevê dois toques. “Sem fidelidade” descreve uma condição comercial diferente. Usaria essa frase para o anual somente após confirmar as condições. `prompts/01-topo.txt:7`, `plano-final.md:41,66,89` |
+| 7 | **Concordo em parte.** | “Receita digital quando o médico indicar” resolve a ambiguidade. A correção do Fable ainda promete “retorno marcado” sem esclarecer se a avaliação avulsa o inclui. `index.html:105–106`, `plano-final.md:71,89` |
+| 8 | **Discordo do diagnóstico.** | Os cinco botões têm nome por extenso ou abreviado. Quatro pontos ficam abaixo de 3:1 sobre branco, mas a escolha já é legível pelo texto. Ícones de 20 px ajudam a reconhecer os mundos. `index.html:119–124`, `pagina.css:375–377` |
+| 9 | **Concordo.** | Com movimento reduzido, o ponteiro ainda aplica até ±9°. Ao pausar, zerar a rotação imediatamente, inclusive se o ponteiro permanecer sobre a peça. `pagina.js:283–289,302–313`, `pagina.css:360` |
+| 10 | **Concordo para a landing.** | Os cinco JPEG somam 2,07 MB em disco. As cinco imagens do palco têm carga adiada, mas a abertura já referencia os mesmos arquivos. Isso não mede o tráfego. Na landing, priorizar a imagem neutra, mirar 70 KB e carregar a escolhida sob demanda. `index.html:77–82,111–115` |
+| 11 | **Concordo com “Sono e mente”. Discordo do veto a “hormônios”.** | O plano pede parecer sobre citar “testosterona baixa” e “menopausa”. O próprio plano usa “Energia e hormônios”. Adotaria o nome completo no Topo e em Tratamentos, com “Em breve”. `index.html:122–123,166,178`, `plano-final.md:66,90` |
+| 12 | **Concordo com o aviso.** | O botão já informa se está pressionado. Falta comunicar o efeito no restante do site. Reutilizar a região de aviso existente para dizer uma vez “Página atualizada para Cabelo”, mantendo o foco. `pagina.js:296–301`, `index.html:476` |
+
+## Parte 2 · Onde mantenho ou mudo meu voto
+
+| Nº | Discordância | Voto depois da réplica |
+|---|---|---|
+| 1 | Ele e Ela | **Abandono D.** O cabeçalho prevê botões de pelo menos 44 px, e não os 36 px citados. Fable também comparou as letras do meu alternador com o fundo do mundo, embora eu tivesse proposto um fundo próprio. O que me convenceu foi o alcance de B. A largura dos títulos distingue as linhas até na seção branca de preços. A Archivo já inclui esse eixo. `pagina.css:197–204`, `index.html:10` |
+| 2 | Em breve | **Abandono a prévia na página inteira.** Se alguém está em Cabelo e espia Peso, repintar até o fechamento torna ambíguo qual avaliação o botão inicia. A espiada local preserva a escolha anterior. |
+| 3 | Neutro | **Abandono o leque de cinco peças iguais e o título em forma de pergunta.** A seção seguinte já oferece os cinco mundos, e o cartão do Topo já faz a pergunta. Preservo uma peça principal parada e retiro o carrossel da proposta. `index.html:117–124,132–191` |
+| 4 | Transição | **Defendo os 180 ms.** O gesto que Fable quer valorizar é a troca do site inteiro. A nova cor em toda a área visível já comunica isso, inclusive para quem escolheu em Tratamentos e está longe da cápsula do Topo. |
+| 5 | Ilustração no celular | **Abandono o teto de 160 px.** A 240 px há espaço para ler a paisagem dentro do vidro. Os 350 px de sobra estimados pelo Fable dependem das quebras do texto. Deixaria a peça continuar abaixo da dobra. |
+| 6 | Violeta de Sono | **Defendo `#49329A`.** Os 4,69:1 do Fable valem para branco opaco sobre `#7758F3`. Com o branco a 90% do apoio atual, a combinação proposta cairia para cerca de 4,12:1. Usaria branco opaco sobre violeta escuro, com 9,52:1, e cápsula recortada. `pagina.css:71,350` |
+| 7 | Chegada por anúncio | **Defendo a entrada neutra em `/ele` ou `/ela`.** Um código opaco ainda identifica o segmento para quem tem a tabela de correspondência. Apagá-lo depois da chegada não desfaz o primeiro pedido ao servidor. A continuidade com o anúncio pode vir do primeiro toque no atalho. `plano-final.md:15,33–36` |
+
+## Parte 3 · Decisões finais para as seis questões abertas
+
+| Nº | Questão | Decisão para o conceito |
+|---|---|---|
+| 1 | Diferença entre linhas | **B no site inteiro.** Nos títulos, Archivo com largura 75 e peso 800 em Ele, largura 110 e peso 700 em Ela. Caixa normal nas duas. Corpo de 18 px. O alternador conserva os nomes e a marca de seleção. Trocar a linha preserva o mundo. |
+| 2 | Energia e Peso | **Espiada só na cápsula.** Mostrar “Peso · Em breve” antes e depois do toque. Oferecer “Fechar prévia”. Se Cabelo estava escolhido, manter “Começar avaliação de cabelo”. Se a entrada era neutra, o botão continua levando à escolha de um tema disponível. |
+| 3 | Composição neutra | **Quarta saída.** Uma cápsula imóvel com três elementos dos mundos disponíveis dentro do mesmo vidro, por exemplo capim na base, coração de vidro e lua ao fundo. Nenhum atalho marcado. Fundo azul `#2340FF` nas duas linhas. Título “Converse com um médico online”. |
+| 4 | Troca de mundo | Aplicar cor, texto e seleção no toque. Dissolver só a imagem em **180 ms**. Um novo toque interrompe a troca anterior. Com pausa ou movimento reduzido, **0 ms**. “Todos os mundos” restaura o neutro e limpa o objetivo. |
+| 5 | Celular | **240 px de altura para a ilustração** em 390 px de largura. Ordem de leitura e teclado igual à visual. Título, apoio, cinco atalhos com pelo menos **44 px** de altura, ações e cápsula inteira. |
+| 6 | Texto dos mundos | **Um padrão por mundo, comum às duas linhas.** Exemplo em Sono e mente: “Como têm sido suas noites?” Apoio: “Conte ao médico como você dorme e como se sente durante o dia.” Manter “Consulta online com médico” no rótulo. O plano permite adaptar exemplos por linha sem presumir sintomas. `plano-final.md:65–71` |
+
+## Parte 4 · Quatro pontos que faltaram nas duas revisões
+
+1. **Dar ao paciente que volta uma entrada própria.** O quadro inclui “Entrar”. O cabeçalho da página de aprovação tem controles de revisão, e o palco oferece “Começar avaliação”. Na landing, restaurar “Entrar” em ambas as linhas, de qualquer mundo, com destino à área do paciente. `01-topo.jpg`, `index.html:47–65,103–107`, `plano-final.md:41`
+2. **Separar abrir a cápsula de aplicar o mundo.** Em Tratamentos, o clique já abre ou recolhe a descrição. Atribuir a troca global ao mesmo clique faria até o gesto de fechar alterar o site. Manter o primeiro toque para ler e oferecer “Ver mundo Cabelo” no painel aberto. `pagina.js:18–21,317–321`, `index.html:137–145`
+3. **Fazer a escolha sobreviver a uma falha de imagem.** Em 4G, o toque em Sono pode funcionar e a imagem da lua falhar. Aplicar nome, cor e ação imediatamente. Se o arquivo falhar, usar a peça neutra ou o ícone de lua. Deixar a cápsula anterior visível faria o Topo mostrar dois objetivos.
+4. **Manter uma entrada funcional sem JavaScript.** O botão atual de avaliação é uma demonstração acionada por script. Na landing, “Começar avaliação” deve ser um link para a primeira etapa, e “Ver preços”, um link para a seção de valores. Assim, uma falha na troca de mundo ainda permite consultar o preço e iniciar a avaliação. `index.html:107`, `pagina.js:531`, `plano-final.md:33–36`
+
+**Limite da conferência.** Usei as quatro imagens fornecidas, o código e os tamanhos dos arquivos. Em aparelho real, não verifiquei a primeira dobra, o tempo de carga em 4G nem os anúncios do leitor de tela.

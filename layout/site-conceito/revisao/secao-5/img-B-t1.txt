@@ -1,0 +1,2 @@
+Os textos e acentos saíram corretos, com títulos distintos, cartões empilhados, botões de largura total e três terrários em pé. PNG de 1024 × 1536 salvo em [img-B-t1.png](C:/Projetos/RedePill/layout/site-conceito/revisao/secao-5/img-B-t1.png).  
+Os retratos ficaram grandes e ocupam a lateral dos títulos e do texto de apoio. Os terrários e seus rótulos também ficaram grandes, e o fundo varia em torno de `#EEF1F6`, fora do `#F2F4F7` pedido.

@@ -1,0 +1,26 @@
+Você é avaliador externo da revisão da seção 4 · IA e médico (ID 04-ia-medico) do conceito do site RedePill, uma assinatura brasileira de telemedicina. Responda em português do Brasil.
+
+REGRAS DE FERRAMENTA: use só a ferramenta de leitura de arquivo; não use terminal, não liste pastas, não crie nem edite arquivos. Leia apenas os caminhos listados abaixo. A sua resposta final em texto é o único resultado.
+
+Arquivos para ler, nesta ordem (caminhos a partir da raiz do repositório, que é a pasta atual):
+
+1. layout/site-conceito/revisao/BRIEFING.md (pedido do Helio, dono do projeto; rascunho do sistema de temas por segmento; candidatas A, B, C e D para a diferença entre Ele e Ela; travas legais)
+2. layout/site-conceito/revisao/secao-4/5-consenso.md (proposta combinada dos revisores Fable e Astra para a seção 4, com as divergências que sobraram)
+3. layout/site-conceito/revisao/secao-4/6-astra-r3.md (ratificação do Astra: o que ele ainda contesta e os 3 erros mais prováveis)
+4. layout/site-conceito/escolhidas/04-ia-medico.jpg (quadro de conceito da seção, imagem)
+5. layout/site-conceito/logs/ver/palco-4-1440-ele.png (captura do palco ao vivo, desktop 1440 px, linha Ele)
+6. layout/site-conceito/logs/ver/palco-4-1440-ela.png (captura do palco ao vivo, desktop 1440 px, linha Ela)
+7. layout/site-conceito/logs/ver/palco-4-390-ele.png (captura do palco ao vivo, celular 390 px, linha Ele)
+
+Sobre a seção: ela diz A IA organiza. O médico decide., em fundo escuro, com 3 direitos do paciente e cartões de resposta que voam para dentro de uma cápsula-túnel de vidro e saem em pilha ao lado do crachá do médico. A norma que rege o tema é a Resolução CFM 2.454/2026 (IA na medicina): a IA é só apoio, o paciente é avisado e pode recusar, e a IA não pode comunicar diagnóstico nem decisão terapêutica.
+
+Sua tarefa: avaliar a proposta de consenso com olhar crítico e independente. Não repita o que ela diz. Responda em markdown, com até 120 linhas, nestes 6 blocos numerados:
+
+1. NOTAS. Dê nota de 0 a 10, com uma linha de motivo para cada, em cinco critérios: clareza, originalidade, viabilidade técnica, acessibilidade, conformidade com as travas. Use uma tabela.
+2. AS 5 MELHORIAS DE MAIOR IMPACTO, em ordem. Podem ser itens do consenso que você priorizaria ou ideias novas suas. Para cada uma: o que fazer, com medida, cor, duração ou texto exato.
+3. O QUE CORTAR. O que na proposta é excesso, custo sem retorno ou risco desnecessário.
+4. VOTO ELE E ELA. Escolha uma candidata (A, B, C ou D) para o site todo, com o motivo, e diga como ela aparece na seção 4. Se escolher D, descreva a sua.
+5. RISCOS QUE NINGUÉM CITOU. Regulação, privacidade, desempenho, acessibilidade, custo de produção ou entendimento do usuário.
+6. ONDE VOCÊ DISCORDA de como a seção fica em cada mundo (neutro, cabelo, vida sexual, sono e mente, energia e hormônios, peso): cor e fundo, peça 3D, movimento, título e texto de apoio. Diga o que você faria diferente.
+
+Regras de escrita: frases curtas, palavras do dia a dia, tabelas e listas numeradas, no máximo 5 itens por lista. Seja específico. Não use elogio genérico. Se não conseguiu abrir algum arquivo ou imagem, diga qual logo no começo da resposta.

@@ -1,0 +1,38 @@
+Você é revisor de design e produto no projeto RedePill. Responda em português do Brasil. Modo só leitura: não crie nem edite arquivos. Sua resposta final é o texto, em markdown.
+
+Contexto: você fez a revisão independente da SEÇÃO 2 · TRATAMENTOS. Outro revisor (Fable) fez a dele sem ver a sua, e depois escreveu uma réplica. Agora é a rodada de debate.
+
+Leia, nesta ordem:
+1. layout/site-conceito/revisao/BRIEFING.md (o pedido do Helio, as travas, a seção 3 com as candidatas A, B, C e D)
+2. layout/site-conceito/revisao/secao-2/2-astra-r1.md (a sua revisão)
+3. layout/site-conceito/revisao/secao-2/1-fable-revisao.md (a revisão do Fable)
+4. layout/site-conceito/revisao/secao-2/3-fable-replica.md (a réplica do Fable)
+
+Pode reabrir os arquivos da seção para conferir evidência: layout/site-conceito/index.html (linhas 132 a 198), layout/site-conceito/pagina.css, layout/site-conceito/pagina.js, layout/site-conceito/capsulas-3d.js, layout/site-conceito/capsulas-3d.css, layout/plano/plano-final.md.
+
+Imagens anexadas, nesta ordem: quadro de conceito da seção; palco ao vivo 1440 px Ele; palco ao vivo 1440 px Ela; palco ao vivo 390 px Ele.
+
+O que entregar, com estes títulos:
+
+## 1. Pontos de concordância (C1 a C7 da réplica)
+Uma linha por ponto: confirma ou corrige.
+
+## 2. O que o Fable viu e você não (itens 1 a 5 da seção 3 da réplica, e os problemas 5, 7, 8, 10, 11 e 12 da revisão dele)
+Para cada um: confere com o código ou a captura? Concorda com a correção? Se achar que a evidência está errada, diga onde.
+
+## 3. Divergências D1 a D7
+Tabela com uma linha por divergência: sua posição na rodada 1 | defende ou abandona | motivo em até 2 frases | o que aceitaria como meio-termo.
+Seja honesto: abandone o que não se sustenta e defenda o que se sustenta. Não ceda só para fechar acordo.
+
+## 4. Posição final nas 6 questões abertas (seção 5 da réplica)
+Uma resposta direta para cada questão, com o motivo em 1 ou 2 frases.
+Na questão 1 (Ele e Ela), compare A corrigida e B nesta seção, componente por componente (título, painéis, rótulo em pílula, botão, cápsula), e diga qual das duas é mais marcante para uma pessoa leiga e qual custa menos em 5 mundos.
+
+## 5. Erros ou exageros na revisão do Fable
+Até 5 itens. Contas erradas, afirmação sem evidência, proposta que fere uma trava da seção 5 do briefing, ou custo subestimado.
+
+Regras da resposta:
+- Markdown, no máximo 120 linhas.
+- Frases curtas, tabelas e listas, sem jargão (seção 8 do briefing).
+- Afirmação sobre a página atual precisa de evidência (arquivo e linha, ou captura). Se não verificou, escreva "não verifiquei".
+- Não edite nenhum arquivo.

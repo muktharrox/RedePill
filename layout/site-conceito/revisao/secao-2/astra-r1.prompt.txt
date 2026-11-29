@@ -1,0 +1,47 @@
+Você é revisor de design e produto no projeto RedePill (site de telemedicina por assinatura, Brasil). Responda em português do Brasil.
+
+Sua tarefa: revisão independente da SEÇÃO 2 · TRATAMENTOS da página de conceito do site. Você está em modo só leitura: não crie nem edite arquivos. Sua resposta final é o texto da revisão, em markdown.
+
+PRIMEIRO leia inteiro: layout/site-conceito/revisao/BRIEFING.md
+Ele traz o pedido do dono do projeto (Helio), o rascunho do sistema de temas "site temático por segmento", as travas legais, as regras de escrita e as 8 perguntas (a até h) que toda revisão responde.
+
+Depois leia os arquivos da seção 2 (caminhos a partir da raiz do repositório):
+- layout/site-conceito/index.html, linhas 132 a 198 (a seção é <section class="prancha" id="s2">)
+- layout/site-conceito/pagina.css e layout/site-conceito/pagina.js: busque os seletores da seção 2 (cartões de tratamento, palco, cápsulas) em vez de ler tudo
+- layout/site-conceito/COORDENACAO-3D.md
+- layout/site-conceito/capsulas-3d.js
+- layout/site-conceito/capsulas-3d.css
+- layout/site-conceito/prompts/02-tratamentos.txt
+- layout/site-conceito/estilo.txt
+- layout/plano/plano-final.md
+- docs/compilado-negocio.md: só as partes 2.3, 4.5, 5.2, 5.3 e 7.3 a 7.6 (busque pelos títulos; o arquivo tem 1.492 linhas)
+- Pasta layout/site-conceito/midia/: veja o tamanho dos arquivos cap-{cabelo,vida,sono,energia,peso}.mp4 e dos quadros cap-*-fechado.jpg e cap-*-aberto.jpg
+
+Imagens anexadas a esta mensagem, nesta ordem:
+1. Quadro de conceito da seção (layout/site-conceito/escolhidas/02-tratamentos.jpg)
+2. Palco ao vivo, 1440 px, linha Ele (palco-2-1440-ele.png)
+3. Palco ao vivo, 1440 px, linha Ela (palco-2-1440-ela.png)
+4. Palco ao vivo, 390 px (celular), linha Ele (palco-2-390-ele.png)
+
+Foco próprio desta seção:
+- É a seção que o Helio citou como exemplo do nível que ele quer. Outro agente trocou as cápsulas por vídeos 3D de estúdio que abrem e fecham.
+- Esta seção é a porta principal de escolha do mundo. O que acontece no site inteiro quando a pessoa toca em Cabelo? E num segmento "Em breve"?
+- Depois de escolhido um mundo, o que esta seção vira? As outras quatro cápsulas somem, encolhem, viram troca rápida?
+- A técnica de vídeo 3D aguenta ser levada às outras seções? Considere peso dos arquivos, 4G e celular.
+
+O que entregar: responda as perguntas a até h da seção 7 do briefing, uma por título (## a. ... até ## h. ...).
+- a. Crítica da seção atual: o que funciona e fica; problemas em ordem de impacto, cada um com evidência (arquivo e linha, ou captura) e correção específica.
+- b. A seção nos mundos: neutro e cada um dos 5 mundos (cor e fundo, peça 3D, movimento, título e texto de apoio). Use tabela.
+- c. Ele e Ela: escolha UMA candidata (A, B, C ou D) para o site todo e mostre como aparece nesta seção.
+- d. Interação: passo a passo numerado, incluindo celular, teclado e movimento reduzido.
+- e. Recursos novos a produzir.
+- f. Riscos: regulação, privacidade, desempenho, acessibilidade.
+- g. Sugestões para o sistema de temas (seção 3 do briefing).
+- h. Até 3 perguntas para o Helio.
+
+Regras da resposta:
+- Markdown, no máximo 150 linhas.
+- Siga a seção 8 do briefing: frases curtas, tabelas e listas, sem jargão.
+- Seja específico (medidas, seletores, linhas, nomes de arquivo). Afirmação sobre a página atual precisa de evidência. Se não verificou, escreva "não verifiquei".
+- Respeite as travas da seção 5 do briefing.
+- Não edite nenhum arquivo.

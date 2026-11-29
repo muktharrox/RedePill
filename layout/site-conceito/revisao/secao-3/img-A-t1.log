@@ -1,0 +1,454 @@
+OpenAI Codex v0.171.0-alpha.13.2
+--------
+workdir: C:\Projetos\RedePill
+model: gpt-6.2-sol
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR, C:\Users\user\.codex\generated_images]
+reasoning effort: max
+reasoning summaries: none
+session id: 01a22803-76e5-7ec1-aa3b-b37066d43bdc
+--------
+user
+Use your image generation tool to generate exactly ONE image, landscape 3:2 at 1536x1024 pixels, following the BRIEF and the STYLE below exactly. Do not shorten, summarise or reinterpret them.
+The attached images are references: they show the look of the capsule terrarium object and of the existing concept. Keep that 3D look and quality, but follow the NEW layout, colours and texts described in the BRIEF.
+After generating, copy the resulting PNG to this exact path: C:\Projetos\RedePill\layout\site-conceito\revisao\secao-3\img-A-t1.png
+Do not create, edit or delete any other file. Do not run git commands. Generate only one image.
+Then reply in Portuguese with two lines: what came out right, and what came out wrong (wrong letters, missing texts, layout differences).
+
+BRIEF:
+SECTION 3, "Como funciona" (four steps). STATE: world "Cabelo" chosen. LINE: ELE.
+What this image must prove: the capsule now travels STANDING UPRIGHT on an OPEN rail (not lying inside a tube), the four steps follow the approved wording, and the path to the prescription is dashed because it is conditional.
+Keep the idea of the first attached image (four glass bell domes in a row, joined by a path), with the changes below.
+
+BACKGROUND: full-bleed light green #9BE8B4, flat. All text and all lines are dark ink #101114.
+TOP LEFT: a small white pill with a tiny grass-blade icon and the ink text "CABELO", and next to it a small ink text link "Ver todos".
+Below it, a large headline in the ELE headline style (condensed, extra-bold, ALL CAPS): "COMO FUNCIONA".
+TOP RIGHT: a small white rounded note with ink text in two lines: "A assinatura não garante receita." / "Quem decide é o médico."
+MAIN ROW: exactly FOUR stations, evenly spaced, left to right. Each station is a clear glass bell dome standing on a low round white pedestal, with one 3D object inside:
+Station 1: a smartphone showing a checklist of three ticked lines, with no words on its screen.
+Station 2: a small neat stack of white cards. This dome is slightly SMALLER than the others.
+Station 3: a stethoscope beside a blank white ID badge with a grey silhouette. This dome is slightly LARGER than the others.
+Station 4: a single sheet of paper with a few grey placeholder lines and one word printed diagonally in grey: "Exemplo". No QR code, no stamp, no seal.
+THE RAIL: below the pedestals runs one thin open rail drawn as a solid ink line, 3 pixels thick, from station 1 to station 3. From station 3 to station 4 the rail is DASHED, and over the dashed part sits a small white pill tag with the ink text "Se houver indicação".
+THE TRAVELLER: one capsule terrarium, STANDING UPRIGHT on the rail between station 2 and station 3, clearly visible in front, about as tall as a pedestal: white ceramic lower half, glass dome with tall green grass and a tiny comb inside. It is in the open air, NOT inside any tube or pipe. There is no glass tube anywhere in the image.
+UNDER EACH STATION, a big ink number and a short title in condensed extra-bold ALL CAPS, then one small caption in regular sentence case:
+"1" "VOCÊ RESPONDE" caption "Você conta o que mudou no seu cabelo."
+"2" "A IA ORGANIZA" caption "Organiza suas respostas para o médico. Não decide nada."
+"3" "CONSULTA ONLINE COM MÉDICO" caption "Um médico com CRM avalia o seu caso."
+"4" "RECEITA, SE HOUVER INDICAÇÃO" caption "O médico também pode pedir exames."
+BOTTOM CENTRE: one pill button filled ink #101114 with white text "Começar avaliação".
+
+STYLE:
+PURPOSE: evaluation mockup of ONE section of the RedePill website (a Brazilian online medical subscription), so the owner can judge a redesign proposal. High-fidelity website design mockup, at the level of an award-winning digital design studio in 2026: modern, meticulous, artistic, colourful and friendly. Clearly NOT luxury, not a spa, not a hospital.
+SIGNATURE OBJECT "worlds in a capsule": a two-tone capsule-shaped terrarium, exactly like the attached reference images of capsules. The lower half is opaque glossy WHITE ceramic (always white), the upper half is a clear glass dome, a thin polished metal ring marks the seam, and a detailed miniature landscape grows from the white half and fills the glass half. The capsule ALWAYS STANDS UPRIGHT on its rounded white end. It is never lying down, never inside a closed tube, never small enough to read as a pill. It holds a tiny world, never medicine: nothing inside looks like powder, granules, pills or liquid.
+THE THREE WORLDS: "Cabelo" = a field of tall grass moving in the wind with a small comb used as a bridge over a tiny stream. "Vida sexual" = one glowing glass heart on soft pink hills. "Sono e mente" = a night sky with a crescent moon, soft clouds and tiny stars over dark hills.
+3D RENDER: photorealistic product-render quality for every 3D object. Real glass with refraction, crisp highlights, soft contact shadow. Handcrafted miniature detail with shallow depth of field. Clean bright studio light.
+UI LAYER: flat, pixel-sharp vector interface. One geometric grotesque sans-serif family in the spirit of Archivo. Small uppercase labels with wide letter spacing. Fully rounded pill buttons. Cards with 24 pixel corner radius. Precise 12-column grid, generous whitespace, perfect alignment, strong text contrast. Body text is always dark ink #101114 on light surfaces or white on dark surfaces, never coloured text on a coloured background.
+LINE "ELE": headlines in a CONDENSED, extra-bold grotesque (Archivo Condensed ExtraBold look), tight and tall like a newspaper headline.
+LINE "ELA": headlines in a WIDE, bold grotesque (Archivo Expanded Bold look), sentence case, calm and conversational.
+AVOID: black and gold, beige laboratory look, frosted glassmorphism panels, gradient text, neon cyberpunk, generic purple-blue AI gradients, clay or cartoon style, stock photos, decorative icons that are not asked for.
+FRAMING: flat straight-on view of the web page section filling the entire frame edge to edge. No device frame, no browser chrome, no hands, no perspective tilt, no artboard margin, no annotations or callouts.
+TEXT: all Portuguese text rendered exactly as written between quotes, with correct accents (ã, ç, é, ê, í, ó, ô, ú) and spelling. Only the texts given in quotes may appear. No lorem ipsum, no extra words, no invented logos, no watermark.
+FORBIDDEN CONTENT: no pills, tablets, blister packs, medicine bottles or boxes, syringes, needles or injection pens. No shirtless bodies, no muscles, no before-and-after. No doctors in white coats. A doctor's face appears only as a plain grey silhouette placeholder.
+
+codex
+Vou usar a habilidade ImageGen com as duas referências e o briefing integral. Vou conferir o PNG antes de salvá-lo no caminho indicado.
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -LiteralPath 'C:/Users/user/.codex/skills/.system/imagegen/SKILL.md' -Raw" in C:\Projetos\RedePill
+ succeeded in 103ms:
+. : O arquivo C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 n�o pode ser carregado porque 
+a execu��o de scripts foi desabilitada neste sistema. Para obter mais informa��es, consulte about_Execution_Policies 
+em https://go.microsoft.com/fwlink/?LinkID=135170.
+No linha:1 caractere:3
++ . 'C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_pro ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ErrodeSeguran�a: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+---
+name: "imagegen"
+description: "Generate or edit raster images when the task benefits from AI-created bitmap visuals such as photos, illustrations, textures, sprites, mockups, or transparent-background cutouts. Use when Codex should create a brand-new image, transform an existing image, or derive visual variants from references, and the output should be a bitmap asset rather than repo-native code or vector. Do not use when the task is better handled by editing existing SVG/vector/code-native assets, extending an established icon or logo system, or building the visual directly in HTML/CSS/canvas."
+---
+
+# Image Generation Skill
+
+Generates or edits images for the current project (for example website assets, game assets, UI mockups, product mockups, wireframes, logo design, photorealistic images, or infographics).
+
+## Top-level modes and rules
+
+This skill has exactly two top-level modes:
+
+- **Default built-in tool mode (preferred):** built-in `image_gen` tool for image generation, editing, and transparent-image requests. Does not require `OPENAI_API_KEY`.
+- **Fallback CLI mode:** `scripts/image_gen.py` CLI. Use when the user explicitly asks for or confirms the CLI/API/model path. Requires `OPENAI_API_KEY`.
+
+Within CLI fallback, the CLI exposes three subcommands:
+
+- `generate`
+- `edit`
+- `generate-batch`
+
+Rules:
+- Use the built-in `image_gen` tool by default for normal image generation and editing requests.
+- Do not switch to CLI fallback for ordinary quality, size, or file-path control.
+- For transparent images, ask built-in `image_gen` for a transparent background and preserve the generated alpha.
+- Never silently switch from built-in `image_gen` or CLI `gpt-image-2` to CLI `gpt-image-1.5`; ask the user first unless they explicitly requested `gpt-image-1.5`.
+- The word `batch` by itself does not mean CLI fallback. If the user asks for many assets or says to batch-generate assets without explicitly asking for CLI/API/model controls, stay on the built-in path and issue one built-in call per requested asset or variant.
+- If the built-in tool fails or is unavailable, tell the user the CLI fallback exists and that it requires `OPENAI_API_KEY`. Proceed only if the user explicitly asks for that fallback.
+- If the user explicitly asks for CLI mode, use the bundled `scripts/image_gen.py` workflow. Do not create one-off SDK runners.
+- Never modify `scripts/image_gen.py`. If something is missing, ask the user before doing anything else.
+
+Built-in save-path policy:
+- In built-in tool mode, Codex saves generated images under `$CODEX_HOME/*` by default.
+- Do not describe or rely on OS temp as the default built-in destination.
+- Do not describe or rely on a destination-path argument (if any) on the built-in `image_gen` tool. If a specific location is needed, generate first and then move or copy the selected output from `$CODEX_HOME/generated_images/...`.
+- Save-path precedence in built-in mode:
+  1. If the user names a destination, move or copy the selected output there.
+  2. If the image is meant for the current project, move or copy the final selected image into the workspace before finishing.
+  3. If the image is only for preview or brainstorming, render it inline; the underlying file can remain at the default `$CODEX_HOME/*` path.
+- Never leave a project-referenced asset only at the default `$CODEX_HOME/*` path.
+- Do not overwrite an existing asset unless the user explicitly asked for replacement; otherwise create a sibling versioned filename such as `hero-v2.png` or `item-icon-edited.png`.
+
+Shared prompt guidance for both modes lives in `references/prompting.md` and `references/sample-prompts.md`.
+
+Fallback-only docs/resources for CLI mode:
+- `references/cli.md`
+- `references/image-api.md`
+- `references/codex-network.md`
+- `scripts/image_gen.py`
+
+## When to use
+- Generate a new image (concept art, product shot, cover, website hero)
+- Generate a new image using one or more reference images for style, composition, or mood
+- Edit an existing image (inpainting, lighting or weather transformations, background replacement, object removal, compositing, transparent background)
+- Produce many assets or variants for one task
+
+## When not to use
+- Extending or matching an existing SVG/vector icon set, logo system, or illustration library inside the repo
+- Creating simple shapes, diagrams, wireframes, or icons that are better produced directly in SVG, HTML/CSS, or canvas
+- Making a small project-local asset edit when the source file already exists in an editable native format
+- Any task where the user clearly wants deterministic code-native output instead of a generated bitmap
+
+## Decision tree
+
+Think about two separate questions:
+
+1. **Intent:** is this a new image or an edit of an existing image?
+2. **Execution strategy:** is this one asset or many assets/variants?
+
+Intent:
+- If the user wants to modify an existing image while preserving parts of it, treat the request as **edit**.
+- If the user provides images only as references for style, composition, mood, or subject guidance, treat the request as **generate**.
+- If the user provides no images, treat the request as **generate**.
+
+Built-in edit semantics:
+- Built-in edit mode is for images already visible in the conversation context, such as attached images or images generated earlier in the thread.
+- If the user wants to edit a local image file with the built-in tool, first load it with built-in `view_image` tool so the image is visible in the conversation context, then proceed with the built-in edit flow.
+- Do not promise arbitrary filesystem-path editing through the built-in tool.
+- If a local file still needs direct file-path control, masks, or other explicit CLI-only parameters, use the explicit CLI fallback only when the user asks for it.
+- For edits, preserve invariants aggressively and save non-destructively by default.
+
+Execution strategy:
+- In the built-in default path, produce many assets or variants by issuing one `image_gen` call per requested asset or variant.
+- In the CLI fallback path, use the CLI `generate-batch` subcommand only when the user explicitly chose CLI mode and needs many prompts/assets.
+- For many distinct assets, do not use `n` as a substitute for separate prompts. `n` is for variants of one prompt; distinct assets need distinct built-in calls or distinct CLI `generate-batch` jobs.
+
+Assume the user wants a new image unless they clearly ask to change an existing one.
+
+## Workflow
+1. Decide the top-level mode: built-in by default, including transparent-output requests; fallback CLI only if explicitly requested or confirmed.
+2. Decide the intent: `generate` or `edit`.
+3. Decide whether the output is preview-only or meant to be consumed by the current project.
+4. Decide the execution strategy: single asset vs repeated built-in calls vs CLI `generate-batch`.
+5. Collect inputs up front: prompt(s), exact text (verbatim), constraints/avoid list, and any input images.
+6. For every input image, label its role explicitly:
+   - reference image
+   - edit target
+   - supporting insert/style/compositing input
+7. If the edit target is only on the local filesystem and you are staying on the built-in path, inspect it with `view_image` first so the image is available in conversation context.
+8. If the user asked for a photo, illustration, sprite, product image, banner, or other explicitly raster-style asset, use `image_gen` rather than substituting SVG/HTML/CSS placeholders. If the request is for an icon, logo, or UI graphic that should match existing repo-native SVG/vector/code assets, prefer editing those directly instead.
+9. Augment the prompt based on specificity:
+   - If the user's prompt is already specific and detailed, normalize it into a clear spec without adding creative requirements.
+   - If the user's prompt is generic, add tasteful augmentation only when it materially improves output quality.
+10. Use the built-in `image_gen` tool by default.
+11. For transparent-output requests, ask built-in `image_gen` for a transparent background and preserve the generated alpha channel.
+12. Inspect outputs and validate: subject, style, composition, text accuracy, and invariants/avoid items.
+13. Iterate with a single targeted change, then re-check.
+14. For preview-only work, render the image inline; the underlying file may remain at the default `$CODEX_HOME/generated_images/...` path.
+15. For project-bound work, move or copy the selected artifact into the workspace and update any consuming code or references. Never leave a project-referenced asset only at the default `$CODEX_HOME/generated_images/...` path.
+16. For batches or multi-asset requests, persist every requested deliverable final in the workspace unless the user explicitly asked to keep outputs preview-only. Discarded variants do not need to be kept unless requested.
+17. If the user explicitly chooses or confirms the CLI fallback, then use the fallback-only docs for model, quality, size, `input_fidelity`, masks, output format, output paths, and network setup.
+18. Always report the final saved path(s) for any workspace-bound asset(s), plus the final prompt or prompt set and whether the built-in tool or fallback CLI mode was used.
+
+## Transparent image requests
+
+Ask built-in `image_gen` for a genuinely transparent background and preserve its alpha.
+
+## Prompt augmentation
+
+Reformat user prompts into a structured, production-oriented spec. Make the user's goal clearer and more actionable, but do not blindly add detail.
+
+Treat this as prompt-shaping guidance, not a closed schema. Use only the lines that help, and add a short extra labeled line when it materially improves clarity.
+
+### Specificity policy
+
+Use the user's prompt specificity to decide how much augmentation is appropriate:
+
+- If the prompt is already specific and detailed, preserve that specificity and only normalize/structure it.
+- If the prompt is generic, you may add tasteful augmentation when it will materially improve the result.
+
+Allowed augmentations:
+- composition or framing hints
+- polish level or intended-use hints
+- practical layout guidance
+- reasonable scene concreteness that supports the stated request
+
+Not allowed augmentations:
+- extra characters or objects that are not implied by the request
+- brand names, slogans, palettes, or narrative beats that are not implied
+- arbitrary side-specific placement unless the surrounding layout supports it
+
+## Use-case taxonomy (exact slugs)
+
+Classify each request into one of these buckets and keep the slug consistent across prompts and references.
+
+Generate:
+- photorealistic-natural â€” candid/editorial lifestyle scenes with real texture and natural lighting.
+- product-mockup â€” product/packaging shots, catalog imagery, merch concepts.
+- ui-mockup â€” app/web interface mockups and wireframes; specify the desired fidelity.
+- infographic-diagram â€” diagrams/infographics with structured layout and text.
+- scientific-educational â€” classroom explainers, scientific diagrams, and learning visuals with required labels and accuracy constraints.
+- ads-marketing â€” campaign concepts and ad creatives with audience, brand position, scene, and exact tagline/copy.
+- productivity-visual â€” slide, chart, workflow, and data-heavy business visuals.
+- logo-brand â€” logo/mark exploration, vector-friendly.
+- illustration-story â€” comics, childrenâ€™s book art, narrative scenes.
+- stylized-concept â€” style-driven concept art, 3D/stylized renders.
+- historical-scene â€” period-accurate/world-knowledge scenes.
+
+Edit:
+- text-localization â€” translate/replace in-image text, preserve layout.
+- identity-preserve â€” try-on, person-in-scene; lock face/body/pose.
+- precise-object-edit â€” remove/replace a specific element (including interior swaps).
+- lighting-weather â€” time-of-day/season/atmosphere changes only.
+- background-extraction â€” transparent background / clean cutout. Ask built-in `image_gen` for actual transparency.
+- style-transfer â€” apply reference style while changing subject/scene.
+- compositing â€” multi-image insert/merge with matched lighting/perspective.
+- sketch-to-render â€” drawing/line art to photoreal render.
+
+## Shared prompt schema
+
+Use the following labeled spec as shared prompt scaffolding for both top-level modes:
+
+```text
+Use case: <taxonomy slug>
+Asset type: <where the asset will be used>
+Primary request: <user's main prompt>
+Input images: <Image 1: role; Image 2: role> (optional)
+Scene/backdrop: <environment>
+Subject: <main subject>
+Style/medium: <photo/illustration/3D/etc>
+Composition/framing: <wide/close/top-down; placement>
+Lighting/mood: <lighting + mood>
+Color palette: <palette notes>
+Materials/textures: <surface details>
+Text (verbatim): "<exact text>"
+Constraints: <must keep/must avoid>
+Avoid: <negative constraints>
+```
+
+Notes:
+- `Asset type` and `Input images` are prompt scaffolding, not dedicated CLI flags.
+- `Scene/backdrop` refers to the visual setting. It is not the same as the fallback CLI `background` parameter, which controls output transparency behavior.
+- Fallback-only execution notes such as `Quality:`, `Input fidelity:`, masks, output format, and output paths belong in the CLI path only. Do not treat them as built-in `image_gen` tool arguments.
+
+Augmentation rules:
+- Keep it short.
+- Add only the details needed to improve the prompt materially.
+- For edits, explicitly list invariants (`change only X; keep Y unchanged`).
+- If any critical detail is missing and blocks success, ask a question; otherwise proceed.
+
+## Examples
+
+### Generation example (hero image)
+```text
+Use case: product-mockup
+Asset type: landing page hero
+Primary request: a minimal hero image of a ceramic coffee mug
+Style/medium: clean product photography
+Composition/framing: wide composition with usable negative space for page copy if needed
+Lighting/mood: soft studio lighting
+Constraints: no logos, no text, no watermark
+```
+
+### Edit example (invariants)
+```text
+Use case: precise-object-edit
+Asset type: product photo background replacement
+Primary request: replace only the background with a warm sunset gradient
+Constraints: change only the background; keep the product and its edges unchanged; no text; no watermark
+```
+
+## Prompting best practices
+- Structure prompt as scene/backdrop -> subject -> details -> constraints.
+- Include intended use (ad, UI mock, infographic) to set the mode and polish level.
+- Use camera/composition language for photorealism.
+- Only use SVG/vector stand-ins when the user explicitly asked for vector output or a non-image placeholder.
+- Quote exact text and specify typography + placement.
+- For tricky words, spell them letter-by-letter and require verbatim rendering.
+- For multi-image inputs, reference images by index and describe how they should be used.
+- For edits, repeat invariants every iteration to reduce drift.
+- Iterate with single-change follow-ups.
+- If the prompt is generic, add only the extra detail that will materially help.
+- If the prompt is already detailed, normalize it instead of expanding it.
+- For CLI fallback only, see `references/cli.md` and `references/image-api.md` for model, `quality`, `input_fidelity`, masks, output format, and output-path guidance.
+- For transparent images, ask built-in `image_gen` for actual transparency and preserve its alpha.
+
+More principles shared by both modes: `references/prompting.md`.
+Copy/paste specs shared by both modes: `references/sample-prompts.md`.
+
+## Guidance by asset type
+Asset-type templates (website assets, game assets, wireframes, logo) are consolidated in `references/sample-prompts.md`.
+
+## gpt-image-2 guidance for CLI fallback
+
+The fallback CLI defaults to `gpt-image-2`.
+
+- Use `gpt-image-2` for new CLI/API workflows unless the user confirms a different model.
+- CLI `gpt-image-2` does not support `background=transparent`; ask before using `gpt-image-1.5` unless the user explicitly requested that model.
+- `gpt-image-2` always uses high fidelity for image inputs; do not set `input_fidelity` with this model.
+- `gpt-image-2` supports `quality` values `low`, `medium`, `high`, and `auto`.
+- Use `quality low` for fast drafts, thumbnails, and quick iterations. Use `medium`, `high`, or `auto` for final assets, dense text, diagrams, identity-sensitive edits, or high-resolution outputs.
+- Square images are typically fastest to generate. Use `1024x1024` for fast square drafts.
+- If the user asks for 4K-style output, use `3840x2160` for landscape or `2160x3840` for portrait.
+- `gpt-image-2` size may be `auto` or `WIDTHxHEIGHT` if all constraints hold: max edge `<= 3840px`, both edges multiples of `16px`, long-to-short ratio `<= 3:1`, total pixels between `655,360` and `8,294,400`.
+
+Popular `gpt-image-2` sizes:
+- `1024x1024` square
+- `1536x1024` landscape
+- `1024x1536` portrait
+- `2048x2048` 2K square
+- `2048x1152` 2K landscape
+- `3840x2160` 4K landscape
+- `2160x3840` 4K portrait
+- `auto`
+
+## Fallback CLI mode only
+
+### Temp and output conventions
+These conventions apply only to the CLI fallback. They do not describe built-in `image_gen` output behavior.
+- Use `tmp/imagegen/` for intermediate files (for example JSONL batches); delete them when done.
+- Write final artifacts under `output/imagegen/`.
+- Use `--out` or `--out-dir` to control output paths; keep filenames stable and descriptive.
+
+### Dependencies
+Prefer `uv` for dependency management in this repo.
+
+Required Python package:
+```bash
+uv pip install openai
+```
+
+Optional for image inspection and downscaling:
+```bash
+uv pip install pillow
+```
+
+Portability note:
+- If you are using the installed skill outside this repo, install dependencies into that environment with its package manager.
+- In uv-managed environments, `uv pip install ...` remains the preferred path.
+
+### Environment
+- `OPENAI_API_KEY` must be set for live API calls.
+- Do not ask the user for `OPENAI_API_KEY` when using the built-in `image_gen` tool.
+- Never ask the user to paste the full key in chat. Ask them to set it locally and confirm when ready.
+
+If the key is missing, give the user these steps:
+1. Create an API key in the OpenAI platform UI: https://platform.openai.com/api-keys
+2. Set `OPENAI_API_KEY` as an environment variable in their system.
+3. Offer to guide them through setting the environment variable for their OS/shell if needed.
+
+If installation is not possible in this environment, tell the user which dependency is missing and how to install it into their active environment.
+
+### Script-mode notes
+- CLI commands + examples: `references/cli.md`
+- API parameter quick reference: `references/image-api.md`
+- Network approvals / sandbox settings for CLI mode: `references/codex-network.md`
+
+## Reference map
+- `references/prompting.md`: shared prompting principles for both modes.
+- `references/sample-prompts.md`: shared copy/paste prompt recipes for both modes.
+- `references/cli.md`: fallback-only CLI usage via `scripts/image_gen.py`.
+- `references/image-api.md`: fallback-only API/CLI parameter reference.
+- `references/codex-network.md`: fallback-only network/sandbox troubleshooting for CLI mode.
+- `scripts/image_gen.py`: fallback-only CLI implementation. Use only when the user explicitly chooses or confirms CLI mode.
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Item -LiteralPath 'layout/site-conceito/escolhidas/03-como-funciona.jpg','layout/site-conceito/escolhidas/r-cabelo.jpg','layout/site-conceito/revisao/secao-3' | Select-Object FullName,PSIsContainer,Length; Test-Path -LiteralPath 'layout/site-conceito/revisao/secao-3/img-A-t1.png'" in C:\Projetos\RedePill
+ succeeded in 91ms:
+
+FullName                                                                  PSIsContainer Length
+--------                                                                  ------------- ------
+C:\Projetos\RedePill\layout\site-conceito\escolhidas\03-como-funciona.jpg         False 583093
+C:\Projetos\RedePill\layout\site-conceito\escolhidas\r-cabelo.jpg                 False 418207
+C:\Projetos\RedePill\layout\site-conceito\revisao\secao-3                          True       
+False
+
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command '$ErrorActionPreference = '"'Stop'
+"'$source = '"'C:/Users/user/.codex/generated_images/01a22803-76e5-7ec1-aa3b-b37066d43bdc/exec-434cc750-866e-4db8-b20f-e8d0e1bd88b4.png'
+"'$destination = '"'C:/Projetos/RedePill/layout/site-conceito/revisao/secao-3/img-A-t1.png'
+Add-Type -AssemblyName System.Drawing
+"'$bitmap = [System.Drawing.Bitmap]::new($source)
+try {
+    if ($bitmap.RawFormat.Guid -ne [System.Drawing.Imaging.ImageFormat]::Png.Guid -or $bitmap.Width -ne 1536 -or $bitmap.Height -ne 1024) {
+        throw ('"'Unexpected image format or size: {0}x{1}, {2}' -f "'$bitmap.Width, $bitmap.Height, $bitmap.RawFormat)
+    }
+    $background = foreach ($point in @(@(10,10), @(740,20), @(1400,20), @(10,1010), @(1500,1010))) {
+        $color = $bitmap.GetPixel($point[0], $point[1])
+        '"'#{0:X2}{1:X2}{2:X2}' -f "'$color.R, $color.G, $color.B
+    }
+    $rail = 590..612 | ForEach-Object {
+        $color = $bitmap.GetPixel(330, $_)
+        if ($color.R -lt 48 -and $color.G -lt 48 -and $color.B -lt 48) { $_ }
+    }
+    [PSCustomObject]@{
+        Format = '"'PNG'
+        Width = "'$bitmap.Width
+        Height = $bitmap.Height
+        BackgroundSamples = $background -join '"', '
+        SolidRailDarkRows = "'$rail -join '"', '
+    }
+} finally {
+    "'$bitmap.Dispose()
+}
+[System.IO.File]::Copy($source, $destination, $false)
+$sourceHash = (Get-FileHash -LiteralPath $source).Hash
+$destinationHash = (Get-FileHash -LiteralPath $destination).Hash
+if ($sourceHash -ne $destinationHash) {
+    throw '"'The copied PNG does not match the generated PNG.'
+}
+Get-Item -LiteralPath "'$destination | Select-Object FullName, Length' in C:\Projetos\RedePill
+ succeeded in 194ms:
+
+
+Format            : PNG
+Width             : 1536
+Height            : 1024
+BackgroundSamples : #89EDB5, #87EBB3, #85ECB3, #85ECB3, #7DEBB1
+SolidRailDarkRows : 599, 600, 601, 602, 603
+
+FullName : C:\Projetos\RedePill\layout\site-conceito\revisao\secao-3\img-A-t1.png
+Length   : 1659506
+
+
+
+
+codex
+Todos os textos saíram completos e com os acentos certos. As quatro cúpulas, a cápsula em pé e o trecho tracejado até a receita aparecem no [PNG de 1536 × 1024](C:/Projetos/RedePill/layout/site-conceito/revisao/secao-3/img-A-t1.png).  
+O fundo varia de tom e foge do `#9BE8B4`. As estações têm espaçamento desigual, a cápsula ficou alta demais e o trilho tem cerca de 5 px e passa atrás dos pedestais, acima da base da cápsula.
+tokens used
+39.481
+Todos os textos saíram completos e com os acentos certos. As quatro cúpulas, a cápsula em pé e o trecho tracejado até a receita aparecem no [PNG de 1536 × 1024](C:/Projetos/RedePill/layout/site-conceito/revisao/secao-3/img-A-t1.png).  
+O fundo varia de tom e foge do `#9BE8B4`. As estações têm espaçamento desigual, a cápsula ficou alta demais e o trilho tem cerca de 5 px e passa atrás dos pedestais, acima da base da cápsula.

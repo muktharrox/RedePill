@@ -1,0 +1,30 @@
+Você é avaliador externo da seção 3 · Como funciona (ID 03-como-funciona) do conceito do site RedePill, uma assinatura brasileira de telemedicina. Responda em português do Brasil.
+
+Regras de trabalho: use só a ferramenta de leitura de arquivo; não use terminal, não liste pastas, não crie nem edite arquivos. Leia cada arquivo pelo caminho exato listado abaixo. Sua resposta em texto é o único resultado.
+
+Dois revisores (Fable e Astra) analisaram esta seção, debateram em três rodadas e escreveram uma proposta de consenso. Sua tarefa é avaliar essa proposta com olhar crítico e independente. Não precisa concordar com ela.
+
+Arquivos para ler, nesta ordem (caminhos a partir da pasta do projeto):
+
+1. layout/site-conceito/revisao/BRIEFING.md (pedido do Helio, dono do projeto; rascunho do sistema de temas; candidatas A, B, C e D para Ele e Ela; travas legais)
+2. layout/site-conceito/revisao/secao-3/5-consenso.md (a proposta combinada da seção, com as divergências que sobraram)
+3. layout/site-conceito/revisao/secao-3/6-astra-r3.md (a ratificação do Astra, com os erros mais prováveis)
+4. layout/site-conceito/escolhidas/03-como-funciona.jpg (quadro de conceito da seção, imagem)
+5. layout/site-conceito/logs/ver/palco-3-1440-ele.png (captura do palco ao vivo, desktop, linha Ele)
+6. layout/site-conceito/logs/ver/palco-3-1440-ela.png (captura do palco ao vivo, desktop, linha Ela)
+7. layout/site-conceito/logs/ver/palco-3-390-ele.png (captura do palco ao vivo, celular de 390 px, linha Ele)
+
+Responda em markdown, com até 120 linhas, nestas seis partes e com estes títulos:
+
+1. Notas. Uma tabela com nota de 0 a 10 e uma linha de motivo para cada critério: clareza, originalidade, viabilidade técnica, acessibilidade, conformidade com as travas.
+2. As 5 melhorias de maior impacto, em ordem. Cada uma com o que mudar e por quê. Seja específico: medidas em px, cores em hexadecimal, durações em ms.
+3. O que cortar. O que na proposta é excesso, custo sem retorno ou risco.
+4. Voto Ele e Ela. Escolha uma candidata para o site todo (A, B, C ou D) e dê o motivo. Se for D, descreva a sua.
+5. Riscos que ninguém citou. Regulação, privacidade, desempenho, acessibilidade ou produção.
+6. Onde você discorda de como a seção fica em cada mundo (neutro, cabelo, vida sexual, sono e mente, energia e hormônios, peso). Diga o mundo, o que está errado e o que faria no lugar.
+
+Regras da resposta:
+- Frases curtas e palavras do dia a dia. Tabelas e listas numeradas. Listas com no máximo 5 itens por grupo.
+- Respeite as travas da seção 5 do briefing: sem remédio, sem promessa de resultado, sem consulta grátis, sem corpo, sem luxo.
+- Não elogie por educação. Se algo está bom, diga em uma linha e siga.
+- Se você não conseguiu abrir algum arquivo, diga qual no começo da resposta.

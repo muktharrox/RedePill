@@ -1,0 +1,449 @@
+OpenAI Codex v0.171.0-alpha.13.2
+--------
+workdir: C:\Projetos\RedePill
+model: gpt-6.2-astra
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: high
+reasoning summaries: none
+session id: 01a227e6-d672-7d41-9f70-fd9727b1c54a
+--------
+user
+Rodada 3 (ratificação) da revisão da SEÇÃO 5 · ELE E ELA do conceito do site RedePill.
+Responda em português do Brasil. Não edite nem crie arquivos: só leia e responda.
+
+Você é o Astra. Depois do debate, o Fable escreveu a proposta combinada.
+
+LEIA:
+1. layout/site-conceito/revisao/secao-5/5-consenso.md (proposta combinada e divergências que sobraram)
+2. Se precisar relembrar: layout/site-conceito/revisao/secao-5/4-astra-r2.md (a sua rodada 2) e layout/site-conceito/revisao/BRIEFING.md
+
+RESPONDA em markdown, com até 40 linhas, nestes três títulos:
+
+## 1. Aceito ou não
+Diga se aceita a proposta combinada. Se o consenso atribuiu a você alguma posição que você não tomou, aponte.
+
+## 2. O que ainda contesto
+Lista curta. Inclua a sua posição final sobre: (a) o Avise-me genérico, sem gravar o segmento; (b) a frase de cada metade da porta, por assunto ou por percurso; (c) o provador na página de aprovação, com 6 botões de mundo acima das duas entradas; (d) a pergunta 3 ao Helio, sobre os títulos falarem de um segmento que está Em breve.
+
+## 3. Os 3 erros mais prováveis da proposta
+Os três pontos em que a proposta tem mais chance de estar errada na prática, em ordem. Para cada um: o erro, por que é provável, e como testar barato antes de construir.
+
+FORMATO: frases curtas e listas numeradas. Não elogie. Não ceda só para fechar acordo.
+
+codex
+Vou conferir a proposta com a rodada 2 e o briefing para verificar quais posições o consenso atribuiu ao Astra.
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding UTF8 -LiteralPath 'layout/site-conceito/revisao/BRIEFING.md'" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding UTF8 -LiteralPath 'layout/site-conceito/revisao/secao-5/4-astra-r2.md'" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding UTF8 -LiteralPath 'layout/site-conceito/revisao/secao-5/5-consenso.md'" in C:\Projetos\RedePill
+ succeeded in 103ms:
+. : O arquivo C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 n�o pode ser carregado porque 
+a execu��o de scripts foi desabilitada neste sistema. Para obter mais informa��es, consulte about_Execution_Policies 
+em https://go.microsoft.com/fwlink/?LinkID=135170.
+No linha:1 caractere:3
++ . 'C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_pro ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ErrodeSeguran�a: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+# Briefing da revisão por seção · RedePill, conceito do site
+
+Este arquivo é lido por três tipos de leitor: o subagente Fable da seção, o Astra 6.2 (Codex) e o Gemini (Carbon e Neon).
+Tudo o que você precisa saber está aqui ou nos arquivos listados.
+
+## 1. O que o Helio pediu (29/11/2026)
+
+O Helio é o dono do projeto. Ele aprovou o conceito "Mundos em cápsula" e gostou muito das cápsulas 3D da seção 2.
+Agora quer revisar o site inteiro, seção por seção, para melhorar. Palavras dele:
+
+> "Um conceito que seria interessante seria quando o usuário escolher por exemplo Cabelo o site fica todo na pegada do estilo, conceito, cores, animações, segmentos do cabelo e os outros da mesma forma, com uma única diferença marcante o ELE e ELA."
+
+O pedido tem duas partes:
+1. **Revisão:** o que pode melhorar em cada seção (visual, UX/UI, movimento, 3D, texto, celular, acessibilidade).
+2. **Proposta nova, "site temático por segmento":** quando a pessoa escolhe um segmento, o site inteiro assume o mundo daquele segmento. Ele e Ela passam a ser **uma única diferença marcante**, não mais uma troca completa de paleta.
+
+"Segmento" aqui é o mesmo que tratamento ou pilar: Cabelo, Vida sexual, Sono e mente, Energia e hormônios, Peso.
+
+## 2. O que existe hoje
+
+- **RedePill** (nome provisório): assinatura brasileira de telemedicina. Linhas Ele e Ela. Cinco segmentos.
+- **Direção de arte "Mundos em cápsula":** cada segmento é um mundo em miniatura dentro de uma cápsula-terrário (metade de cerâmica branca, metade de vidro, anel de metal na emenda). A cápsula mostra o que a pessoa quer de volta, nunca remédio.
+- **Página de conceito e aprovação:** `layout/site-conceito/index.html`. Cada uma das 8 seções tem um quadro de conceito (imagem do Gemini Neon) e um palco "Ao vivo" com a interação funcionando.
+- **Seção 2 em 3D de estúdio:** outro agente (Antigravity) trocou as cápsulas da seção 2 por vídeos 3D fotorrealistas que abrem e fecham. Leia `layout/site-conceito/COORDENACAO-3D.md`. O Helio citou essa seção como exemplo do nível que ele quer.
+
+| Segmento | Mundo dentro da cápsula | Cor do mundo | Situação |
+|---|---|---|---|
+| Cabelo | Campo de capim alto ao vento, pente como ponte | Verde `#2DBE60` | Disponível |
+| Vida sexual | Coração de vidro que pulsa com luz | Coral `#FF4D6D` | Disponível |
+| Sono e mente | Céu noturno, lua crescente e nuvens | Violeta `#7A5CFF` | Disponível |
+| Energia e hormônios | Nascer do sol sobre morros pequenos | Âmbar `#FFB703` | Em breve |
+| Peso | Fita métrica que vira estrada entre colinas | Turquesa `#12B5A6` | Em breve |
+
+Paleta atual das linhas: Ele azul elétrico `#2340FF` com lima `#C8F031` e tinta `#101114`. Ela ameixa `#4B1D6B` com tangerina `#FF8A3D` e creme `#FFF4E8`. Comum: branco, névoa `#F2F4F7`.
+
+As 8 seções: 1 Topo · 2 Tratamentos · 3 Como funciona · 4 IA e médico · 5 Ele e Ela · 6 Preços · 7 Confiança · 8 Fechamento.
+
+## 3. Rascunho do sistema de temas (hipótese do orquestrador, para ser criticada)
+
+Dois eixos independentes:
+
+- **Mundo** (`data-mundo`): `neutro`, `cabelo`, `vida`, `sono`, `energia`, `peso`.
+- **Linha** (`data-linha`): `ele`, `ela`.
+
+Quando a pessoa escolhe um segmento (atalho do Topo, cartão de Tratamentos, ou chegada por anúncio), o site inteiro entra naquele mundo. O mundo decide cinco coisas:
+
+1. **Cor:** a cor do mundo assume o papel de cor principal nas seções de desejo (topo, tratamentos, chamada final). As seções de confiança (médico, preço, sigilo, rodapé) continuam brancas, com a cor do mundo só em detalhe.
+2. **Peça 3D:** a peça 3D de cada seção ganha os elementos do mundo. Exemplo em Cabelo: capim, pente, vento.
+3. **Movimento:** cada mundo tem uma assinatura de movimento. Cabelo: ondulação de vento. Vida sexual: pulso. Sono e mente: deriva lenta, como respiração. Energia e hormônios: subida, como nascer do sol. Peso: percurso constante, como estrada.
+4. **Texto:** título, dores, exemplos dos passos e dúvidas daquele segmento, dentro das travas da seção 5.
+5. **Persistência:** a escolha vale para a página toda e segue para o funil (ela já responde "O que você quer resolver primeiro?").
+
+Estado `neutro`: ninguém escolheu ainda. Usa as cores da marca e mostra os cinco mundos.
+
+**Ele e Ela, a diferença única.** O Helio quer uma só diferença marcante entre as linhas. Qual? Candidatas:
+- **A.** A metade opaca da cápsula e o par de destaque da interface (Ele: tinta com lima. Ela: creme com tangerina). O mundo mantém a própria cor.
+- **B.** A tipografia (Ele: Archivo estreita, caixa alta, peso 800. Ela: Archivo larga, peso 700, com uma palavra em itálico serifado).
+- **C.** Só foto e texto. Nada muda no visual da interface.
+- **D.** Outra, se você tiver uma melhor.
+
+Cada revisão deve recomendar **uma** candidata para o site todo e mostrar como ela aparece na sua seção.
+
+Pontos em aberto que toda revisão deve considerar:
+- Quem manda na cor principal quando mundo e linha disputam (hoje a linha troca a paleta inteira).
+- Contraste AA do texto sobre as cinco cores de mundo. Âmbar e lima pedem texto em tinta.
+- O mundo não pode ser comunicado só por cor (daltonismo): precisa de nome, ícone ou forma.
+- O que o site temático faz com os segmentos "Em breve" (Energia e hormônios, Peso).
+- Privacidade: o plano diz que pixel de anúncio nunca recebe sintoma nem pilar. Um endereço como `/ele/cabelo` expõe o segmento. Como tematizar sem vazar?
+- Desempenho no 4G: LCP até 2,5 s e pouco JavaScript. Cinco mundos com vídeo 3D não podem carregar de uma vez.
+- Movimento reduzido, teclado, leitor de tela e celular de 390 px.
+- Como a pessoa troca de mundo ou volta ao neutro sem se perder.
+
+## 4. Arquivos para ler
+
+Caminhos a partir da raiz do repositório `C:\Projetos\RedePill`. Troque `N` pelo número da sua seção e `ID` pelo identificador (exemplo: `03-como-funciona`).
+
+| Arquivo | O que é |
+|---|---|
+| `layout/site-conceito/revisao/BRIEFING.md` | Este briefing |
+| `layout/site-conceito/escolhidas/ID.jpg` | Quadro de conceito da seção |
+| `layout/site-conceito/prompts/ID.txt` | Prompt que gerou o quadro (mostra a intenção) |
+| `layout/site-conceito/estilo.txt` | Bloco de estilo comum |
+| `layout/site-conceito/logs/ver/prancha-N-1440-ele.png` e `prancha-N-1440-ela.png` | Captura da seção inteira na página, em Ele e em Ela |
+| `layout/site-conceito/logs/ver/palco-N-1440-ele.png`, `palco-N-1440-ela.png`, `palco-N-390-ele.png` | Captura do palco ao vivo, desktop e celular |
+| `layout/site-conceito/index.html` | Página. Cada seção é `<section class="prancha" id="sN">` |
+| `layout/site-conceito/pagina.css` e `pagina.js` | Estilo e interação. Busque pelos seletores da sua seção em vez de ler tudo |
+| `layout/site-conceito/COORDENACAO-3D.md` | Como a seção 2 virou 3D de estúdio |
+| `layout/site-conceito/escolhidas/r-cabelo.jpg`, `r-vida-sexual.jpg`, `r-sono.jpg`, `r-energia.jpg`, `r-peso.jpg` | As cinco cápsulas-mundo isoladas |
+| `layout/plano/plano-final.md` | Funil, linhas Ele e Ela, direção visual, pendências |
+| `docs/compilado-negocio.md` | Negócio e regulação. Leia 2.3, 4.5, 5.2, 5.3 e 7.3 a 7.6 (use busca pelos títulos, o arquivo tem 1.492 linhas) |
+
+## 5. Travas (valem para qualquer proposta)
+
+- Sem nome, caixa, frasco, caneta ou seringa de remédio (RDC Anvisa 96/2008).
+- Sem corpo sem camisa, músculo ou antes e depois (Res. CFM 2.333/2023).
+- Sem promessa de resultado e sem "consulta grátis" (Res. CFM 2.336/2023).
+- "Consulta online com médico", sem prometer vídeo ou chat.
+- Rosto de médico só como silhueta cinza (na versão final, só foto real).
+- Preços provisórios: Avaliação R$ 79, Mensal R$ 150, Anual 12x R$ 120.
+- Nada de depoimento inventado. Nada de "como você vai ficar".
+- Visual colorido e acessível. Nada de luxo, preto com dourado, serifa editorial como base, bege de laboratório.
+
+## 6. Regras de trabalho
+
+- **Só leitura** em tudo o que já existe. Não edite `index.html`, `pagina.css`, `pagina.js`, `capsulas-3d.*`, `midia/`, prompts ou imagens. Outro agente está trabalhando nesses arquivos.
+- Escreva **somente** dentro de `layout/site-conceito/revisao/secao-N/`.
+- Não gere imagem nem vídeo nesta rodada. Liste o que precisaria ser produzido.
+- Não use ferramenta paga (Higgsfield, Kling). Não faça commit. Não apague nada.
+- Não abra arquivos de credencial (`~/.codex/auth.json`, `~/.gemini/oauth_creds.json`, `~/.gemini/google_accounts.json`).
+
+## 7. O que cada revisão responde
+
+a. **Crítica da seção atual** (quadro de conceito e palco ao vivo): o que funciona e deve ficar, e os problemas em ordem de impacto. Cada problema com evidência (arquivo, linha ou captura) e correção.
+b. **A seção nos mundos:** como ela fica em `neutro` e em cada um dos 5 mundos. Cor e fundo, peça 3D, movimento, título e texto de apoio.
+c. **Ele e Ela:** qual candidata (A, B, C ou D) para o site todo, e como aparece nesta seção.
+d. **Interação:** o passo a passo do movimento, incluindo celular, teclado e movimento reduzido.
+e. **Recursos novos a produzir:** imagens ou vídeos, com descrição curta de cada um.
+f. **Riscos:** regulação, privacidade, desempenho, acessibilidade.
+g. **Sugestões para o sistema de temas** (seção 3 deste briefing): o que mudar na regra geral.
+h. **Até 3 perguntas para o Helio**, só as que travam decisão.
+
+Seja específico. "Melhorar a hierarquia" não serve. "O título compete com a cápsula: reduzir de 96 para 72 px e subir a cápsula 40 px" serve.
+
+## 8. Como escrever
+
+- Português do Brasil, frases curtas, palavras do dia a dia. O Helio tem TDAH: ele lê tabelas e listas numeradas, não parágrafos longos.
+- Termo técnico, se inevitável, vem explicado em poucas palavras na primeira vez.
+- Listas com no máximo 5 itens por grupo. Se houver mais, agrupe.
+- Afirmação sobre a página atual precisa de evidência. Se você não verificou, diga "não verifiquei".
+
+
+ succeeded in 100ms:
+. : O arquivo C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 n�o pode ser carregado porque 
+a execu��o de scripts foi desabilitada neste sistema. Para obter mais informa��es, consulte about_Execution_Policies 
+em https://go.microsoft.com/fwlink/?LinkID=135170.
+No linha:1 caractere:3
++ . 'C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_pro ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ErrodeSeguran�a: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+## 1. Ponto a ponto
+
+| Ponto da réplica | Concordo ou discordo | Motivo em uma frase | Evidência |
+|---|---|---|---|
+| 3.1 · Foco invisível em Ele | **Discordo** | Fable leu a cor da raiz, mas o palco redefine o foco para lima `#C8F031`, com contorno de 3 px e contraste de **4,91∶1** sobre o azul `#2340FF`. | [Regra local, CSS 339](C:/Projetos/RedePill/layout/site-conceito/pagina.css:339) · [Contorno, CSS 102](C:/Projetos/RedePill/layout/site-conceito/pagina.css:102). Com teclado real, não verifiquei. |
+| 3.2 · Contraste derruba A | Concordo com as contas, discordo da conclusão | A tangerina dá **1,04 a 1,86∶1** e o lima só supera 3∶1 em Sono (**3,32∶1**), mas esse limite se aplica quando a borda ou o preenchimento é necessário para reconhecer o controle. | Cálculo com as cores do briefing. [Critério de contraste para controles, W3C](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html) |
+| 3.3 · A dobra o 3D e vira preto com dourado | Discordo como regra | Cinco clipes virariam dez **se** a cerâmica fosse renderizada em duas cores por mundo, e usar tinta sobre âmbar para leitura não basta para caracterizar a estética de luxo vetada. | [Cinco clipes existentes](C:/Projetos/RedePill/layout/site-conceito/COORDENACAO-3D.md:10) · [Direção de arte, linha 6](C:/Projetos/RedePill/layout/site-conceito/estilo.txt:6) |
+| 3.4 · Blusa mostarda some no âmbar | Concordo em parte | Há áreas de pouca separação, mas a blusa tem luz e sombra e o palco capturado usa fundo creme. | [Captura Ela](C:/Projetos/RedePill/layout/site-conceito/logs/ver/palco-5-1440-ela.png). Contra `#FFB703`, o pixel da blusa em `(940,570)` dá **1,22∶1** e o de `(900,530)` dá **2,72∶1**. |
+| 3.5 · Tipografia prevista está ausente | Concordo, com precisão | A base comum é 17 px, Ele usa largura de 105% e o título de Ela vem sem itálico, embora a frase de apoio das **duas** linhas já possa chegar a 18 px ou mais. | [Plano 53–54](C:/Projetos/RedePill/layout/plano/plano-final.md:53) · [Base, CSS 81](C:/Projetos/RedePill/layout/site-conceito/pagina.css:81) · [Apoio, CSS 336](C:/Projetos/RedePill/layout/site-conceito/pagina.css:336) · [Largura, CSS 535](C:/Projetos/RedePill/layout/site-conceito/pagina.css:535) · [HTML 282](C:/Projetos/RedePill/layout/site-conceito/index.html:282) |
+| 3.6 · Maiúsculas no HTML | Concordo | O título de Ele já vem em maiúsculas e com duas quebras forçadas, embora o CSS já aplique caixa alta. | [HTML 270](C:/Projetos/RedePill/layout/site-conceito/index.html:270) · [CSS 535](C:/Projetos/RedePill/layout/site-conceito/pagina.css:535). O efeito na pronúncia do leitor de tela, não verifiquei. |
+| 3.7 · Retrato de IA e computador compartilhado | Concordo com a revisão da imagem e com o risco de persistência | O art. 7º, §3º remete às regras de publicidade médica, e o protótipo já salva a **linha** no navegador, enquanto a escolha do **mundo** só atualiza o disco e seus controles. | [Resolução CFM 2.454/2026](https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2454_2026.pdf) · [Estado salvo, JS 56](C:/Projetos/RedePill/layout/site-conceito/pagina.js:56) · [Mundo, JS 296](C:/Projetos/RedePill/layout/site-conceito/pagina.js:296). A origem dos dois JPGs, não verifiquei. |
+| 4.1 · B ou C | **Concordo com B** | O mesmo título “Preço claro, sem surpresa” permite distinguir as linhas pela letra mesmo quando o assunto e as palavras coincidem. | [Título de Preços, HTML 298](C:/Projetos/RedePill/layout/site-conceito/index.html:298) · [Tipografia prevista no plano](C:/Projetos/RedePill/layout/plano/plano-final.md:53) |
+| 4.2 · Cor cheia nas seções de desejo | Concordo | O topo atual usa cor cheia e o plano pede essa intensidade na abertura, nos pilares e na chamada final. | [CSS 343–346](C:/Projetos/RedePill/layout/site-conceito/pagina.css:343) · [Plano 59](C:/Projetos/RedePill/layout/plano/plano-final.md:59) |
+| 4.3 · Uma pista por metade | Concordo | Uma frase curta pode antecipar o percurso de cada linha, desde que descreva algo que a pessoa encontrará ao entrar. | [Percurso de Ele, plano 66](C:/Projetos/RedePill/layout/plano/plano-final.md:66) · [Percurso de Ela, plano 69](C:/Projetos/RedePill/layout/plano/plano-final.md:69) |
+| 4.4 · “Avise-me” | Discordo para esta versão | “Ver cuidados disponíveis” já oferece um destino útil sem associar um contato ao interesse em Energia ou Peso. | [Regra de privacidade, plano 15](C:/Projetos/RedePill/layout/plano/plano-final.md:15) |
+| 5.1 · Uma base para o neutro | Concordo | Uma porta com a mesma base dá peso igual às escolhas e reserva a mudança de cor para a escolha do mundo. | [Quadro original com duas paletas](C:/Projetos/RedePill/layout/site-conceito/escolhidas/05-ele-ela.jpg) |
+| 5.2 · B sai dos botões | Concordo em parte | Adotaria B **só nos títulos**, mantendo iguais também os rótulos, que precisam ser lidos rapidamente. | [Rótulo atual de 15 px, CSS 333](C:/Projetos/RedePill/layout/site-conceito/pagina.css:333) |
+| 5.3 · Fim dos movimentos em laço | Concordo | A porta pede uma escolha estável e o terrário pode se mover uma vez quando a pessoa explorar um mundo. | [Laço atual de 8 s, CSS 544](C:/Projetos/RedePill/layout/site-conceito/pagina.css:544) |
+
+## 2. Suas posições da rodada 1
+
+1. **Candidata C — ABANDONO.** O nome “Linha Ela” informa onde estou. A candidata B acrescenta o que faltava à minha proposta: a seção continua visualmente reconhecível quando as duas linhas dizem exatamente a mesma coisa. Adotaria base comum de **18 px** para preservar a leitura prevista para Ela e concentrar a diferença gráfica no título.
+2. **Superfície clara como padrão — ABANDONO nas seções de desejo.** O campo cheio dá escala à paisagem do mundo. Reservaria superfícies claras para textos longos e branco para preço, médico e sigilo.
+3. **Só uma pergunta na porta — ABANDONO.** Mantenho uma pergunta comum e acrescento uma pista factual por entrada. Quem está em dúvida ganha um critério para escolher.
+4. **Segmento em breve sem lista de espera — DEFENDO.** A lista exigiria explicar qual aviso será enviado, por quem e como sair. Enquanto o serviço está em preparação, encaminhar aos cuidados abertos resolve a necessidade imediata.
+
+## 3. Posição final para cada questão aberta
+
+| Questão | Minha escolha e motivo | O que me faria mudar |
+|---|---|---|
+| **1. A letra do título muda?** | **Sim. B.** Ele usa Archivo a 75%, peso 800, caixa alta. Ela usa Archivo a 100%, peso 700, com uma palavra em Fraunces itálico. Essa é a única diferença gráfica entre linhas, inclusive em Preços, Como funciona e Dúvidas. O nome da linha continua explícito. | Voltaria a C se, em teste com títulos idênticos e sem foto, B não melhorasse o reconhecimento da linha ou prejudicasse a leitura a 390 px. |
+| **2. Paleta do neutro** | **Uma base só.** Névoa `#F2F4F7`, tinta `#101114` e links azuis `#2340FF`. Os cinco terrários apresentam as cores disponíveis. Nenhuma metade começa selecionada. | Reabriria a decisão se Helio quisesse preservar as duas paletas **como exceção exclusiva da porta**, aceitando ali uma segunda diferença visual. |
+| **3. Fundo dentro do mundo** | **Cor cheia nas seções de desejo.** Tinta `#101114` sobre verde, coral, âmbar e turquesa dá **7,77 / 5,87 / 10,81 / 7,36∶1**. Em Sono, escolho branco sobre `#7052F5`, **4,98∶1**. O terrário conserva o violeta original `#7A5CFF`. | Em Sono, passaria a tinta sobre `#F3F0FF` (**16,83∶1**) se o teste de leitura do apoio a 390 px mostrasse dificuldade recorrente. |
+| **4. Texto da porta** | **Pergunta e uma frase por metade.** “Qual linha você quer conhecer?” Ele: “Veja os cuidados e quanto custam.” Ela: “Veja como o médico escuta a sua história.” Cada frase antecipa a ordem da página. **Não repetiria o título de abertura.** | Tiraria as frases se as pessoas entendessem que só Ele informa preço ou que só Ela oferece escuta, mesmo após ajustar o texto. |
+| **5. Energia e Peso** | **Só o topo e o cartão** recebem a prévia, ambos com “Em breve”. O link **“Ver cuidados disponíveis”** leva aos três segmentos abertos. A prévia não preenche a avaliação. | Adotaria “Avise-me” com data de abertura, responsável pelos avisos, consentimento específico e saída simples. Estenderia o mundo ao site inteiro quando o atendimento abrisse. |
+| **6. Movimento na porta** | **As metades ficam paradas, 50/50.** No celular, duas entradas de igual destaque. Cursor e foco realçam o link sem deslocar a outra opção nem mudar a quebra do título. | Aceitaria 60/40 se um teste com mouse e teclado mostrasse que a expansão ajuda a descobrir o clique e preserva a leitura e a posição dos dois alvos. |
+
+## 4. O que os dois deixaram passar
+
+1. **Energia já aparece escolhida no topo.** O HTML inicia o disco em `energia` e marca o botão como pressionado. Ao ligar esse controle ao novo sistema, a primeira visita poderia parecer uma escolha explícita de um segmento “Em breve”. O estado inicial deve ser neutro, inclusive para o leitor de tela. [HTML 110](C:/Projetos/RedePill/layout/site-conceito/index.html:110) · [HTML 123](C:/Projetos/RedePill/layout/site-conceito/index.html:123)
+2. **A porta precisa de um título navegável.** Hoje as duas manchetes do palco são parágrafos. Na raiz `/`, usaria a pergunta comum como `h1` e daria a cada link um nome curto e distinto. [HTML 270](C:/Projetos/RedePill/layout/site-conceito/index.html:270) · [HTML 282](C:/Projetos/RedePill/layout/site-conceito/index.html:282)
+3. **Mover os retratos para a primeira tela muda sua prioridade de carga.** Hoje ambos usam `loading="lazy"`. Na porta, reservaria suas dimensões e mediria qual imagem determina o tempo de abertura antes de manter esse carregamento adiado. Em 4G, não verifiquei. [HTML 275](C:/Projetos/RedePill/layout/site-conceito/index.html:275) · [HTML 287](C:/Projetos/RedePill/layout/site-conceito/index.html:287) · [Meta de 2,5 s, plano 83](C:/Projetos/RedePill/layout/plano/plano-final.md:83)
+4. **390 px de largura não garantem que tudo caiba sem rolar.** Com fonte ampliada ou tela baixa, as entradas devem crescer em altura e permitir rolagem. Testaria a 320 px e com texto a 200%, usando a frase mais longa de Ela. Esse comportamento, não verifiquei.
+
+ succeeded in 99ms:
+. : O arquivo C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 n�o pode ser carregado porque 
+a execu��o de scripts foi desabilitada neste sistema. Para obter mais informa��es, consulte about_Execution_Policies 
+em https://go.microsoft.com/fwlink/?LinkID=135170.
+No linha:1 caractere:3
++ . 'C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_pro ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ErrodeSeguran�a: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+# Seção 5 · Ele e Ela: consenso Fable e Astra
+
+Base: `1-fable-revisao.md`, `2-astra-r1.md`, `3-fable-replica.md` e `4-astra-r2.md`. O que não fechou está na tabela do fim.
+
+## Resumo
+
+1. **Voto comum: B.** A única diferença de desenho entre Ele e Ela é a **letra do título**. Ele fala em manchete. Ela fala em conversa.
+2. O Astra começou em C (só foto e texto) e passou para B na rodada 2. O Fable começou em B e tirou B dos botões e dos rótulos.
+3. A seção muda de papel: vira **a porta `/`**, com as duas entradas visíveis ao mesmo tempo. Sai do meio de `/ele` e `/ela`.
+4. A cor é sempre do mundo. Sem mundo, vale **uma base neutra só** para as duas linhas.
+5. Um erro do Fable foi corrigido: o foco do teclado em Ele **não** é invisível (`pagina.css` 339).
+
+## a. Crítica da seção atual
+
+**Fica:** os retratos vestidos e comuns; os nomes curtos "Ele" e "Ela"; os alvos de toque de 52 a 60 px (`pagina.css` 524 e 830); o respeito a movimento reduzido (`pagina.js` 266); a composição do quadro, com as duas metades lado a lado.
+
+| # | Problema | Evidência | Correção |
+|---|---|---|---|
+| 1 | A tese "o alternador troca tudo" contradiz o pedido novo | `pagina.js` 33 e 36 | Nova tese: "Um mundo, duas vozes" |
+| 2 | O palco esconde uma das linhas. A pessoa escolhe duas vezes (alternador e botão "Ver linha") | `pagina.css` 527 e 528; `index.html` 263, 272 e 284; `pagina.js` 531 | As duas entradas visíveis. Cada uma é um link só |
+| 3 | A seção não existe nas páginas reais | `plano-final.md` 10 e 65 a 69 | Vira a porta `/`. Nas páginas, só "Trocar para Ela" |
+| 4 | Trocar de linha apaga o mundo. O mundo só mexe no disco do Topo | `pagina.js` 257 e 296 | Linha e mundo independentes. Trocar um preserva o outro |
+| 5 | A cápsula ao vivo parece comprimido e encosta na cabeça no celular | `pagina.css` 137 a 144 e 544; `palco-5-390-ela.png` | Terrário em pé, com mundo visível e 16 px livres em volta do rosto |
+| 6 | A raiz já chega com Ele escolhido, e o Topo com Energia (que está "Em breve") | `pagina.js` 59 e 61; `index.html` 110 e 123 | Estado inicial sem linha e sem mundo |
+| 7 | A letra decidida no plano não está no palco | `plano-final.md` 53; `pagina.css` 81 e 535; `index.html` 10 | Aplicar: é a diferença única |
+| 8 | Título de Ele digitado em maiúsculas; títulos são parágrafos, não cabeçalhos | `index.html` 270 e 282 | Digitar em caixa normal. Na porta, a pergunta comum é o `h1` |
+| 9 | Retratos com fundo colado e rosto pequeno | `r-retrato-ela.jpg`; `palco-5-1440-ele.png` | Recorte com fundo transparente, do peito para cima |
+| 10 | Cortina de tela inteira por 740 ms | `pagina.js` 264 a 276 | Tirar |
+
+**Corrigido no debate:** o Fable apontou foco invisível em Ele. Está errado. O palco troca o foco para lima, contraste 4,91 (`pagina.css` 339). O cuidado vale para o futuro: cada mundo precisa declarar a sua cor de foco.
+
+## b. A seção nos mundos
+
+Regras comuns:
+1. Na primeira visita a porta é sempre neutra. Ela só veste um mundo se a pessoa já escolheu um nesta visita.
+2. O fundo é **igual nas duas metades**. Mudam o título, a frase e a foto.
+3. O terrário é o mesmo para Ele e Ela. Movimento **uma vez**, ao entrar na tela ou ao explorar. Nada em laço.
+4. O mundo aparece por nome e forma (pente, coração, lua, sol, fita), nunca só por cor.
+
+| Estado | Cor e fundo | Peça 3D | Movimento (uma vez) | Título e texto de apoio |
+|---|---|---|---|---|
+| Neutro | Névoa `#F2F4F7`, texto tinta `#101114`, botões azuis `#2340FF` | Imagem parada com os 5 terrários, cada um com o nome | Nenhum | Pergunta comum: "Qual linha você quer conhecer?" · Ele: "CABELO, SONO, VIDA SEXUAL." · Ela: "Sono, desejo, cabelo: a sua *história* inteira." |
+| Cabelo | Verde `#2DBE60`, texto tinta (7,77) | Capim e pente (pôster da seção 2) | Uma onda de vento atravessa o capim | Ele: "CABELO CAINDO? FALE COM UM MÉDICO." · Ela: "Seu cabelo mudou. Vale *conversar*." · "Consulta online com médico." |
+| Vida sexual | Coral `#FF4D6D`, texto tinta (5,87) | Coração de vidro | A luz pulsa uma vez, devagar | Ele: "A LIBIDO CAIU? DÁ PARA FALAR DISSO." · Ela: "O desejo mudou? Dá para *falar* disso." · "Em sigilo, com médico." |
+| Sono e mente | Violeta de fundo `#7052F5`, texto branco (4,98). O terrário mantém `#7A5CFF` | Lua e nuvens | Uma nuvem passa pela lua e para | Ele: "DORME MAL E ACORDA CANSADO?" · Ela: "Noite picada, cabeça *cheia*?" · "Conte como você dorme." |
+| Energia e hormônios | Só prévia: Topo e cartão em âmbar `#FFB703`, texto tinta (10,81). A porta fica neutra | Sol entre morros | O sol sobe até o horizonte | "Energia e hormônios · Em breve" · "Ver cuidados disponíveis" |
+| Peso | Só prévia: Topo e cartão em turquesa `#12B5A6`, texto tinta (7,36). A porta fica neutra | Estrada e fita, sem números nem balança | A luz percorre uma curva | "Cuidado com o peso · Em breve" · "Ver cuidados disponíveis" |
+
+Os títulos são rascunho e passam pela advogada.
+
+## c. Ele e Ela: candidata B, só nos títulos
+
+| | Ele (manchete) | Ela (conversa) |
+|---|---|---|
+| Letra do título | Archivo, largura 75, peso 800, caixa alta | Archivo, largura 100, peso 700, caixa normal, uma palavra em itálico serifado |
+| Rótulos, botões, texto | Iguais nas duas linhas | Iguais nas duas linhas |
+| Texto base | 18 px | 18 px |
+| Cor | Do mundo (ou a base neutra) | Do mundo (ou a base neutra) |
+
+1. **Por que B:** letra não tem cor, então serve nos 5 mundos. Custa zero em 3D. Já está no plano (linha 53). E funciona em seção sem foto: "Preço claro, sem surpresa" fica reconhecível como Ele ou Ela só pela letra.
+2. **Por que não A:** tangerina sobre os mundos dá 1,04 a 1,86; lima passa de 3 só no Sono. O botão se dissolve no fundo. A norma só reprova isso quando a forma é necessária para achar o botão, mas o efeito visual é ruim. E A pede cerâmica em duas cores por mundo: de 5 para 10 vídeos na seção 2.
+3. **Por que não C:** responde "única", mas não "marcante". Sem foto, sobra só o nome no cabeçalho.
+4. **Foto, texto e ordem das seções** mudam por linha porque são conteúdo (dois produtos). Não contam como diferença de desenho.
+5. **Texto base de 18 px para as duas** (proposta do Astra). Tira uma diferença escondida e melhora a leitura de todos. Muda o plano, que previa 16 px em Ele.
+6. **Nome da linha sempre escrito** no cabeçalho ("Linha Ele", "Linha Ela"). No protótipo, "Linha Ela" com o descritor "Consulta online com médico", sem colar "RedePill" em "Ela" até a decisão do nome.
+
+## d. Interação
+
+1. **Chegada em `/`.** Pergunta comum no alto (`h1`). Duas entradas, 50/50, com o mesmo peso. Nenhuma pré-selecionada.
+2. **Cada entrada** é um link inteiro: rótulo, título na voz da linha, uma frase, retrato e botão "Entrar na linha Ele" ou "Entrar na linha Ela".
+3. **Cursor ou foco.** O retrato cresce 3% e o botão ganha realce. As metades **não mudam de largura** (o texto não quebra de novo e o alvo não sai do lugar).
+4. **Clique ou Enter.** Abre `/ele` ou `/ela`. Anúncio cai direto na linha.
+5. **Troca dentro da página.** "Trocar para Ela" no cabeçalho e no rodapé. Preserva o mundo e leva ao bloco equivalente. O terrário fica parado. O título e a foto trocam com fusão de 200 ms.
+6. **Celular.** Margem de 16 px. Duas entradas empilhadas, retrato de 120 px ao lado do texto, botão de 48 px. Em tela baixa, em 320 px ou com letra a 200%, as entradas crescem e a página rola.
+7. **Teclado e leitor de tela.** Tab anda nos dois links, Enter abre. Rota atual com `aria-current="page"`. Ao trocar de mundo, anunciar uma vez "Cabelo selecionado".
+8. **Movimento reduzido ou pausado.** Tudo parado, troca imediata.
+
+Na página de aprovação, o palco vira um **provador**: 6 botões (Neutro e os 5 mundos) acima das duas entradas. O Helio troca o mundo e compara as duas vozes.
+
+## e. Recursos novos a produzir
+
+| Recurso | Descrição | Formato |
+|---|---|---|
+| Retrato Ele | Recorte do peito para cima, fundo transparente | WebP com transparência, 320 e 640 px de largura |
+| Retrato Ela | Igual. Conferir os fios grisalhos nos 5 fundos. Blusa em cor que não suma no âmbar (ponto ainda em debate) | Igual |
+| Composição neutra | Os 5 terrários numa imagem só, com nomes. Parte dos quadros da seção 2. Legível com terrário de 96 px | Imagem parada, um arquivo |
+| Itálico serifado reduzido | Só as letras das palavras em destaque | WOFF2, até 12 KB |
+| Textos | 1 pergunta, 12 títulos, 6 frases de apoio, revisados pela advogada | Arquivo de texto |
+| Prancha de teste | Porta em 390 e 320 px, com foco visível, versão parada e um "Em breve" | Capturas |
+
+## f. Riscos
+
+| Tipo | Risco | Cuidado |
+|---|---|---|
+| Regulação | Título insinuar causa hormonal ou resultado | Advogada revisa. "Consulta online com médico". Sem "testosterona baixa" ou "menopausa" até o parecer |
+| Regulação | Retrato feito por IA em divulgação médica (Res. CFM 2.454/2026, art. 7º, §3º) | Levar à advogada. No site final, foto real com autorização |
+| Privacidade | Mundo em endereço, UTM, pixel, gravação de tela ou nome de arquivo (`cap-vida`) | Só `/ele` e `/ela` no endereço. Mundo guardado só durante a visita. Miniaturas numa imagem comum |
+| Privacidade | Curiosidade tratada como intenção | Só a escolha explícita de um mundo aberto preenche "O que você quer resolver primeiro?" |
+| Desempenho | Dois retratos na primeira tela, hoje com carga adiada (`index.html` 275 e 287) | Reservar dimensões, medir em 4G qual imagem define a abertura. Porta sem vídeo |
+| Acessibilidade | Caixa alta em título longo; itálico fino em 390 px | Caixa alta só em título de até 8 palavras. Testar B em 390 px com títulos iguais e sem foto |
+| Marca | "RedePill" ao lado de "Ela" | Nome trocável. Teste da Malu com mulheres de 40 a 55 anos |
+| Produto | Os dois títulos de hoje falam de pique e de corpo mudando, assunto de "Energia e hormônios", que está "Em breve" | Ver pergunta 3 |
+
+## g. Sugestões para o sistema de temas
+
+1. **Uma cor manda por vez, e nunca é da linha.** Sem mundo: base neutra. Com mundo: cor do mundo.
+2. **Três estados separados:** rota define a linha; escolha explícita define o mundo; um campo próprio diz "disponível" ou "em breve". Na raiz, sem linha.
+3. **Quatro cores por mundo:** cor cheia, superfície clara, texto sobre a cor e foco. Cor cheia nas seções de desejo; superfície clara em texto longo; branco em preço, médico e sigilo.
+4. **Curiosidade não é intenção.** Abrir cápsula ou chegar por anúncio só mostra o tema. Sem contexto confiável, abrir no neutro.
+5. **Todo estado tem saída.** "Ver todos os temas" limpa o mundo e a resposta sugerida do funil. "Em breve" pinta só Topo e cartão e nunca leva a cobrança.
+
+## h. Perguntas para o Helio
+
+1. **Você aceita aposentar as duas paletas de linha** (azul com lima, ameixa com tangerina e creme) e usar uma base neutra só para Ele e Ela? Elas foram aprovadas antes do site temático.
+2. **A seção 5 pode virar a porta `/`** e sair do meio de `/ele` e `/ela`?
+3. **"Energia e hormônios" está "Em breve", mas os dois títulos principais falam disso** ("Sem pique", "É o seu corpo mudando"). O que abre primeiro: mudam os títulos ou muda a data do segmento?
+
+## Divergências que sobraram
+
+| Tema | Fable | Astra | Estado |
+|---|---|---|---|
+| Segmento "Em breve" | "Ver cuidados disponíveis" agora. Mas propõe um "Avise-me" **genérico** ("novos cuidados"), sem gravar o segmento, porque Peso é a dor que mais atrai (`compilado-negocio.md` 2.3) | Só "Ver cuidados disponíveis". Lista de espera exige data, responsável, consentimento e saída | Aberta |
+| Frase de cada metade na porta | Pelos assuntos abertos ("Cabelo, sono, vida sexual") | Pelo percurso ("Veja os cuidados e quanto custam" / "Veja como o médico escuta a sua história") | Aberta. Risco da versão do Astra, dito por ele: parecer que só Ele mostra preço |
+| Blusa mostarda de Ela | Trocar: some no âmbar (1,22 no pior ponto) | Risco parcial: há luz e sombra (2,72 em outro ponto) | Aberta, baixo impacto. Energia nem tematiza o site por enquanto |
+| Candidata A e a trava "preto com dourado" | Tinta com âmbar encosta na trava | Não basta para caracterizar luxo | Sem efeito prático: A foi recusada pelos dois |
+| Paleta só na porta | Uma base neutra | Uma base neutra, mas aceita duas paletas como exceção da porta se o Helio pedir | Depende da pergunta 1 |
+| Provador na página de aprovação | Propõe | Não comentou | A confirmar na rodada 3 |
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "rg -in -C 1 'sem pique|seu corpo mudando' layout/site-conceito/index.html" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Get-Content -Encoding UTF8 -LiteralPath 'layout/plano/plano-final.md' | Select-Object -Skip 62 -First 9" in C:\Projetos\RedePill
+ succeeded in 86ms:
+## 5. Seções das landings
+
+**`/ele`** · "Sem pique, sem sono, sem libido? Fale com um médico."
+Hero → faixa de fatos (CRM · receita digital · sem fidelidade · preço) → pilares (Energia e hormônios · Peso · Sono e cabeça · Vida sexual · Cabelo) → preço → como funciona em 4 passos → quem cuida → o que a gente não faz → sigilo → fundador (Renato) → FAQ → chamada final + rodapé legal.
+
+**`/ela`** · "Não é frescura. É o seu corpo mudando."
+Hero → "Algum destes parece com você?" (calorão, sono picado, libido baixa, peso que mudou, névoa mental, humor) → "Aqui o médico lê a sua história inteira" → como funciona → quem cuida → pilares → preço → o que a gente não promete → sigilo → FAQ → chamada final + rodapé.
+
+**Como funciona (igual nas duas):** 1. Você responde. 2. A IA organiza (não decide nada). 3. O médico avalia em consulta online. 4. Se houver indicação, a receita digital chega no celular.
+
+ exited 1 in 932ms:
+rg : O termo 'rg' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a 
+grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+No linha:2 caractere:1
++ rg -in -C 1 'sem pique|seu corpo mudando' layout/site-conceito/index. ...
++ ~~
+    + CategoryInfo          : ObjectNotFound: (rg:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Select-String -Encoding UTF8 -LiteralPath 'layout/site-conceito/index.html' -Pattern 'sem pique','seu corpo mudando' | Select-Object LineNumber,Line | Format-List" in C:\Projetos\RedePill
+ succeeded in 49ms:
+
+
+LineNumber : 270
+Line       :         <p class="tit-palco ee-titulo-ele">SEM PIQUE,<br>SEM SONO,<br>SEM LIBIDO?</p>
+
+LineNumber : 282
+Line       :         <p class="tit-palco ee-titulo-ela">Não é frescura.<br>É o seu corpo mudando.</p>
+
+
+
+
+codex
+## 1. Aceito ou não
+
+1. **Aceito a proposta com ressalvas.** A porta `/` começa neutra, com duas entradas de igual destaque. A cor vem do mundo escolhido. A diferença gráfica entre Ele e Ela fica nos títulos.
+2. Uma correção de atribuição. Eu só disse que a candidata A dobraria os vídeos **se** a cerâmica fosse produzida em duas cores por mundo. O consenso apresenta esse custo como inevitável. [Minha rodada 2, item 3.3](C:/Projetos/RedePill/layout/site-conceito/revisao/secao-5/4-astra-r2.md)
+
+## 2. O que ainda contesto
+
+1. **Avise-me.** Mesmo sem gravar o segmento, “Avise-me sobre novos cuidados” pode soar como promessa de avisar quando Peso abrir. Nesta versão, mantenho “Ver cuidados disponíveis”. Reabriria a lista com data, responsável, consentimento específico e saída simples.
+2. **Frase de cada metade.** Prefiro o percurso. Os três assuntos abertos são os mesmos nas duas linhas. Ele pode dizer “Veja os cuidados e os preços logo no início”. Ela pode dizer “Comece pelo que você tem sentido”. As frases descrevem por onde cada página começa. [Percursos de Ele e Ela](C:/Projetos/RedePill/layout/plano/plano-final.md:65)
+3. **Provador.** Aceito os seis botões acima das duas entradas na página de aprovação. Neutro vem selecionado. Ao escolher Energia ou Peso, Helio deve ver “Em breve” e as duas entradas ainda neutras, como acontecerá na porta pública.
+4. **Pergunta 3 ao Helio.** Eu a retiraria. “Sem pique” vem junto de sono e libido, dois cuidados abertos. “É o seu corpo mudando” permite várias leituras. Enquanto Energia estiver em breve, ajustaria os títulos para deixar clara a oferta atual. O texto pode seguir o calendário já definido. [Título de Ele](C:/Projetos/RedePill/layout/site-conceito/index.html:270) · [Título de Ela](C:/Projetos/RedePill/layout/site-conceito/index.html:282)
+
+## 3. Os 3 erros mais prováveis da proposta
+
+1. **A pessoa achar que já pode iniciar um cuidado em Energia ou Peso.** Os cinco terrários aparecem juntos na porta neutra. Mostre a prancha por cinco segundos e pergunte “Quais cuidados você poderia começar hoje?”. Registre quantas pessoas incluem um dos dois em breve.
+2. **As frases sugerirem serviços diferentes.** Mencionar preço só em Ele ou escuta só em Ela pode criar essa impressão. Mostre duas versões em papel, uma por assunto e outra por percurso. Pergunte onde a pessoa encontraria preço e avaliação médica. A resposta esperada é “nas duas”.
+3. **A letra distinguir as linhas lado a lado e falhar quando aparece sozinha.** Na página real, a pessoa vê uma linha por vez. Em 390 px, mostre “Preço claro, sem surpresa” sem foto nem rótulo, após apresentar as duas vozes. Compare B com a mesma letra nas duas linhas. Se B dificultar a leitura ou não melhorar o reconhecimento, retiro meu voto nela.
+tokens used
+17.067
+## 1. Aceito ou não
+
+1. **Aceito a proposta com ressalvas.** A porta `/` começa neutra, com duas entradas de igual destaque. A cor vem do mundo escolhido. A diferença gráfica entre Ele e Ela fica nos títulos.
+2. Uma correção de atribuição. Eu só disse que a candidata A dobraria os vídeos **se** a cerâmica fosse produzida em duas cores por mundo. O consenso apresenta esse custo como inevitável. [Minha rodada 2, item 3.3](C:/Projetos/RedePill/layout/site-conceito/revisao/secao-5/4-astra-r2.md)
+
+## 2. O que ainda contesto
+
+1. **Avise-me.** Mesmo sem gravar o segmento, “Avise-me sobre novos cuidados” pode soar como promessa de avisar quando Peso abrir. Nesta versão, mantenho “Ver cuidados disponíveis”. Reabriria a lista com data, responsável, consentimento específico e saída simples.
+2. **Frase de cada metade.** Prefiro o percurso. Os três assuntos abertos são os mesmos nas duas linhas. Ele pode dizer “Veja os cuidados e os preços logo no início”. Ela pode dizer “Comece pelo que você tem sentido”. As frases descrevem por onde cada página começa. [Percursos de Ele e Ela](C:/Projetos/RedePill/layout/plano/plano-final.md:65)
+3. **Provador.** Aceito os seis botões acima das duas entradas na página de aprovação. Neutro vem selecionado. Ao escolher Energia ou Peso, Helio deve ver “Em breve” e as duas entradas ainda neutras, como acontecerá na porta pública.
+4. **Pergunta 3 ao Helio.** Eu a retiraria. “Sem pique” vem junto de sono e libido, dois cuidados abertos. “É o seu corpo mudando” permite várias leituras. Enquanto Energia estiver em breve, ajustaria os títulos para deixar clara a oferta atual. O texto pode seguir o calendário já definido. [Título de Ele](C:/Projetos/RedePill/layout/site-conceito/index.html:270) · [Título de Ela](C:/Projetos/RedePill/layout/site-conceito/index.html:282)
+
+## 3. Os 3 erros mais prováveis da proposta
+
+1. **A pessoa achar que já pode iniciar um cuidado em Energia ou Peso.** Os cinco terrários aparecem juntos na porta neutra. Mostre a prancha por cinco segundos e pergunte “Quais cuidados você poderia começar hoje?”. Registre quantas pessoas incluem um dos dois em breve.
+2. **As frases sugerirem serviços diferentes.** Mencionar preço só em Ele ou escuta só em Ela pode criar essa impressão. Mostre duas versões em papel, uma por assunto e outra por percurso. Pergunte onde a pessoa encontraria preço e avaliação médica. A resposta esperada é “nas duas”.
+3. **A letra distinguir as linhas lado a lado e falhar quando aparece sozinha.** Na página real, a pessoa vê uma linha por vez. Em 390 px, mostre “Preço claro, sem surpresa” sem foto nem rótulo, após apresentar as duas vozes. Compare B com a mesma letra nas duas linhas. Se B dificultar a leitura ou não melhorar o reconhecimento, retiro meu voto nela.

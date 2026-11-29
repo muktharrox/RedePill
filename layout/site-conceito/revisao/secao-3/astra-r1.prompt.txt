@@ -1,0 +1,48 @@
+Você é o revisor Astra da seção 3 · Como funciona (ID 03-como-funciona) do conceito do site RedePill. Responda em português do Brasil.
+
+Trabalho em modo só leitura: não edite, não crie e não apague nenhum arquivo. Sua resposta final (texto em markdown) é o único resultado.
+
+PRIMEIRO leia inteiro o arquivo layout/site-conceito/revisao/BRIEFING.md. Ele traz o pedido do Helio (dono do projeto), o rascunho do sistema de temas "site temático por segmento", as travas legais e as 8 perguntas (a até h) que toda revisão responde.
+
+Depois leia os arquivos desta seção (caminhos a partir da raiz do repositório C:\Projetos\RedePill):
+
+1. layout/site-conceito/index.html, linhas 198 a 220 (a seção <section id="s3">). Vale olhar também o cabeçalho da página (linhas 1 a 100) para entender a troca Ele e Ela e o botão de pausar movimento.
+2. layout/site-conceito/pagina.css: busque os seletores usados na seção 3 (por exemplo .palco-como, .como-cab, .como-nota, .trilho, .tubo, .tubo-luz, .estacoes, .estacao, .domo, .domo-brilho, .est-txt, .viajante, .pilula, .pilula-trilho, .controle, e as variáveis de cor em :root e em [data-tema]). Não precisa ler o arquivo todo.
+3. layout/site-conceito/pagina.js: busque o código que trata a seção 3 (data-trilho, data-caminho, data-viajante, data-tubo-luz, rolagem, teclado, movimento reduzido).
+4. layout/site-conceito/prompts/03-como-funciona.txt (prompt que gerou o quadro de conceito) e layout/site-conceito/estilo.txt.
+5. layout/site-conceito/COORDENACAO-3D.md (como a seção 2 virou 3D de estúdio).
+6. layout/plano/plano-final.md (funil, linhas Ele e Ela, direção visual, pendências).
+7. docs/compilado-negocio.md: só as partes 2.3, 4.5, 5.2, 5.3 e 7.3 a 7.6 (busque pelos títulos; o arquivo tem 1.492 linhas).
+8. Se quiser, veja as imagens: layout/site-conceito/logs/ver/prancha-3-1440-ele.png, prancha-3-1440-ela.png, prancha-3-390-ele.png, teste-como-funciona.png e as cinco cápsulas isoladas layout/site-conceito/escolhidas/r-cabelo.jpg, r-vida-sexual.jpg, r-sono.jpg, r-energia.jpg, r-peso.jpg.
+
+Imagens anexadas a esta mensagem, nesta ordem:
+1. 03-como-funciona.jpg: quadro de conceito da seção (imagem gerada, mostra a intenção).
+2. palco-3-1440-ele.png: captura do palco ao vivo, desktop 1440 px, linha Ele.
+3. palco-3-1440-ela.png: captura do palco ao vivo, desktop 1440 px, linha Ela.
+4. palco-3-390-ele.png: captura do palco ao vivo, celular 390 px, linha Ele.
+
+Sua tarefa: fazer uma revisão independente da seção 3 · Como funciona, respondendo as perguntas a até h da seção 7 do briefing, nesta ordem e com esses rótulos:
+
+a. Crítica da seção atual (quadro de conceito e palco ao vivo): o que funciona e fica, e os problemas em ordem de impacto. Cada problema com evidência (arquivo e linha, ou captura) e correção.
+b. A seção nos mundos: como o Como funciona fica em neutro e em cada um dos 5 mundos (cabelo, vida sexual, sono e mente, energia e hormônios, peso). Cor e fundo, peça 3D, movimento, título e texto de apoio. Use uma tabela.
+c. Ele e Ela: qual candidata (A, B, C ou D) você recomenda para o site todo, e como ela aparece nesta seção.
+d. Interação: o passo a passo do movimento, incluindo celular, teclado e movimento reduzido.
+e. Recursos novos a produzir: imagens ou vídeos, com descrição curta.
+f. Riscos: regulação, privacidade, desempenho, acessibilidade.
+g. Sugestões para o sistema de temas (seção 3 do briefing): o que mudar na regra geral.
+h. Até 3 perguntas para o Helio, só as que travam decisão.
+
+Foco próprio desta seção: são quatro passos (Avaliação, Médico, Receita, Acompanhamento) num trilho de vidro em que a cápsula anda. Considere, dentro das respostas:
+- No quadro de conceito, a cápsula aparece deitada dentro de um tubo. Avalie se isso pode ser lido como remédio e o que fazer.
+- No palco ao vivo há um controle deslizante ("Arraste para ver o caminho"). Avalie como ele convive com a rolagem da página, no desktop e no celular.
+- Como cada mundo redesenha o trilho e a cápsula que anda.
+- Se os exemplos de cada passo mudam por segmento, sem prometer resultado.
+- O texto do plano para os passos é: 1. Você responde. 2. A IA organiza (não decide nada). 3. O médico avalia em consulta online. 4. Se houver indicação, a receita digital chega no celular. Compare com os quatro passos que estão na página e diga qual sequência deve valer.
+
+Regras da resposta:
+- Markdown, até 150 linhas.
+- Frases curtas, tabelas e listas numeradas. Listas com no máximo 5 itens por grupo.
+- Seja específico: medidas em px, cores em hexadecimal, durações em ms, arquivo e linha como evidência.
+- Afirmação sobre a página atual precisa de evidência. Se não verificou, escreva "não verifiquei".
+- Respeite as travas da seção 5 do briefing.
+- Não gere imagem nem vídeo. Só liste o que precisaria ser produzido.

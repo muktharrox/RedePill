@@ -1,0 +1,23 @@
+1536x1024
+layout/site-conceito/escolhidas/03-como-funciona.jpg|layout/site-conceito/escolhidas/r-sono.jpg
+SECTION 3, "Como funciona" (four steps). STATE: world "Sono e mente" chosen. LINE: ELA.
+What this image must prove: the same section in another world keeps the same structure and wording, changes only the colour, the capsule and one caption, and in the ELA line the lettering becomes wide and calm.
+Keep the idea of the first attached image (four glass bell domes in a row, joined by a path), with the changes below.
+
+BACKGROUND: full-bleed light violet #C4B5FF, flat. All text and all lines are dark ink #101114.
+TOP LEFT: a small white pill with a tiny crescent-moon icon and the ink text "SONO E MENTE", and next to it a small ink text link "Ver todos".
+Below it, a large headline in the ELA headline style (WIDE, bold grotesque, sentence case, NOT all caps): "Como funciona".
+TOP RIGHT: a small white rounded note with ink text in two lines: "A assinatura não garante receita." / "Quem decide é o médico."
+MAIN ROW: exactly FOUR stations, evenly spaced, left to right. Each station is a clear glass bell dome standing on a low round white pedestal, with one 3D object inside:
+Station 1: a smartphone showing a checklist of three ticked lines, with no words on its screen.
+Station 2: a small neat stack of white cards. This dome is slightly SMALLER than the others.
+Station 3: a stethoscope beside a blank white ID badge with a grey silhouette. This dome is slightly LARGER than the others.
+Station 4: a single sheet of paper with a few grey placeholder lines and one word printed diagonally in grey: "Exemplo". No QR code, no stamp, no seal.
+THE RAIL: below the pedestals runs one thin open rail drawn as a solid ink line, 3 pixels thick, from station 1 to station 3. From station 3 to station 4 the rail is DASHED, and over the dashed part sits a small white pill tag with the ink text "Se houver indicação".
+THE TRAVELLER: one capsule terrarium, STANDING UPRIGHT on the rail right in front of station 3, clearly visible, about as tall as a pedestal: white ceramic lower half, glass dome with a crescent moon, soft clouds and tiny stars over dark hills inside, with a faint violet glow. It is in the open air, NOT inside any tube or pipe. There is no glass tube anywhere in the image.
+UNDER EACH STATION, a big ink number and a short title in WIDE bold sentence case, then one small caption in regular sentence case:
+"1" "Você responde" caption "Você conta como andam o seu sono e a sua cabeça."
+"2" "A IA organiza" caption "Organiza suas respostas para o médico. Não decide nada."
+"3" "Consulta online com médico" caption "Um médico com CRM avalia o seu caso."
+"4" "Receita, se houver indicação" caption "O médico também pode pedir exames."
+BOTTOM CENTRE: one pill button filled ink #101114 with white text "Começar avaliação".

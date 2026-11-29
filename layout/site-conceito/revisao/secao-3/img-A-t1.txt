@@ -1,0 +1,2 @@
+Todos os textos saíram completos e com os acentos certos. As quatro cúpulas, a cápsula em pé e o trecho tracejado até a receita aparecem no [PNG de 1536 × 1024](C:/Projetos/RedePill/layout/site-conceito/revisao/secao-3/img-A-t1.png).  
+O fundo varia de tom e foge do `#9BE8B4`. As estações têm espaçamento desigual, a cápsula ficou alta demais e o trilho tem cerca de 5 px e passa atrás dos pedestais, acima da base da cápsula.

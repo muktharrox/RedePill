@@ -1,0 +1,37 @@
+Você é avaliador externo do conceito do site RedePill. Avalie a proposta para a SEÇÃO 5 · ELE E ELA. Responda em português do Brasil.
+
+REGRAS DE FERRAMENTA: use só a ferramenta de leitura de arquivo; não use terminal, não liste pastas, não crie nem edite arquivos. Escreva a resposta inteira como texto, em markdown.
+
+LEIA estes arquivos, um por um, pelo caminho exato (a partir da raiz do projeto):
+1. layout/site-conceito/revisao/BRIEFING.md (pedido do dono do projeto, o Helio; rascunho do sistema de temas; candidatas A, B, C e D para a diferença entre Ele e Ela; travas legais)
+2. layout/site-conceito/revisao/secao-5/5-consenso.md (proposta combinada dos revisores Fable e Astra, com as divergências que sobraram)
+3. layout/site-conceito/revisao/secao-5/6-astra-r3.md (ratificação do Astra e os erros mais prováveis segundo ele)
+4. layout/site-conceito/escolhidas/05-ele-ela.jpg (quadro de conceito da seção)
+5. layout/site-conceito/logs/ver/palco-5-1440-ele.png (palco ao vivo, desktop, linha Ele)
+6. layout/site-conceito/logs/ver/palco-5-1440-ela.png (palco ao vivo, desktop, linha Ela)
+7. layout/site-conceito/logs/ver/palco-5-390-ele.png (palco ao vivo, celular de 390 px, linha Ele)
+Se quiser conferir uma evidência, pode ler também: layout/site-conceito/index.html, layout/site-conceito/pagina.css, layout/site-conceito/pagina.js e layout/plano/plano-final.md.
+
+CONTEXTO CURTO: hoje o alternador Ele e Ela troca cor, fonte e foto da página inteira. O Helio quer um site temático por segmento (Cabelo, Vida sexual, Sono e mente, Energia e hormônios, Peso), em que a cor passa a ser do mundo escolhido, e Ele e Ela passam a ser uma única diferença marcante.
+
+RESPONDA, com até 120 linhas, nestes seis títulos:
+
+## 1. Notas
+Nota de 0 a 10, com uma linha de motivo para cada, em tabela: clareza, originalidade, viabilidade técnica, acessibilidade, conformidade com as travas.
+
+## 2. As 5 melhorias de maior impacto
+Em ordem, da maior para a menor. Cada uma específica: o que mudar, onde, com medida ou exemplo.
+
+## 3. O que cortar
+O que a proposta tem de sobra ou de arriscado e deve sair.
+
+## 4. Voto na candidata Ele e Ela
+Vote em A, B, C ou D para o site todo, com motivo. Se votar D, descreva a sua alternativa em até 4 linhas. Diga se a diferença escolhida é marcante o bastante para o Helio perceber ao trocar de linha, e como ela aparece numa seção sem foto, como Preços.
+
+## 5. Riscos que ninguém citou
+Regulação, privacidade, desempenho, acessibilidade, marca ou produção. Só os que não aparecem no consenso nem na ratificação.
+
+## 6. Onde você discorda dos mundos
+Para o estado neutro e para cada um dos 5 mundos, diga onde discorda de como a seção fica (cor e fundo, peça 3D, movimento, título e texto de apoio). Se concorda, diga só: concordo.
+
+FORMATO: frases curtas, tabelas e listas numeradas, sem jargão. Seja crítico: não elogie por educação. Dê a sua opinião própria, mesmo que contrarie os dois revisores.

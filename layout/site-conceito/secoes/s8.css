@@ -1,0 +1,52 @@
+/* Seção 8 · Fechamento · dono: agente da seção 8.
+   Código antigo, só separado de pagina.css. Ainda usa tokens LEGADO (--marca, --acento...)
+   e seletores sem #s8. Ao reescrever: comece todo seletor por #s8 e use os tokens do contrato. */
+
+.faixa-final { --foco: var(--acento); }
+.medalhao { background: linear-gradient(180deg, var(--a) 12%, var(--b) 88%); }
+
+.palco-fim { background: #fff; color: var(--tinta); padding: clamp(24px, 4vw, 56px); }
+.duvidas { display: grid; grid-template-columns: minmax(0, 0.6fr) minmax(0, 1.4fr); gap: 24px 48px; align-items: start; }
+.sanfona { border-top: 1.5px solid #E1E4EA; }
+.sf-item { border-bottom: 1.5px solid #E1E4EA; }
+.sf-botao {
+  width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; text-align: left;
+  min-height: 68px; padding: 10px 4px; font-size: clamp(18px, 1.6vw, 21px); font-weight: 700; letter-spacing: -0.01em;
+}
+.sf-ic { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: #EEF0F4; transition: transform var(--t-medio) var(--saida), background-color var(--t-medio); }
+.sf-botao[aria-expanded="true"] .sf-ic { transform: rotate(45deg); background: var(--acento); }
+.sf-painel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows var(--t-medio) var(--saida); }
+.sf-painel > div { overflow: hidden; }
+.sf-painel p { padding: 0 56px 22px 4px; font-size: 18px; color: #474C58; opacity: 0; transform: translateY(-6px); transition: opacity var(--t-medio) var(--saida), transform var(--t-medio) var(--saida); }
+.sf-item.aberto .sf-painel { grid-template-rows: 1fr; }
+.sf-item.aberto .sf-painel p { opacity: 1; transform: none; }
+.faixa-final {
+  position: relative; margin-top: clamp(32px, 4vw, 56px); border-radius: 24px; overflow: clip;
+  background: var(--marca); color: #fff;
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 24px;
+  padding: clamp(28px, 4vw, 56px); min-height: 360px;
+}
+.faixa-texto .tit-palco { font-size: clamp(36px, 4vw, 58px); }
+.faixa-texto .frase-palco { margin-top: 12px; color: rgba(255, 255, 255, 0.9); }
+.faixa-texto .btn { margin-top: 28px; }
+.orbita { position: relative; height: 290px; }
+.medalhao {
+  position: absolute; left: 50%; top: 50%; width: 108px; height: 108px; margin: -54px 0 0 -54px;
+  border-radius: 50%; overflow: hidden;
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.92), 0 18px 28px -12px rgba(0, 0, 20, 0.55);
+  will-change: transform;
+}
+.medalhao .cap { height: 150%; top: 47%; -webkit-mask-image: none; mask-image: none; }
+.rodape-site { margin-top: 32px; padding-top: 22px; border-top: 1.5px solid #E1E4EA; display: flex; flex-wrap: wrap; gap: 10px 32px; align-items: center; font-size: 16px; color: #474C58; }
+.rodape-marca { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; color: var(--tinta); font-size: 18px; }
+.rodape-marca .pilula-marca { --pw: 26px; }
+
+/* Responsivo e movimento desta seção */
+@media (max-width: 900px) {
+  .duvidas { grid-template-columns: 1fr; }
+  .faixa-final { grid-template-columns: 1fr; }
+  .orbita { height: 260px; }
+}
+@media (max-width: 560px) {
+  .faixa-final { padding: 28px 22px; }
+}

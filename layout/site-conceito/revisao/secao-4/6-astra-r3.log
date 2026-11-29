@@ -1,0 +1,472 @@
+OpenAI Codex v0.171.0-alpha.13.2
+--------
+workdir: C:\Projetos\RedePill
+model: gpt-6.2-astra
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: high
+reasoning summaries: none
+session id: 01a227e4-89ad-7912-9039-45f61d01cc2e
+--------
+user
+Você é o revisor Astra da seção 4 · IA e médico (ID 04-ia-medico) do conceito do site RedePill. Responda em português do Brasil. Esta é a rodada 3: ratificação.
+
+Trabalho em modo só leitura: não edite, não crie e não apague nenhum arquivo. Sua resposta final (texto em markdown) é o único resultado.
+
+Contexto: você e o revisor Fable fizeram revisões independentes, o Fable replicou, você respondeu na rodada 2, e o Fable escreveu a proposta de consenso.
+
+Leia (caminhos a partir da raiz do repositório C:\Projetos\RedePill):
+
+1. layout/site-conceito/revisao/secao-4/5-consenso.md (a proposta combinada e a tabela de divergências que sobraram).
+2. Se precisar conferir: layout/site-conceito/revisao/BRIEFING.md e layout/site-conceito/revisao/secao-4/4-astra-r2.md (a sua resposta da rodada 2).
+
+Responda em até 40 linhas, em markdown, com estes três blocos:
+
+1. ACEITA OU NÃO. Diga se você aceita o consenso como está. Diga se a sua posição da rodada 2 foi registrada de forma fiel. Se alguma coisa foi atribuída a você de forma errada, aponte a linha.
+2. O QUE AINDA CONTESTA. Lista curta (até 5 itens). Para cada item, o que você mudaria, com texto exato ou medida.
+3. OS 3 ERROS MAIS PROVÁVEIS DA PROPOSTA. Onde ela tem mais chance de dar errado na prática (regulação, privacidade, desempenho, acessibilidade, custo de produção ou entendimento do usuário). Para cada erro: por que é provável e como testar antes de construir.
+
+Regras: frases curtas, sem repetir o consenso, sem elogio. Seja específico. Afirmação sobre a página atual precisa de evidência. Se não verificou, escreva "não verifiquei".
+
+codex
+Vou conferir o consenso, a resposta da rodada 2 e o briefing para distinguir as divergências registradas dos riscos que ainda precisam de teste.
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg -n "''^" "layout/site-conceito/revisao/BRIEFING.md"' in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg -n "''^" "layout/site-conceito/revisao/secao-4/5-consenso.md"' in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'rg -n "''^" "layout/site-conceito/revisao/secao-4/4-astra-r2.md"' in C:\Projetos\RedePill
+ exited 1 in 1000ms:
+. : O arquivo C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 n�o pode ser carregado porque 
+a execu��o de scripts foi desabilitada neste sistema. Para obter mais informa��es, consulte about_Execution_Policies 
+em https://go.microsoft.com/fwlink/?LinkID=135170.
+No linha:1 caractere:3
++ . 'C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_pro ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ErrodeSeguran�a: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+rg : O termo 'rg' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a 
+grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+No linha:2 caractere:1
++ rg -n "^" "layout/site-conceito/revisao/BRIEFING.md"
++ ~~
+    + CategoryInfo          : ObjectNotFound: (rg:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+ exited 1 in 996ms:
+. : O arquivo C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 n�o pode ser carregado porque 
+a execu��o de scripts foi desabilitada neste sistema. Para obter mais informa��es, consulte about_Execution_Policies 
+em https://go.microsoft.com/fwlink/?LinkID=135170.
+No linha:1 caractere:3
++ . 'C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_pro ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ErrodeSeguran�a: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+rg : O termo 'rg' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a 
+grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+No linha:2 caractere:1
++ rg -n "^" "layout/site-conceito/revisao/secao-4/5-consenso.md"
++ ~~
+    + CategoryInfo          : ObjectNotFound: (rg:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+ exited 1 in 992ms:
+. : O arquivo C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 n�o pode ser carregado porque 
+a execu��o de scripts foi desabilitada neste sistema. Para obter mais informa��es, consulte about_Execution_Policies 
+em https://go.microsoft.com/fwlink/?LinkID=135170.
+No linha:1 caractere:3
++ . 'C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_pro ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ErrodeSeguran�a: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+rg : O termo 'rg' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a 
+grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+No linha:2 caractere:1
++ rg -n "^" "layout/site-conceito/revisao/secao-4/4-astra-r2.md"
++ ~~
+    + CategoryInfo          : ObjectNotFound: (rg:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command '$n = 0
+Get-Content -LiteralPath '"'layout/site-conceito/revisao/BRIEFING.md' -Encoding UTF8 | ForEach-Object { "'$n += 1; '"'{0} {1}' -f "'$n, $_ }' in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command '$n = 0
+Get-Content -LiteralPath '"'layout/site-conceito/revisao/secao-4/4-astra-r2.md' -Encoding UTF8 | ForEach-Object { "'$n += 1; '"'{0} {1}' -f "'$n, $_ }' in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command '$n = 0
+Get-Content -LiteralPath '"'layout/site-conceito/revisao/secao-4/5-consenso.md' -Encoding UTF8 | ForEach-Object { "'$n += 1; '"'{0} {1}' -f "'$n, $_ }' in C:\Projetos\RedePill
+ succeeded in 67ms:
+1 # Briefing da revisão por seção · RedePill, conceito do site
+2 
+3 Este arquivo é lido por três tipos de leitor: o subagente Fable da seção, o Astra 6.2 (Codex) e o Gemini (Carbon e Neon).
+4 Tudo o que você precisa saber está aqui ou nos arquivos listados.
+5 
+6 ## 1. O que o Helio pediu (29/11/2026)
+7 
+8 O Helio é o dono do projeto. Ele aprovou o conceito "Mundos em cápsula" e gostou muito das cápsulas 3D da seção 2.
+9 Agora quer revisar o site inteiro, seção por seção, para melhorar. Palavras dele:
+10 
+11 > "Um conceito que seria interessante seria quando o usuário escolher por exemplo Cabelo o site fica todo na pegada do estilo, conceito, cores, animações, segmentos do cabelo e os outros da mesma forma, com uma única diferença marcante o ELE e ELA."
+12 
+13 O pedido tem duas partes:
+14 1. **Revisão:** o que pode melhorar em cada seção (visual, UX/UI, movimento, 3D, texto, celular, acessibilidade).
+15 2. **Proposta nova, "site temático por segmento":** quando a pessoa escolhe um segmento, o site inteiro assume o mundo daquele segmento. Ele e Ela passam a ser **uma única diferença marcante**, não mais uma troca completa de paleta.
+16 
+17 "Segmento" aqui é o mesmo que tratamento ou pilar: Cabelo, Vida sexual, Sono e mente, Energia e hormônios, Peso.
+18 
+19 ## 2. O que existe hoje
+20 
+21 - **RedePill** (nome provisório): assinatura brasileira de telemedicina. Linhas Ele e Ela. Cinco segmentos.
+22 - **Direção de arte "Mundos em cápsula":** cada segmento é um mundo em miniatura dentro de uma cápsula-terrário (metade de cerâmica branca, metade de vidro, anel de metal na emenda). A cápsula mostra o que a pessoa quer de volta, nunca remédio.
+23 - **Página de conceito e aprovação:** `layout/site-conceito/index.html`. Cada uma das 8 seções tem um quadro de conceito (imagem do Gemini Neon) e um palco "Ao vivo" com a interação funcionando.
+24 - **Seção 2 em 3D de estúdio:** outro agente (Antigravity) trocou as cápsulas da seção 2 por vídeos 3D fotorrealistas que abrem e fecham. Leia `layout/site-conceito/COORDENACAO-3D.md`. O Helio citou essa seção como exemplo do nível que ele quer.
+25 
+26 | Segmento | Mundo dentro da cápsula | Cor do mundo | Situação |
+27 |---|---|---|---|
+28 | Cabelo | Campo de capim alto ao vento, pente como ponte | Verde `#2DBE60` | Disponível |
+29 | Vida sexual | Coração de vidro que pulsa com luz | Coral `#FF4D6D` | Disponível |
+30 | Sono e mente | Céu noturno, lua crescente e nuvens | Violeta `#7A5CFF` | Disponível |
+31 | Energia e hormônios | Nascer do sol sobre morros pequenos | Âmbar `#FFB703` | Em breve |
+32 | Peso | Fita métrica que vira estrada entre colinas | Turquesa `#12B5A6` | Em breve |
+33 
+34 Paleta atual das linhas: Ele azul elétrico `#2340FF` com lima `#C8F031` e tinta `#101114`. Ela ameixa `#4B1D6B` com tangerina `#FF8A3D` e creme `#FFF4E8`. Comum: branco, névoa `#F2F4F7`.
+35 
+36 As 8 seções: 1 Topo · 2 Tratamentos · 3 Como funciona · 4 IA e médico · 5 Ele e Ela · 6 Preços · 7 Confiança · 8 Fechamento.
+37 
+38 ## 3. Rascunho do sistema de temas (hipótese do orquestrador, para ser criticada)
+39 
+40 Dois eixos independentes:
+41 
+42 - **Mundo** (`data-mundo`): `neutro`, `cabelo`, `vida`, `sono`, `energia`, `peso`.
+43 - **Linha** (`data-linha`): `ele`, `ela`.
+44 
+45 Quando a pessoa escolhe um segmento (atalho do Topo, cartão de Tratamentos, ou chegada por anúncio), o site inteiro entra naquele mundo. O mundo decide cinco coisas:
+46 
+47 1. **Cor:** a cor do mundo assume o papel de cor principal nas seções de desejo (topo, tratamentos, chamada final). As seções de confiança (médico, preço, sigilo, rodapé) continuam brancas, com a cor do mundo só em detalhe.
+48 2. **Peça 3D:** a peça 3D de cada seção ganha os elementos do mundo. Exemplo em Cabelo: capim, pente, vento.
+49 3. **Movimento:** cada mundo tem uma assinatura de movimento. Cabelo: ondulação de vento. Vida sexual: pulso. Sono e mente: deriva lenta, como respiração. Energia e hormônios: subida, como nascer do sol. Peso: percurso constante, como estrada.
+50 4. **Texto:** título, dores, exemplos dos passos e dúvidas daquele segmento, dentro das travas da seção 5.
+51 5. **Persistência:** a escolha vale para a página toda e segue para o funil (ela já responde "O que você quer resolver primeiro?").
+52 
+53 Estado `neutro`: ninguém escolheu ainda. Usa as cores da marca e mostra os cinco mundos.
+54 
+55 **Ele e Ela, a diferença única.** O Helio quer uma só diferença marcante entre as linhas. Qual? Candidatas:
+56 - **A.** A metade opaca da cápsula e o par de destaque da interface (Ele: tinta com lima. Ela: creme com tangerina). O mundo mantém a própria cor.
+57 - **B.** A tipografia (Ele: Archivo estreita, caixa alta, peso 800. Ela: Archivo larga, peso 700, com uma palavra em itálico serifado).
+58 - **C.** Só foto e texto. Nada muda no visual da interface.
+59 - **D.** Outra, se você tiver uma melhor.
+60 
+61 Cada revisão deve recomendar **uma** candidata para o site todo e mostrar como ela aparece na sua seção.
+62 
+63 Pontos em aberto que toda revisão deve considerar:
+64 - Quem manda na cor principal quando mundo e linha disputam (hoje a linha troca a paleta inteira).
+65 - Contraste AA do texto sobre as cinco cores de mundo. Âmbar e lima pedem texto em tinta.
+66 - O mundo não pode ser comunicado só por cor (daltonismo): precisa de nome, ícone ou forma.
+67 - O que o site temático faz com os segmentos "Em breve" (Energia e hormônios, Peso).
+68 - Privacidade: o plano diz que pixel de anúncio nunca recebe sintoma nem pilar. Um endereço como `/ele/cabelo` expõe o segmento. Como tematizar sem vazar?
+69 - Desempenho no 4G: LCP até 2,5 s e pouco JavaScript. Cinco mundos com vídeo 3D não podem carregar de uma vez.
+70 - Movimento reduzido, teclado, leitor de tela e celular de 390 px.
+71 - Como a pessoa troca de mundo ou volta ao neutro sem se perder.
+72 
+73 ## 4. Arquivos para ler
+74 
+75 Caminhos a partir da raiz do repositório `C:\Projetos\RedePill`. Troque `N` pelo número da sua seção e `ID` pelo identificador (exemplo: `03-como-funciona`).
+76 
+77 | Arquivo | O que é |
+78 |---|---|
+79 | `layout/site-conceito/revisao/BRIEFING.md` | Este briefing |
+80 | `layout/site-conceito/escolhidas/ID.jpg` | Quadro de conceito da seção |
+81 | `layout/site-conceito/prompts/ID.txt` | Prompt que gerou o quadro (mostra a intenção) |
+82 | `layout/site-conceito/estilo.txt` | Bloco de estilo comum |
+83 | `layout/site-conceito/logs/ver/prancha-N-1440-ele.png` e `prancha-N-1440-ela.png` | Captura da seção inteira na página, em Ele e em Ela |
+84 | `layout/site-conceito/logs/ver/palco-N-1440-ele.png`, `palco-N-1440-ela.png`, `palco-N-390-ele.png` | Captura do palco ao vivo, desktop e celular |
+85 | `layout/site-conceito/index.html` | Página. Cada seção é `<section class="prancha" id="sN">` |
+86 | `layout/site-conceito/pagina.css` e `pagina.js` | Estilo e interação. Busque pelos seletores da sua seção em vez de ler tudo |
+87 | `layout/site-conceito/COORDENACAO-3D.md` | Como a seção 2 virou 3D de estúdio |
+88 | `layout/site-conceito/escolhidas/r-cabelo.jpg`, `r-vida-sexual.jpg`, `r-sono.jpg`, `r-energia.jpg`, `r-peso.jpg` | As cinco cápsulas-mundo isoladas |
+89 | `layout/plano/plano-final.md` | Funil, linhas Ele e Ela, direção visual, pendências |
+90 | `docs/compilado-negocio.md` | Negócio e regulação. Leia 2.3, 4.5, 5.2, 5.3 e 7.3 a 7.6 (use busca pelos títulos, o arquivo tem 1.492 linhas) |
+91 
+92 ## 5. Travas (valem para qualquer proposta)
+93 
+94 - Sem nome, caixa, frasco, caneta ou seringa de remédio (RDC Anvisa 96/2008).
+95 - Sem corpo sem camisa, músculo ou antes e depois (Res. CFM 2.333/2023).
+96 - Sem promessa de resultado e sem "consulta grátis" (Res. CFM 2.336/2023).
+97 - "Consulta online com médico", sem prometer vídeo ou chat.
+98 - Rosto de médico só como silhueta cinza (na versão final, só foto real).
+99 - Preços provisórios: Avaliação R$ 79, Mensal R$ 150, Anual 12x R$ 120.
+100 - Nada de depoimento inventado. Nada de "como você vai ficar".
+101 - Visual colorido e acessível. Nada de luxo, preto com dourado, serifa editorial como base, bege de laboratório.
+102 
+103 ## 6. Regras de trabalho
+104 
+105 - **Só leitura** em tudo o que já existe. Não edite `index.html`, `pagina.css`, `pagina.js`, `capsulas-3d.*`, `midia/`, prompts ou imagens. Outro agente está trabalhando nesses arquivos.
+106 - Escreva **somente** dentro de `layout/site-conceito/revisao/secao-N/`.
+107 - Não gere imagem nem vídeo nesta rodada. Liste o que precisaria ser produzido.
+108 - Não use ferramenta paga (Higgsfield, Kling). Não faça commit. Não apague nada.
+109 - Não abra arquivos de credencial (`~/.codex/auth.json`, `~/.gemini/oauth_creds.json`, `~/.gemini/google_accounts.json`).
+110 
+111 ## 7. O que cada revisão responde
+112 
+113 a. **Crítica da seção atual** (quadro de conceito e palco ao vivo): o que funciona e deve ficar, e os problemas em ordem de impacto. Cada problema com evidência (arquivo, linha ou captura) e correção.
+114 b. **A seção nos mundos:** como ela fica em `neutro` e em cada um dos 5 mundos. Cor e fundo, peça 3D, movimento, título e texto de apoio.
+115 c. **Ele e Ela:** qual candidata (A, B, C ou D) para o site todo, e como aparece nesta seção.
+116 d. **Interação:** o passo a passo do movimento, incluindo celular, teclado e movimento reduzido.
+117 e. **Recursos novos a produzir:** imagens ou vídeos, com descrição curta de cada um.
+118 f. **Riscos:** regulação, privacidade, desempenho, acessibilidade.
+119 g. **Sugestões para o sistema de temas** (seção 3 deste briefing): o que mudar na regra geral.
+120 h. **Até 3 perguntas para o Helio**, só as que travam decisão.
+121 
+122 Seja específico. "Melhorar a hierarquia" não serve. "O título compete com a cápsula: reduzir de 96 para 72 px e subir a cápsula 40 px" serve.
+123 
+124 ## 8. Como escrever
+125 
+126 - Português do Brasil, frases curtas, palavras do dia a dia. O Helio tem TDAH: ele lê tabelas e listas numeradas, não parágrafos longos.
+127 - Termo técnico, se inevitável, vem explicado em poucas palavras na primeira vez.
+128 - Listas com no máximo 5 itens por grupo. Se houver mais, agrupe.
+129 - Afirmação sobre a página atual precisa de evidência. Se você não verificou, diga "não verifiquei".
+
+ succeeded in 43ms:
+1 ## Parte 1 · As nove divergências
+2 
+3 | # | Tema | Concorda ou discorda | Motivo | Defende ou abandona |
+4 |---|---|---|---|---|
+5 | 1 | Ele e Ela | Discordo | Uma etiqueta pequena demais perde presença, mas “Ele” e “Ela” identificam a linha mesmo para quem só viu uma versão. Largura, caixa e itálico exigem que a pessoa aprenda qual tratamento tipográfico corresponde a cada linha. | **DEFENDO D** |
+6 | 2 | Selo e movimento no crachá | Concordo em retirar o selo. Discordo de mover o médico. | A chegada dos originais ao lado do resumo explica o trabalho do médico. Acender o crachá logo após a passagem pela IA sugere aprovação automática. | **DEFENDO** o crachá imóvel |
+7 | 3 | Número do CRM | Discordo | “Crachá de exemplo” e “CRM/UF” mostram ao Helio onde entra o registro. Os cinco zeros acrescentam aparência de credencial sem identificar ninguém. | **DEFENDO** retirar o número |
+8 | 4 | Texto dos cartões | Concordo | “Assuntos para conversar” parece pauta de consulta. Um campo como “Há quanto tempo?” explica de onde vem a informação, mesmo com a resposta representada por barras. | **ABANDONO** os rótulos vagos |
+9 | 5 | Quantidade de cartões | Discordo | Três cópias em ângulos diferentes já mostram a passagem de dispersão para ordem. Cinco disputam espaço com as legendas em 390 px. | **DEFENDO** três em 1.200 ms |
+10 | 6 | Cor do mundo | Concordo | A luz interna aparece em uma área maior. Um ícone com o nome do mundo no primeiro cartão continua legível quando o aro vira miniatura. | **ABANDONO** a gravação no aro e o reflexo externo como sinais principais |
+11 | 7 | Apoio por mundo | Concordo | A frase deve explicar o destino das respostas. O primeiro cartão já dá contexto suficiente para falar de cabelo, sono ou outro tema. | **ABANDONO** o apoio centrado em levar dúvidas |
+12 | 8 | Movimento reduzido | Concordo | Com as três etapas já expostas em uma lista, “Ler as etapas” repete uma ação que a pessoa já pode fazer. | **ABANDONO** o botão |
+13 | 9 | Dois quadros estáticos completos | Concordo | As duas camadas do vidro, os cartões e as legendas em HTML já compõem a cena parada. A mesma montagem pode crescer com o texto no celular. | **ABANDONO** os dois arquivos extras |
+14 
+15 ## Parte 2 · Propostas do Fable
+16 
+17 | Proposta | Decisão | Motivo e aplicação |
+18 |---|---|---|
+19 | Três estações numeradas | **Aceito** | Usaria uma lista ordenada com “1 Suas respostas”, “2 A IA organiza” e “3 O médico decide”. A segunda legenda fica junto ao vidro. Na terceira, originais e resumo ficam ao alcance do médico. |
+20 | Linha sobre o limite da IA | **Aceito com ajuste** | Logo após os direitos, escreveria “A IA não prescreve. É o médico quem conversa com você sobre o diagnóstico e o tratamento.” A frase vale tanto para resumo quanto para sugestões internas. |
+21 | Tabela de contraste e violeta claro | **Aceito com ajuste** | O critério de 4,5:1 vale para texto comum. O violeta claro `#9B85FF` alcança **6,47:1 sobre tinta** e apenas **2,92:1 sobre branco**. Reservaria essa variante para o fundo escuro. |
+22 | Movimento só na luz da cápsula | **Aceito com ajuste** | Um gesto de luz por execução basta para reconhecer o mundo. A trajetória e o tempo de leitura dos cartões devem ser iguais nos cinco mundos. |
+23 | Tipo de seção “bastidor” | **Aceito** | Usaria tinta `#101114` nas duas linhas e em todos os mundos quando o bloco explica como o serviço funciona por dentro. A regra pode valer para um cartão, como o de sigilo, sem escurecer toda a seção de confiança. [Cartão de sigilo](C:/Projetos/RedePill/layout/site-conceito/index.html:378) |
+24 | Dois tokens de cor por mundo | **Aceito** | `--mundo` colore luz e preenchimento. `--mundo-texto` muda conforme o fundo. Para a primeira versão, texto em `#101114` sobre branco resolve os cinco mundos sem exigir cinco novas cores escuras. |
+25 
+26 **Contrastes recalculados** para as cores do briefing. Nenhuma das cinco atinge 4,5:1 sobre branco. [Paleta dos mundos](C:/Projetos/RedePill/layout/site-conceito/revisao/BRIEFING.md:26)
+27 
+28 | Fundo | Cabelo `#2DBE60` | Vida sexual `#FF4D6D` | Sono `#7A5CFF` | Energia `#FFB703` | Peso `#12B5A6` |
+29 |---|---:|---:|---:|---:|---:|
+30 | Tinta `#101114` | 7,77:1 | 5,87:1 | 4,32:1 | 10,81:1 | 7,36:1 |
+31 | Branco `#FFFFFF` | 2,43:1 | 3,21:1 | 4,37:1 | **1,75:1** | 2,57:1 |
+32 
+33 **Correções factuais e limites da evidência**
+34 
+35 | Ponto | O que a fonte sustenta |
+36 |---|---|
+37 | Luz e legenda | O túnel já tem luz radial animada. Ela é discreta nas capturas. Também existe a legenda “Resumo organizado pela IA”, mas ela fica sob a pilha. Falta identificar a ação **no vidro**. [Luz no CSS](C:/Projetos/RedePill/layout/site-conceito/pagina.css:492) · [Duas zonas no HTML](C:/Projetos/RedePill/layout/site-conceito/index.html:238) |
+38 | Altura e fim da animação | Os 730 px da primeira revisão contam só as quatro linhas. Com três intervalos de 12 px, a cena mede **766 px**, como a réplica já corrige. O disparo ocorre a 50% de visibilidade. Se o fim fica fora da tela depende da rolagem. Não verifiquei isso em movimento nem a previsão de 720 px para a seção redesenhada. [Grade](C:/Projetos/RedePill/layout/site-conceito/pagina.css:781) · [Disparo](C:/Projetos/RedePill/layout/site-conceito/pagina.js:411) |
+39 | Contraste do âmbar | Sobre branco, o valor bruto é aproximadamente 1,746:1. Com uma casa decimal, dá **1,7:1**. A tabela do Fable registra 1,8:1. A decisão de uso é a mesma. [Tabela original](C:/Projetos/RedePill/layout/site-conceito/revisao/secao-4/1-fable-revisao.md:42) |
+40 | Energia na abertura | Corrijo também a formulação da minha R1, acolhida na réplica. “Energia” inicia selecionada **no disco e nos atalhos do topo**. A função citada não aplica um mundo à página inteira. [Função](C:/Projetos/RedePill/layout/site-conceito/pagina.js:296) · [Chamada inicial](C:/Projetos/RedePill/layout/site-conceito/pagina.js:649) |
+41 | Lista e crachá | A lista numerada é uma proposta. Hoje a cena usa quatro `div`. O Fable acertou na comparação dos crachás. “Exemplo” aparece na seção 7. Na seção 4, o número vem sem essa indicação. [Cena e crachá da seção 4](C:/Projetos/RedePill/layout/site-conceito/index.html:236) · [Crachá da seção 7](C:/Projetos/RedePill/layout/site-conceito/index.html:366) |
+42 | Escopo e anúncios | Hipóteses, alertas e sugestões são um desenho a validar. O plano da V1 fala em resumo. A captura de cliques por ferramentas de anúncio é um risco a testar. Não verifiquei tráfego de anúncios nem o fluxo real de recusa. [Desenho do copiloto](C:/Projetos/RedePill/docs/compilado-negocio.md:763) · [Ressalva do compilado](C:/Projetos/RedePill/docs/compilado-negocio.md:768) · [Plano da V1 e privacidade](C:/Projetos/RedePill/layout/plano/plano-final.md:13) |
+43 
+44 ## Parte 3 · Posição final nas seis questões
+45 
+46 | # | Questão | Decisão para o conceito |
+47 |---|---|---|
+48 | 1 | B ou D? | **D para o site todo.** Para atender ao “marcante”, usaria uma etiqueta de pelo menos **64 × 32 px**, texto de **18 px**, sempre na mesma posição junto ao rótulo da seção. “Ele” em tinta `#101114` sobre lima `#C8F031`. “Ela” em tinta sobre tangerina `#FF8A3D`. A pessoa reconhece a linha pelo nome em uma única visita. |
+49 | 2 | Demonstrar a recusa? | **Cortar o seletor “Com IA / Sem IA”.** Junto ao direito de recusa, manter apenas **“Como seguir sem IA”**, que abre a explicação “Na avaliação, antes de usar a IA, você pode escolher ‘Seguir sem IA’. Suas respostas vão direto ao médico.” A abertura só explica. A escolha real acontece na avaliação, antes de qualquer envio ao copiloto. Publicar esse texto após verificar o percurso completo. [Fluxo previsto](C:/Projetos/RedePill/docs/compilado-negocio.md:772) |
+50 | 3 | O que acontece no médico? | **O crachá fica imóvel.** Nos últimos **300 ms**, o resumo encosta nele. Uma cópia marcada “Respostas originais” chega por fora do vidro. A legenda “O médico confere o resumo e lê suas respostas” permanece visível. Assim, o movimento mostra a entrega dos dois documentos. No conceito, manter silhueta cinza, “Crachá de exemplo” e “CRM/UF”. [Originais ao lado do resumo](C:/Projetos/RedePill/docs/compilado-negocio.md:850) |
+51 | 4 | Quais cartões e quantos? | **Três**, sob “Exemplo ilustrativo”. No neutro, “Objetivo da consulta”, “Há quanto tempo?” e “Medicamentos em uso”. No mundo escolhido, o primeiro passa a “Objetivo: cabelo”, por exemplo. As respostas são barras fixas, sem dados pessoais. Energia e Peso recebem “Em breve”. A **390 px**, usar três linhas com miniatura e legenda de **16 px**, mirando **260–300 px** de cena e permitindo crescimento com zoom. |
+52 | 5 | Como entram cor e movimento? | **Luz interna por CSS**, ícone de **24 px** e nome do mundo junto ao primeiro cartão. Em **1.200 ms**, Cabelo faz uma ondulação, Vida sexual um pulso suave, Sono uma deriva lenta, Energia uma subida e Peso um percurso uniforme. No neutro, luz branca estável. Com pausa ou movimento reduzido, entram de imediato as três etapas completas, com a luz parada e sem “Repetir”. |
+53 | 6 | “Organiza” é verdadeiro? | **Manter “A IA organiza. O médico decide.”** O verbo descreve uma função comum aos dois escopos. Para o conceito, usar a linha de limite da Parte 2. Antes do uso real, o aviso deve nomear o que estiver ativo. **Só resumo:** “A IA prepara um resumo das suas respostas para o médico conferir.” **Com apoio clínico:** “Além do resumo, a IA apresenta ao médico hipóteses, alertas e sugestões. O médico compara essas informações com suas respostas e decide.” [Plano da V1](C:/Projetos/RedePill/layout/plano/plano-final.md:13) · [Escopo ampliado](C:/Projetos/RedePill/docs/compilado-negocio.md:763) · [Comunicação ao paciente](C:/Projetos/RedePill/docs/compilado-negocio.md:877) |
+
+ succeeded in 53ms:
+1 # Seção 4 · IA e médico: consenso Fable e Astra
+2 
+3 Base: `1-fable-revisao.md`, `2-astra-r1.md`, `3-fable-replica.md` e `4-astra-r2.md`. As divergências que sobraram estão na tabela do fim. Elas não foram resolvidas.
+4 
+5 ## Correções de fato feitas no debate
+6 
+7 | Ponto | Correto |
+8 |---|---|
+9 | Altura da cena no celular | 766 px (4 faixas mais 3 intervalos de 12 px), não 730 px (`pagina.css` 781) |
+10 | Luz do túnel | Já existe uma luz branca discreta (`pagina.css` 492). O que falta é cor, vidro e anel de metal |
+11 | Âmbar sobre branco | 1,75:1 |
+12 | Mundo na abertura | "Energia" nasce marcada só no disco e nos atalhos do Topo (`pagina.js` 649), não na página toda |
+13 | Fim da animação fora da tela no celular | Provável, mas não verificado em movimento |
+14 
+15 ## a. Crítica da seção atual
+16 
+17 **Fica:** o título, os 3 direitos, o fundo escuro, os cartões em HTML animados só com `transform`, a silhueta cinza.
+18 
+19 | # | Problema | Evidência | Correção acordada |
+20 |---|---|---|---|
+21 | 1 | A recusa da IA é prometida, mas não tem caminho. Não diz quando a pessoa escolhe | `index.html` 230 a 233 e 256 | Botão "Como seguir sem IA" ao lado do direito nº 2. Abre o texto: "Na avaliação, antes de usar a IA, você pode escolher 'Seguir sem IA'. Suas respostas vão direto ao médico." |
+22 | 2 | O túnel é uma pílula cinza de 230 × 108 px, longe do quadro | `pagina.css` 485 a 492; `palco-4-1440-ele.png` | Cápsula de vidro de estúdio em 2 camadas, com cerca de 320 × 150 px. Os cartões passam entre as camadas |
+23 | 3 | A animação apaga a explicação: "Suas respostas" termina vazia e a pilha para longe do médico | `pagina.js` 379 a 395; capturas 1440 | Originais ficam na entrada. Cópias atravessam o vidro. O resumo encosta no crachá |
+24 | 4 | No celular a cena tem 766 px e o médico chega tarde | `pagina.css` 781; `palco-4-390-ele.png` | 3 linhas, miniatura à esquerda e legenda à direita, de 260 a 300 px, crescendo com o zoom |
+25 | 5 | Falta dizer o limite da IA | `index.html` 231 a 233; Res. CFM 2.454/2026, art. 5º, §2º | Linha depois dos direitos (texto na letra d) |
+26 | 6 | A etapa da IA não tem legenda no vidro. A cena não é lista | `index.html` 236 a 248 | Lista ordenada: "1 Suas respostas", "2 A IA organiza", "3 O médico decide" |
+27 | 7 | Título quebra em "A IA organiza. O / médico decide." | 3 capturas; `pagina.css` 334 | Uma frase por linha. Vira `h2` |
+28 | 8 | Crachá sem marca de exemplo, com número que parece registro | `index.html` 241 a 246 contra 366 | Silhueta cinza, etiqueta "Exemplo" e "CRM/UF" no lugar de "CRM-SC 00000". Sem selo. Repetir o ajuste na seção 7 |
+29 | 9 | "Seus dados nunca vão para anúncios" é largo demais | `index.html` 233; compilado 6.6 | "Suas respostas e o tema escolhido não são enviados a plataformas de anúncios." Publicar só depois de verificar |
+30 | 10 | Botão Repetir colado na zona e, no celular, longe do início | `palco-4-1440-ele.png`; `palco-4-390-ele.png` | "Repetir demonstração" numa linha de controles acima da cena |
+31 
+32 **Desktop:** como no quadro. Coluna de 40% com rótulo, título e direitos. Coluna de 60% com a cena.
+33 
+34 ## b. A seção nos mundos
+35 
+36 Regra: **tinta `#101114` nos 6 estados e nas 2 linhas.** Título e direitos não mudam. O mundo entra em 4 pontos: luz de dentro da cápsula (tingida por CSS), ícone de 24 px, nome do mundo no primeiro cartão e cor dos vistos.
+37 
+38 | Estado | Cor e fundo | Peça 3D | Movimento (1 gesto de luz por execução, 1.200 ms) | Texto de apoio |
+39 |---|---|---|---|---|
+40 | Neutro | Tinta. Luz branca. Vistos em lima `#C8F031` | Cápsula de vidro vazia, anel de metal | Luz parada | "Você responde. A IA arruma. O médico lê tudo e decide." |
+41 | Cabelo | Luz verde `#2DBE60` (7,8:1). Ícone de pente | A mesma | Uma ondulação, da esquerda para a direita | "Você conta como está o seu cabelo. A IA arruma as respostas. O médico lê tudo e decide." |
+42 | Vida sexual | Luz coral `#FF4D6D` (5,9:1). Ícone de coração | A mesma | Um pulso suave, sem piscar | "Você responde em privado, no seu celular. A IA arruma. O médico lê tudo e decide." |
+43 | Sono e mente | Luz violeta `#7A5CFF`. Texto em `#9B85FF` (6,5:1). Ícone de lua | A mesma | Uma deriva lenta | "Você conta como tem dormido. A IA arruma. O médico lê tudo e decide." |
+44 | Energia e hormônios | Luz âmbar `#FFB703` (10,8:1). Ícone de sol | A mesma | Uma subida, de baixo para cima | "Em breve. Você conta como anda a sua disposição. A IA arruma. O médico lê tudo e decide." |
+45 | Peso | Luz turquesa `#12B5A6` (7,4:1). Ícone de estrada | A mesma | Um percurso em velocidade constante | "Em breve. Você conta a sua história com o peso. A IA arruma. O médico lê tudo e decide." |
+46 
+47 A trajetória e o tempo dos cartões são iguais nos 6 estados. Nenhum arquivo muda por mundo.
+48 
+49 **Cartões de exemplo (acordado)**
+50 
+51 1. Etiqueta "Exemplo ilustrativo" sobre o grupo.
+52 2. Cada cartão mostra o nome de uma pergunta da avaliação. As respostas são barras cinza fixas.
+53 3. Neutro: "Objetivo da consulta", "Há quanto tempo?", "Medicamentos em uso".
+54 4. No mundo, só o primeiro muda: "Objetivo: cabelo". Em Energia e Peso ele leva "Em breve".
+55 5. Fora: resposta, critério clínico, nome de remédio, de doença ou de questionário.
+56 
+57 ## c. Ele e Ela
+58 
+59 **Sem consenso.** Fable vota B (tipografia). Astra vota D (etiqueta com o nome da linha). Ver a tabela de divergências.
+60 
+61 Acordo parcial: nas duas candidatas, vistos, clipe do crachá e faixa dos cartões deixam de seguir a linha e passam a seguir o mundo.
+62 
+63 | Candidata | Como aparece na seção 4 |
+64 |---|---|
+65 | B (Fable) | Ele: "A IA ORGANIZA. / O MÉDICO DECIDE.", Archivo estreita, peso 800, caixa alta. Ela: "A IA organiza. / O médico *decide*.", Archivo normal, peso 700, "decide" em itálico serifado |
+66 | D (Astra) | Etiqueta de 64 × 32 px, texto de 18 px, ao lado de "TECNOLOGIA COM REGRA". "Ele" em tinta sobre lima `#C8F031`. "Ela" em tinta sobre tangerina `#FF8A3D` |
+67 
+68 ## d. Interação
+69 
+70 **Sequência**
+71 
+72 1. Ao chegar, a cena já está completa e legível parada: 3 estações, originais na estação 1, cápsula, crachá.
+73 2. Com 50% da cena na tela, uma vez por visita, as cópias saem em sequência e passam entre as camadas do vidro. A luz faz o gesto do mundo.
+74 3. As cópias saem alinhadas e viram o resumo. Nos últimos 300 ms o resumo encosta no crachá.
+75 4. Uma cópia marcada "Respostas originais" chega ao crachá por fora do vidro.
+76 5. Fica visível a legenda "O médico confere o resumo e lê suas respostas." O crachá não se mexe e não acende.
+77 
+78 **Textos fixos**
+79 
+80 - Limite da IA, depois dos direitos: "A IA não receita. Diagnóstico e tratamento, só o médico define e comunica a você." (junta a redação dos dois; evita "conversa", que sugere chat)
+81 - Aviso real, no produto, nomeia o que estiver ligado. Só resumo: "A IA prepara um resumo das suas respostas para o médico conferir." Com apoio clínico: "Além do resumo, a IA apresenta ao médico hipóteses, alertas e sugestões. O médico compara com suas respostas e decide."
+82 
+83 **Celular, teclado e movimento reduzido**
+84 
+85 1. Celular: mesmo percurso, de cima para baixo. Ao girar a tela ou trocar de mundo, cancela o voo e monta o quadro final.
+86 2. Teclado: Tab chega em "Como seguir sem IA" e "Repetir demonstração". Enter ou Espaço ativa. Foco de 3 px.
+87 3. Leitor de tela: lê a lista de 3 etapas. As cópias que voam ficam escondidas dele.
+88 4. Movimento reduzido ou pausado: quadro final de imediato, luz parada, sem o botão "Repetir".
+89 5. Alvos de toque de 44 × 44 px. Legendas de 16 px no mínimo.
+90 
+91 **Cortado no debate:** o seletor "Com IA / Sem IA" que mudava o caminho dos cartões (ideia do Fable). Motivo: a pessoa pode achar que já recusou a IA ali, e a comparação visual pode empurrar a escolha de um direito.
+92 
+93 ## e. Recursos novos a produzir
+94 
+95 | Recurso | Descrição | Formato |
+96 |---|---|---|
+97 | Cápsula-túnel | Vidro vazio, duas pontas redondas, anel de metal, sombra de contato, luz interna branca. Fundo `#101114` | 2 camadas (interior e borda da frente, esta com transparência), até 150 KB no total. Uma só arte: no celular vira miniatura |
+98 | 5 ícones de mundo | Pente, coração, lua, sol, estrada | SVG de 24 px. Servem ao site todo |
+99 | Médico real | Nome, a palavra MÉDICO, CRM/UF e foto | Só na versão final |
+100 
+101 Não produzir: vídeo por segmento, quadros estáticos extras, símbolo gravado no aro.
+102 
+103 ## f. Riscos
+104 
+105 | Tipo | Risco | Cuidado |
+106 |---|---|---|
+107 | Regulação | Direitos viram promessa pública sem o fluxo existir | Verificar o percurso sem IA de ponta a ponta antes de publicar |
+108 | Regulação | "Organiza" diz menos do que a IA faz, se a V1 entregar hipóteses e sugestões ao médico | O aviso real nomeia o escopo ligado. Grau de risco informado depois da avaliação documentada (arts. 12 e 13) |
+109 | Regulação | Movimento no médico lido como aprovação automática | Sem selo, sem carimbo, crachá parado |
+110 | Privacidade | Ferramenta de anúncio captura clique e texto de botão. Um toque em "Cabelo" vaza o tema | Bloquear captura automática. Testar as requisições ao trocar de mundo |
+111 | Privacidade | Nome do tema no cartão, à vista de quem olha a tela | Só o nome do mundo já escolhido. Nenhuma resposta |
+112 | Desempenho | Arte pesada | Até 150 KB, carregada perto da seção. Medir em Android no 4G |
+113 | Acessibilidade | Violeta `#7A5CFF` como texto sobre tinta (4,3:1) | `#9B85FF` só sobre tinta. Sobre branco ele dá 2,9:1 |
+114 
+115 Não verificado por nenhum dos dois: teclado real, leitor de tela, 4G, tráfego de anúncios e o atendimento depois da recusa.
+116 
+117 ## g. Sugestões para o sistema de temas
+118 
+119 **Cor e superfície**
+120 
+121 1. Criar o tipo "bastidor": bloco em tinta nas 2 linhas e em todos os mundos, quando explica o serviço por dentro. Pode valer para um cartão só, como o do sigilo na seção 7.
+122 2. Dois tokens por mundo: `--mundo` (luz e preenchimento) e `--mundo-texto` (muda com o fundo). Sobre branco, texto em tinta: nenhuma das 5 cores chega a 4,5:1.
+123 3. O movimento do mundo é um gesto de ambiente. Não muda trajetória nem tempo de leitura do que explica processo, preço ou regra.
+124 
+125 **Texto e escolha**
+126 
+127 1. Título e direitos das seções de confiança têm redação única. O mundo troca só o exemplo e a linha de apoio.
+128 2. Começar em neutro até a pessoa escolher. Trocar Ele e Ela preserva o mundo.
+129 3. Guardar a escolha na memória da aba. Nada de segmento no endereço, em parâmetro ou em identificador de campanha.
+130 4. Separar explorar de contratar: mundo "Em breve" tematiza a página, mas não inicia avaliação nem pagamento.
+131 
+132 ## h. Perguntas para o Helio
+133 
+134 1. No lançamento, quem recebe as respostas de quem escolhe "Seguir sem IA", e em que etapa essa escolha é feita?
+135 2. A primeira versão da IA gera só o resumo, ou também alertas e sugestões para o médico? Isso muda o aviso ao paciente.
+136 3. Cápsula-túnel: imagem de estúdio parada com cartões em HTML (recomendado: leve e com texto por mundo) ou clipe 3D como na seção 2?
+137 
+138 ## Divergências que sobraram
+139 
+140 | # | Tema | Fable | Astra | Estado |
+141 |---|---|---|---|---|
+142 | 1 | Ele e Ela | **B**, tipografia dos títulos. É "marcante" em todo título e não usa cor | **D**, etiqueta "Ele" ou "Ela" de 64 × 32 px. Reconhecível na primeira visita, sem aprender código tipográfico | Aberta. Decisão do site todo |
+143 | 2 | Quantos cartões | 5 no desktop e 3 no celular, em cerca de 1.800 ms. Cinco mostram bagunça virando ordem | 3 sempre, em 1.200 ms. Cinco disputam espaço com as legendas em 390 px | Aberta. O consenso acima usa os 3 nomes do Astra como base |
+144 | 3 | Luz parada no neutro | Aceita, mas preferia uma respiração lenta para a cápsula não parecer desligada | Luz branca estável | Fable cedeu. Registrar para teste visual |
+145 | 4 | Seletor "Com IA / Sem IA" | Autor da ideia. Cedeu pelo risco de confusão | Cortar | Fechada: cortado |
+
+codex
+## 1. ACEITA OU NÃO
+
+**Não aceito como está.** A tabela registra meus dois votos corretamente. Há duas imprecisões no corpo da proposta. A etiqueta virou uma medida fixa, e o texto do crachá foi encurtado.
+
+## 2. O QUE AINDA CONTESTA
+
+1. **Ele/Ela.** Mantenho D. A pessoa consegue identificar a linha mesmo que só veja uma versão. Escrever “etiqueta de **no mínimo** 64 × 32 px, com texto de 18 px”. Foi essa a medida que defendi. [Consenso, linha 66](C:/Projetos/RedePill/layout/site-conceito/revisao/secao-4/5-consenso.md:66) · [Rodada 2, linha 48](C:/Projetos/RedePill/layout/site-conceito/revisao/secao-4/4-astra-r2.md:48)
+2. **Crachá.** Usar o texto completo “Crachá de exemplo”, junto de “CRM/UF”. “Exemplo” sozinho deixa em aberto se a etiqueta se refere ao médico ou à cena inteira. [Consenso, linha 28](C:/Projetos/RedePill/layout/site-conceito/revisao/secao-4/5-consenso.md:28) · [Rodada 2, linha 50](C:/Projetos/RedePill/layout/site-conceito/revisao/secao-4/4-astra-r2.md:50)
+3. **Cartões.** Mantenho três no celular e no desktop. Os 1.200 ms cobrem a sequência inteira, incluindo os 300 ms finais de chegada ao crachá. A tabela registra esse voto e mantém a decisão aberta. [Consenso, linha 143](C:/Projetos/RedePill/layout/site-conceito/revisao/secao-4/5-consenso.md:143)
+
+## 3. OS 3 ERROS MAIS PROVÁVEIS DA PROPOSTA
+
+1. **A pessoa achar que já recusou a IA.** “Como seguir sem IA” contém quase o mesmo texto da escolha real. Antes de construir, mostrar as duas telas em papel. Depois que a pessoa abrir a explicação, perguntar “A IA já foi desativada?” e pedir que indique onde faria a recusa.
+2. **O tema chegar a uma plataforma de anúncios.** Mesmo com endereço neutro, a captura automática pode incluir o texto “Vida sexual” em um evento de clique. Antes de construir a seção, reproduzir esse clique numa página de teste com a configuração de anúncios prevista. Inspecionar o que cada destino recebe, inclusive nomes e códigos do tema.
+3. **“A IA organiza” esconder uma função importante.** Se a versão de lançamento sugerir hipóteses ao médico, a animação do resumo pode fazer a pessoa entender que a IA só arruma respostas. Antes de produzir a arte, percorrer um caso fictício com a equipe clínica. Comparar o que o médico receberia com o que o paciente leria **antes** de autorizar o uso.
+
+Nesta rodada, não verifiquei a página em execução, o tráfego de anúncios nem o atendimento após a recusa.
+tokens used
+16.615
+## 1. ACEITA OU NÃO
+
+**Não aceito como está.** A tabela registra meus dois votos corretamente. Há duas imprecisões no corpo da proposta. A etiqueta virou uma medida fixa, e o texto do crachá foi encurtado.
+
+## 2. O QUE AINDA CONTESTA
+
+1. **Ele/Ela.** Mantenho D. A pessoa consegue identificar a linha mesmo que só veja uma versão. Escrever “etiqueta de **no mínimo** 64 × 32 px, com texto de 18 px”. Foi essa a medida que defendi. [Consenso, linha 66](C:/Projetos/RedePill/layout/site-conceito/revisao/secao-4/5-consenso.md:66) · [Rodada 2, linha 48](C:/Projetos/RedePill/layout/site-conceito/revisao/secao-4/4-astra-r2.md:48)
+2. **Crachá.** Usar o texto completo “Crachá de exemplo”, junto de “CRM/UF”. “Exemplo” sozinho deixa em aberto se a etiqueta se refere ao médico ou à cena inteira. [Consenso, linha 28](C:/Projetos/RedePill/layout/site-conceito/revisao/secao-4/5-consenso.md:28) · [Rodada 2, linha 50](C:/Projetos/RedePill/layout/site-conceito/revisao/secao-4/4-astra-r2.md:50)
+3. **Cartões.** Mantenho três no celular e no desktop. Os 1.200 ms cobrem a sequência inteira, incluindo os 300 ms finais de chegada ao crachá. A tabela registra esse voto e mantém a decisão aberta. [Consenso, linha 143](C:/Projetos/RedePill/layout/site-conceito/revisao/secao-4/5-consenso.md:143)
+
+## 3. OS 3 ERROS MAIS PROVÁVEIS DA PROPOSTA
+
+1. **A pessoa achar que já recusou a IA.** “Como seguir sem IA” contém quase o mesmo texto da escolha real. Antes de construir, mostrar as duas telas em papel. Depois que a pessoa abrir a explicação, perguntar “A IA já foi desativada?” e pedir que indique onde faria a recusa.
+2. **O tema chegar a uma plataforma de anúncios.** Mesmo com endereço neutro, a captura automática pode incluir o texto “Vida sexual” em um evento de clique. Antes de construir a seção, reproduzir esse clique numa página de teste com a configuração de anúncios prevista. Inspecionar o que cada destino recebe, inclusive nomes e códigos do tema.
+3. **“A IA organiza” esconder uma função importante.** Se a versão de lançamento sugerir hipóteses ao médico, a animação do resumo pode fazer a pessoa entender que a IA só arruma respostas. Antes de produzir a arte, percorrer um caso fictício com a equipe clínica. Comparar o que o médico receberia com o que o paciente leria **antes** de autorizar o uso.
+
+Nesta rodada, não verifiquei a página em execução, o tráfego de anúncios nem o atendimento após a recusa.

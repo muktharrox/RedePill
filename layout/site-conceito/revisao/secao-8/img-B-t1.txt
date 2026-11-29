@@ -1,0 +1,2 @@
+**Acertos** — PNG de 1536 × 1024 com todos os textos e acentos corretos, quatro dúvidas com a primeira aberta e uma única cápsula de Sono e mente em pé. [img-B-t1.png](C:/Projetos/RedePill/layout/site-conceito/revisao/secao-8/img-B-t1.png)  
+**Desvios** — A faixa violeta ocupa 52% da altura, tem cantos superiores arredondados e um tom de base ligeiramente diferente de `#5035C6`. A cápsula ocupa cerca de 92% da faixa. O rodapé ocupa 17% da altura e tem divisórias verticais.

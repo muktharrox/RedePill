@@ -1,0 +1,25 @@
+1536x1024
+layout/site-conceito/escolhidas/r-retrato-ele.jpg|layout/site-conceito/escolhidas/r-retrato-ela.jpg|layout/site-conceito/midia/cap-cabelo-fechado.jpg
+SECTION 5, "Ele e Ela", now proposed as the FRONT DOOR of the site (the root page). STATE: always neutral. Desktop view.
+What this image must prove: both lines are visible at the same time with the same weight, each with one button, in one neutral base colour. The only difference between the two cards is the LETTERING of the headline.
+The first two attached images show the two people to use (same faces, same clothes). The third shows the look of the capsule terrariums.
+
+BACKGROUND: full-bleed light mist grey #F2F4F7, flat. All text is dark ink #101114. No blue, no plum, no lime, no tangerine anywhere in the interface.
+TOP LEFT: the ink wordmark "RedePill".
+TOP CENTRE: one large ink headline in bold grotesque, sentence case: "Qual linha você quer conhecer?"
+MAIN: exactly two WHITE rounded cards side by side, same size, same height, same structure, with a thin ink outline.
+LEFT CARD, top to bottom:
+- a small uppercase ink label with wide letter spacing: "PARA ELE"
+- a big headline in the ELE headline style (CONDENSED, extra-bold, ALL CAPS), in two lines: "CABELO, SONO" / "E VIDA SEXUAL."
+- one small support line: "Consulta online com médico. Avaliação por R$ 79."
+- a portrait inside an arch-shaped frame (flat bottom, rounded top) with a plain light grey background: the man from the first reference image, an ordinary Brazilian man in his forties wearing a simple t-shirt, from the chest up, with a light friendly smile.
+- one pill button filled ink #101114 with white text: "Entrar na linha Ele"
+RIGHT CARD, top to bottom:
+- a small uppercase ink label with wide letter spacing: "PARA ELA"
+- a big headline in the ELA headline style (WIDE, bold grotesque, sentence case, NOT all caps), in two lines: "Cabelo, sono" / "e vida sexual."
+- the same small support line: "Consulta online com médico. Avaliação por R$ 79."
+- a portrait inside the same arch-shaped frame with the same plain light grey background: the woman from the second reference image, an ordinary Brazilian woman around fifty with some grey hair wearing a simple blouse, from the chest up, with a light friendly smile.
+- one pill button filled ink #101114 with white text: "Entrar na linha Ela"
+BELOW THE TWO CARDS, centred: a row of exactly three small capsule terrariums standing upright, each with its name in small ink text under it: tall grass with a comb, "Cabelo"; a glowing glass heart, "Vida sexual"; a crescent moon with clouds, "Sono e mente".
+Under that row, one small grey line: "Em breve: Energia e hormônios, Peso". And one small underlined ink text link: "Não sabe qual escolher?"
+Everything is still and calm. No toggle switch, no split capsule, no large capsule.

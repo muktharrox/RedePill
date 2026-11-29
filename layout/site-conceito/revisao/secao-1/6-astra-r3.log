@@ -1,0 +1,455 @@
+OpenAI Codex v0.171.0-alpha.13.2
+--------
+workdir: C:\Projetos\RedePill
+model: gpt-6.2-astra
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: high
+reasoning summaries: none
+session id: 01a227e6-6caa-7101-a4b1-62725c18c172
+--------
+user
+Você é o revisor Astra da seção 1 · Topo (ID 01-topo) do conceito do site RedePill. Responda em português do Brasil. Esta é a rodada 3: ratificação.
+
+Trabalho em modo só leitura: não edite, não crie e não apague nenhum arquivo. Sua resposta final (texto em markdown) é o único resultado.
+
+Leia layout/site-conceito/revisao/secao-1/5-consenso.md. É a proposta combinada da seção, escrita pelo Fable depois das duas rodadas, com a tabela das divergências que sobraram.
+
+Se precisar conferir, consulte layout/site-conceito/revisao/BRIEFING.md, layout/site-conceito/revisao/secao-1/4-astra-r2.md (a sua rodada 2) e layout/site-conceito/index.html (linhas 101 a 131).
+
+Responda em até 40 linhas, em markdown, com estas três partes:
+
+1. Aceita ou não aceita. Diga se o consenso representa de forma fiel as suas posições da rodada 2. Aponte qualquer posição sua que foi distorcida, enfraquecida ou omitida.
+
+2. O que você ainda contesta. Para cada ponto: o que está escrito, o que deveria estar e o motivo em uma linha. Inclua as 5 divergências da tabela final, dizendo se mantém a sua posição.
+
+3. Os 3 erros mais prováveis da proposta. Coisas que, se o site for construído assim, têm mais chance de dar errado (com o Helio, com o usuário no celular, com a regulação, com a privacidade ou com o desempenho). Para cada erro: por que é provável e como testar antes de construir.
+
+Regras: frases curtas, sem elogio de cortesia, específico (px, ms, hexadecimal, arquivo e linha). Se não verificou algo, escreva "não verifiquei".
+
+codex
+Vou comparar o consenso com a rodada 2 e conferir no HTML os detalhes que sustentam a ratificação. Farei apenas leituras.
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$n = 0
+Get-Content -LiteralPath '"'layout/site-conceito/index.html' -Encoding UTF8 | ForEach-Object { "'$n++; if ($n -ge 101 -and $n -le 131) { '"'{0,3} {1}' -f "'$n, $_ } }' in C:\Projetos\RedePill
+ succeeded in 57ms:
+101 <section class="prancha" id="s1" data-secao="1">
+102   <div class="palco palco-topo" data-palco="topo">
+103     <div class="topo-texto">
+104       <p class="rotulo">CONSULTA ONLINE COM MÉDICO</p>
+105       <p class="tit-palco topo-titulo">Um médico que acompanha você todo mês</p>
+106       <p class="frase-palco">Avaliação online, receita digital válida e retorno marcado.</p>
+107       <button type="button" class="btn btn-acento" data-exemplo>Começar avaliação</button>
+108     </div>
+109     <div class="topo-visual">
+110       <div class="disco" data-disco data-mundo="energia">
+111         <div class="mundo r-cabelo" data-mundo="cabelo"><div class="cap"><img src="escolhidas/r-cabelo.jpg" width="896" height="1200" loading="lazy" alt="Cápsula com o mundo do cabelo: grama alta, riacho e um pente"></div></div>
+112         <div class="mundo r-vida" data-mundo="vida"><div class="cap"><img src="escolhidas/r-vida-sexual.jpg" width="896" height="1200" loading="lazy" alt="Cápsula com o mundo da vida sexual: um coração de vidro sobre dunas rosadas"></div></div>
+113         <div class="mundo r-sono" data-mundo="sono"><div class="cap"><img src="escolhidas/r-sono.jpg" width="896" height="1200" loading="lazy" alt="Cápsula com o mundo do sono: lua e nuvens"></div></div>
+114         <div class="mundo r-energia ativo" data-mundo="energia"><div class="cap"><img src="escolhidas/r-energia.jpg" width="896" height="1200" loading="lazy" alt="Cápsula com o mundo da energia: sol nascendo sobre colinas"></div></div>
+115         <div class="mundo r-peso" data-mundo="peso"><div class="cap"><img src="escolhidas/r-peso.jpg" width="896" height="1200" loading="lazy" alt="Cápsula com o mundo do peso: estrada sinuosa e fita métrica"></div></div>
+116       </div>
+117       <div class="topo-cartao">
+118         <p class="topo-cartao-t" id="topo-q">O que você quer melhorar?</p>
+119         <div class="chips" role="group" aria-labelledby="topo-q">
+120           <button type="button" class="chip" data-chip="cabelo" aria-pressed="false"><span class="ponto" style="--c:#32B162"></span>Cabelo</button>
+121           <button type="button" class="chip" data-chip="vida" aria-pressed="false"><span class="ponto" style="--c:#FE6365"></span>Vida sexual</button>
+122           <button type="button" class="chip" data-chip="sono" aria-pressed="false"><span class="ponto" style="--c:#7758F3"></span>Sono</button>
+123           <button type="button" class="chip" data-chip="energia" aria-pressed="true"><span class="ponto" style="--c:#FBB302"></span>Energia</button>
+124           <button type="button" class="chip" data-chip="peso" aria-pressed="false"><span class="ponto" style="--c:#1FAAA7"></span>Peso</button>
+125         </div>
+126       </div>
+127     </div>
+128   </div>
+129 </section>
+130 
+131 <!-- 2 TRATAMENTOS -->
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$n = 0
+Get-Content -LiteralPath '"'layout/site-conceito/revisao/BRIEFING.md' -Encoding UTF8 | ForEach-Object { "'$n++; '"'{0,3} {1}' -f "'$n, $_ }' in C:\Projetos\RedePill
+ succeeded in 47ms:
+  1 # Briefing da revisão por seção · RedePill, conceito do site
+  2 
+  3 Este arquivo é lido por três tipos de leitor: o subagente Fable da seção, o Astra 6.2 (Codex) e o Gemini (Carbon e Neon).
+  4 Tudo o que você precisa saber está aqui ou nos arquivos listados.
+  5 
+  6 ## 1. O que o Helio pediu (29/11/2026)
+  7 
+  8 O Helio é o dono do projeto. Ele aprovou o conceito "Mundos em cápsula" e gostou muito das cápsulas 3D da seção 2.
+  9 Agora quer revisar o site inteiro, seção por seção, para melhorar. Palavras dele:
+ 10 
+ 11 > "Um conceito que seria interessante seria quando o usuário escolher por exemplo Cabelo o site fica todo na pegada do estilo, conceito, cores, animações, segmentos do cabelo e os outros da mesma forma, com uma única diferença marcante o ELE e ELA."
+ 12 
+ 13 O pedido tem duas partes:
+ 14 1. **Revisão:** o que pode melhorar em cada seção (visual, UX/UI, movimento, 3D, texto, celular, acessibilidade).
+ 15 2. **Proposta nova, "site temático por segmento":** quando a pessoa escolhe um segmento, o site inteiro assume o mundo daquele segmento. Ele e Ela passam a ser **uma única diferença marcante**, não mais uma troca completa de paleta.
+ 16 
+ 17 "Segmento" aqui é o mesmo que tratamento ou pilar: Cabelo, Vida sexual, Sono e mente, Energia e hormônios, Peso.
+ 18 
+ 19 ## 2. O que existe hoje
+ 20 
+ 21 - **RedePill** (nome provisório): assinatura brasileira de telemedicina. Linhas Ele e Ela. Cinco segmentos.
+ 22 - **Direção de arte "Mundos em cápsula":** cada segmento é um mundo em miniatura dentro de uma cápsula-terrário (metade de cerâmica branca, metade de vidro, anel de metal na emenda). A cápsula mostra o que a pessoa quer de volta, nunca remédio.
+ 23 - **Página de conceito e aprovação:** `layout/site-conceito/index.html`. Cada uma das 8 seções tem um quadro de conceito (imagem do Gemini Neon) e um palco "Ao vivo" com a interação funcionando.
+ 24 - **Seção 2 em 3D de estúdio:** outro agente (Antigravity) trocou as cápsulas da seção 2 por vídeos 3D fotorrealistas que abrem e fecham. Leia `layout/site-conceito/COORDENACAO-3D.md`. O Helio citou essa seção como exemplo do nível que ele quer.
+ 25 
+ 26 | Segmento | Mundo dentro da cápsula | Cor do mundo | Situação |
+ 27 |---|---|---|---|
+ 28 | Cabelo | Campo de capim alto ao vento, pente como ponte | Verde `#2DBE60` | Disponível |
+ 29 | Vida sexual | Coração de vidro que pulsa com luz | Coral `#FF4D6D` | Disponível |
+ 30 | Sono e mente | Céu noturno, lua crescente e nuvens | Violeta `#7A5CFF` | Disponível |
+ 31 | Energia e hormônios | Nascer do sol sobre morros pequenos | Âmbar `#FFB703` | Em breve |
+ 32 | Peso | Fita métrica que vira estrada entre colinas | Turquesa `#12B5A6` | Em breve |
+ 33 
+ 34 Paleta atual das linhas: Ele azul elétrico `#2340FF` com lima `#C8F031` e tinta `#101114`. Ela ameixa `#4B1D6B` com tangerina `#FF8A3D` e creme `#FFF4E8`. Comum: branco, névoa `#F2F4F7`.
+ 35 
+ 36 As 8 seções: 1 Topo · 2 Tratamentos · 3 Como funciona · 4 IA e médico · 5 Ele e Ela · 6 Preços · 7 Confiança · 8 Fechamento.
+ 37 
+ 38 ## 3. Rascunho do sistema de temas (hipótese do orquestrador, para ser criticada)
+ 39 
+ 40 Dois eixos independentes:
+ 41 
+ 42 - **Mundo** (`data-mundo`): `neutro`, `cabelo`, `vida`, `sono`, `energia`, `peso`.
+ 43 - **Linha** (`data-linha`): `ele`, `ela`.
+ 44 
+ 45 Quando a pessoa escolhe um segmento (atalho do Topo, cartão de Tratamentos, ou chegada por anúncio), o site inteiro entra naquele mundo. O mundo decide cinco coisas:
+ 46 
+ 47 1. **Cor:** a cor do mundo assume o papel de cor principal nas seções de desejo (topo, tratamentos, chamada final). As seções de confiança (médico, preço, sigilo, rodapé) continuam brancas, com a cor do mundo só em detalhe.
+ 48 2. **Peça 3D:** a peça 3D de cada seção ganha os elementos do mundo. Exemplo em Cabelo: capim, pente, vento.
+ 49 3. **Movimento:** cada mundo tem uma assinatura de movimento. Cabelo: ondulação de vento. Vida sexual: pulso. Sono e mente: deriva lenta, como respiração. Energia e hormônios: subida, como nascer do sol. Peso: percurso constante, como estrada.
+ 50 4. **Texto:** título, dores, exemplos dos passos e dúvidas daquele segmento, dentro das travas da seção 5.
+ 51 5. **Persistência:** a escolha vale para a página toda e segue para o funil (ela já responde "O que você quer resolver primeiro?").
+ 52 
+ 53 Estado `neutro`: ninguém escolheu ainda. Usa as cores da marca e mostra os cinco mundos.
+ 54 
+ 55 **Ele e Ela, a diferença única.** O Helio quer uma só diferença marcante entre as linhas. Qual? Candidatas:
+ 56 - **A.** A metade opaca da cápsula e o par de destaque da interface (Ele: tinta com lima. Ela: creme com tangerina). O mundo mantém a própria cor.
+ 57 - **B.** A tipografia (Ele: Archivo estreita, caixa alta, peso 800. Ela: Archivo larga, peso 700, com uma palavra em itálico serifado).
+ 58 - **C.** Só foto e texto. Nada muda no visual da interface.
+ 59 - **D.** Outra, se você tiver uma melhor.
+ 60 
+ 61 Cada revisão deve recomendar **uma** candidata para o site todo e mostrar como ela aparece na sua seção.
+ 62 
+ 63 Pontos em aberto que toda revisão deve considerar:
+ 64 - Quem manda na cor principal quando mundo e linha disputam (hoje a linha troca a paleta inteira).
+ 65 - Contraste AA do texto sobre as cinco cores de mundo. Âmbar e lima pedem texto em tinta.
+ 66 - O mundo não pode ser comunicado só por cor (daltonismo): precisa de nome, ícone ou forma.
+ 67 - O que o site temático faz com os segmentos "Em breve" (Energia e hormônios, Peso).
+ 68 - Privacidade: o plano diz que pixel de anúncio nunca recebe sintoma nem pilar. Um endereço como `/ele/cabelo` expõe o segmento. Como tematizar sem vazar?
+ 69 - Desempenho no 4G: LCP até 2,5 s e pouco JavaScript. Cinco mundos com vídeo 3D não podem carregar de uma vez.
+ 70 - Movimento reduzido, teclado, leitor de tela e celular de 390 px.
+ 71 - Como a pessoa troca de mundo ou volta ao neutro sem se perder.
+ 72 
+ 73 ## 4. Arquivos para ler
+ 74 
+ 75 Caminhos a partir da raiz do repositório `C:\Projetos\RedePill`. Troque `N` pelo número da sua seção e `ID` pelo identificador (exemplo: `03-como-funciona`).
+ 76 
+ 77 | Arquivo | O que é |
+ 78 |---|---|
+ 79 | `layout/site-conceito/revisao/BRIEFING.md` | Este briefing |
+ 80 | `layout/site-conceito/escolhidas/ID.jpg` | Quadro de conceito da seção |
+ 81 | `layout/site-conceito/prompts/ID.txt` | Prompt que gerou o quadro (mostra a intenção) |
+ 82 | `layout/site-conceito/estilo.txt` | Bloco de estilo comum |
+ 83 | `layout/site-conceito/logs/ver/prancha-N-1440-ele.png` e `prancha-N-1440-ela.png` | Captura da seção inteira na página, em Ele e em Ela |
+ 84 | `layout/site-conceito/logs/ver/palco-N-1440-ele.png`, `palco-N-1440-ela.png`, `palco-N-390-ele.png` | Captura do palco ao vivo, desktop e celular |
+ 85 | `layout/site-conceito/index.html` | Página. Cada seção é `<section class="prancha" id="sN">` |
+ 86 | `layout/site-conceito/pagina.css` e `pagina.js` | Estilo e interação. Busque pelos seletores da sua seção em vez de ler tudo |
+ 87 | `layout/site-conceito/COORDENACAO-3D.md` | Como a seção 2 virou 3D de estúdio |
+ 88 | `layout/site-conceito/escolhidas/r-cabelo.jpg`, `r-vida-sexual.jpg`, `r-sono.jpg`, `r-energia.jpg`, `r-peso.jpg` | As cinco cápsulas-mundo isoladas |
+ 89 | `layout/plano/plano-final.md` | Funil, linhas Ele e Ela, direção visual, pendências |
+ 90 | `docs/compilado-negocio.md` | Negócio e regulação. Leia 2.3, 4.5, 5.2, 5.3 e 7.3 a 7.6 (use busca pelos títulos, o arquivo tem 1.492 linhas) |
+ 91 
+ 92 ## 5. Travas (valem para qualquer proposta)
+ 93 
+ 94 - Sem nome, caixa, frasco, caneta ou seringa de remédio (RDC Anvisa 96/2008).
+ 95 - Sem corpo sem camisa, músculo ou antes e depois (Res. CFM 2.333/2023).
+ 96 - Sem promessa de resultado e sem "consulta grátis" (Res. CFM 2.336/2023).
+ 97 - "Consulta online com médico", sem prometer vídeo ou chat.
+ 98 - Rosto de médico só como silhueta cinza (na versão final, só foto real).
+ 99 - Preços provisórios: Avaliação R$ 79, Mensal R$ 150, Anual 12x R$ 120.
+100 - Nada de depoimento inventado. Nada de "como você vai ficar".
+101 - Visual colorido e acessível. Nada de luxo, preto com dourado, serifa editorial como base, bege de laboratório.
+102 
+103 ## 6. Regras de trabalho
+104 
+105 - **Só leitura** em tudo o que já existe. Não edite `index.html`, `pagina.css`, `pagina.js`, `capsulas-3d.*`, `midia/`, prompts ou imagens. Outro agente está trabalhando nesses arquivos.
+106 - Escreva **somente** dentro de `layout/site-conceito/revisao/secao-N/`.
+107 - Não gere imagem nem vídeo nesta rodada. Liste o que precisaria ser produzido.
+108 - Não use ferramenta paga (Higgsfield, Kling). Não faça commit. Não apague nada.
+109 - Não abra arquivos de credencial (`~/.codex/auth.json`, `~/.gemini/oauth_creds.json`, `~/.gemini/google_accounts.json`).
+110 
+111 ## 7. O que cada revisão responde
+112 
+113 a. **Crítica da seção atual** (quadro de conceito e palco ao vivo): o que funciona e deve ficar, e os problemas em ordem de impacto. Cada problema com evidência (arquivo, linha ou captura) e correção.
+114 b. **A seção nos mundos:** como ela fica em `neutro` e em cada um dos 5 mundos. Cor e fundo, peça 3D, movimento, título e texto de apoio.
+115 c. **Ele e Ela:** qual candidata (A, B, C ou D) para o site todo, e como aparece nesta seção.
+116 d. **Interação:** o passo a passo do movimento, incluindo celular, teclado e movimento reduzido.
+117 e. **Recursos novos a produzir:** imagens ou vídeos, com descrição curta de cada um.
+118 f. **Riscos:** regulação, privacidade, desempenho, acessibilidade.
+119 g. **Sugestões para o sistema de temas** (seção 3 deste briefing): o que mudar na regra geral.
+120 h. **Até 3 perguntas para o Helio**, só as que travam decisão.
+121 
+122 Seja específico. "Melhorar a hierarquia" não serve. "O título compete com a cápsula: reduzir de 96 para 72 px e subir a cápsula 40 px" serve.
+123 
+124 ## 8. Como escrever
+125 
+126 - Português do Brasil, frases curtas, palavras do dia a dia. O Helio tem TDAH: ele lê tabelas e listas numeradas, não parágrafos longos.
+127 - Termo técnico, se inevitável, vem explicado em poucas palavras na primeira vez.
+128 - Listas com no máximo 5 itens por grupo. Se houver mais, agrupe.
+129 - Afirmação sobre a página atual precisa de evidência. Se você não verificou, diga "não verifiquei".
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$n = 0
+Get-Content -LiteralPath '"'layout/site-conceito/revisao/secao-1/4-astra-r2.md' -Encoding UTF8 | ForEach-Object { "'$n++; '"'{0,3} {1}' -f "'$n, $_ }' in C:\Projetos\RedePill
+ succeeded in 24ms:
+  1 # Astra · Rodada 2 · Seção 1 — Topo
+  2 
+  3 **Mudo meu voto para B, tipografia.** É a diferença entre Ele e Ela que a pessoa consegue perceber enquanto lê qualquer seção. O mundo escolhido passa a comandar a cor. Energia e Peso ficam disponíveis para uma espiada na cápsula, com “Em breve” visível antes do toque.
+  4 
+  5 ## Parte 1 · Os 12 problemas e correções do Fable
+  6 
+  7 | Nº | Parecer | Motivo e correção |
+  8 |---|---|---|
+  9 | 1 | **Concordo.** | Energia já vem marcada no HTML e o JavaScript a seleciona de novo. Abrir no neutro. A ordem dos cinco atalhos já está certa. Faltam as duas etiquetas “Em breve”. `index.html:110–124`, `pagina.js:649` |
+ 10 | 2 | **Concordo com a correção.** | “Só a imagem” é impreciso. Mudam também o estado do disco e o botão marcado. A escolha de um tema disponível deve chegar às oito seções. `pagina.js:296–301` |
+ 11 | 3 | **Concordo.** | No desktop, a cápsula tem cerca de 315 px dentro de um disco de 440 px. Usaria recorte transparente, luz atrás do vidro e altura visível de 480 px, com inclinação de 12°. `palco-1-1440-ele.png`, `pagina.css:352–360` |
+ 12 | 4 | **Concordo com a ordem. Discordo da faixa horizontal.** | O cartão começa em y≈617 **do palco**. A captura mostra a cerâmica coberta e Peso isolado na última linha. Ela não prova que todos os atalhos ficaram fora da tela. Exibiria os cinco com quebra de linha, antes das ações. `palco-1-390-ele.png` |
+ 13 | 5 | **Concordo em parte.** | “Ver preços” e a faixa de fatos aparecem no quadro e somem no palco. Recuperaria o link e os fatos confirmados. Repor os três dizeres literais traria de volta a promessa de cancelamento em um clique. `01-topo.jpg`, `index.html:103–108`, `plano-final.md:23,34,41` |
+ 14 | 6 | **Concordo em retirar “1 clique”.** | O plano prevê dois toques. “Sem fidelidade” descreve uma condição comercial diferente. Usaria essa frase para o anual somente após confirmar as condições. `prompts/01-topo.txt:7`, `plano-final.md:41,66,89` |
+ 15 | 7 | **Concordo em parte.** | “Receita digital quando o médico indicar” resolve a ambiguidade. A correção do Fable ainda promete “retorno marcado” sem esclarecer se a avaliação avulsa o inclui. `index.html:105–106`, `plano-final.md:71,89` |
+ 16 | 8 | **Discordo do diagnóstico.** | Os cinco botões têm nome por extenso ou abreviado. Quatro pontos ficam abaixo de 3:1 sobre branco, mas a escolha já é legível pelo texto. Ícones de 20 px ajudam a reconhecer os mundos. `index.html:119–124`, `pagina.css:375–377` |
+ 17 | 9 | **Concordo.** | Com movimento reduzido, o ponteiro ainda aplica até ±9°. Ao pausar, zerar a rotação imediatamente, inclusive se o ponteiro permanecer sobre a peça. `pagina.js:283–289,302–313`, `pagina.css:360` |
+ 18 | 10 | **Concordo para a landing.** | Os cinco JPEG somam 2,07 MB em disco. As cinco imagens do palco têm carga adiada, mas a abertura já referencia os mesmos arquivos. Isso não mede o tráfego. Na landing, priorizar a imagem neutra, mirar 70 KB e carregar a escolhida sob demanda. `index.html:77–82,111–115` |
+ 19 | 11 | **Concordo com “Sono e mente”. Discordo do veto a “hormônios”.** | O plano pede parecer sobre citar “testosterona baixa” e “menopausa”. O próprio plano usa “Energia e hormônios”. Adotaria o nome completo no Topo e em Tratamentos, com “Em breve”. `index.html:122–123,166,178`, `plano-final.md:66,90` |
+ 20 | 12 | **Concordo com o aviso.** | O botão já informa se está pressionado. Falta comunicar o efeito no restante do site. Reutilizar a região de aviso existente para dizer uma vez “Página atualizada para Cabelo”, mantendo o foco. `pagina.js:296–301`, `index.html:476` |
+ 21 
+ 22 ## Parte 2 · Onde mantenho ou mudo meu voto
+ 23 
+ 24 | Nº | Discordância | Voto depois da réplica |
+ 25 |---|---|---|
+ 26 | 1 | Ele e Ela | **Abandono D.** O cabeçalho prevê botões de pelo menos 44 px, e não os 36 px citados. Fable também comparou as letras do meu alternador com o fundo do mundo, embora eu tivesse proposto um fundo próprio. O que me convenceu foi o alcance de B. A largura dos títulos distingue as linhas até na seção branca de preços. A Archivo já inclui esse eixo. `pagina.css:197–204`, `index.html:10` |
+ 27 | 2 | Em breve | **Abandono a prévia na página inteira.** Se alguém está em Cabelo e espia Peso, repintar até o fechamento torna ambíguo qual avaliação o botão inicia. A espiada local preserva a escolha anterior. |
+ 28 | 3 | Neutro | **Abandono o leque de cinco peças iguais e o título em forma de pergunta.** A seção seguinte já oferece os cinco mundos, e o cartão do Topo já faz a pergunta. Preservo uma peça principal parada e retiro o carrossel da proposta. `index.html:117–124,132–191` |
+ 29 | 4 | Transição | **Defendo os 180 ms.** O gesto que Fable quer valorizar é a troca do site inteiro. A nova cor em toda a área visível já comunica isso, inclusive para quem escolheu em Tratamentos e está longe da cápsula do Topo. |
+ 30 | 5 | Ilustração no celular | **Abandono o teto de 160 px.** A 240 px há espaço para ler a paisagem dentro do vidro. Os 350 px de sobra estimados pelo Fable dependem das quebras do texto. Deixaria a peça continuar abaixo da dobra. |
+ 31 | 6 | Violeta de Sono | **Defendo `#49329A`.** Os 4,69:1 do Fable valem para branco opaco sobre `#7758F3`. Com o branco a 90% do apoio atual, a combinação proposta cairia para cerca de 4,12:1. Usaria branco opaco sobre violeta escuro, com 9,52:1, e cápsula recortada. `pagina.css:71,350` |
+ 32 | 7 | Chegada por anúncio | **Defendo a entrada neutra em `/ele` ou `/ela`.** Um código opaco ainda identifica o segmento para quem tem a tabela de correspondência. Apagá-lo depois da chegada não desfaz o primeiro pedido ao servidor. A continuidade com o anúncio pode vir do primeiro toque no atalho. `plano-final.md:15,33–36` |
+ 33 
+ 34 ## Parte 3 · Decisões finais para as seis questões abertas
+ 35 
+ 36 | Nº | Questão | Decisão para o conceito |
+ 37 |---|---|---|
+ 38 | 1 | Diferença entre linhas | **B no site inteiro.** Nos títulos, Archivo com largura 75 e peso 800 em Ele, largura 110 e peso 700 em Ela. Caixa normal nas duas. Corpo de 18 px. O alternador conserva os nomes e a marca de seleção. Trocar a linha preserva o mundo. |
+ 39 | 2 | Energia e Peso | **Espiada só na cápsula.** Mostrar “Peso · Em breve” antes e depois do toque. Oferecer “Fechar prévia”. Se Cabelo estava escolhido, manter “Começar avaliação de cabelo”. Se a entrada era neutra, o botão continua levando à escolha de um tema disponível. |
+ 40 | 3 | Composição neutra | **Quarta saída.** Uma cápsula imóvel com três elementos dos mundos disponíveis dentro do mesmo vidro, por exemplo capim na base, coração de vidro e lua ao fundo. Nenhum atalho marcado. Fundo azul `#2340FF` nas duas linhas. Título “Converse com um médico online”. |
+ 41 | 4 | Troca de mundo | Aplicar cor, texto e seleção no toque. Dissolver só a imagem em **180 ms**. Um novo toque interrompe a troca anterior. Com pausa ou movimento reduzido, **0 ms**. “Todos os mundos” restaura o neutro e limpa o objetivo. |
+ 42 | 5 | Celular | **240 px de altura para a ilustração** em 390 px de largura. Ordem de leitura e teclado igual à visual. Título, apoio, cinco atalhos com pelo menos **44 px** de altura, ações e cápsula inteira. |
+ 43 | 6 | Texto dos mundos | **Um padrão por mundo, comum às duas linhas.** Exemplo em Sono e mente: “Como têm sido suas noites?” Apoio: “Conte ao médico como você dorme e como se sente durante o dia.” Manter “Consulta online com médico” no rótulo. O plano permite adaptar exemplos por linha sem presumir sintomas. `plano-final.md:65–71` |
+ 44 
+ 45 ## Parte 4 · Quatro pontos que faltaram nas duas revisões
+ 46 
+ 47 1. **Dar ao paciente que volta uma entrada própria.** O quadro inclui “Entrar”. O cabeçalho da página de aprovação tem controles de revisão, e o palco oferece “Começar avaliação”. Na landing, restaurar “Entrar” em ambas as linhas, de qualquer mundo, com destino à área do paciente. `01-topo.jpg`, `index.html:47–65,103–107`, `plano-final.md:41`
+ 48 2. **Separar abrir a cápsula de aplicar o mundo.** Em Tratamentos, o clique já abre ou recolhe a descrição. Atribuir a troca global ao mesmo clique faria até o gesto de fechar alterar o site. Manter o primeiro toque para ler e oferecer “Ver mundo Cabelo” no painel aberto. `pagina.js:18–21,317–321`, `index.html:137–145`
+ 49 3. **Fazer a escolha sobreviver a uma falha de imagem.** Em 4G, o toque em Sono pode funcionar e a imagem da lua falhar. Aplicar nome, cor e ação imediatamente. Se o arquivo falhar, usar a peça neutra ou o ícone de lua. Deixar a cápsula anterior visível faria o Topo mostrar dois objetivos.
+ 50 4. **Manter uma entrada funcional sem JavaScript.** O botão atual de avaliação é uma demonstração acionada por script. Na landing, “Começar avaliação” deve ser um link para a primeira etapa, e “Ver preços”, um link para a seção de valores. Assim, uma falha na troca de mundo ainda permite consultar o preço e iniciar a avaliação. `index.html:107`, `pagina.js:531`, `plano-final.md:33–36`
+ 51 
+ 52 **Limite da conferência.** Usei as quatro imagens fornecidas, o código e os tamanhos dos arquivos. Em aparelho real, não verifiquei a primeira dobra, o tempo de carga em 4G nem os anúncios do leitor de tela.
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$n = 0
+Get-Content -LiteralPath '"'layout/site-conceito/revisao/secao-1/5-consenso.md' -Encoding UTF8 | ForEach-Object { "'$n++; '"'{0,3} {1}' -f "'$n, $_ }' in C:\Projetos\RedePill
+ succeeded in 47ms:
+  1 # Seção 1 · Topo: consenso Fable e Astra (depois de 2 rodadas)
+  2 
+  3 Base: `1-fable-revisao.md`, `2-astra-r1.md`, `3-fable-replica.md`, `4-astra-r2.md`.
+  4 O que os dois aceitam está nas partes a até h. O que sobrou de divergência está na tabela do fim. Nada foi escondido.
+  5 
+  6 Quem mudou de posição no debate:
+  7 - **Astra:** largou a candidata D (só o alternador) e votou B. Largou a prévia de "Em breve" na página inteira, o leque de 5 cápsulas e o teto de 160 px no celular.
+  8 - **Fable:** largou a troca automática de mundos no neutro, a faixa de atalhos que rola de lado, o nome curto "Energia", a lista de espera e a chegada por anúncio já tematizada. Aceitou o violeta escuro de Sono.
+  9 
+ 10 ## a. Crítica da seção atual
+ 11 
+ 12 **Fica:** a pergunta "O que você quer melhorar?" com 5 atalhos; os atalhos com 44 px, grupo com nome e estado marcado (`index.html` 117 a 125, `pagina.css` 367 a 376); o texto dentro das travas; o movimento só com `transform` e `opacity`.
+ 13 
+ 14 | # | Problema | Evidência | Correção |
+ 15 |---|---|---|---|
+ 16 | 1 | O Topo abre em Energia, que está "Em breve". | `index.html` 110 a 124, `pagina.js` 649 | Abrir em neutro, sem atalho marcado. Etiqueta "Em breve" escrita nos 2 atalhos antes do toque. |
+ 17 | 2 | Escolher um mundo muda só o disco, a imagem e o botão marcado. | `pagina.js` 296 a 301 | A escolha de um mundo disponível chega às 8 seções (ver d). |
+ 18 | 3 | A cápsula perdeu o papel principal: cerca de 315 px, em pé, num disco de 440 px. No quadro ela ocupa cerca de 68% da altura, inclinada. | `01-topo.jpg`, `palco-1-1440-ele.png`, `pagina.css` 352 a 360 | Sem disco. Cápsula recortada com 480 px de altura visível, inclinada 12 graus, com luz atrás do vidro. |
+ 19 | 4 | No celular o cartão cobre a cerâmica da cápsula e "Peso" fica sozinho na 3ª linha. | `palco-1-390-ele.png` (cartão em y≈617 do palco de 866 px) | Ordem: rótulo, título, apoio, 5 atalhos com quebra de linha, ações, cápsula inteira com 240 px. |
+ 20 | 5 | O palco perdeu "Ver preços", "Entrar" e a faixa de fatos do quadro. | `01-topo.jpg`, `index.html` 103 a 108, `plano-final.md` 23, 34 e 41 | Voltar "Ver preços" (link para a seção de valores) e "Entrar" (área do paciente). Faixa só com fatos confirmados. |
+ 21 | 6 | "Cancele em 1 clique" contradiz o plano (2 toques). | `prompts/01-topo.txt`, `plano-final.md` 41 | Tirar. Só anunciar a condição de cancelamento que a operação confirmar. |
+ 22 | 7 | "Receita digital válida" soa como receita garantida. "Retorno marcado" depende do que a avaliação de R$ 79 inclui. | `index.html` 106, `plano-final.md` 71 e 89 | "Receita digital quando o médico indicar." O resto depende da pergunta 2 ao Helio. |
+ 23 | 8 | Com movimento reduzido, a cápsula ainda gira até 9 graus atrás do cursor. | `pagina.js` 302 a 313 | Zerar a rotação e ignorar o cursor nesse modo. |
+ 24 | 9 | O leitor de tela lê as 5 descrições: as 4 imagens inativas só ficam com opacidade 0. | `pagina.css` 358 a 360, `index.html` 111 a 115 | `hidden` ou `aria-hidden` nas inativas. Na landing, o título vira `h1`. |
+ 25 | 10 | 5 imagens somam 2,07 MB, todas com carga adiada. | `index.html` 111 a 115 | Na landing: só a imagem neutra com prioridade, em AVIF de até 70 KB. A escolhida carrega no toque. |
+ 26 | 11 | Nomes curtos: "Sono" e "Energia". | `index.html` 122 e 123 | Nomes oficiais: "Sono e mente" e "Energia e hormônios". |
+ 27 | 12 | A troca não avisa o que mudou no resto do site. | `pagina.js` 296 a 301 | Uma frase na região de aviso: "Página atualizada para Cabelo." O foco não sai do atalho. |
+ 28 
+ 29 Menor: o ponto colorido de 10 px tem contraste abaixo de 3:1 em 4 atalhos (`pagina.css` 377). Não é falha, porque o nome está escrito. Trocar por ícone de 20 px ajuda a reconhecer o mundo.
+ 30 
+ 31 ## b. A seção nos mundos
+ 32 
+ 33 Regra: **o mundo manda na cor. A linha manda na letra.** Cores de fundo medidas das imagens (`pagina.css` 69 a 73), para não aparecer emenda. Rótulo "CONSULTA ONLINE COM MÉDICO" em todos.
+ 34 
+ 35 | Mundo | Cor e fundo | Peça 3D | Movimento | Título e texto de apoio |
+ 36 |---|---|---|---|---|
+ 37 | **Neutro** | Divergência 1 (cor da linha ou azul para as duas). Texto branco. | Uma cápsula só, parada, com 3 elementos dos mundos disponíveis no mesmo vidro: capim na base, coração de vidro, lua ao fundo. | Flutua 10 px em 7 s, como hoje. Sem troca automática. | Divergência 2. Apoio: "Avaliação online e receita digital quando o médico indicar." |
+ 38 | **Cabelo** | Verde `#32B162`, texto tinta `#101114` (6,83:1). Botão tinta. | Capim alto com o pente como ponte. | Uma onda de vento atravessa o capim, uma vez. | "A queda de cabelo preocupa você?" · "Conte ao médico quando percebeu a mudança e o que tem observado." |
+ 39 | **Vida sexual** | Coral `#FE6365`, texto tinta (6,46:1). | Coração de vidro. | Um pulso suave de luz, sem piscar. | "Quer conversar sobre sua vida sexual?" · "Fale com o médico, com sigilo, sobre o que mudou e o que isso significa para você." |
+ 40 | **Sono e mente** | Violeta escuro `#49329A`, texto branco opaco (9,52:1). Lua em `#7A5CFF`. Pede cápsula recortada. Enquanto não houver: `#7758F3` com branco opaco (4,69:1). | Lua crescente entre nuvens. | Uma nuvem desliza 6 px. | "Como têm sido suas noites?" · "Conte ao médico como você dorme e como se sente durante o dia." |
+ 41 | **Energia e hormônios** (Em breve) | O site não muda de cor. Só a luz atrás do vidro fica âmbar `#FBB302`. Quando abrir: fundo âmbar, texto tinta (10,38:1). | Sol entre morros. | A luz sobe 6 px e para. | Título do estado anterior. Aviso: "Energia e hormônios · Em breve. Este atendimento ainda não abriu." Nunca "performance" nem "anti-idade". |
+ 42 | **Peso** (Em breve) | Só a luz fica turquesa `#1FAAA7`. Quando abrir: fundo turquesa, texto tinta (6,62:1). | Fita métrica que vira estrada. | A luz percorre uma curva. Sem número e sem meta. | Título do estado anterior. Aviso: "Peso · Em breve. Este atendimento ainda não abriu." |
+ 43 
+ 44 O botão principal leva o nome do mundo: "Começar avaliação de cabelo". No neutro: "Começar avaliação" (abre a pergunta de objetivo).
+ 45 
+ 46 ## c. Ele e Ela: candidata B (tipografia), por 2 a 0
+ 47 
+ 48 | Linha | Títulos | Texto corrido |
+ 49 |---|---|---|
+ 50 | Ele | Archivo, largura 75, peso 800 | 18 px, igual |
+ 51 | Ela | Archivo, largura 110, peso 700 | 18 px, igual |
+ 52 
+ 53 Motivos:
+ 54 1. Aparece em toda seção, até na de preços, que é branca.
+ 55 2. Não depende de cor. Funciona sobre os 5 mundos e para daltônicos.
+ 56 3. Custo zero: a fonte já carrega o eixo de largura (`index.html` 10). Uma só versão de cada cápsula.
+ 57 4. A candidata A falha sobre os mundos: tangerina fica entre 1,18 e 2,00:1 e lima abaixo de 3:1 em 4 dos 5.
+ 58 5. Sem a palavra em itálico serifado: pede segunda fonte e encosta na trava "serifa editorial".
+ 59 
+ 60 No Topo: o mesmo título sai estreito e pesado em Ele, largo em Ela. O alternador mostra cada nome na sua letra. Trocar a linha preserva o mundo. Caixa alta em Ele: divergência 4.
+ 61 
+ 62 ## d. Interação: a troca de mundo no site inteiro
+ 63 
+ 64 **Dois estados separados:** o **mundo exibido** (o que a tela mostra) e o **objetivo da avaliação** (o que segue para o funil). Só um mundo disponível vira objetivo.
+ 65 
+ 66 ### Escolher um mundo disponível
+ 67 1. Toque, clique, Enter ou Espaço no atalho. Passar o cursor ou focar só destaca: explorar não é escolher.
+ 68 2. Na hora: atalho marcado, cores do site, título, apoio, botão e `<html data-mundo="cabelo">`.
+ 69 3. Topo, Tratamentos e Fechamento recebem fundo e peça do mundo. Passos e dúvidas recebem os exemplos. Médico, preços, sigilo e rodapé seguem brancos, com um detalhe.
+ 70 4. A imagem da cápsula dissolve em 180 ms e o gesto do mundo toca uma vez (até 600 ms). Um novo toque interrompe a troca anterior.
+ 71 5. Rolagem, foco e espaço da peça não mudam. A altura do título é reservada para 3 linhas.
+ 72 
+ 73 ### Voltar ao neutro
+ 74 1. Controle "Todos os mundos" junto dos atalhos.
+ 75 2. O mesmo controle no cabeçalho, depois da rolagem, ao lado do nome do mundo.
+ 76 3. Tocar de novo no atalho marcado também desmarca.
+ 77 Voltar limpa o objetivo e preserva a linha.
+ 78 
+ 79 ### Tocar num "Em breve"
+ 80 1. Só a cápsula e a luz atrás dela mostram aquele mundo. É uma espiada.
+ 81 2. O resto do site, o título e o objetivo ficam como estavam. Se Cabelo estava escolhido, o botão continua "Começar avaliação de cabelo".
+ 82 3. Aparece o aviso ao lado dos atalhos e o controle "Fechar prévia".
+ 83 4. Não inicia cadastro, cobrança nem lista de espera.
+ 84 
+ 85 ### Celular, teclado, movimento reduzido
+ 86 1. **Celular (390 px):** um toque basta. Cápsula sem inclinação pelo dedo. Sem vídeo em rede lenta.
+ 87 2. **Teclado:** Tab percorre os atalhos na ordem visual. O foco fica no atalho escolhido.
+ 88 3. **Leitor de tela:** um aviso curto por troca. "Em breve" faz parte do nome do botão.
+ 89 4. **Movimento reduzido ou pausa:** troca em 0 ms, imagem fixa, sem flutuar e sem inclinar.
+ 90 5. **Falhas:** se a imagem do mundo não carregar, valem nome, cor e ação, com a peça neutra ou o ícone. Sem JavaScript, "Começar avaliação" e "Ver preços" são links que funcionam.
+ 91 
+ 92 ## e. Recursos novos a produzir
+ 93 
+ 94 | # | Recurso | Descrição | Formato |
+ 95 |---|---|---|---|
+ 96 | 1 | Cápsula neutra | Uma cápsula com capim, coração de vidro e lua no mesmo vidro. Cena de fim de tarde, para a lua e o capim conviverem. | Recorte com transparência, AVIF e WebP, 480 e 960 px de largura, até 70 KB |
+ 97 | 2 | 5 cápsulas recortadas | As atuais, sem fundo, com a sombra em arquivo separado. | Igual ao 1 |
+ 98 | 3 | 5 gestos de movimento | Onda no capim, pulso do coração, nuvem, sol que sobe, luz na estrada. Até 600 ms, tocam uma vez. | Vídeo curto ou camada animada, até 150 KB cada |
+ 99 | 4 | 5 ícones de mundo | Folha de capim, coração, lua, sol, estrada. | SVG, 20 px, traço de 2 px |
+100 | 5 | Nova cápsula de Peso | Hoje ela parece a de Energia (colinas verdes com estrada). Fita em primeiro plano, sem as mesmas colinas. | Imagem como as atuais |
+101 
+102 ## f. Riscos
+103 
+104 | Tipo | Risco | Cuidado |
+105 |---|---|---|
+106 | Regulação | Título por dor virar promessa. | Títulos em forma de pergunta, sem verbo de resultado. Textos passam pelo diretor técnico. |
+107 | Regulação | A página principal precisa do nome do estabelecimento e do diretor técnico com CRM (Res. CFM 2.336). | Rodapé com esses dados antes de publicar. Não é do Topo, mas trava a publicação. |
+108 | Privacidade | O mundo vazar por endereço, parâmetro de campanha, evento de anúncio ou nome de arquivo. | Entrada sempre neutra em `/ele` ou `/ela`. Escolha só em `sessionStorage`. Arquivos com nome que não diz o segmento. |
+109 | Privacidade | Celular compartilhado reabrir o site em "Vida sexual". | A escolha morre ao fechar a aba. Título da aba sempre genérico. |
+110 | Desempenho | 5 imagens ou vídeos de uma vez. | Só a peça neutra na primeira carga. Meta: conteúdo principal em 2,5 s no 4G e JavaScript abaixo de 80 KB. |
+111 | Acessibilidade | Mundo comunicado só por cor. | Nome escrito no atalho, no botão principal e no cabeçalho, mais o ícone. |
+112 
+113 Não verificado por nenhum dos dois: aparelho real, tempo em 4G, leitor de tela.
+114 
+115 ## g. Sugestões para o sistema de temas
+116 
+117 1. **Mundo exibido e objetivo são coisas diferentes.** "Em breve" só espia.
+118 2. **Cores por uso, 4 por mundo:** fundo, texto sobre o fundo, detalhe sobre branco (`#157A3C`, `#C4223F`, `#5B3FD6`, `#8A5A00`, `#0B766C`, todos acima de 4,5:1) e contorno de foco.
+119 3. **Quem manda na cor:** o mundo. A linha manda na letra.
+120 4. **Uma ação explícita troca o mundo.** Em Tratamentos, o toque abre a cápsula; um botão "Ver mundo Cabelo" no painel aberto aplica o mundo.
+121 5. **Persistência só na aba.** Um script curto no `<head>` aplica o mundo antes de pintar.
+122 
+123 Mais três cuidados:
+124 - Preço, cancelamento e identificação médica vêm de uma fonte só, iguais em todos os mundos.
+125 - Nomes: a página usa `data-tema` e o plano diz `data-linha`. E `data-mundo` já existe dentro do Topo (`index.html` 110 a 115): no CSS, escrever `html[data-mundo]`.
+126 - Uma função só, `escolherMundo(mundo, origem)`, e um evento `redepill:mundo` para as seções ouvirem.
+127 
+128 ## h. Perguntas para o Helio
+129 
+130 1. **No neutro, cada linha mantém a sua cor** (Ele azul, Ela ameixa) ou as duas ficam azuis? Isso decide se ameixa, tangerina e creme continuam na marca.
+131 2. **A avaliação de R$ 79 já inclui retorno marcado?** O acompanhamento "todo mês" vale só para a assinatura? Isso decide o título e o apoio do neutro.
+132 3. **Caixa alta nos títulos de Ele?** Dá mais diferença entre as linhas, mas cansa em título longo.
+133 
+134 ## Divergências que sobraram
+135 
+136 | # | Tema | Fable | Astra | Estado |
+137 |---|---|---|---|---|
+138 | 1 | Cor do neutro | A linha escolhe: azul `#2340FF` em Ele, ameixa `#4B1D6B` em Ela. Preserva o que o Helio aprovou. | Azul nas duas. Só assim a tipografia é a diferença **única**. | Aberta. Pergunta 1. |
+139 | 2 | Título do neutro | Manter o aprovado: "Um médico que acompanha você todo mês". | "Converse com um médico online", que não promete frequência. | Aberta. Depende da pergunta 2. |
+140 | 3 | Transição | Além dos 180 ms, um gesto de cor: a cor nasce do ponto tocado e cobre a tela em 400 ms, só em aparelho capaz. | Só os 180 ms na imagem. A cor nova na tela inteira já comunica. | Aberta. Base comum: 180 ms. O gesto extra se decide vendo no palco. |
+141 | 4 | Caixa alta em Ele | Sim, em título de até 40 letras e em rótulo. | Não. Caixa normal nas duas; a largura da letra basta. | Aberta. Pergunta 3. |
+142 | 5 | Peça do neutro | Aceita a cápsula com 3 elementos, com ressalva: é a imagem mais difícil de gerar e muda a cada mundo novo. Reserva: a cápsula de um mundo disponível, sem atalho marcado. | Cápsula única com 3 elementos. | Quase fechada. Falta ver a imagem. |
+
+codex
+## 1. Aceito com ressalvas
+
+O consenso registra meu voto em B, a troca de mundo nas oito seções e a prévia local de “Em breve”. A principal distorção está no neutro. Votei por uma cápsula **imóvel**. A proposta a chama de “parada”, mas prevê flutuação de 10 px em 7 s. (`4-astra-r2.md:40`, `5-consenso.md:37`)
+
+Três condições perderam precisão. A cápsula de 240 px pode continuar abaixo da dobra. “Sem fidelidade” no anual exige confirmação própria. Os 2,07 MB medem arquivos em disco, não o tráfego da primeira carga. (`4-astra-r2.md:14,18,30`, `5-consenso.md:19,21,25`)
+
+## 2. O que ainda contesto
+
+| Divergência | O que está escrito | Meu voto e motivo |
+|---|---|---|
+| 1. Cor do neutro | Azul em Ele e ameixa em Ela, ou azul nas duas. | **Mantenho `#2340FF` nas duas.** Com ameixa em Ela, a paleta vira uma segunda diferença entre as linhas. (`5-consenso.md:138`) |
+| 2. Título | “Um médico que acompanha você todo mês” depende da resposta do Helio. | **Mantenho “Converse com um médico online”.** Mesmo que a assinatura seja mensal, o título também recebe quem busca a avaliação avulsa. (`5-consenso.md:131,139`) |
+| 3. Transição | Dissolução de 180 ms e possível expansão da cor por 400 ms. | **Mantenho a cor imediata e a dissolução só na imagem.** A mudança de fundo já aparece em toda a tela. Com pausa ou movimento reduzido, 0 ms. (`5-consenso.md:89,140`) |
+| 4. Caixa alta | Ele pode usar maiúsculas em títulos de até 40 letras. | **Mantenho caixa normal nos títulos das duas linhas.** A largura 75 em Ele e 110 em Ela já distingue os títulos. (`5-consenso.md:50–51,141`) |
+| 5. Peça neutra | Três elementos no mesmo vidro. Uma cápsula de mundo serve de reserva. | **Mantenho uma cápsula imóvel com capim, coração e lua.** Exibir só um mundo pode sugerir que ele já foi escolhido. (`5-consenso.md:37,142`) |
+
+## 3. Os três erros mais prováveis
+
+1. **A avaliação de R$ 79 parecer incluir acompanhamento mensal.** O título atual diz “todo mês” e o apoio promete “retorno marcado”. Antes de construir, peça ao Helio que confirme o que cada oferta inclui. Mostre o Topo a usuários e pergunte “O que você recebe pelos R$ 79?”. (`index.html:105–107`, `5-consenso.md:131`)
+2. **A pessoa tocar em Peso e achar que iniciou uma avaliação de peso.** A prévia muda a cápsula, mas o botão pode continuar em Cabelo. Teste um protótipo a 390 px, com atalhos de pelo menos 44 px. Peça à pessoa que escolha Cabelo, espie Peso e diga qual avaliação o botão abrirá. (`5-consenso.md:79–86`, `4-astra-r2.md:42`)
+3. **Um evento de anúncio revelar o mundo escolhido.** A seleção aparece em `data-mundo` e no texto do botão. Uma URL neutra ainda permite que um coletor automático envie esse texto. Em um protótipo com a configuração prevista de métricas, escolha Vida sexual e inspecione as requisições a terceiros, do primeiro acesso ao clique na avaliação. (`5-consenso.md:44,68,108`, `BRIEFING.md:68`)
+
+Nesta rodada, não verifiquei as condições comerciais, a interação em aparelho real, a carga em 4G, o leitor de tela nem o tráfego de métricas.
+tokens used
+17.933
+## 1. Aceito com ressalvas
+
+O consenso registra meu voto em B, a troca de mundo nas oito seções e a prévia local de “Em breve”. A principal distorção está no neutro. Votei por uma cápsula **imóvel**. A proposta a chama de “parada”, mas prevê flutuação de 10 px em 7 s. (`4-astra-r2.md:40`, `5-consenso.md:37`)
+
+Três condições perderam precisão. A cápsula de 240 px pode continuar abaixo da dobra. “Sem fidelidade” no anual exige confirmação própria. Os 2,07 MB medem arquivos em disco, não o tráfego da primeira carga. (`4-astra-r2.md:14,18,30`, `5-consenso.md:19,21,25`)
+
+## 2. O que ainda contesto
+
+| Divergência | O que está escrito | Meu voto e motivo |
+|---|---|---|
+| 1. Cor do neutro | Azul em Ele e ameixa em Ela, ou azul nas duas. | **Mantenho `#2340FF` nas duas.** Com ameixa em Ela, a paleta vira uma segunda diferença entre as linhas. (`5-consenso.md:138`) |
+| 2. Título | “Um médico que acompanha você todo mês” depende da resposta do Helio. | **Mantenho “Converse com um médico online”.** Mesmo que a assinatura seja mensal, o título também recebe quem busca a avaliação avulsa. (`5-consenso.md:131,139`) |
+| 3. Transição | Dissolução de 180 ms e possível expansão da cor por 400 ms. | **Mantenho a cor imediata e a dissolução só na imagem.** A mudança de fundo já aparece em toda a tela. Com pausa ou movimento reduzido, 0 ms. (`5-consenso.md:89,140`) |
+| 4. Caixa alta | Ele pode usar maiúsculas em títulos de até 40 letras. | **Mantenho caixa normal nos títulos das duas linhas.** A largura 75 em Ele e 110 em Ela já distingue os títulos. (`5-consenso.md:50–51,141`) |
+| 5. Peça neutra | Três elementos no mesmo vidro. Uma cápsula de mundo serve de reserva. | **Mantenho uma cápsula imóvel com capim, coração e lua.** Exibir só um mundo pode sugerir que ele já foi escolhido. (`5-consenso.md:37,142`) |
+
+## 3. Os três erros mais prováveis
+
+1. **A avaliação de R$ 79 parecer incluir acompanhamento mensal.** O título atual diz “todo mês” e o apoio promete “retorno marcado”. Antes de construir, peça ao Helio que confirme o que cada oferta inclui. Mostre o Topo a usuários e pergunte “O que você recebe pelos R$ 79?”. (`index.html:105–107`, `5-consenso.md:131`)
+2. **A pessoa tocar em Peso e achar que iniciou uma avaliação de peso.** A prévia muda a cápsula, mas o botão pode continuar em Cabelo. Teste um protótipo a 390 px, com atalhos de pelo menos 44 px. Peça à pessoa que escolha Cabelo, espie Peso e diga qual avaliação o botão abrirá. (`5-consenso.md:79–86`, `4-astra-r2.md:42`)
+3. **Um evento de anúncio revelar o mundo escolhido.** A seleção aparece em `data-mundo` e no texto do botão. Uma URL neutra ainda permite que um coletor automático envie esse texto. Em um protótipo com a configuração prevista de métricas, escolha Vida sexual e inspecione as requisições a terceiros, do primeiro acesso ao clique na avaliação. (`5-consenso.md:44,68,108`, `BRIEFING.md:68`)
+
+Nesta rodada, não verifiquei as condições comerciais, a interação em aparelho real, a carga em 4G, o leitor de tela nem o tráfego de métricas.

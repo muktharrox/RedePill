@@ -1,0 +1,16 @@
+1536x1024
+layout/site-conceito/escolhidas/r-cabelo.jpg|layout/site-conceito/revisao/secao-1/img-A-t1.png
+SECTION 1, "Topo" (hero of the landing page). STATE: the person chose the world "Cabelo". LINE: ELA.
+What this image must prove: after choosing "Cabelo", the whole hero takes the colour, object and wording of the hair world, and the only difference of the ELA line is the lettering of the headline.
+Keep the same page structure as the second attached image (the neutral hero), but with the changes below.
+
+BACKGROUND: full-bleed fresh green #32B162, flat, edge to edge. All text on the green is dark ink #101114 (never white).
+TOP BAR (thin, on the green): left, the ink wordmark "RedePill". Then a small white pill with a tiny grass-blade icon and the ink text "Cabelo · Trocar". Right, in this order: a small segmented toggle "Ele" and "Ela" where "Ela" is the selected one (ink pill with white text) and "Ele" is plain ink text; then two small ink text links "Ver preços" and "Entrar".
+LEFT HALF, top to bottom, left aligned, in ink #101114:
+1. A small uppercase label with wide letter spacing: "CONSULTA ONLINE COM MÉDICO".
+2. A very large headline in the ELA headline style (WIDE, bold grotesque, sentence case, NOT all caps), in exactly three lines: "A queda de" / "cabelo preocupa" / "você?".
+3. Two lines of support text, regular weight: "Conte ao médico há quanto tempo nota queda ou afinamento e o que já tentou."
+4. A row of exactly three rounded pill chips, each with a tiny line icon and a name: "Cabelo" (grass-blade icon) is the SELECTED chip, filled ink #101114 with white text; "Vida sexual" (heart icon) and "Sono e mente" (crescent-moon icon) are unselected, with an ink outline and ink text.
+5. Under the chips, one quiet small ink line: "Em breve: Energia e hormônios · Peso".
+6. A large pill button filled ink #101114 with WHITE text "Começar avaliação", and beside it a plain ink text link "Ver preços · Avaliação R$ 79".
+RIGHT HALF: exactly ONE giant capsule terrarium, standing upright and tilted about 12 degrees to the right, filling about 80 percent of the frame height. Its lower half is glossy white ceramic; inside the glass dome there is a lush field of tall green grass bending in the wind, a tiny blue stream and a small white comb used as a bridge over the stream. A soft band of sunlight crosses the grass, as if a breeze had just passed. The capsule sits directly on the green background, fused with it, with a soft darker-green contact shadow: no disc, no card, no frame behind it. There is only one capsule in the image.

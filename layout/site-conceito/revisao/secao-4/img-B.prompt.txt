@@ -1,0 +1,20 @@
+1536x1024
+layout/site-conceito/escolhidas/04-ia-medico.jpg
+SECTION 4, "IA e médico" (how artificial intelligence is used). STATE: world "Vida sexual" chosen. LINE: ELA.
+What this image must prove: this section stays dark in every world. The chosen world enters only as the colour of the light, the check icons, a soft pattern and its name in the label. In the ELA line the headline lettering becomes wide, with one word in italic.
+Keep the dark mood of the attached image, with the changes below.
+
+BACKGROUND: full-bleed ink #101114 with a very faint dot grid. Text is white.
+TOP LEFT: a small uppercase label in coral #FF4D6D with wide letter spacing: "TECNOLOGIA COM REGRA · VIDA SEXUAL". Next to it, a small neutral outlined pill with the white text "Ela".
+Below it, a large white headline in the ELA headline style (WIDE, bold grotesque, sentence case), in exactly two lines, one sentence per line: "A IA organiza." / "O médico decide." In the second line, only the word "decide" is set in italic of the same typeface.
+Under the headline, one small white support line: "Você responde com sigilo. O médico lê tudo e decide."
+TOP RIGHT: a list of exactly three short white lines, each with a small CORAL #FF4D6D check icon: "Você é avisado de todo uso de IA" / "Pode recusar e seguir só com o médico" / "Suas respostas não vão para anúncios".
+Under that list, a thin outlined strip with white text: "A IA não receita. Diagnóstico e tratamento, só o médico define."
+Under the strip, a small collapsed row with a plus sign and the white text: "Onde escolho seguir sem IA?"
+LOWER TWO THIRDS: one wide 3D scene across the full width, reading left to right in three numbered stations. There are NO grey boxes or frames around the stations: the objects sit directly on the dark background.
+Station 1, left: exactly three thick glossy white rounded cards, slightly fanned. Each card has a tiny grey tag "Exemplo ilustrativo", one short ink title and two grey placeholder bars instead of an answer. The three titles are: "Objetivo da avaliação", "Há quanto tempo?", "Medicamentos em uso". The first card also has one tiny coral heart icon in its corner.
+Station 2, centre: one large horizontal capsule made entirely of clear glass, like a glass tunnel, with rounded hemispherical ends and a thin polished metal ring around its middle. It is EMPTY except for a soft CORAL glow of light and two white cards gliding through it, turning and lining up. Behind the glass, a faint coral halo of concentric rings on the dark background. No miniature world, no liquid, no powder inside.
+Station 3, right: one neat aligned stack of white cards touching a floating white ID badge. The badge shows a plain grey silhouette instead of a face, the line "Médico responsável", the line "CRM/UF", and a small grey band with the text "Crachá de exemplo". No seal, no stamp.
+Under the three stations, three white captions with a number each: "1 Suas respostas" / "2 A IA organiza" / "3 O médico decide".
+BOTTOM CENTRE, small soft white text: "O médico lê o resumo e as suas respostas originais."
+No lime and no tangerine anywhere in the image.

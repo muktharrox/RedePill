@@ -1,0 +1,14 @@
+1536x1024
+layout/site-conceito/escolhidas/07-confianca.jpg|layout/site-conceito/escolhidas/r-cabelo.jpg
+SECTION 7, "Confiança" (trust: who decides, what we do not do, privacy). STATE: world "Cabelo" chosen. LINE: ELE.
+What this image must prove: the privacy facts are WRITTEN and visible from the start; the glass bell jar is a whole studio object with a full rounded top; the section stays white and the chosen world appears only inside the capsule. In the ELE line the privacy card is ink with one lime accent.
+Keep the idea of the first attached image (a bell jar protecting the capsule), with the changes below.
+
+BACKGROUND: pure white #FFFFFF, flat.
+TOP, left aligned: a large ink #101114 headline in bold grotesque, sentence case, one line: "Quem decide é o médico. Sempre."
+MAIN: exactly three rounded cards in one row. The first two are narrower, the third is the widest.
+CARD 1 (background light mist grey #F2F4F7): a horizontal white ID badge with a grey clip. On the badge: a plain grey silhouette instead of a face; the line "Nome do médico"; the line "Médico · Diretor técnico"; the line "CRM/UF"; a small grey tag "Exemplo". Under the badge, a small underlined ink link "Conferir no CFM". Under it, a small ink support text: "O médico investiga a causa da queda antes de indicar tratamento."
+CARD 2 (white with a thin ink outline): a bold ink title "O que a gente não faz" and exactly four short ink lines, each with a small ink cross icon: "Não vendemos remédio." / "Não prometemos resultado." / "A assinatura não garante receita." / "Não atendemos urgência. Ligue 192."
+CARD 3 (filled dark ink #101114, white text). Left side of the card: a bold white title "Quem lê o que você conta." and exactly four short white lines, each with a small white dot: "O médico lê tudo. É ele quem decide." / "A IA organiza suas respostas." / "Anúncio não recebe suas respostas." / "Sua escolha fica neste aparelho." Under them, a small outlined collapsed row with a plus sign and the white text "Quem pode acessar meus dados?"
+Right side of card 3: a photorealistic thick clear glass BELL JAR with a perfectly rounded dome top and a small glass knob, fully visible with free space above it, completely lowered and resting on a round white base. Inside the bell jar stands one capsule terrarium upright: white ceramic lower half, glass dome with tall green grass and a small comb inside. On the front of the white base there is one small CLOSED padlock icon in lime #C8F031. Lime appears nowhere else.
+The bell jar is not cut by the edge of the card. No frosted glass, no second bell jar.

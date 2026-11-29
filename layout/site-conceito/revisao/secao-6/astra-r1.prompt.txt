@@ -1,0 +1,47 @@
+Você é revisor independente do conceito do site RedePill. Sua tarefa: revisar a SEÇÃO 6 · PREÇOS.
+Responda em português do Brasil. Não edite nem crie arquivos: só leia e responda.
+
+PRIMEIRO leia inteiro este arquivo, que traz o pedido do dono do projeto (Helio), o rascunho do sistema de temas, as travas legais e as 8 perguntas (a até h):
+- layout/site-conceito/revisao/BRIEFING.md
+
+DEPOIS leia os arquivos da seção 6:
+- layout/site-conceito/index.html, linhas 295 a 356 (a seção é <section class="prancha" id="s6">)
+- layout/site-conceito/pagina.css (busque os seletores da seção 6: s6, preco, plano, degrau, garantia, capsula; não precisa ler tudo)
+- layout/site-conceito/pagina.js (busque a lógica da seção 6: preços, planos, degraus, cápsula)
+- layout/site-conceito/prompts/06-precos.txt (prompt que gerou o quadro de conceito)
+- layout/site-conceito/estilo.txt
+- layout/site-conceito/COORDENACAO-3D.md
+- layout/plano/plano-final.md (busque o que ele decide sobre preço, planos, chave Mensal/Anual, garantia e pendências)
+- docs/compilado-negocio.md (leia 2.3, 3.8, 3.9, 3.10, 4.5, 5.2, 5.3 e 7.3 a 7.6; busque pelos títulos, o arquivo tem 1.492 linhas)
+
+IMAGENS ANEXADAS, nesta ordem:
+1. layout/site-conceito/escolhidas/06-precos.jpg (quadro de conceito da seção)
+2. layout/site-conceito/logs/ver/palco-6-1440-ele.png (palco ao vivo, desktop, linha Ele)
+3. layout/site-conceito/logs/ver/palco-6-1440-ela.png (palco ao vivo, desktop, linha Ela)
+4. layout/site-conceito/logs/ver/palco-6-390-ele.png (palco ao vivo, celular 390 px, linha Ele)
+Se conseguir, veja também: layout/site-conceito/logs/ver/prancha-6-1440-ele.png, prancha-6-1440-ela.png, palco-6-390-ela.png e as cinco cápsulas-mundo em layout/site-conceito/escolhidas/ (r-cabelo.jpg, r-vida-sexual.jpg, r-sono.jpg, r-energia.jpg, r-peso.jpg).
+
+O QUE RESPONDER
+Responda as perguntas a até h da seção 7 do briefing, uma por título, nesta ordem:
+a. Crítica da seção atual (o que fica; problemas em ordem de impacto, cada um com evidência de arquivo, linha ou captura, e correção específica).
+b. A seção nos mundos: neutro e os 5 mundos (cor e fundo, peça 3D, movimento, título e texto de apoio). Use tabela.
+c. Ele e Ela: qual candidata (A, B, C ou D) para o site todo, e como aparece nesta seção.
+d. Interação: passo a passo, incluindo celular, teclado e movimento reduzido.
+e. Recursos novos a produzir.
+f. Riscos: regulação, privacidade, desempenho, acessibilidade.
+g. Sugestões para o sistema de temas (seção 3 do briefing).
+h. Até 3 perguntas para o Helio.
+
+FOCO PRÓPRIO DESTA SEÇÃO
+A seção diz "Preço claro, sem surpresa": três planos (Avaliação R$ 79, Mensal R$ 150, Anual 12x R$ 120, todos provisórios) em três degraus de acrílico, e três garantias. É uma seção de confiança, branca. Fatos já conhecidos: o plano original pedia uma chave Mensal/Anual e a página entregou três cartões em degraus; no celular a cápsula cai entre dois cartões. Responda com profundidade:
+1. Quanto do mundo escolhido (Cabelo, Vida sexual, Sono e mente, Energia e hormônios, Peso) pode entrar numa seção de preço sem tirar a clareza.
+2. Se o preço ou o que está incluso muda por segmento, e o que a seção deve fazer com isso. Baseie-se em 3.8, 3.9, 3.10 e 4.5 do compilado.
+3. Como tratar a regra de que o remédio é à parte e de que a garantia depende de decisão dos sócios e da advogada.
+4. Chave Mensal/Anual ou três cartões em degraus: qual fica, e por quê.
+
+FORMATO
+- Markdown, até 150 linhas.
+- Frases curtas, tabelas e listas numeradas. Listas com no máximo 5 itens por grupo.
+- Seja específico: medidas, cores em hexadecimal, seletores, linhas de arquivo.
+- Afirmação sobre a página atual precisa de evidência. Se não verificou, escreva "não verifiquei".
+- Dê a sua própria opinião. Não tente adivinhar a de outro revisor.

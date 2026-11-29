@@ -1,0 +1,16 @@
+1536x1024
+layout/site-conceito/escolhidas/02-tratamentos.jpg|layout/site-conceito/midia/cap-vida-aberto.jpg|layout/site-conceito/midia/cap-sono-fechado.jpg
+SECTION 2, "Tratamentos" (the five treatments). STATE: the person clicked "Vida sexual", so this world is chosen. LINE: ELA.
+What this image must prove: after the click, the same row of five stays, the chosen panel becomes wide and gains a white card with a question and a button, and in the ELA line the controls use plum and cream instead of ink and lime.
+
+BACKGROUND: warm cream #FFF4E8 with a very light coral tint, flat.
+TOP, left: a large headline in dark plum #2E1042, bold grotesque, sentence case, one line: "O que você quer resolver primeiro?". Far right on the same line, a small plum text link: "Ver todos os cuidados".
+MAIN: one row of exactly FIVE tall rounded panels with small gaps, in this order:
+1. NARROW green #2DBE60 panel (about 14 percent of the width): a closed capsule terrarium with tall grass and a comb. Name tag "Cabelo".
+2. WIDE coral #FF4D6D panel (about 42 percent of the width), the chosen one. Inside it, on the left: a large capsule terrarium that is OPEN, its clear glass dome lifted and tilted above the white ceramic half, with a glowing glass heart on soft pink hills rising out of it and tiny sparkles of light. Inside the same panel, on the right: a WHITE rounded card with, top to bottom: a small uppercase plum label "VIDA SEXUAL"; a bold ink question in two lines "O que mudou na sua" / "vida sexual?"; a small ink support text "Conversa reservada com médico sobre desejo ou desconforto."; a pill button filled plum #4B1D6B with cream text "Começar avaliação"; and under the button a small grey line "Avaliação: R$ 79".
+3. NARROW violet #7A5CFF panel: a closed capsule terrarium with a crescent moon and clouds. Name tag "Sono e mente".
+4. NARROW amber #FFB703 panel: a closed capsule terrarium with a sunrise over hills. Name tag "Energia e hormônios". Small white pill at the top: "Em breve".
+5. NARROW turquoise #12B5A6 panel: a closed capsule terrarium with a winding road between hills. Name tag "Peso". Small white pill at the top: "Em breve".
+NAME TAGS on the four narrow panels: at the bottom, a pill tag filled cream #FFF4E8 with the name in plum #4B1D6B bold text and a thin tangerine #FF8A3D outline. The names may break into two lines. On panels 1 and 3 only, a small round plum dot with a cream arrow sits above the tag. Panels 4 and 5 have no arrow.
+All capsules keep the white ceramic half. Capsules in the narrow panels are closed, upright and smaller.
+BOTTOM, centred, small grey text: "O médico avalia o seu caso e diz se há tratamento indicado."

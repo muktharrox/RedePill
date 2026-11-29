@@ -1,0 +1,537 @@
+OpenAI Codex v0.171.0-alpha.13.2
+--------
+workdir: C:\Projetos\RedePill
+model: gpt-6.2-astra
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: high
+reasoning summaries: none
+session id: 01a227e6-166e-79d2-89fa-ac31125f3eb7
+--------
+user
+Você é revisor de produto, design e front-end. Trabalhe em português do Brasil.
+Esta é a rodada 3 (ratificação) da revisão da seção 7 · Confiança do conceito do site RedePill.
+Você está em modo só leitura. Não edite, não crie e não apague nenhum arquivo. Responda só com o texto final.
+
+Nas rodadas 1 e 2 você e o Fable revisaram a seção e debateram. O Fable escreveu o texto de consenso.
+
+PASSO 1. Leia (caminhos a partir da raiz do repositório C:\Projetos\RedePill):
+- layout/site-conceito/revisao/secao-7/5-consenso.md (a proposta combinada e a tabela de divergências)
+Para conferir se o consenso representa bem a sua posição, releia se precisar:
+- layout/site-conceito/revisao/secao-7/2-astra-r1.md e layout/site-conceito/revisao/secao-7/4-astra-r2.md (as suas duas respostas)
+- layout/site-conceito/revisao/BRIEFING.md (pedido do Helio e travas)
+
+PASSO 2. Responda em markdown, com no máximo 40 linhas, nestas três partes:
+
+1. Veredito: aceita, aceita com ressalvas ou não aceita. Uma linha de motivo. Diga também se o consenso descreveu a sua posição de forma correta. Se alguma posição sua foi distorcida ou escondida, aponte qual.
+
+2. O que você ainda contesta (até 5 itens). Para cada um: o trecho do consenso, a sua objeção e a correção que você faria.
+
+3. Os 3 erros mais prováveis da proposta. Pense no que tem mais chance de dar errado quando a seção for construída e publicada: regulação, privacidade, desempenho no celular, acessibilidade, custo de produção ou a reação do Helio. Para cada erro: por que é provável e como testar cedo.
+
+Regras da resposta:
+- Não ratifique por educação. Se houver problema, diga.
+- Frases curtas e palavras do dia a dia. Sem introdução e sem resumo final.
+
+codex
+Vou conferir o consenso com as duas rodadas anteriores e o briefing.
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding UTF8 'layout/site-conceito/revisao/secao-7/5-consenso.md'" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding UTF8 'layout/site-conceito/revisao/BRIEFING.md'" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding UTF8 'layout/site-conceito/revisao/secao-7/4-astra-r2.md'" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding UTF8 'layout/site-conceito/revisao/secao-7/2-astra-r1.md'" in C:\Projetos\RedePill
+ succeeded in 66ms:
+. : O arquivo C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 n�o pode ser carregado porque 
+a execu��o de scripts foi desabilitada neste sistema. Para obter mais informa��es, consulte about_Execution_Policies 
+em https://go.microsoft.com/fwlink/?LinkID=135170.
+No linha:1 caractere:3
++ . 'C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_pro ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ErrodeSeguran�a: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+# Briefing da revisão por seção · RedePill, conceito do site
+
+Este arquivo é lido por três tipos de leitor: o subagente Fable da seção, o Astra 6.2 (Codex) e o Gemini (Carbon e Neon).
+Tudo o que você precisa saber está aqui ou nos arquivos listados.
+
+## 1. O que o Helio pediu (29/11/2026)
+
+O Helio é o dono do projeto. Ele aprovou o conceito "Mundos em cápsula" e gostou muito das cápsulas 3D da seção 2.
+Agora quer revisar o site inteiro, seção por seção, para melhorar. Palavras dele:
+
+> "Um conceito que seria interessante seria quando o usuário escolher por exemplo Cabelo o site fica todo na pegada do estilo, conceito, cores, animações, segmentos do cabelo e os outros da mesma forma, com uma única diferença marcante o ELE e ELA."
+
+O pedido tem duas partes:
+1. **Revisão:** o que pode melhorar em cada seção (visual, UX/UI, movimento, 3D, texto, celular, acessibilidade).
+2. **Proposta nova, "site temático por segmento":** quando a pessoa escolhe um segmento, o site inteiro assume o mundo daquele segmento. Ele e Ela passam a ser **uma única diferença marcante**, não mais uma troca completa de paleta.
+
+"Segmento" aqui é o mesmo que tratamento ou pilar: Cabelo, Vida sexual, Sono e mente, Energia e hormônios, Peso.
+
+## 2. O que existe hoje
+
+- **RedePill** (nome provisório): assinatura brasileira de telemedicina. Linhas Ele e Ela. Cinco segmentos.
+- **Direção de arte "Mundos em cápsula":** cada segmento é um mundo em miniatura dentro de uma cápsula-terrário (metade de cerâmica branca, metade de vidro, anel de metal na emenda). A cápsula mostra o que a pessoa quer de volta, nunca remédio.
+- **Página de conceito e aprovação:** `layout/site-conceito/index.html`. Cada uma das 8 seções tem um quadro de conceito (imagem do Gemini Neon) e um palco "Ao vivo" com a interação funcionando.
+- **Seção 2 em 3D de estúdio:** outro agente (Antigravity) trocou as cápsulas da seção 2 por vídeos 3D fotorrealistas que abrem e fecham. Leia `layout/site-conceito/COORDENACAO-3D.md`. O Helio citou essa seção como exemplo do nível que ele quer.
+
+| Segmento | Mundo dentro da cápsula | Cor do mundo | Situação |
+|---|---|---|---|
+| Cabelo | Campo de capim alto ao vento, pente como ponte | Verde `#2DBE60` | Disponível |
+| Vida sexual | Coração de vidro que pulsa com luz | Coral `#FF4D6D` | Disponível |
+| Sono e mente | Céu noturno, lua crescente e nuvens | Violeta `#7A5CFF` | Disponível |
+| Energia e hormônios | Nascer do sol sobre morros pequenos | Âmbar `#FFB703` | Em breve |
+| Peso | Fita métrica que vira estrada entre colinas | Turquesa `#12B5A6` | Em breve |
+
+Paleta atual das linhas: Ele azul elétrico `#2340FF` com lima `#C8F031` e tinta `#101114`. Ela ameixa `#4B1D6B` com tangerina `#FF8A3D` e creme `#FFF4E8`. Comum: branco, névoa `#F2F4F7`.
+
+As 8 seções: 1 Topo · 2 Tratamentos · 3 Como funciona · 4 IA e médico · 5 Ele e Ela · 6 Preços · 7 Confiança · 8 Fechamento.
+
+## 3. Rascunho do sistema de temas (hipótese do orquestrador, para ser criticada)
+
+Dois eixos independentes:
+
+- **Mundo** (`data-mundo`): `neutro`, `cabelo`, `vida`, `sono`, `energia`, `peso`.
+- **Linha** (`data-linha`): `ele`, `ela`.
+
+Quando a pessoa escolhe um segmento (atalho do Topo, cartão de Tratamentos, ou chegada por anúncio), o site inteiro entra naquele mundo. O mundo decide cinco coisas:
+
+1. **Cor:** a cor do mundo assume o papel de cor principal nas seções de desejo (topo, tratamentos, chamada final). As seções de confiança (médico, preço, sigilo, rodapé) continuam brancas, com a cor do mundo só em detalhe.
+2. **Peça 3D:** a peça 3D de cada seção ganha os elementos do mundo. Exemplo em Cabelo: capim, pente, vento.
+3. **Movimento:** cada mundo tem uma assinatura de movimento. Cabelo: ondulação de vento. Vida sexual: pulso. Sono e mente: deriva lenta, como respiração. Energia e hormônios: subida, como nascer do sol. Peso: percurso constante, como estrada.
+4. **Texto:** título, dores, exemplos dos passos e dúvidas daquele segmento, dentro das travas da seção 5.
+5. **Persistência:** a escolha vale para a página toda e segue para o funil (ela já responde "O que você quer resolver primeiro?").
+
+Estado `neutro`: ninguém escolheu ainda. Usa as cores da marca e mostra os cinco mundos.
+
+**Ele e Ela, a diferença única.** O Helio quer uma só diferença marcante entre as linhas. Qual? Candidatas:
+- **A.** A metade opaca da cápsula e o par de destaque da interface (Ele: tinta com lima. Ela: creme com tangerina). O mundo mantém a própria cor.
+- **B.** A tipografia (Ele: Archivo estreita, caixa alta, peso 800. Ela: Archivo larga, peso 700, com uma palavra em itálico serifado).
+- **C.** Só foto e texto. Nada muda no visual da interface.
+- **D.** Outra, se você tiver uma melhor.
+
+Cada revisão deve recomendar **uma** candidata para o site todo e mostrar como ela aparece na sua seção.
+
+Pontos em aberto que toda revisão deve considerar:
+- Quem manda na cor principal quando mundo e linha disputam (hoje a linha troca a paleta inteira).
+- Contraste AA do texto sobre as cinco cores de mundo. Âmbar e lima pedem texto em tinta.
+- O mundo não pode ser comunicado só por cor (daltonismo): precisa de nome, ícone ou forma.
+- O que o site temático faz com os segmentos "Em breve" (Energia e hormônios, Peso).
+- Privacidade: o plano diz que pixel de anúncio nunca recebe sintoma nem pilar. Um endereço como `/ele/cabelo` expõe o segmento. Como tematizar sem vazar?
+- Desempenho no 4G: LCP até 2,5 s e pouco JavaScript. Cinco mundos com vídeo 3D não podem carregar de uma vez.
+- Movimento reduzido, teclado, leitor de tela e celular de 390 px.
+- Como a pessoa troca de mundo ou volta ao neutro sem se perder.
+
+## 4. Arquivos para ler
+
+Caminhos a partir da raiz do repositório `C:\Projetos\RedePill`. Troque `N` pelo número da sua seção e `ID` pelo identificador (exemplo: `03-como-funciona`).
+
+| Arquivo | O que é |
+|---|---|
+| `layout/site-conceito/revisao/BRIEFING.md` | Este briefing |
+| `layout/site-conceito/escolhidas/ID.jpg` | Quadro de conceito da seção |
+| `layout/site-conceito/prompts/ID.txt` | Prompt que gerou o quadro (mostra a intenção) |
+| `layout/site-conceito/estilo.txt` | Bloco de estilo comum |
+| `layout/site-conceito/logs/ver/prancha-N-1440-ele.png` e `prancha-N-1440-ela.png` | Captura da seção inteira na página, em Ele e em Ela |
+| `layout/site-conceito/logs/ver/palco-N-1440-ele.png`, `palco-N-1440-ela.png`, `palco-N-390-ele.png` | Captura do palco ao vivo, desktop e celular |
+| `layout/site-conceito/index.html` | Página. Cada seção é `<section class="prancha" id="sN">` |
+| `layout/site-conceito/pagina.css` e `pagina.js` | Estilo e interação. Busque pelos seletores da sua seção em vez de ler tudo |
+| `layout/site-conceito/COORDENACAO-3D.md` | Como a seção 2 virou 3D de estúdio |
+| `layout/site-conceito/escolhidas/r-cabelo.jpg`, `r-vida-sexual.jpg`, `r-sono.jpg`, `r-energia.jpg`, `r-peso.jpg` | As cinco cápsulas-mundo isoladas |
+| `layout/plano/plano-final.md` | Funil, linhas Ele e Ela, direção visual, pendências |
+| `docs/compilado-negocio.md` | Negócio e regulação. Leia 2.3, 4.5, 5.2, 5.3 e 7.3 a 7.6 (use busca pelos títulos, o arquivo tem 1.492 linhas) |
+
+## 5. Travas (valem para qualquer proposta)
+
+- Sem nome, caixa, frasco, caneta ou seringa de remédio (RDC Anvisa 96/2008).
+- Sem corpo sem camisa, músculo ou antes e depois (Res. CFM 2.333/2023).
+- Sem promessa de resultado e sem "consulta grátis" (Res. CFM 2.336/2023).
+- "Consulta online com médico", sem prometer vídeo ou chat.
+- Rosto de médico só como silhueta cinza (na versão final, só foto real).
+- Preços provisórios: Avaliação R$ 79, Mensal R$ 150, Anual 12x R$ 120.
+- Nada de depoimento inventado. Nada de "como você vai ficar".
+- Visual colorido e acessível. Nada de luxo, preto com dourado, serifa editorial como base, bege de laboratório.
+
+## 6. Regras de trabalho
+
+- **Só leitura** em tudo o que já existe. Não edite `index.html`, `pagina.css`, `pagina.js`, `capsulas-3d.*`, `midia/`, prompts ou imagens. Outro agente está trabalhando nesses arquivos.
+- Escreva **somente** dentro de `layout/site-conceito/revisao/secao-N/`.
+- Não gere imagem nem vídeo nesta rodada. Liste o que precisaria ser produzido.
+- Não use ferramenta paga (Higgsfield, Kling). Não faça commit. Não apague nada.
+- Não abra arquivos de credencial (`~/.codex/auth.json`, `~/.gemini/oauth_creds.json`, `~/.gemini/google_accounts.json`).
+
+## 7. O que cada revisão responde
+
+a. **Crítica da seção atual** (quadro de conceito e palco ao vivo): o que funciona e deve ficar, e os problemas em ordem de impacto. Cada problema com evidência (arquivo, linha ou captura) e correção.
+b. **A seção nos mundos:** como ela fica em `neutro` e em cada um dos 5 mundos. Cor e fundo, peça 3D, movimento, título e texto de apoio.
+c. **Ele e Ela:** qual candidata (A, B, C ou D) para o site todo, e como aparece nesta seção.
+d. **Interação:** o passo a passo do movimento, incluindo celular, teclado e movimento reduzido.
+e. **Recursos novos a produzir:** imagens ou vídeos, com descrição curta de cada um.
+f. **Riscos:** regulação, privacidade, desempenho, acessibilidade.
+g. **Sugestões para o sistema de temas** (seção 3 deste briefing): o que mudar na regra geral.
+h. **Até 3 perguntas para o Helio**, só as que travam decisão.
+
+Seja específico. "Melhorar a hierarquia" não serve. "O título compete com a cápsula: reduzir de 96 para 72 px e subir a cápsula 40 px" serve.
+
+## 8. Como escrever
+
+- Português do Brasil, frases curtas, palavras do dia a dia. O Helio tem TDAH: ele lê tabelas e listas numeradas, não parágrafos longos.
+- Termo técnico, se inevitável, vem explicado em poucas palavras na primeira vez.
+- Listas com no máximo 5 itens por grupo. Se houver mais, agrupe.
+- Afirmação sobre a página atual precisa de evidência. Se você não verificou, diga "não verifiquei".
+
+
+ succeeded in 83ms:
+. : O arquivo C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 n�o pode ser carregado porque 
+a execu��o de scripts foi desabilitada neste sistema. Para obter mais informa��es, consulte about_Execution_Policies 
+em https://go.microsoft.com/fwlink/?LinkID=135170.
+No linha:1 caractere:3
++ . 'C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_pro ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ErrodeSeguran�a: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+# Seção 7 · Confiança: consenso Fable e Astra
+
+Texto do Fable depois de duas rodadas com o Astra (`1-fable-revisao.md`, `2-astra-r1.md`, `3-fable-replica.md`, `4-astra-r2.md`). O que ficou sem acordo está na tabela do fim. Nada foi escondido.
+
+Quem cedeu o quê, em resumo:
+- **Astra cedeu:** candidata D (passou para A com corte), três cartões brancos, frase de Sono sobre renovação.
+- **Fable cedeu:** cadeado aberto no início, cota de 10% de cor, limite obrigatório em todo mundo, item de Vida sexual sobre o coração, movimento diferente por mundo, botão que abre a redoma, rolagem que arrasta a redoma.
+- **Correção de fato:** o Fable escreveu que o cadeado "muda só de cor". Ele também cresce 12% (`pagina.css` 635). O desenho é igual nos dois estados.
+
+## a. Crítica da seção atual
+
+**Fica:** o título "Quem decide é o médico. Sempre."; os três blocos na ordem quem decide, limites, sigilo; o crachá com "Exemplo"; a redoma como imagem de proteção.
+
+| # | Problema | Evidência | Correção |
+|---|---|---|---|
+| 1 | As provas do sigilo só aparecem quando a redoma fecha. Nas três capturas elas estão invisíveis | `pagina.css` 612-620; `pagina.js` 470 | Texto do sigilo visível desde o início, com ou sem JavaScript |
+| 2 | Topo da redoma cortado. No celular o corte fica até com ela fechada (24 px) | Área de 380 px com corte, redoma de 318 px a 46 px da base, subida de 420 px (css 622, 636-641). No celular a área cai para 340 px (css 798) | Reservar altura para a curva inteira nos dois tamanhos. Curso curto |
+| 3 | "Não receitamos para estética" parece valer para qualquer queixa, inclusive cabelo | `index.html` 374; compilado 7.3 | Sai da lista comum. Entra "A assinatura não garante receita" |
+| 4 | Etiquetas do sigilo amplas demais | `index.html` 382-384. "Nada vai para anúncios" não cabe no plano, que prevê evento genérico (compilado 6.6). "Protegido pela LGPD" não diz nada | Três fatos checáveis e o painel "Quem pode acessar meus dados?" |
+| 5 | "Entre você e o médico" ignora que a IA recebe parte das respostas | `index.html` 380; plano, linhas 13-15 | Título novo: "O que você conta é sigilo médico." (validar com a advogada) |
+| 6 | Crachá não permite conferir quem responde pelo serviço | `index.html` 361-366; compilado 5.3, 7.4 e 7.8 | Nome, "Médico · Diretor técnico", CRM/UF, link "Conferir registro" e o registro do estabelecimento. Crachá parado e sem marca de Ele ou Ela |
+| 7 | A cápsula do sigilo é o mundo Energia, que está "Em breve". E a página inicia com `escolherMundo("energia")` | `index.html` 390; `pagina.js` 649 | Cápsula neutra no estado neutro. Nenhum mundo pré-escolhido |
+| 8 | Redoma ao vivo é um retângulo com degradê | css 636-644 contra `07-confianca.jpg` | Redoma renderizada, em camada |
+| 9 | "Pausar movimento" não pausa a redoma. O "Repetir" pinta dois estados nesse modo | js 472-478 e 487 | Com movimento reduzido, a peça nasce fechada |
+| 10 | Celular: cartão do médico com cerca de 500 px e cartão do sigilo com cerca de 730 px, com 200 px vazios | `palco-7-390-ele.png` | Crachá deitado (foto de 64 px ao lado do texto). Sigilo: texto primeiro, peça depois |
+| 11 | Os três títulos são parágrafos, não títulos HTML | `index.html` 360, 370, 380 | Usar títulos na hierarquia da página |
+| 12 | Na linha Ela o cartão preto não pertence à paleta | `palco-7-1440-ela.png` | Cartão do sigilo usa a superfície da linha |
+
+## b. A seção nos mundos
+
+Regras comuns:
+1. Fundo branco e texto em tinta em todos os mundos. Título igual em todos.
+2. O mundo aparece em dois lugares: dentro da cápsula e numa etiqueta com **ícone e nome**. Sem cota numérica de cor.
+3. O nome do segmento não é escrito no cartão do sigilo.
+4. Quatro limites comuns: "Não vendemos remédio. A receita é sua: compre onde quiser." · "Não prometemos resultado." · "A assinatura não garante receita." · "Não atendemos urgência. Em emergência, ligue 192."
+5. Frase extra de segmento só quando muda a decisão de buscar atendimento, com aval do diretor técnico.
+
+| Mundo | Cor e fundo | Peça 3D | Movimento | Título e texto de apoio |
+|---|---|---|---|---|
+| Neutro | Branco. Sem cor de mundo | Cápsula neutra: cerâmica, vidro e luz suave | Redoma desce uma vez. Fosco leve ao encaixar | Título comum · "Um médico com CRM lê o seu caso e decide. A IA só organiza." |
+| Cabelo | Branco. Verde só dentro da cápsula e na etiqueta | Capim e pente-ponte, parados | Igual | Título comum · "O médico avalia sua queixa de queda de cabelo." · Frase extra: sem acordo (ver divergências) |
+| Vida sexual | Branco. Coral só na cápsula e na etiqueta | Coração de vidro, sem pulso | Igual | Título comum · "Antes de indicar um tratamento, o médico pergunta sobre sua saúde e os remédios que você usa." |
+| Sono e mente | Branco. Violeta só na cápsula e na etiqueta | Lua e nuvens, paradas | Igual | Título comum · Frase extra: "Nesta fase, a avaliação de sono não inclui prescrição de controlados." |
+| Energia e hormônios | Site segue neutro. Prévia local com "Em breve" escrito | Sol sobre morros, só na prévia | Igual | Quando abrir: "Hormônio só com exame que comprove a falta. Nunca para estética, massa ou performance." |
+| Peso | Site segue neutro. Prévia local com "Em breve" escrito | Estrada de fita métrica, sem números | Igual | Quando abrir: "A indicação depende de avaliação clínica." Sem meta de quilos nem prazo |
+
+Orientação de crise em Sono: o diretor técnico define duas frases, uma para emergência e outra para apoio emocional. "Em crise" sozinho é vago.
+
+## c. Ele e Ela
+
+**Acordo: candidata A com um corte.** A linha manda na superfície e no par de destaque. O mundo manda na cor. A cerâmica da cápsula fica branca nas duas linhas (assim cada peça 3D é feita uma vez, não duas).
+
+| Peça da seção 7 | Ele | Ela |
+|---|---|---|
+| Cartão do sigilo (a única superfície de linha da seção) | Tinta `#101114`, texto branco | Creme `#FFF4E8`, texto em tinta |
+| Clipe do crachá, etiqueta "Exemplo", cadeado | Lima | Tangerina |
+| Cartões do médico e dos limites | Brancos | Brancos |
+
+O crachá não leva marca de Ele ou Ela, para não sugerir o gênero de quem atende. O nome da linha continua escrito no cabeçalho.
+
+## d. Interação
+
+1. A seção entra com todo o texto visível: responsável, quatro limites, três fatos do sigilo.
+2. Desktop: quando o cartão do sigilo entra na tela, a redoma faz **uma** descida e encaixa. Não fica presa à rolagem e não para no meio.
+3. Ao encaixar, o vidro ganha um fosco leve. A paisagem continua reconhecível. O cadeado está fechado desde o início e só recebe a cor de destaque.
+4. Rolar para cima não reabre. O sigilo nunca parece desligado.
+5. Três fatos fixos: "Sua escolha fica neste aparelho até você autorizar o envio" · "Anúncio não recebe seu tratamento nem suas respostas" · "A IA lê sem seu nome, CPF e contato". Cada um só entra depois de testado.
+6. Painel "Quem pode acessar meus dados?": quem vê o quê (médico, IA, suporte, pagamento), onde fica guardado, contato de privacidade e como pedir atendimento sem IA. Fatura, avisos e descarte em 30 dias entram quando confirmados.
+7. "Voltar ao neutro" fica no cabeçalho e tira de uma vez paisagem, nome e destaques do segmento.
+8. Celular (390 px): crachá deitado; limites em uma coluna; no sigilo, texto e painel primeiro, peça depois, com altura reservada para a curva inteira.
+9. Teclado: Tab chega a "Conferir registro" e ao painel. O painel abre com Enter ou Espaço e informa se está aberto. A redoma fica fora do foco e da leitura por voz.
+10. Movimento reduzido ou pausa: quadro fechado na hora, mesmo se a preferência mudar no meio da descida.
+
+"Repetir" existe só na página de aprovação.
+
+## e. Recursos novos a produzir
+
+| Recurso | Descrição | Formato |
+|---|---|---|
+| Cena do sigilo em camadas | Base, cápsula e redoma separadas, com sombra de contato e folga para o topo curvo. Redoma em duas versões: clara e fosco leve. Testar sobre tinta e sobre creme | WebP com transparência |
+| Cápsula neutra | Cerâmica branca, vidro e luz suave, sem paisagem | WebP com transparência |
+| Prancha de interiores | As cinco paisagens na mesma câmera, numa imagem só. O pedido de rede fica igual em qualquer mundo | Uma prancha WebP |
+| Quadro fechado | Composição final para celular, pausa e movimento reduzido, feita com as mesmas camadas | WebP ou composição em CSS |
+| Ícones de mundo | Cinco ícones de traço para a etiqueta com nome | SVG |
+| Crachá e painel | Texto selecionável, foto real autorizada quando houver, painel de acesso aos dados | HTML e foto |
+
+Sem vídeo nesta seção.
+
+## f. Riscos
+
+| Tipo | Risco | Tratamento |
+|---|---|---|
+| Regulação | Publicar sem diretor técnico, CRM/UF e registro do estabelecimento | Pendência 1 do plano. Sem isso a seção não vai ao ar |
+| Regulação | Frase de segmento vira promessa ou regra clínica errada | Diretor técnico e advogada aprovam cada frase. Sem nome de remédio |
+| Privacidade | Promessa de sigilo sem prova | Cada fato só entra depois de teste do fluxo real |
+| Privacidade | O segmento vaza por endereço, nome de arquivo, evento, registro de erro ou gravação de sessão | Comparar os pedidos de rede de cada mundo. Antes do consentimento, zero pedido próprio de segmento |
+| Privacidade | Tela temática vista por outra pessoa | "Voltar ao neutro" no cabeçalho |
+| Desempenho | Peso das camadas no 4G | Carregar perto da tela, com dimensões reservadas. Medir em Android. Sem desfoque ao vivo |
+| Acessibilidade | Títulos como parágrafo, foco, zoom de 200%, contraste sobre creme | Corrigir os títulos e testar com teclado e leitor de tela (não verificado em execução) |
+
+## g. Sugestões para o sistema de temas
+
+1. **A função da seção vem antes do mundo.** Em seção de confiança, branco e tinta comandam. O mundo troca a miniatura e, se preciso, uma frase. Vento, pulso e deriva ficam para as seções de desejo.
+2. **Linha é superfície e par de destaque, uma superfície por seção.** Feita só em CSS. Definir qual é a cor de marca do estado neutro, já que azul e ameixa deixam de ser a paleta inteira.
+3. **Separar prévia de escolha.** Nenhum mundo pré-escolhido. A escolha só segue para o cadastro com confirmação e consentimento próprio.
+4. **Teste de privacidade como regra do site:** trocar de mundo não pode gerar pedido de rede, endereço ou evento que entregue o segmento.
+5. **"Em breve" é estado do serviço.** Energia e Peso mostram prévia local e não tematizam o site nem seguem para a avaliação.
+
+Extra: produzir cápsulas com fundo transparente. Hoje a cor do mundo está pintada no fundo de cada imagem (`pagina.css` 69-73).
+
+## h. Perguntas para o Helio
+
+1. Quem é o diretor técnico e quais dados dele e do estabelecimento já podem ser publicados?
+2. Quem confirma o que cada pessoa e cada fornecedor recebe (segmento, respostas, cobrança), onde os dados ficam e qual contato de privacidade publicar?
+3. Chegada por anúncio: o site já abre no mundo do anúncio, ou sempre abre neutro e a pessoa escolhe? (ver divergência 3)
+
+## Divergências que sobraram
+
+| # | Tema | Fable | Astra | Estado |
+|---|---|---|---|---|
+| 1 | Celular | Peça compacta com uma descida curta, uma vez. É a tela mais vista e o movimento é o pedido do Helio | Composição fechada e parada, com cerca de 160 px, depois do texto | Sem acordo |
+| 2 | Curso da redoma no desktop | 64 a 96 px. Menos que isso não se lê como "desce e protege" | 40 px como ponto de partida. Julgar pela leitura do encaixe | Sem acordo no número. Acordo em decidir no protótipo |
+| 3 | Chegada por anúncio | Pode tematizar na chegada se o código for lido só no navegador e apagado do endereço antes de qualquer medição | Sempre neutro. Código que permite deduzir o segmento já revela a escolha | Sem acordo. Vai para o Helio |
+| 4 | Recarregar a página | Mantém o mundo enquanto a aba estiver aberta | Volta ao neutro | Sem acordo |
+| 5 | Frase extra de Cabelo | "Não mostramos antes e depois." É verdade, é trava e diferencia | Nenhuma. É regra de produção de imagem, não dúvida de quem chega | Sem acordo |
+| 6 | Força do fosco | Queria fosco forte, que escondesse o mundo | Fosco leve, paisagem reconhecível | Fable cedeu ao leve. Registrado porque muda a peça |
+
+
+ succeeded in 69ms:
+. : O arquivo C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 n�o pode ser carregado porque 
+a execu��o de scripts foi desabilitada neste sistema. Para obter mais informa��es, consulte about_Execution_Policies 
+em https://go.microsoft.com/fwlink/?LinkID=135170.
+No linha:1 caractere:3
++ . 'C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_pro ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ErrodeSeguran�a: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+## 1. Ponto a ponto sobre a revisão do Fable
+
+| Proposta | Minha posição |
+|---|---|
+| Vidro fosco ao fechar | **Concordo com um fosco leve.** Ele marca o encaixe e preserva a silhueta da paisagem que Helio gostou de ver. A explicação sobre quem acessa os dados precisa estar visível antes do movimento. (`07-confianca.jpg`, `BRIEFING.md`, linhas 8–15.) |
+| Três toques e teto de 10% | **Concordo em concentrar a cor na cápsula. Discordo da cota.** Aos 390 px, uma etiqueta longa pode ocupar mais área só porque o texto quebrou. Usaria nome e ícone junto da informação do segmento, quando ela existir. |
+| Modo discreto | **Concordo.** “Voltar ao neutro” deve ficar ao alcance no cabeçalho e remover de uma vez a paisagem, o nome e os destaques do segmento em toda a página. Isso também atende quem divide a tela com outra pessoa. |
+| Cápsulas transparentes em camadas | **Concordo.** Separaria base, interior e redoma. Assim dá para ajustar o reflexo sobre tinta e creme e manter a cerâmica branca nas duas linhas. No quadro, o contorno arredondado e o reflexo lateral dão espessura ao vidro. (`07-confianca.jpg`.) |
+| Cápsula neutra no lugar de Energia | **Concordo.** A imagem fixa mostra sol sobre colinas, justamente a paisagem de um segmento “Em breve”. No neutro, usaria vidro, cerâmica e luz suave, sem paisagem. (`index.html`, linha 390. `BRIEFING.md`, linha 31.) |
+
+| Proposta | Minha posição |
+|---|---|
+| Etiquetas como fatos checáveis | **Concordo.** Daria prioridade ao destino das respostas e ao que a IA recebe, com “Quem pode acessar meus dados?” logo abaixo. Fatura, avisos, hospedagem e descarte em 30 dias também exigem confirmação de quem opera cada serviço. (`plano-final.md`, linhas 13–15.) |
+| Ícone do cadeado | **Discordo de começar com ele aberto.** Manteria o cadeado fechado e deixaria o encaixe do vidro comunicar o fim do movimento. Há um erro factual na revisão: além da cor, o ícone cresce 12%; o desenho, de fato, permanece igual. (`index.html`, linha 389. `pagina.css`, linhas 629–635.) |
+| O limite como sexta decisão do mundo | **Discordo de torná-lo obrigatório.** O diretor técnico define o que o serviço atende. O mundo só escolhe qual esclarecimento mostrar. Isso evita inventar uma restrição para preencher o cartão de Cabelo. |
+| Fechamento automático após 60% | **Concordo com terminar o gesto sozinho.** Usaria a entrada da peça na tela como gatilho e faria uma única descida. Esperar pelos 60% ainda permite que a redoma fique suspensa se a pessoa parar antes. |
+| “Em breve” | **Concordo em manter o site neutro.** Energia e Peso podem ter prévia local com “Em breve” por escrito. A escolha que segue para a avaliação deve ser de um cuidado disponível. (`BRIEFING.md`, linhas 27–32.) |
+
+**Precisão sobre anúncios.** “Nada vai para anúncios” é amplo demais para o plano, que prevê eventos genéricos. Isso justifica trocar a etiqueta. Não verifiquei tráfego real que permita afirmar que a página já envia eventos. (`index.html`, linha 383. `compilado-negocio.md`, linhas 827–836.)
+
+## 2. Minhas sete posições da rodada 1
+
+| Posição original | Voto após a réplica | O que pesou |
+|---|---|---|
+| D para Ele e Ela | **Abandono D. Escolho A com o corte do Fable.** | Uma aba reta ou oval exige que a pessoa aprenda o código. Uma superfície tinta com lima em Ele e creme com tangerina em Ela dá à linha a presença que Helio pediu. Manteria o nome da linha por escrito e o crachá neutro. (`BRIEFING.md`, linhas 11–15.) |
+| Três cartões brancos | **Abandono.** | No quadro, a superfície escura torna legível a borda clara do vidro. Deixaria médico e limites sobre branco. O sigilo recebe a superfície da linha, com contorno do vidro ajustado também para o creme. (`07-confianca.jpg`.) |
+| Curso de 40 px no desktop | **Defendo 40 px como ponto de partida.** | A redoma tem só 16 px livres acima dela quando fechada: 380 − 318 − 46. Para percorrer 40 px, já precisa ganhar 24 px de folga. Julgaria o gesto pela leitura do encaixe. Não verifiquei a animação com esse curso. (`pagina.css`, linhas 622 e 637.) |
+| Imagem parada no celular | **Defendo.** | A cápsula já é reconhecível na captura de 390 px. O problema é quanto se rola entre o título, a ação e a peça. Colocaria o texto de sigilo primeiro e a composição fechada logo abaixo, com cerca de 160 px. (`palco-7-390-ele.png`.) |
+| Movimento igual entre mundos | **Defendo para a redoma.** | Fechar tem o mesmo sentido em Cabelo, Vida sexual e Sono. O interior identifica o mundo. Reservaria vento, pulso e deriva para as seções em que a pessoa explora os tratamentos. |
+| Nenhum limite próprio para Cabelo | **Defendo.** | “Não mostramos antes e depois” orienta a produção das imagens. A pessoa que chegou por queda de cabelo precisa saber se pode buscar avaliação e se há garantia de resultado. A regra comum já responde à segunda dúvida. (`BRIEFING.md`, linha 95. `index.html`, linha 373.) |
+| Frase de Sono e mente | **Abandono a frase sobre renovação.** | Ela deixa em aberto a possibilidade de prescrição nessa fase. O compilado é mais específico. Proponho “Nesta fase, a avaliação de sono não inclui prescrição de controlados”, com confirmação do diretor técnico antes de publicar. (`compilado-negocio.md`, linhas 285 e 304.) |
+
+## 3. Decisão nas seis questões abertas
+
+| Questão | Decisão e motivo |
+|---|---|
+| 1. Ele e Ela | **A com corte para o site todo.**<br>Uma superfície por seção identifica a linha. Na seção 7, é o cartão do sigilo. A cerâmica branca e a identificação médica servem às duas linhas. |
+| 2. Vidro fosco | **Sim, com fosco leve no fechamento.**<br>O reflexo deve marcar o encaixe e deixar a paisagem reconhecível. Para ocultar o assunto da tela inteira, a ação é “Voltar ao neutro”. |
+| 3. Celular | **Composição fechada e parada aos 390 px.**<br>Ela entrega o estado final na primeira leitura e libera espaço para o que importa no celular: quem acessa os dados e como saber mais. (`palco-7-390-ele.png`.) |
+| 4. Limite por segmento | **Quatro comuns: venda de remédio, garantia de resultado, garantia de receita e urgência. Frase extra só quando muda a decisão de buscar atendimento.**<br>Cabelo dispensa o quinto item. Sono merece a frase sobre controlados antes da cobrança. Falta o aval clínico para o texto público. (`compilado-negocio.md`, linhas 285 e 289–291.) |
+| 5. Chegada por anúncio | **Abrir `/ele` ou `/ela` no neutro. Tematizar após escolha local. Recarregar volta ao neutro.**<br>Um código de campanha que permita deduzir o segmento também revela a escolha. Não verifiquei um fluxo de chegada temática que preserve o sigilo em endereços, arquivos e eventos. O plano já prevê o primeiro toque só no navegador. (`plano-final.md`, linhas 33–36.) |
+| 6. Prancha única de miniaturas | **Adotar na seção 7. Para o site todo, generalizar o teste de privacidade.**<br>Uma imagem comum permite trocar miniaturas sem fazer um pedido de rede por segmento. Para os vídeos, comparar as requisições dos mundos e medir o carregamento em 4G antes de escolher o formato. (`plano-final.md`, linhas 83–84.) |
+
+## 4. O que as duas revisões deixaram passar
+
+1. **No celular, até a redoma fechada perde 24 px do topo.** A área cai para 340 px. A redoma ocupa 318 px e termina 46 px acima da base. Ajustar apenas a distância da animação deixa o corte no quadro final. (`pagina.css`, linhas 622, 637 e 798.)
+2. **A vitrine começa com uma escolha que a pessoa não fez.** A inicialização chama `escolherMundo("energia")`. Hoje essa função muda o disco e os botões do topo, enquanto o sigilo usa uma imagem fixa. Ao ligar as seções, separar a prévia da vitrine da escolha que pode seguir para o cadastro. (`pagina.js`, linhas 296–301 e 649. `index.html`, linha 390.)
+3. **Falta uma ação para quem prefere atendimento sem IA.** O compilado prevê que o médico possa ler as respostas diretamente. O painel “Quem pode acessar meus dados?” é um lugar para explicar como pedir esse caminho, depois que ele estiver disponível. Não verifiquei o fluxo em execução. (`compilado-negocio.md`, linhas 305 e 887. `index.html`, linhas 379–386.)
+4. **“Em crise” é vago para uma orientação de urgência.** A primeira revisão do Fable usa essa expressão em Sono. O plano e o compilado distinguem apoio emocional e atendimento de emergência. Pediria ao diretor técnico duas orientações com situações e destinos claros, antes de publicar a frase. (`1-fable-revisao.md`, tabela da parte b. `plano-final.md`, linha 37. `compilado-negocio.md`, linha 303.)
+
+ succeeded in 67ms:
+. : O arquivo C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 n�o pode ser carregado porque 
+a execu��o de scripts foi desabilitada neste sistema. Para obter mais informa��es, consulte about_Execution_Policies 
+em https://go.microsoft.com/fwlink/?LinkID=135170.
+No linha:1 caractere:3
++ . 'C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_pro ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ErrodeSeguran�a: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+## a. Crítica da seção atual
+
+**Ficaria com os três blocos, nesta ordem: quem decide, quais são os limites e quem vê os dados.** O quadro permite entender a seção pelos títulos. A lista tem quatro frases curtas, e o crachá traz “Exemplo” junto ao CRM fictício. No celular, os blocos seguem a mesma ordem de leitura. Evidência: `07-confianca.jpg`, `palco-7-390-ele.png` e `index.html`, linhas 359–391.
+
+| Prioridade | Evidência | Correção proposta |
+|---|---|---|
+| 1. O sigilo depende de chegar ao fim da animação | As três etiquetas aparecem no quadro, mas estão invisíveis nas três capturas do palco. O CSS começa com `opacity: 0`. O JS só revela as etiquetas a partir de 98% do percurso. `pagina.css`, linhas 612–620, e `pagina.js`, linhas 465–477. | Mostrar desde o primeiro instante **“Como usamos sua escolha”**, seguido de duas frases verificáveis sobre navegador e anúncios. Acrescentar “Quem pode acessar meus dados?”. Tirar “Protegido pela LGPD”. A frase “entre você e o médico” também merece revisão, pois o plano prevê que a IA receba parte das respostas. `plano-final.md`, linhas 13–15. |
+| 2. O crachá identifica um exemplo, mas ainda não permite conferir quem responde pelo serviço | “Médico responsável · CRM-SC 00000 · Exemplo”. O crachá tem 230 px de largura e balança em ciclo de 8 s. `index.html`, linhas 361–366, e `pagina.css`, linha 595. | No conceito, manter a silhueta cinza e “Exemplo”. Na publicação, usar crachá parado, nome, função, CRM/UF e link “Conferir registro”. Identificar separadamente o estabelecimento e o diretor técnico. Assim a pessoa entende se está vendo quem responde pela clínica ou quem fará a consulta. |
+| 3. O limite sobre estética parece valer para qualquer queixa | “Não receitamos para estética” aparece ao lado de três regras gerais em `index.html`, linhas 370–375. O compilado trata de uma restrição específica para hormônios, estética e desempenho nas linhas 890–901. | Trocar esse item geral por **“A assinatura não garante receita”**. Manter venda, resultado e urgência como limites comuns. Reservar o esclarecimento hormonal ao mundo correspondente. Junto de “Não atendemos urgência”, indicar “Em uma emergência, ligue 192”. |
+| 4. A cor da linha e o tamanho do crachá ocupam espaço de leitura | O grande cartão muda de azul para ameixa entre `palco-7-1440-ele.png` e `palco-7-1440-ela.png`. Em `palco-7-390-ele.png`, ele ocupa cerca de 500 px de altura. No cartão de sigilo há quase 200 px entre o título e “Repetir”. | Usar fundo branco e texto em tinta nos três cartões. No celular, pôr a identificação ao lado de uma silhueta de 64 px, com texto de pelo menos 16 px. Deixar 16–24 px entre título, explicação e ação de privacidade. |
+| 5. O topo da redoma é cortado durante a descida | O corte horizontal aparece nas duas capturas de 1440. A área visual tem 380 px e esconde o que sai dela. A redoma mede 318 px e parte de um deslocamento de 420 px. No celular, a área cai para 340 px. `pagina.css`, linhas 622, 636–644 e 798. | Manter a curva inteira dentro da cena desde o primeiro quadro. No desktop, partir com o vidro 40 px acima do encaixe e reservar essa folga acima da cúpula. Conferir início, meio e fim. No celular, usar a peça já fechada. |
+
+## b. A seção nos mundos
+
+**O mundo cabe dentro da cápsula.** A seção inteira mantém fundo branco, texto `#101114` e o título **“Quem decide é o médico. Sempre.”** Os quatro limites comuns ficam visíveis em qualquer escolha. Eu acrescentaria uma frase por segmento apenas quando ela esclarece uma dúvida de atendimento. As frases abaixo são propostas para validação clínica.
+
+| Mundo | Cor e fundo | Peça 3D | Movimento | Título e texto de apoio |
+|---|---|---|---|---|
+| Neutro | Branco, detalhe grafite | Cápsula de cerâmica com vidro incolor, sem paisagem de segmento | Redoma desce uma vez | Título comum. “Na consulta online com médico, você conversa sobre as opções de cuidado.” |
+| Cabelo | Branco, verde `#2DBE60` no capim | Campo com pente em forma de ponte | Mesma descida, capim parado | Título comum. “O médico avalia sua queixa de queda de cabelo.” Basta a regra geral sobre resultados. |
+| Vida sexual | Branco, coral `#FF4D6D` no coração | Coração de vidro | Mesma descida, sem pulso contínuo | Título comum. “Antes de indicar um tratamento, o médico pergunta sobre sua saúde e os remédios que você usa.” |
+| Sono e mente | Branco, violeta `#7A5CFF` no céu | Lua e nuvens | Mesma descida, céu parado | Título comum. “A avaliação do sono não garante renovação de receita.” Manter a orientação de emergência à vista. |
+| Energia e hormônios | Branco, âmbar `#FFB703` no sol | Sol sobre morros | Mesma descida, sol fixo | Título comum. “Em breve. A proposta exclui uso hormonal para estética, ganho de massa ou desempenho esportivo.” |
+| Peso | Branco, turquesa `#12B5A6` na estrada | Fita que vira estrada, sem números | Mesma descida, percurso fixo | Título comum. “Em breve. A indicação depende de avaliação clínica.” Sem meta de quilos ou prazo. |
+
+Contraindicações individuais ficam na triagem privada, antes da cobrança. Isso evita que alguém se exclua do atendimento ao ler uma lista pública. O critério de peso citado no compilado pertence a outra empresa. Para Sono e mente, validar o alcance da primeira versão antes de divulgar regras sobre controlados. `compilado-negocio.md`, partes 1.3, 2.5, 5.3, 6.6 e 7.3–7.9, em especial linhas 299–305, 827–838 e 927–945.
+
+## c. Ele e Ela
+
+**Escolho D para o site todo.** A diferença marcante seria a forma do marcador da linha, sempre acompanhado do nome: **Ele** em uma aba de cantos retos e **Ela** em uma aba oval. Nesta seção, a aba fica junto ao título do primeiro cartão, fora do crachá. Assim, “Ele” ou “Ela” identifica a linha escolhida pela pessoa, sem sugerir o gênero de quem vai atendê-la. A mesma paisagem, fonte e identificação médica servem às duas linhas.
+
+## d. Interação
+
+1. **Ao entrar**, a pessoa já lê o responsável, os quatro limites e a explicação de sigilo. A versão sem JavaScript também entrega textos, registro e contato de privacidade.
+2. **No desktop**, enquanto a cena passa da borda inferior até o meio da tela, o vidro percorre os 40 px e assenta na base. O cadeado fecha. Ao rolar para cima, a peça continua fechada. O sigilo nunca parece ser desligado.
+3. **A 390 px**, usar a imagem fechada, com cerca de 160 px de altura, depois do texto. Dar prioridade a “Quem pode acessar meus dados?”. Retirar “Repetir” dessa versão.
+4. **No teclado**, Tab chega a “Conferir registro” e ao controle de privacidade. Este abre com Enter ou Espaço, mantém o foco e informa se está expandido. A redoma fica fora da ordem de foco e da leitura por voz.
+5. **Com movimento reduzido ou pausa**, mostrar o quadro fechado imediatamente, inclusive se a preferência mudar durante a descida. A rotina atual de rolagem não consulta `semMov()` e o botão de repetição ainda pinta dois estados nesse modo. `pagina.js`, linhas 283–289 e 472–487.
+
+## e. Recursos novos a produzir
+
+| Recurso | Descrição | Formato |
+|---|---|---|
+| Cena de sigilo | Base e cápsula sobre branco, redoma transparente separada e sombra de contato. Reservar folga para o topo arredondado. | WebP com transparência, em camadas |
+| Interiores dos mundos | Adaptar as cinco paisagens da seção 2 à mesma câmera. Reunir as miniaturas em uma imagem comum para que a requisição de rede seja igual em qualquer escolha. | Uma prancha WebP compacta |
+| Quadro estático | Composição fechada para celular, pausa e movimento reduzido. Reaproveitar as mesmas camadas. | WebP ou composição CSS estática |
+| Identificação e privacidade | Crachá com texto selecionável, foto real autorizada quando disponível e painel com responsáveis pelo acesso, finalidade e contato. | HTML e foto WebP |
+
+## f. Riscos
+
+1. **Regulação.** Confirmar nome e registro da clínica, diretor técnico e CRM/UF antes da publicação. Manter a comunicação centrada na avaliação médica, sem imagem de medicamento, promessa de resultado, antes e depois ou modalidade de consulta ainda em aberto. `plano-final.md`, linhas 86–90. [Manual de publicidade médica do CFM](https://publicidademedica.cfm.org.br/manual/resolucao-comentada/capitulo-2/)
+2. **Privacidade.** Um segmento ligado a uma pessoa pode revelar saúde ou vida sexual. Publicar “Sua escolha fica nesta página até você autorizar o envio” e “O segmento escolhido não vai para anúncios” só depois de testar o fluxo. Exibir “Dados no Brasil” apenas com escopo comprovado, inclusive para cópias e fornecedores. Não verifiquei hospedagem, acessos ou tráfego real. `compilado-negocio.md`, linhas 824–838. [LGPD, art. 5º](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm)
+3. **Desempenho.** A seção 2 documenta cerca de 700 KB por vídeo. Para a seção 7, reaproveitar a direção de arte e carregar as imagens só perto da tela, com dimensões reservadas. Medir em Android no 4G. Metas do plano para a página: conteúdo principal visível em até 2,5 s e JavaScript abaixo de 80 KB. Não verifiquei essas métricas. `COORDENACAO-3D.md`, linhas 10–15, e `plano-final.md`, linhas 83–84.
+4. **Acessibilidade.** Os três títulos visuais são parágrafos em `index.html`, linhas 360, 370 e 380. Usar títulos HTML na hierarquia da página. Testar navegação por títulos, foco visível, zoom de 200% e contraste de pelo menos 4,5:1 no texto comum. Não verifiquei teclado nem leitor de tela em execução.
+
+## g. Sugestões para o sistema de temas
+
+1. **Dar prioridade à função da seção.** Em confiança, o branco e a tinta comandam a leitura. O mundo muda a miniatura e, quando necessário, uma frase. Nome e forma identificam o mundo mesmo sem cor. A linha muda apenas a aba Ele/Ela.
+2. **Separar prévia de escolha clínica.** Um anúncio abre `/ele` ou `/ela` em neutro. A pessoa escolhe o mundo na página. Guardar a escolha apenas na memória da aba, com “Trocar assunto” e “Voltar ao neutro”. Ao atualizar a página, voltar ao neutro. Levar a escolha ao cadastro só após confirmação e consentimento específico, separado do marketing. `plano-final.md`, linhas 29–37.
+3. **Testar o que sai do navegador.** Selecionar cada mundo e comparar requisições. Antes do consentimento, a troca deve produzir zero requisições específicas do segmento. Conferir endereço, parâmetros de campanha, arquivos de mídia, registros de erro, pixels e gravação de sessão. Um endereço genérico sozinho não protege a escolha.
+4. **Tratar “Em breve” como estado do serviço.** Energia e Peso podem mostrar a miniatura e os limites. Exibir “Em breve” em texto e oferecer “Ver cuidados disponíveis”. Só mundos disponíveis podem seguir como motivo de avaliação.
+
+## h. Até 3 perguntas para o Helio
+
+1. Quem será identificado como diretor técnico e quais dados verificáveis do estabelecimento e do médico já estão liberados para publicação?
+2. Quem pode confirmar quais pessoas e fornecedores recebem o segmento e as respostas, onde os dados ficam guardados e qual contato de privacidade podemos publicar?
+3. Qual limite de atendimento o diretor técnico aprova divulgar para **Sono e mente** na primeira versão, especialmente para quem procura renovação de receita?
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Get-Content -Encoding UTF8 'layout/site-conceito/revisao/secao-7/2-astra-r1.md' | Select-Object -Skip 30" in C:\Projetos\RedePill
+ succeeded in 60ms:
+
+## d. Interação
+
+1. **Ao entrar**, a pessoa já lê o responsável, os quatro limites e a explicação de sigilo. A versão sem JavaScript também entrega textos, registro e contato de privacidade.
+2. **No desktop**, enquanto a cena passa da borda inferior até o meio da tela, o vidro percorre os 40 px e assenta na base. O cadeado fecha. Ao rolar para cima, a peça continua fechada. O sigilo nunca parece ser desligado.
+3. **A 390 px**, usar a imagem fechada, com cerca de 160 px de altura, depois do texto. Dar prioridade a “Quem pode acessar meus dados?”. Retirar “Repetir” dessa versão.
+4. **No teclado**, Tab chega a “Conferir registro” e ao controle de privacidade. Este abre com Enter ou Espaço, mantém o foco e informa se está expandido. A redoma fica fora da ordem de foco e da leitura por voz.
+5. **Com movimento reduzido ou pausa**, mostrar o quadro fechado imediatamente, inclusive se a preferência mudar durante a descida. A rotina atual de rolagem não consulta `semMov()` e o botão de repetição ainda pinta dois estados nesse modo. `pagina.js`, linhas 283–289 e 472–487.
+
+## e. Recursos novos a produzir
+
+| Recurso | Descrição | Formato |
+|---|---|---|
+| Cena de sigilo | Base e cápsula sobre branco, redoma transparente separada e sombra de contato. Reservar folga para o topo arredondado. | WebP com transparência, em camadas |
+| Interiores dos mundos | Adaptar as cinco paisagens da seção 2 à mesma câmera. Reunir as miniaturas em uma imagem comum para que a requisição de rede seja igual em qualquer escolha. | Uma prancha WebP compacta |
+| Quadro estático | Composição fechada para celular, pausa e movimento reduzido. Reaproveitar as mesmas camadas. | WebP ou composição CSS estática |
+| Identificação e privacidade | Crachá com texto selecionável, foto real autorizada quando disponível e painel com responsáveis pelo acesso, finalidade e contato. | HTML e foto WebP |
+
+## f. Riscos
+
+1. **Regulação.** Confirmar nome e registro da clínica, diretor técnico e CRM/UF antes da publicação. Manter a comunicação centrada na avaliação médica, sem imagem de medicamento, promessa de resultado, antes e depois ou modalidade de consulta ainda em aberto. `plano-final.md`, linhas 86–90. [Manual de publicidade médica do CFM](https://publicidademedica.cfm.org.br/manual/resolucao-comentada/capitulo-2/)
+2. **Privacidade.** Um segmento ligado a uma pessoa pode revelar saúde ou vida sexual. Publicar “Sua escolha fica nesta página até você autorizar o envio” e “O segmento escolhido não vai para anúncios” só depois de testar o fluxo. Exibir “Dados no Brasil” apenas com escopo comprovado, inclusive para cópias e fornecedores. Não verifiquei hospedagem, acessos ou tráfego real. `compilado-negocio.md`, linhas 824–838. [LGPD, art. 5º](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm)
+3. **Desempenho.** A seção 2 documenta cerca de 700 KB por vídeo. Para a seção 7, reaproveitar a direção de arte e carregar as imagens só perto da tela, com dimensões reservadas. Medir em Android no 4G. Metas do plano para a página: conteúdo principal visível em até 2,5 s e JavaScript abaixo de 80 KB. Não verifiquei essas métricas. `COORDENACAO-3D.md`, linhas 10–15, e `plano-final.md`, linhas 83–84.
+4. **Acessibilidade.** Os três títulos visuais são parágrafos em `index.html`, linhas 360, 370 e 380. Usar títulos HTML na hierarquia da página. Testar navegação por títulos, foco visível, zoom de 200% e contraste de pelo menos 4,5:1 no texto comum. Não verifiquei teclado nem leitor de tela em execução.
+
+## g. Sugestões para o sistema de temas
+
+1. **Dar prioridade à função da seção.** Em confiança, o branco e a tinta comandam a leitura. O mundo muda a miniatura e, quando necessário, uma frase. Nome e forma identificam o mundo mesmo sem cor. A linha muda apenas a aba Ele/Ela.
+2. **Separar prévia de escolha clínica.** Um anúncio abre `/ele` ou `/ela` em neutro. A pessoa escolhe o mundo na página. Guardar a escolha apenas na memória da aba, com “Trocar assunto” e “Voltar ao neutro”. Ao atualizar a página, voltar ao neutro. Levar a escolha ao cadastro só após confirmação e consentimento específico, separado do marketing. `plano-final.md`, linhas 29–37.
+3. **Testar o que sai do navegador.** Selecionar cada mundo e comparar requisições. Antes do consentimento, a troca deve produzir zero requisições específicas do segmento. Conferir endereço, parâmetros de campanha, arquivos de mídia, registros de erro, pixels e gravação de sessão. Um endereço genérico sozinho não protege a escolha.
+4. **Tratar “Em breve” como estado do serviço.** Energia e Peso podem mostrar a miniatura e os limites. Exibir “Em breve” em texto e oferecer “Ver cuidados disponíveis”. Só mundos disponíveis podem seguir como motivo de avaliação.
+
+## h. Até 3 perguntas para o Helio
+
+1. Quem será identificado como diretor técnico e quais dados verificáveis do estabelecimento e do médico já estão liberados para publicação?
+2. Quem pode confirmar quais pessoas e fornecedores recebem o segmento e as respostas, onde os dados ficam guardados e qual contato de privacidade podemos publicar?
+3. Qual limite de atendimento o diretor técnico aprova divulgar para **Sono e mente** na primeira versão, especialmente para quem procura renovação de receita?
+
+codex
+## 1. Veredito
+
+**Aceita com ressalvas.** O texto deixa responsável, limites e sigilo visíveis antes da animação. O consenso retrata bem minhas concessões e os desacordos. Duas condições perderam força no texto principal: o crachá neutro e a opção sem IA só depois de testada.
+
+## 2. O que ainda contesto
+
+1. **“Clipe do crachá, etiqueta ‘Exemplo’, cadeado” em lima ou tangerina.** As duas primeiras peças ainda ligam a identificação do médico a Ele ou Ela. Manteria clipe e etiqueta neutros. O cartão do sigilo e o cadeado já distinguem as linhas.
+2. **“O que você conta é sigilo médico” e “como pedir atendimento sem IA”.** O título pode dar a entender que só o médico lê as respostas. Usaria “Quem pode acessar suas respostas?” e explicaria o papel de cada um. Só anunciaria a opção sem IA depois de testar se o médico recebe o caso por esse caminho.
+3. **“Código […] apagado do endereço antes de qualquer medição” e “mantém o mundo enquanto a aba estiver aberta”.** O primeiro acesso já pode deixar o código nos registros do servidor. Recarregar também pode reexpor o assunto numa tela compartilhada. Abriria `/ele` ou `/ela` no neutro, sem código que revele o segmento. A escolha seria local e duraria até recarregar.
+4. **“Peça compacta com uma descida curta” no celular e “64 a 96 px” no desktop.** Aos 390 px, usaria a peça fechada e parada, com cerca de 160 px de altura, depois do painel. No desktop, começaria com 40 px. Só aumentaria o percurso se o encaixe passasse despercebido no protótipo.
+5. **“Não mostramos antes e depois.”** É uma regra para quem produz as imagens. Quem chega por queda de cabelo quer saber se pode buscar avaliação. Manteria “O médico avalia sua queixa de queda de cabelo” e os quatro limites comuns.
+
+## 3. Os três erros mais prováveis
+
+1. **O segmento escapar antes do consentimento.** Uma única imagem ou um código de campanha pode revelar o assunto. Testar desde o clique no anúncio. Comparar endereços, pedidos de rede, eventos e registros do servidor ao escolher cada mundo.
+2. **O crachá de exemplo chegar à publicação.** A peça já tem aparência de credencial, mas os dados reais ainda estão pendentes. Na prévia de publicação, conferir nome, função, CRM/UF e registro da clínica. Abrir “Conferir registro” e confirmar que leva ao profissional exibido.
+3. **A redoma voltar a dominar o celular.** No palco de 390 px, o cartão do sigilo chega a cerca de 730 px e corta 24 px do topo do vidro mesmo fechado. Testar em um Android de 390 px, no 4G e com zoom de 200%. Pedir que a pessoa encontre quem lê suas respostas. O painel deve vir antes da peça, e a curva deve aparecer inteira.
+tokens used
+17.896
+## 1. Veredito
+
+**Aceita com ressalvas.** O texto deixa responsável, limites e sigilo visíveis antes da animação. O consenso retrata bem minhas concessões e os desacordos. Duas condições perderam força no texto principal: o crachá neutro e a opção sem IA só depois de testada.
+
+## 2. O que ainda contesto
+
+1. **“Clipe do crachá, etiqueta ‘Exemplo’, cadeado” em lima ou tangerina.** As duas primeiras peças ainda ligam a identificação do médico a Ele ou Ela. Manteria clipe e etiqueta neutros. O cartão do sigilo e o cadeado já distinguem as linhas.
+2. **“O que você conta é sigilo médico” e “como pedir atendimento sem IA”.** O título pode dar a entender que só o médico lê as respostas. Usaria “Quem pode acessar suas respostas?” e explicaria o papel de cada um. Só anunciaria a opção sem IA depois de testar se o médico recebe o caso por esse caminho.
+3. **“Código […] apagado do endereço antes de qualquer medição” e “mantém o mundo enquanto a aba estiver aberta”.** O primeiro acesso já pode deixar o código nos registros do servidor. Recarregar também pode reexpor o assunto numa tela compartilhada. Abriria `/ele` ou `/ela` no neutro, sem código que revele o segmento. A escolha seria local e duraria até recarregar.
+4. **“Peça compacta com uma descida curta” no celular e “64 a 96 px” no desktop.** Aos 390 px, usaria a peça fechada e parada, com cerca de 160 px de altura, depois do painel. No desktop, começaria com 40 px. Só aumentaria o percurso se o encaixe passasse despercebido no protótipo.
+5. **“Não mostramos antes e depois.”** É uma regra para quem produz as imagens. Quem chega por queda de cabelo quer saber se pode buscar avaliação. Manteria “O médico avalia sua queixa de queda de cabelo” e os quatro limites comuns.
+
+## 3. Os três erros mais prováveis
+
+1. **O segmento escapar antes do consentimento.** Uma única imagem ou um código de campanha pode revelar o assunto. Testar desde o clique no anúncio. Comparar endereços, pedidos de rede, eventos e registros do servidor ao escolher cada mundo.
+2. **O crachá de exemplo chegar à publicação.** A peça já tem aparência de credencial, mas os dados reais ainda estão pendentes. Na prévia de publicação, conferir nome, função, CRM/UF e registro da clínica. Abrir “Conferir registro” e confirmar que leva ao profissional exibido.
+3. **A redoma voltar a dominar o celular.** No palco de 390 px, o cartão do sigilo chega a cerca de 730 px e corta 24 px do topo do vidro mesmo fechado. Testar em um Android de 390 px, no 4G e com zoom de 200%. Pedir que a pessoa encontre quem lê suas respostas. O painel deve vir antes da peça, e a curva deve aparecer inteira.

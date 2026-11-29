@@ -1,0 +1,1370 @@
+OpenAI Codex v0.171.0-alpha.13.2
+--------
+workdir: C:\Projetos\RedePill
+model: gpt-6.2-astra
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: high
+reasoning summaries: none
+session id: 01a227e1-1d66-7600-a494-f8b08554d042
+--------
+user
+Você é o revisor Astra da seção 4 · IA e médico (ID 04-ia-medico) do conceito do site RedePill. Responda em português do Brasil. Esta é a rodada 2: debate.
+
+Trabalho em modo só leitura: não edite, não crie e não apague nenhum arquivo. Sua resposta final (texto em markdown) é o único resultado.
+
+Contexto: na rodada 1, você e o revisor Fable fizeram revisões independentes da seção 4. Depois o Fable escreveu uma réplica à sua revisão.
+
+Leia, nesta ordem (caminhos a partir da raiz do repositório C:\Projetos\RedePill):
+
+1. layout/site-conceito/revisao/BRIEFING.md (o pedido do Helio, o sistema de temas, as travas e as perguntas a até h).
+2. layout/site-conceito/revisao/secao-4/1-fable-revisao.md (revisão independente do Fable).
+3. layout/site-conceito/revisao/secao-4/2-astra-r1.md (a sua revisão da rodada 1).
+4. layout/site-conceito/revisao/secao-4/3-fable-replica.md (réplica do Fable: acordos, discordâncias e 6 questões abertas).
+
+Se precisar conferir um fato, os arquivos da seção continuam disponíveis: layout/site-conceito/index.html (linhas 222 a 258), layout/site-conceito/pagina.css (seletores .palco-ia, .cena, .zona, .tunel, .carta, .cracha), layout/site-conceito/pagina.js (a partir de const cena = $("[data-cena]")), layout/plano/plano-final.md e docs/compilado-negocio.md (partes 6.2, 6.6, 6.7 e 7.2).
+
+Imagens anexadas a esta mensagem, nesta ordem:
+1. 04-ia-medico.jpg: quadro de conceito da seção.
+2. palco-4-1440-ele.png: palco ao vivo, desktop 1440 px, linha Ele.
+3. palco-4-1440-ela.png: palco ao vivo, desktop 1440 px, linha Ela.
+4. palco-4-390-ele.png: palco ao vivo, celular 390 px, linha Ele.
+
+Sua tarefa, em três partes:
+
+PARTE 1. Responda ponto a ponto a tabela "4. Onde discordo" da réplica do Fable (9 linhas). Para cada linha: você concorda ou discorda do Fable, com o motivo em 1 ou 2 frases, e diga se DEFENDE ou ABANDONA a sua posição da rodada 1. Use uma tabela: # | tema | concorda ou discorda | motivo | defende ou abandona.
+
+PARTE 2. Avalie as propostas da revisão do Fable que você não tinha feito. Para cada uma, diga se aceita, aceita com ajuste ou recusa, com motivo:
+- 3 estações numeradas com as palavras do título ("1 Suas respostas", "2 A IA organiza", "3 O médico decide").
+- A linha sobre o que a IA não faz.
+- A tabela de contraste das cores de mundo sobre tinta e sobre branco, e o violeta claro #9B85FF para texto.
+- A assinatura de movimento por mundo aplicada só à luz da cápsula.
+- O tipo de seção "bastidor" (escura em todos os mundos) como regra do sistema de temas.
+- Os dois tokens de cor por mundo (preenchimento e texto).
+Aponte também qualquer erro de fato que você encontrar na revisão ou na réplica do Fable (evidência com arquivo e linha).
+
+PARTE 3. Dê a sua POSIÇÃO FINAL para cada uma das 6 questões da seção "5. Questões que ainda pedem decisão" da réplica. Uma resposta direta por questão, com o motivo e, quando couber, o texto exato ou a medida que você propõe. Não responda "depende" sem dizer de quê e qual a escolha em cada caso.
+
+Regras da resposta:
+- Markdown, até 120 linhas.
+- Frases curtas, tabelas e listas numeradas. Listas com no máximo 5 itens por grupo.
+- Seja específico: medidas em px, cores em hexadecimal, durações em ms, textos entre aspas.
+- Não ceda só para chegar a acordo. Se a sua posição da rodada 1 for melhor, defenda. Se a do Fable for melhor, diga.
+- Afirmação sobre a página atual precisa de evidência. Se não verificou, escreva "não verifiquei".
+- Respeite as travas da seção 5 do briefing.
+
+codex
+Vou ler os quatro documentos na ordem indicada e conferir no código os pontos em disputa. A resposta fica só aqui, em Markdown.
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$i=0
+Get-Content -Encoding UTF8 -LiteralPath '"'layout/site-conceito/revisao/BRIEFING.md' | ForEach-Object { "'$i++; '"'{0,3} {1}' -f "'$i, $_ }' in C:\Projetos\RedePill
+ succeeded in 58ms:
+  1 # Briefing da revisão por seção · RedePill, conceito do site
+  2 
+  3 Este arquivo é lido por três tipos de leitor: o subagente Fable da seção, o Astra 6.2 (Codex) e o Gemini (Carbon e Neon).
+  4 Tudo o que você precisa saber está aqui ou nos arquivos listados.
+  5 
+  6 ## 1. O que o Helio pediu (29/11/2026)
+  7 
+  8 O Helio é o dono do projeto. Ele aprovou o conceito "Mundos em cápsula" e gostou muito das cápsulas 3D da seção 2.
+  9 Agora quer revisar o site inteiro, seção por seção, para melhorar. Palavras dele:
+ 10 
+ 11 > "Um conceito que seria interessante seria quando o usuário escolher por exemplo Cabelo o site fica todo na pegada do estilo, conceito, cores, animações, segmentos do cabelo e os outros da mesma forma, com uma única diferença marcante o ELE e ELA."
+ 12 
+ 13 O pedido tem duas partes:
+ 14 1. **Revisão:** o que pode melhorar em cada seção (visual, UX/UI, movimento, 3D, texto, celular, acessibilidade).
+ 15 2. **Proposta nova, "site temático por segmento":** quando a pessoa escolhe um segmento, o site inteiro assume o mundo daquele segmento. Ele e Ela passam a ser **uma única diferença marcante**, não mais uma troca completa de paleta.
+ 16 
+ 17 "Segmento" aqui é o mesmo que tratamento ou pilar: Cabelo, Vida sexual, Sono e mente, Energia e hormônios, Peso.
+ 18 
+ 19 ## 2. O que existe hoje
+ 20 
+ 21 - **RedePill** (nome provisório): assinatura brasileira de telemedicina. Linhas Ele e Ela. Cinco segmentos.
+ 22 - **Direção de arte "Mundos em cápsula":** cada segmento é um mundo em miniatura dentro de uma cápsula-terrário (metade de cerâmica branca, metade de vidro, anel de metal na emenda). A cápsula mostra o que a pessoa quer de volta, nunca remédio.
+ 23 - **Página de conceito e aprovação:** `layout/site-conceito/index.html`. Cada uma das 8 seções tem um quadro de conceito (imagem do Gemini Neon) e um palco "Ao vivo" com a interação funcionando.
+ 24 - **Seção 2 em 3D de estúdio:** outro agente (Antigravity) trocou as cápsulas da seção 2 por vídeos 3D fotorrealistas que abrem e fecham. Leia `layout/site-conceito/COORDENACAO-3D.md`. O Helio citou essa seção como exemplo do nível que ele quer.
+ 25 
+ 26 | Segmento | Mundo dentro da cápsula | Cor do mundo | Situação |
+ 27 |---|---|---|---|
+ 28 | Cabelo | Campo de capim alto ao vento, pente como ponte | Verde `#2DBE60` | Disponível |
+ 29 | Vida sexual | Coração de vidro que pulsa com luz | Coral `#FF4D6D` | Disponível |
+ 30 | Sono e mente | Céu noturno, lua crescente e nuvens | Violeta `#7A5CFF` | Disponível |
+ 31 | Energia e hormônios | Nascer do sol sobre morros pequenos | Âmbar `#FFB703` | Em breve |
+ 32 | Peso | Fita métrica que vira estrada entre colinas | Turquesa `#12B5A6` | Em breve |
+ 33 
+ 34 Paleta atual das linhas: Ele azul elétrico `#2340FF` com lima `#C8F031` e tinta `#101114`. Ela ameixa `#4B1D6B` com tangerina `#FF8A3D` e creme `#FFF4E8`. Comum: branco, névoa `#F2F4F7`.
+ 35 
+ 36 As 8 seções: 1 Topo · 2 Tratamentos · 3 Como funciona · 4 IA e médico · 5 Ele e Ela · 6 Preços · 7 Confiança · 8 Fechamento.
+ 37 
+ 38 ## 3. Rascunho do sistema de temas (hipótese do orquestrador, para ser criticada)
+ 39 
+ 40 Dois eixos independentes:
+ 41 
+ 42 - **Mundo** (`data-mundo`): `neutro`, `cabelo`, `vida`, `sono`, `energia`, `peso`.
+ 43 - **Linha** (`data-linha`): `ele`, `ela`.
+ 44 
+ 45 Quando a pessoa escolhe um segmento (atalho do Topo, cartão de Tratamentos, ou chegada por anúncio), o site inteiro entra naquele mundo. O mundo decide cinco coisas:
+ 46 
+ 47 1. **Cor:** a cor do mundo assume o papel de cor principal nas seções de desejo (topo, tratamentos, chamada final). As seções de confiança (médico, preço, sigilo, rodapé) continuam brancas, com a cor do mundo só em detalhe.
+ 48 2. **Peça 3D:** a peça 3D de cada seção ganha os elementos do mundo. Exemplo em Cabelo: capim, pente, vento.
+ 49 3. **Movimento:** cada mundo tem uma assinatura de movimento. Cabelo: ondulação de vento. Vida sexual: pulso. Sono e mente: deriva lenta, como respiração. Energia e hormônios: subida, como nascer do sol. Peso: percurso constante, como estrada.
+ 50 4. **Texto:** título, dores, exemplos dos passos e dúvidas daquele segmento, dentro das travas da seção 5.
+ 51 5. **Persistência:** a escolha vale para a página toda e segue para o funil (ela já responde "O que você quer resolver primeiro?").
+ 52 
+ 53 Estado `neutro`: ninguém escolheu ainda. Usa as cores da marca e mostra os cinco mundos.
+ 54 
+ 55 **Ele e Ela, a diferença única.** O Helio quer uma só diferença marcante entre as linhas. Qual? Candidatas:
+ 56 - **A.** A metade opaca da cápsula e o par de destaque da interface (Ele: tinta com lima. Ela: creme com tangerina). O mundo mantém a própria cor.
+ 57 - **B.** A tipografia (Ele: Archivo estreita, caixa alta, peso 800. Ela: Archivo larga, peso 700, com uma palavra em itálico serifado).
+ 58 - **C.** Só foto e texto. Nada muda no visual da interface.
+ 59 - **D.** Outra, se você tiver uma melhor.
+ 60 
+ 61 Cada revisão deve recomendar **uma** candidata para o site todo e mostrar como ela aparece na sua seção.
+ 62 
+ 63 Pontos em aberto que toda revisão deve considerar:
+ 64 - Quem manda na cor principal quando mundo e linha disputam (hoje a linha troca a paleta inteira).
+ 65 - Contraste AA do texto sobre as cinco cores de mundo. Âmbar e lima pedem texto em tinta.
+ 66 - O mundo não pode ser comunicado só por cor (daltonismo): precisa de nome, ícone ou forma.
+ 67 - O que o site temático faz com os segmentos "Em breve" (Energia e hormônios, Peso).
+ 68 - Privacidade: o plano diz que pixel de anúncio nunca recebe sintoma nem pilar. Um endereço como `/ele/cabelo` expõe o segmento. Como tematizar sem vazar?
+ 69 - Desempenho no 4G: LCP até 2,5 s e pouco JavaScript. Cinco mundos com vídeo 3D não podem carregar de uma vez.
+ 70 - Movimento reduzido, teclado, leitor de tela e celular de 390 px.
+ 71 - Como a pessoa troca de mundo ou volta ao neutro sem se perder.
+ 72 
+ 73 ## 4. Arquivos para ler
+ 74 
+ 75 Caminhos a partir da raiz do repositório `C:\Projetos\RedePill`. Troque `N` pelo número da sua seção e `ID` pelo identificador (exemplo: `03-como-funciona`).
+ 76 
+ 77 | Arquivo | O que é |
+ 78 |---|---|
+ 79 | `layout/site-conceito/revisao/BRIEFING.md` | Este briefing |
+ 80 | `layout/site-conceito/escolhidas/ID.jpg` | Quadro de conceito da seção |
+ 81 | `layout/site-conceito/prompts/ID.txt` | Prompt que gerou o quadro (mostra a intenção) |
+ 82 | `layout/site-conceito/estilo.txt` | Bloco de estilo comum |
+ 83 | `layout/site-conceito/logs/ver/prancha-N-1440-ele.png` e `prancha-N-1440-ela.png` | Captura da seção inteira na página, em Ele e em Ela |
+ 84 | `layout/site-conceito/logs/ver/palco-N-1440-ele.png`, `palco-N-1440-ela.png`, `palco-N-390-ele.png` | Captura do palco ao vivo, desktop e celular |
+ 85 | `layout/site-conceito/index.html` | Página. Cada seção é `<section class="prancha" id="sN">` |
+ 86 | `layout/site-conceito/pagina.css` e `pagina.js` | Estilo e interação. Busque pelos seletores da sua seção em vez de ler tudo |
+ 87 | `layout/site-conceito/COORDENACAO-3D.md` | Como a seção 2 virou 3D de estúdio |
+ 88 | `layout/site-conceito/escolhidas/r-cabelo.jpg`, `r-vida-sexual.jpg`, `r-sono.jpg`, `r-energia.jpg`, `r-peso.jpg` | As cinco cápsulas-mundo isoladas |
+ 89 | `layout/plano/plano-final.md` | Funil, linhas Ele e Ela, direção visual, pendências |
+ 90 | `docs/compilado-negocio.md` | Negócio e regulação. Leia 2.3, 4.5, 5.2, 5.3 e 7.3 a 7.6 (use busca pelos títulos, o arquivo tem 1.492 linhas) |
+ 91 
+ 92 ## 5. Travas (valem para qualquer proposta)
+ 93 
+ 94 - Sem nome, caixa, frasco, caneta ou seringa de remédio (RDC Anvisa 96/2008).
+ 95 - Sem corpo sem camisa, músculo ou antes e depois (Res. CFM 2.333/2023).
+ 96 - Sem promessa de resultado e sem "consulta grátis" (Res. CFM 2.336/2023).
+ 97 - "Consulta online com médico", sem prometer vídeo ou chat.
+ 98 - Rosto de médico só como silhueta cinza (na versão final, só foto real).
+ 99 - Preços provisórios: Avaliação R$ 79, Mensal R$ 150, Anual 12x R$ 120.
+100 - Nada de depoimento inventado. Nada de "como você vai ficar".
+101 - Visual colorido e acessível. Nada de luxo, preto com dourado, serifa editorial como base, bege de laboratório.
+102 
+103 ## 6. Regras de trabalho
+104 
+105 - **Só leitura** em tudo o que já existe. Não edite `index.html`, `pagina.css`, `pagina.js`, `capsulas-3d.*`, `midia/`, prompts ou imagens. Outro agente está trabalhando nesses arquivos.
+106 - Escreva **somente** dentro de `layout/site-conceito/revisao/secao-N/`.
+107 - Não gere imagem nem vídeo nesta rodada. Liste o que precisaria ser produzido.
+108 - Não use ferramenta paga (Higgsfield, Kling). Não faça commit. Não apague nada.
+109 - Não abra arquivos de credencial (`~/.codex/auth.json`, `~/.gemini/oauth_creds.json`, `~/.gemini/google_accounts.json`).
+110 
+111 ## 7. O que cada revisão responde
+112 
+113 a. **Crítica da seção atual** (quadro de conceito e palco ao vivo): o que funciona e deve ficar, e os problemas em ordem de impacto. Cada problema com evidência (arquivo, linha ou captura) e correção.
+114 b. **A seção nos mundos:** como ela fica em `neutro` e em cada um dos 5 mundos. Cor e fundo, peça 3D, movimento, título e texto de apoio.
+115 c. **Ele e Ela:** qual candidata (A, B, C ou D) para o site todo, e como aparece nesta seção.
+116 d. **Interação:** o passo a passo do movimento, incluindo celular, teclado e movimento reduzido.
+117 e. **Recursos novos a produzir:** imagens ou vídeos, com descrição curta de cada um.
+118 f. **Riscos:** regulação, privacidade, desempenho, acessibilidade.
+119 g. **Sugestões para o sistema de temas** (seção 3 deste briefing): o que mudar na regra geral.
+120 h. **Até 3 perguntas para o Helio**, só as que travam decisão.
+121 
+122 Seja específico. "Melhorar a hierarquia" não serve. "O título compete com a cápsula: reduzir de 96 para 72 px e subir a cápsula 40 px" serve.
+123 
+124 ## 8. Como escrever
+125 
+126 - Português do Brasil, frases curtas, palavras do dia a dia. O Helio tem TDAH: ele lê tabelas e listas numeradas, não parágrafos longos.
+127 - Termo técnico, se inevitável, vem explicado em poucas palavras na primeira vez.
+128 - Listas com no máximo 5 itens por grupo. Se houver mais, agrupe.
+129 - Afirmação sobre a página atual precisa de evidência. Se você não verificou, diga "não verifiquei".
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$i=0
+Get-Content -Encoding UTF8 -LiteralPath '"'layout/site-conceito/revisao/secao-4/1-fable-revisao.md' | ForEach-Object { "'$i++; '"'{0,3} {1}' -f "'$i, $_ }' in C:\Projetos\RedePill
+ succeeded in 49ms:
+  1 # Seção 4 · IA e médico: revisão independente do Fable
+  2 
+  3 Escrita antes de ler a revisão do Astra. Evidências: `index.html` 222 a 258, `pagina.css` 474 a 517 e 780 a 782, `pagina.js` 363 a 416, capturas `palco-4-*` e o quadro `04-ia-medico.jpg`.
+  4 
+  5 ## a. Crítica da seção atual
+  6 
+  7 **O que funciona e fica**
+  8 
+  9 1. A frase "A IA organiza. O médico decide." É a decisão do plano (`plano-final.md`, linha 13) e repete a norma (Res. CFM 2.454/2026, arts. 4º e 15).
+ 10 2. Os 3 direitos em lista curta, com 18 px e bom contraste.
+ 11 3. O fundo escuro. Ele marca o "bastidor" do serviço e separa esta seção das de desejo.
+ 12 4. Cartões em HTML, leves, animados só com `transform` (js 403 a 408). Sem vídeo, sem biblioteca.
+ 13 5. Crachá com silhueta cinza, dentro da trava do rosto.
+ 14 
+ 15 **Problemas, em ordem de impacto**
+ 16 
+ 17 | # | Problema | Evidência | Correção |
+ 18 |---|---|---|---|
+ 19 | 1 | A cápsula-túnel virou uma pílula cinza chapada. Sem luz, sem anel de metal, sem vidro. É a peça mais fraca da seção e a mais distante do quadro | css 485 a 492; `palco-4-1440-ele.png` contra `04-ia-medico.jpg` | Trocar por render de estúdio da cápsula de vidro vazia, em 2 camadas (interior atrás, reflexos na frente). Os cartões HTML passam entre as duas. Largura de 230 px para 420 px no desktop |
+ 20 | 2 | A metade "O médico decide" não tem movimento. A pilha para no meio da zona "Resumo" e nunca chega ao crachá. A nota da própria página promete "seguem para o crachá do médico" | js 379 a 381 (`posPilha` usa o centro de `resumo`); js linha 31 | Último tempo da animação: a pilha desliza até encostar no crachá e um selo acende nele. O selo diz "Decisão do médico", nunca "Aprovado" |
+ 21 | 3 | No fim da animação a zona "Suas respostas" fica vazia: uma caixa de 320 px sem nada. Com movimento reduzido ela fica vazia sempre | `palco-4-1440-ele.png`; js 395 (`semMov()` vai direto para a pilha) | Os cartões originais ficam no lugar, com 40% de opacidade. Quem voa são cópias. Isso também mostra a regra 6.7 do compilado: o médico vê as respostas originais ao lado do resumo |
+ 22 | 4 | No celular a cena tem 730 px de altura (190 + 140 + 150 + 250). A animação dispara com 50% da cena visível e termina fora da tela. O botão Repetir fica no fim, longe do início do movimento | css 781; js 411 a 415; `palco-4-390-ele.png` (palco com 1.191 px) | Cena compacta de até 380 px: respostas 120 px, cápsula em pé 120 px, pilha e crachá deitado lado a lado 110 px. Controles acima da cena |
+ 23 | 5 | A seção diz o que o paciente pode fazer, mas não diz o que a IA é proibida de fazer. É o medo principal ("um robô vai me receitar?") | index 231 a 233; compilado 6.2 e 7.2 (art. 5º, §2º) | Uma linha sob a cena: "A IA não dá diagnóstico, não receita e não fala no lugar do médico." |
+ 24 | 6 | Leitor de tela não recebe a sequência. Os cartões são `aria-hidden`, a cena não é lista, e o botão "Repetir" repete algo invisível | index 236 a 256 | A cena vira `<ol>` de 3 passos, cada um com frase. Botão com nome "Repetir animação" |
+ 25 | 7 | O título quebra em "A IA organiza. O / médico decide.", com o "O" órfão. O prompt pedia duas linhas exatas | `palco-4-1440-ele.png` e `palco-4-390-ele.png`; css 334 (`text-wrap: balance`) | Dois `<span>` em bloco, um por frase. No celular, 32 px para "O médico decide." caber em 1 linha |
+ 26 | 8 | A cápsula não tem legenda. São 4 zonas e 3 legendas, e a etapa da IA é justamente a sem nome | index 237 a 248 | 3 estações numeradas, com as palavras do título: "1 Suas respostas", "2 A IA organiza", "3 O médico decide". Pilha e crachá ficam juntos na estação 3 |
+ 27 | 9 | "Seus dados nunca vão para anúncios" é absoluto e largo demais. E-mail usado em lista de anúncio também é "dado" | index 233; compilado 6.6 | "Suas respostas de saúde nunca vão para anúncios." Validar com a advogada |
+ 28 | 10 | O crachá daqui não tem a etiqueta "Exemplo". O da seção 7 tem | index 241 a 246 contra 366 | Mesma etiqueta "Exemplo" aqui. Na versão final: nome real, a palavra MÉDICO e CRM (Res. 2.336, arts. 4º a 6º) |
+ 29 | 11 | O botão Repetir encosta na borda da zona "Suas respostas" (1 px de folga) | `palco-4-1440-ele.png`, botão em y 601, zona até y 600 | Levar o botão para a linha de controles, acima da cena |
+ 30 
+ 31 ## b. A seção nos mundos
+ 32 
+ 33 Regra que proponho: **a seção fica escura (tinta `#101114`) em todos os mundos e nas duas linhas.** O mundo entra só como luz dentro da cápsula, faixa do primeiro cartão, ícone e selo. O título não muda nunca.
+ 34 
+ 35 Motivo medido: sobre tinta, 4 das 5 cores de mundo passam em AA como texto. Sobre branco, nenhuma passa.
+ 36 
+ 37 | Cor | Sobre tinta | Sobre branco |
+ 38 |---|---|---|
+ 39 | Verde `#2DBE60` | 7,8:1 | 2,4:1 |
+ 40 | Coral `#FF4D6D` | 5,9:1 | 3,2:1 |
+ 41 | Violeta `#7A5CFF` | 4,3:1 (falha por pouco) | 4,4:1 |
+ 42 | Âmbar `#FFB703` | 10,8:1 | 1,8:1 |
+ 43 | Turquesa `#12B5A6` | 7,4:1 | 2,6:1 |
+ 44 
+ 45 Para texto em Sono e mente sobre tinta: violeta claro `#9B85FF` (6,5:1).
+ 46 
+ 47 | Estado | Cor e fundo | Peça 3D | Movimento da luz | Título e texto de apoio |
+ 48 |---|---|---|---|---|
+ 49 | Neutro | Tinta. Luz branca. Detalhes em lima `#C8F031` | Cápsula de vidro vazia | Respira em 7 s (o `respira` atual) | Título fixo. Apoio: "Você responde. A IA arruma. O médico lê tudo e decide." |
+ 50 | Cabelo | Tinta. Luz verde `#2DBE60`. Ícone de pente | Mesma cápsula, luz verde | Brilho varre da esquerda para a direita em 6 s, como vento | "Você conta como está o seu cabelo. A IA arruma as respostas. O médico lê tudo e decide." |
+ 51 | Vida sexual | Tinta. Luz coral `#FF4D6D`. Ícone de coração | Mesma cápsula, luz coral | Duas batidas suaves a cada 2,4 s | "Você responde em privado, no seu celular. A IA arruma. O médico lê tudo e decide." |
+ 52 | Sono e mente | Tinta. Luz violeta `#7A5CFF`, texto em `#9B85FF`. Ícone de lua | Mesma cápsula, luz violeta | Respira em 7 s | "Você conta como tem dormido. A IA arruma. O médico lê tudo e decide." |
+ 53 | Energia e hormônios | Tinta. Luz âmbar `#FFB703`. Ícone de sol. Etiqueta "Em breve" | Mesma cápsula, luz âmbar | Luz sobe de baixo para cima em 5 s | "Você conta como anda a sua disposição. A IA arruma. O médico lê tudo e decide." |
+ 54 | Peso | Tinta. Luz turquesa `#12B5A6`. Ícone de estrada. Etiqueta "Em breve" | Mesma cápsula, luz turquesa | Luz atravessa em velocidade constante, 4 s | "Você conta a sua história com o peso. A IA arruma. O médico lê tudo e decide." |
+ 55 
+ 56 **Cartões com exemplo do segmento: sim, com 3 limites.**
+ 57 
+ 58 1. O cartão mostra o **nome da pergunta**, nunca a resposta. As respostas continuam como barras cinza.
+ 59 2. Só o primeiro cartão muda por mundo: ícone do mundo e "Objetivo: cabelo" (ou o nome do mundo). Os outros são iguais em todos: "Há quanto tempo", "Remédios que usa", "Alergias", "Exames recentes".
+ 60 3. Nada de critério clínico à vista. Fora: nomes de questionário, IMC, nitrato, testosterona, qualquer palavra de doença.
+ 61 
+ 62 O resumo que sai da cápsula mostra só "Resumo para o médico" e barras. A hipótese da IA fica na tela do médico (compilado 6.2).
+ 63 
+ 64 ## c. Ele e Ela: candidata B (tipografia)
+ 65 
+ 66 | Motivo | Detalhe |
+ 67 |---|---|
+ 68 | Funciona sobre qualquer cor | Não disputa com as 5 cores de mundo. A candidata A cria 10 combinações de cor para afinar (lima sobre verde, tangerina sobre coral e âmbar) |
+ 69 | Não depende de cor | Daltônico percebe. Aparece até nesta seção escura |
+ 70 | Custo zero de 3D | A candidata A pede cada cápsula em 2 versões (metade tinta e metade creme): 10 vídeos em vez de 5 |
+ 71 | Já está no plano | `plano-final.md`, linha 53 |
+ 72 
+ 73 Condição: a diferença vive só em títulos e rótulos. O texto corrido é igual. A palavra em itálico usa um recorte da Fraunces de até 15 KB.
+ 74 
+ 75 **Nesta seção**
+ 76 
+ 77 - Ele: "A IA ORGANIZA. / O MÉDICO DECIDE." Archivo estreita (largura 75), peso 800, caixa alta.
+ 78 - Ela: "A IA organiza. / O médico *decide*." Archivo normal, peso 700, com "decide" em itálico serifado.
+ 79 - Todo o resto é igual: fundo, luz do mundo, cartões, crachá. Os vistos e o clipe do crachá deixam de seguir a linha (lima ou tangerina) e passam a seguir o mundo.
+ 80 
+ 81 Consequência para o Helio saber: com B, ameixa, tangerina e creme saem da interface.
+ 82 
+ 83 ## d. Interação
+ 84 
+ 85 **Sequência (desktop, 2,8 s no total)**
+ 86 
+ 87 1. Parado: 8 cartões espalhados na estação 1. A cápsula respira.
+ 88 2. Com 50% da cena na tela, a estação 1 acende (200 ms).
+ 89 3. Cópias dos cartões voam para a cápsula, uma a cada 130 ms. A luz da cápsula sobe de 45% para 90%. A estação 2 acende.
+ 90 4. As cópias saem alinhadas e formam a pilha na estação 3, encostada no crachá.
+ 91 5. O selo "Decisão do médico" acende no crachá (300 ms). Os originais continuam na estação 1, a 40%.
+ 92 
+ 93 **Controle novo: "Com IA" e "Sem IA"** (dois botões lado a lado, 44 px de altura)
+ 94 
+ 95 1. "Com IA" é o padrão e roda a sequência acima.
+ 96 2. "Sem IA": a cápsula apaga para 20%. Os cartões passam por baixo dela e chegam ao crachá em leque, sem pilha. Mesma duração.
+ 97 3. Uma frase muda embaixo, com `aria-live="polite"`: "Com IA: o médico recebe suas respostas e um resumo." ou "Sem IA: o médico recebe só as suas respostas."
+ 98 4. Isso torna visível o direito nº 2. Só vai ao ar se o fluxo sem IA existir de verdade (pergunta 1).
+ 99 
+100 **Celular (390 px)**
+101 
+102 1. Cena em pé com até 380 px: estação 1 (120 px), cápsula em pé (120 px), estação 3 com pilha e crachá deitado (110 px).
+103 2. Controles ("Com IA", "Sem IA", "Repetir") acima da cena, para o toque ficar perto do início do movimento.
+104 3. A seção inteira cabe em 720 px, menos que uma tela de 844 px.
+105 
+106 **Teclado e leitor de tela**
+107 
+108 1. Ordem do Tab: "Com IA", "Sem IA", "Repetir animação".
+109 2. A cena é uma lista ordenada de 3 itens, lida mesmo sem animação.
+110 3. Foco visível na cor de destaque (já existe: css 339).
+111 
+112 **Movimento reduzido ou pausado**
+113 
+114 1. Nada voa. Aparece o estado final: originais na estação 1, pilha e selo na estação 3.
+115 2. Duas setas fixas ligam as estações, para a ordem ficar clara sem movimento.
+116 3. A luz da cápsula fica parada em 70%.
+117 
+118 ## e. Recursos novos a produzir
+119 
+120 | Recurso | Descrição | Formato |
+121 |---|---|---|
+122 | Cápsula-túnel, deitada | Vidro vazio, duas pontas redondas, anel de metal no meio, fundo `#101114`. Luz interna branca (o CSS tinge) | 2 camadas AVIF, 1600×900: interior e reflexos |
+123 | Cápsula-túnel, em pé | A mesma, para celular | 2 camadas AVIF, 720×900 |
+124 | 5 ícones de mundo | Pente, coração, lua, sol, estrada. Traço de 2 px | SVG, 24 px. Servem ao site todo |
+125 | Selo do crachá | Círculo com visto | SVG |
+126 | Opcional: clipe 3D | Cartões atravessando a cápsula, 2,5 s, no padrão da seção 2. Fundo tinta, então não precisa de transparência | MP4 de até 900 KB, com pôster |
+127 | Foto real do médico | Só na versão final (pendência 1 do plano) | Foto |
+128 
+129 ## f. Riscos
+130 
+131 | Tipo | Risco | Cuidado |
+132 |---|---|---|
+133 | Regulação | "Pode recusar" e "é avisado" viram promessa pública. Precisam existir no produto | Confirmar o fluxo sem IA antes de publicar |
+134 | Regulação | Selo no crachá pode ser lido como "aprovado" ou "receita garantida" | Texto "Decisão do médico". Manter perto a nota "A assinatura não garante receita" |
+135 | Regulação | "CRM-SC 00000" e silhueta irem para o ar | Etiqueta "Exemplo" agora. Dado real antes de publicar |
+136 | Regulação | A norma pede informar o nível de risco da IA ao usuário (arts. 12 e 13). A seção não diz. Não verifiquei se isso cabe na página ou só no termo | Pergunta para a advogada |
+137 | Privacidade | Cartão com nome do segmento fica visível para quem olha a tela | Só o nome do mundo, que a pessoa já escolheu. Nada de resposta |
+138 | Privacidade | Arquivo com nome de segmento (`luz-cabelo`) revela o mundo no pedido de rede | A cor vem do CSS. Nenhum arquivo por mundo nesta seção |
+139 | Desempenho | Render de estúdio pesado | 2 imagens AVIF de até 90 KB cada, com `loading="lazy"`. Sem vídeo na versão base |
+140 | Acessibilidade | Violeta `#7A5CFF` sobre tinta dá 4,3:1 | Texto em `#9B85FF`. O violeta original fica só na luz |
+141 | Acessibilidade | Pulso de Vida sexual pode incomodar | Duas batidas suaves, variação de opacidade de no máximo 30%, nunca piscar |
+142 
+143 ## g. Sugestões para o sistema de temas
+144 
+145 1. **Criar um terceiro tipo de seção: "bastidor".** Fundo tinta em todos os mundos. O mundo entra como luz e detalhe. Vale para esta seção e para o cartão do sigilo na seção 7 (`.conf-escuro`), que também é escuro.
+146 2. **Dois tokens de cor por mundo.** `--mundo` para preenchimento e luz. `--mundo-texto` para texto, com valor próprio sobre branco e sobre tinta. Nenhuma das 5 cores serve de texto sobre branco.
+147 3. **A assinatura de movimento do mundo é só ambiente.** Ela mexe em luz e fundo. Nunca muda a coreografia que explica processo, preço ou regra.
+148 4. **Título fixo nas seções de confiança.** O mundo troca só a linha de apoio e o exemplo. A advogada aprova 1 título, não 6.
+149 5. **Mundos "Em breve" tematizam cor e cápsula, mas não ganham exemplo clínico.** Em Energia e hormônios, nada de "testosterona" até o parecer (pendência 3 do plano).
+150 
+151 ## h. Perguntas para o Helio
+152 
+153 1. O caminho "sem IA" vai existir no lançamento, com o mesmo preço e prazo? Sem ele, a linha "Pode recusar" e o botão "Sem IA" não podem ir ao ar.
+154 2. Cápsula-túnel: imagem de estúdio parada com cartões em HTML (leve, texto muda por mundo) ou clipe 3D como na seção 2 (mais vistoso, texto fixo)?
+155 3. O primeiro cartão pode mostrar o nome do segmento ("Objetivo: cabelo") ou você prefere cartões sempre genéricos?
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$i=0
+Get-Content -Encoding UTF8 -LiteralPath '"'layout/site-conceito/revisao/secao-4/2-astra-r1.md' | ForEach-Object { "'$i++; '"'{0,3} {1}' -f "'$i, $_ }' in C:\Projetos\RedePill
+ succeeded in 17ms:
+  1 ## a. Crítica da seção atual
+  2 
+  3 **Manter o fundo escuro, o título e os três direitos visíveis.** O melhor detalhe do quadro é que dá para entender a cena parada. Há respostas na entrada, cartões se alinhando dentro do vidro e um médico na saída. Essa deve ser a referência para desktop, celular e movimento reduzido. [Quadro de conceito](C:/Projetos/RedePill/layout/site-conceito/escolhidas/04-ia-medico.jpg)
+  4 
+  5 | Prioridade | Evidência | Correção proposta |
+  6 |---|---|---|
+  7 | 1. A recusa precisa ter um caminho | O palco promete aviso, recusa e proteção contra anúncios. O único botão é “Repetir”. A pessoa não descobre quando escolhe nem quem recebe as respostas se recusar. [Texto atual](C:/Projetos/RedePill/layout/site-conceito/index.html:230) · [Botão](C:/Projetos/RedePill/layout/site-conceito/index.html:256) | Escrever “Antes do resumo, explicamos como a IA será usada. Você pode pedir que suas respostas sigam direto ao médico”. No funil, oferecer **“Seguir sem IA”** antes de qualquer processamento. Usar “Suas respostas e o tema escolhido não são enviados a plataformas de anúncios” após verificar esse compromisso. |
+  8 | 2. O crachá parece uma credencial verdadeira | O quadro traz um selo ao lado de “CRM-SC 00000”. O palco repete o número sem indicar que é exemplo. [Quadro](C:/Projetos/RedePill/layout/site-conceito/escolhidas/04-ia-medico.jpg) · [Crachá](C:/Projetos/RedePill/layout/site-conceito/index.html:241) | No conceito, manter a silhueta cinza e escrever “Crachá de exemplo”. Retirar o selo e o número fictício. Na publicação, usar nome, identificação MÉDICO e CRM/UF conferidos. Identificar separadamente o diretor técnico na página principal. |
+  9 | 3. A animação apaga a própria explicação | Nas duas capturas desktop, “Suas respostas” termina como uma caixa vazia. O código leva os oito cartões à mesma pilha. O túnel é um degradê de até 230 × 108 px, sem a emenda de metal que torna o vidro legível no quadro. [Ele](C:/Projetos/RedePill/layout/site-conceito/logs/ver/palco-4-1440-ele.png) · [Ela](C:/Projetos/RedePill/layout/site-conceito/logs/ver/palco-4-1440-ela.png) · [Trajetória](C:/Projetos/RedePill/layout/site-conceito/pagina.js:391) · [Túnel](C:/Projetos/RedePill/layout/site-conceito/pagina.css:485) | Montar uma cena contínua, com um cartão original sempre visível. Animar cópias através do vidro. Encostar a pilha no crachá e legendar “O médico lê suas respostas e confere o resumo”. Isso também explica a supervisão humana. |
+ 10 | 4. No celular, o médico chega tarde | A 390 px, o palco tem cerca de 1.190 px de altura. Só a área vazia de respostas ocupa 190 px. A regra de 900 px soma quatro faixas fixas e três intervalos, totalizando 766 px de cena. [Captura de 390 px](C:/Projetos/RedePill/layout/site-conceito/logs/ver/palco-4-390-ele.png) · [Grade](C:/Projetos/RedePill/layout/site-conceito/pagina.css:780) | Abaixo de 560 px, usar três linhas com miniatura à esquerda e legenda à direita. Mirar 260–300 px para a cena em tamanho de texto padrão. Deixar as linhas crescerem com o zoom. |
+ 11 | 5. A quebra do título separa artigo e sujeito | Nas três capturas, a primeira linha termina em “O”. No quadro, cada frase ocupa uma linha. O título do palco é um parágrafo. [Título atual](C:/Projetos/RedePill/layout/site-conceito/index.html:228) · [Direção do quadro](C:/Projetos/RedePill/layout/site-conceito/prompts/04-ia-medico.txt:3) | Dar a cada frase uma linha própria, com quebra interna permitida no zoom. Usar título semântico no nível da página. No desktop, reservar cerca de 40% da largura para título e direitos logo abaixo, e 60% para a cena. |
+ 12 
+ 13 ## b. A seção nos mundos
+ 14 
+ 15 **Manter `#101114` nos seis estados.** O título é sempre **“A IA organiza. O médico decide.”** Os três direitos também são comuns. A cor do mundo entra no reflexo externo do vidro e no símbolo junto ao nome do segmento. Dentro do túnel passam apenas cartões e luz, como pede a [direção de arte da seção](C:/Projetos/RedePill/layout/site-conceito/prompts/04-ia-medico.txt:9).
+ 16 
+ 17 Usaria **um cartão temático fixo**, identificado como “Exemplo ilustrativo”. Os textos abaixo são escritos de antemão. Nenhum vem do cadastro, das respostas ou do histórico da pessoa.
+ 18 
+ 19 | Mundo | Fundo / detalhe | Peça 3D e movimento | Texto de apoio | Cartão ilustrativo |
+ 20 |---|---|---|---|---|
+ 21 | Neutro | `#101114` / `#C8F031` | Vidro com anel prateado. Reflexo atravessa a emenda uma vez. | A IA prepara um resumo das suas respostas para o médico conferir. | “Dúvidas para a consulta” |
+ 22 | Cabelo | `#101114` / `#2DBE60` | Marca de pente no aro. Uma ondulação curta percorre o reflexo. | Você pode levar suas dúvidas sobre cuidados com o cabelo à consulta. | “Rotina de cuidados” |
+ 23 | Vida sexual | `#101114` / `#FF4D6D` | Coração gravado no aro. Um pulso suave, sem traçado de monitor. | Você escolhe o que quer conversar sobre vida sexual com o médico. | “Assuntos para conversar” |
+ 24 | Sono e mente | `#101114` / `#7A5CFF` | Lua crescente no aro. O reflexo desliza lentamente. | Sua rotina de sono pode fazer parte da conversa com o médico. | “Horários da rotina” |
+ 25 | Energia e hormônios | `#101114` / `#FFB703` | Sol no aro. A luz sobe uma vez, como o amanhecer. | Em breve. Veja um exemplo de como organizar perguntas sobre disposição. | “Atividades do dia” |
+ 26 | Peso | `#101114` / `#12B5A6` | Caminho curvo no aro. Um ponto percorre o traço sem régua nem números. | Em breve. Veja um exemplo de como preparar dúvidas sobre hábitos. | “Perguntas sobre hábitos” |
+ 27 
+ 28 ## c. Ele e Ela
+ 29 
+ 30 **Recomendo D para o site todo.** A diferença única é a **etiqueta de linha**, com a palavra “Ele” em tinta `#101114` sobre lima `#C8F031`, ou “Ela” em tinta sobre tangerina `#FF8A3D`. A palavra permite reconhecer a linha também sem cor.
+ 31 
+ 32 Nesta seção, a etiqueta fica junto de “Tecnologia com regra”. Assim, quem escolheu Sono e mente continua vendo a lua violeta ao trocar de linha. O crachá identifica exclusivamente o médico. Hoje a troca recolore também os vistos, os cartões e o clipe. [Cores das linhas](C:/Projetos/RedePill/layout/site-conceito/pagina.css:31) · [Vistos](C:/Projetos/RedePill/layout/site-conceito/pagina.css:479) · [Cartões e clipe](C:/Projetos/RedePill/layout/site-conceito/pagina.css:502)
+ 33 
+ 34 ## d. Interação
+ 35 
+ 36 1. **Ao chegar**, mostrar entrada, resumo e médico já legíveis. Hoje o disparo ocorre com 50% da cena visível e é rearmado ao sair. Proponho uma execução por visita à seção, com nova execução por “Repetir demonstração”. [Disparo atual](C:/Projetos/RedePill/layout/site-conceito/pagina.js:411)
+ 37 2. **De 0 a 1.200 ms**, três cópias saem em sequência. Até 400 ms, aproximam-se do túnel. Até 800 ms, alinham-se atrás da borda frontal do vidro. Até 1.200 ms, formam o resumo ao lado do crachá. O original permanece na entrada. O médico fica imóvel, sem carimbo de “aprovado”.
+ 38 3. **No celular**, usar o mesmo percurso de cima para baixo. O dedo continua livre para rolar. Ao girar a tela ou trocar de mundo durante o movimento, cancelar o percurso e montar o quadro final nas novas posições.
+ 39 4. **No teclado**, Tab alcança “Repetir demonstração” e “Como seguir sem IA”. Enter ou Espaço ativa os botões e o foco permanece visível. Para leitor de tela, usar uma lista ordenada com as três etapas e esconder as cópias decorativas.
+ 40 5. **Com movimento reduzido ou pausa global**, mostrar de imediato o quadro completo. Trocar “Repetir” por “Ler as etapas”. Aplicar a preferência também se mudar durante a animação. O projeto já consulta a preferência do sistema e a pausa manual. [JavaScript](C:/Projetos/RedePill/layout/site-conceito/pagina.js:69) · [CSS](C:/Projetos/RedePill/layout/site-conceito/pagina.css:734)
+ 41 
+ 42 ## e. Recursos novos a produzir
+ 43 
+ 44 1. **Um túnel de estúdio em duas camadas transparentes**, fundo e borda frontal, com vidro, refração, anel metálico e sombra de contato. Os cartões podem passar entre as camadas. Usar a seção 2 como referência de material e luz. [Coordenação 3D](C:/Projetos/RedePill/layout/site-conceito/COORDENACAO-3D.md:10)
+ 45 2. **Dois quadros estáticos completos**, horizontal a 960 × 480 px e vertical a 600 × 560 px. Mostrar as três etapas simultaneamente. Título, direitos e legendas ficam em HTML para aceitar zoom.
+ 46 3. **Cinco pequenos símbolos de mundo** para aplicar ao aro comum. A troca precisa carregar apenas o símbolo escolhido. A proposta dispensa vídeo por segmento.
+ 47 
+ 48 ## f. Riscos
+ 49 
+ 50 1. **Regulação.** Explicar o uso da IA e a recusa antes do resumo. O médico avalia os originais, decide e comunica diagnóstico, prognóstico ou conduta. A V1 prevê o assistente nos bastidores, sem conversa clínica automatizada com o paciente. Registrar no prontuário o uso como apoio à decisão. Em “Como usamos IA”, informar finalidade, limites e grau de risco após avaliação documentada. Não antecipar a classificação do copiloto. [Res. CFM 2.454/2026, arts. 4º, 5º e 11–13](https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2454_2026.pdf) · [Plano da V1](C:/Projetos/RedePill/layout/plano/plano-final.md:13)
+ 51 2. **Privacidade e segurança.** No fluxo real, obter o consentimento previsto antes de coletar dados de saúde. Em caso de recusa da IA, encaminhar os originais diretamente ao médico. Quando houver resumo, enviar só campos necessários, sem nome, CPF ou contato. Tratar texto livre e anexos como dados. O médico precisa comparar original e resumo, corrigir erros e descartar sugestões. [Plano](C:/Projetos/RedePill/layout/plano/plano-final.md:15) · [Segurança do copiloto](C:/Projetos/RedePill/docs/compilado-negocio.md:849)
+ 52 3. **Desempenho.** A seção 2 documenta cerca de 700 KB por vídeo. Para a seção 4, proponho até 150 KB para o quadro estático na largura do aparelho. Carregar a arte ao se aproximar da seção. Medir em Android no 4G contra as metas da página: conteúdo principal visível em até 2,5 s e JavaScript abaixo de 80 KB. [Referência 3D](C:/Projetos/RedePill/layout/site-conceito/COORDENACAO-3D.md:10) · [Metas](C:/Projetos/RedePill/layout/plano/plano-final.md:83)
+ 53 4. **Acessibilidade.** Usar texto `#FFFFFF` sobre tinta, legendas de pelo menos 16 px, alvos de 44 × 44 px e foco de 3 px. Medir contraste mínimo de 4,5:1 para texto comum e 3:1 para controles. Nesta revisão, **não verifiquei** navegação real por teclado, leitor de tela, desempenho no 4G, tráfego de anúncios nem o atendimento após a recusa.
+ 54 
+ 55 ## g. Sugestões para o sistema de temas
+ 56 
+ 57 1. **Definir a superfície por seção.** Na seção 4, o escuro marca a passagem da escolha de tratamento para a explicação de quem cuida. O mundo controla símbolo, reflexo e exemplo. A responsabilidade médica e os direitos têm a mesma redação em todos os mundos.
+ 58 2. **Começar em neutro até haver escolha explícita.** Hoje a inicialização chama `escolherMundo("energia")`. Oferecer “Trocar tema” e “Ver todos os temas” no mesmo controle. Trocar Ele/Ela preserva o mundo escolhido. [Inicialização atual](C:/Projetos/RedePill/layout/site-conceito/pagina.js:649)
+ 59 3. **Guardar a escolha na memória da aba.** Levar o segmento à etapa seguinte localmente e confirmar antes do primeiro envio autorizado. Manter `/ele` e `/ela` sem segmento no caminho, parâmetros ou identificadores de campanha. Bloquear captura automática de cliques, textos e imagens por ferramentas de anúncios. Testar as requisições ao trocar de mundo. [Funil previsto](C:/Projetos/RedePill/layout/plano/plano-final.md:33) · [Dados vedados aos rastreadores](C:/Projetos/RedePill/docs/compilado-negocio.md:827)
+ 60 4. **Separar explorar de contratar.** Energia e Peso podem tematizar a página com “Em breve” por extenso. Nesses estados, oferecer “Ver temas disponíveis”. A escolha ilustrativa não deve iniciar anamnese nem pagamento para o segmento indisponível.
+ 61 
+ 62 ## h. Perguntas para o Helio
+ 63 
+ 64 1. Quem serão o médico identificado na seção e o diretor técnico da página principal, com quais nomes e CRM/UF verificáveis?
+ 65 2. Na estreia, quem recebe as respostas quando a pessoa escolhe “Seguir sem IA”, e em qual etapa essa escolha vale antes de qualquer envio ao copiloto?
+ 66 3. A primeira versão gera apenas resumo ou também alertas e sugestões ao médico? Essa decisão muda o aviso ao paciente e a avaliação de risco. [Escopo proposto do copiloto](C:/Projetos/RedePill/docs/compilado-negocio.md:763)
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$i=0
+Get-Content -Encoding UTF8 -LiteralPath '"'layout/site-conceito/revisao/secao-4/3-fable-replica.md' | ForEach-Object { "'$i++; '"'{0,3} {1}' -f "'$i, $_ }' in C:\Projetos\RedePill
+ succeeded in 31ms:
+  1 # Seção 4 · IA e médico: réplica do Fable ao Astra (rodada 1)
+  2 
+  3 Li `2-astra-r1.md` depois de gravar a minha revisão (`1-fable-revisao.md`).
+  4 
+  5 ## 1. Onde concordamos
+  6 
+  7 | Tema | Posição comum |
+  8 |---|---|
+  9 | Fundo | Tinta `#101114` nos 6 estados e nas 2 linhas |
+ 10 | Título e direitos | "A IA organiza. O médico decide." e os 3 direitos têm a mesma redação em todos os mundos |
+ 11 | Respostas originais | Um original fica sempre visível na entrada. Quem atravessa o vidro são cópias |
+ 12 | Túnel | Render de estúdio em 2 camadas (fundo e borda da frente). Os cartões HTML passam no meio. Sem vídeo por segmento |
+ 13 | Pilha | Termina encostada no crachá, não parada no meio |
+ 14 | Celular | A cena de 766 px é alta demais e o médico chega tarde |
+ 15 | Título | Uma frase por linha. Vira título de verdade (`h2`), não parágrafo |
+ 16 | Movimento reduzido | Quadro completo de imediato, com as 3 etapas legíveis |
+ 17 | Sem carimbo | Nada de "aprovado" no médico |
+ 18 
+ 19 ## 2. O que o Astra viu e eu não
+ 20 
+ 21 | # | Achado do Astra | O que faço com ele |
+ 22 |---|---|---|
+ 23 | 1 | A seção promete a recusa, mas não diz **quando** a pessoa escolhe nem quem recebe as respostas | Aceito. Entra uma linha: "Você escolhe isso na avaliação, antes de qualquer resumo." |
+ 24 | 2 | Terceiro direito melhor: "Suas respostas e o tema escolhido não são enviados a plataformas de anúncios" | Aceito. Cobre o tema, que eu tinha deixado de fora |
+ 25 | 3 | Ferramenta de anúncio captura clique e texto de botão sozinha. Um toque em "Cabelo" pode vazar o segmento | Aceito. Vai para o sistema de temas e para os riscos |
+ 26 | 4 | A página nasce com um mundo já escolhido (`escolherMundo("energia")`, `pagina.js` 649) | Aceito. Começar em neutro |
+ 27 | 5 | Disparar a animação uma vez por visita, sem rearmar ao sair | Aceito. Hoje ela rearma (`pagina.js` 414) |
+ 28 | 6 | Celular em 3 linhas, miniatura à esquerda e legenda à direita, de 260 a 300 px, crescendo com o zoom | Aceito. É melhor que as minhas 3 faixas de 380 px |
+ 29 | 7 | Pergunta: a V1 gera só resumo ou também alertas e sugestões ao médico? | Aceito, e vou além. Ver a questão 6 abaixo |
+ 30 | 8 | Selo de "verificado" ao lado de um CRM fictício parece credencial verdadeira | Aceito em parte. Ver a questão 3 |
+ 31 
+ 32 ## 3. O que eu vi e o Astra não
+ 33 
+ 34 1. **Contraste medido.** Sobre tinta, 4 das 5 cores de mundo passam como texto. Violeta `#7A5CFF` dá 4,3:1 e pede `#9B85FF`. Sobre branco, nenhuma passa. O Astra pede "medir" e não mediu.
+ 35 2. **Falta dizer o que a IA não faz.** O Astra trata disso só nos riscos. Eu proponho uma linha na própria seção.
+ 36 3. **A etapa da IA não tem legenda.** São 4 zonas e 3 legendas (`index.html` 237 a 248). Proponho 3 estações numeradas com as palavras do título.
+ 37 4. **O crachá da seção 7 já tem a etiqueta "Exemplo"** (`index.html` 366). O daqui não. Basta igualar.
+ 38 5. **Botão Repetir colado na zona** (1 px de folga em `palco-4-1440-ele.png`) e, no celular, longe do início do movimento.
+ 39 6. **Assinatura de movimento por mundo como camada de ambiente**, sem mexer na coreografia do processo.
+ 40 
+ 41 ## 4. Onde discordo
+ 42 
+ 43 | # | Tema | Astra | Fable | Por que mantenho ou cedo |
+ 44 |---|---|---|---|---|
+ 45 | 1 | Ele e Ela | D: etiqueta "Ele" ou "Ela" em lima ou tangerina | B: tipografia dos títulos | **Mantenho B.** O Helio pediu uma diferença "marcante". Uma etiqueta de 2 palavras não marca nada: é o que o alternador do cabeçalho já mostra. B aparece em todo título, sem depender de cor |
+ 46 | 2 | Selo no crachá | Tirar selo e número. Médico imóvel | Selo "Decisão do médico" acende no fim | **Cedo no selo.** Selo que acende logo depois do resumo da IA pode ser lido como "aprovado". Mas não aceito o médico imóvel: a metade "O médico decide" fica sem nenhum movimento |
+ 47 | 3 | Número do CRM | Tirar "CRM-SC 00000" | Manter, com a etiqueta "Exemplo" | **Mantenho.** "00000" é claramente modelo e mostra ao Helio onde o CRM real vai entrar. A seção 7 já faz assim |
+ 48 | 4 | Texto do cartão | Frases como "Rotina de cuidados", "Assuntos para conversar", "Dúvidas para a consulta" | Nome da pergunta da avaliação: "Objetivo: cabelo", "Remédios que usa" | **Mantenho o meu, com a etiqueta dele.** Os cartões são "Suas respostas" a um questionário de saúde, não uma lista de dúvidas. "Rotina de cuidados" faz o cabelo parecer cosmético. Aceito a etiqueta "Exemplo ilustrativo" |
+ 49 | 5 | Quantos cartões | 3 cópias em 1.200 ms | 8 cartões em 2,8 s | **Meio-termo: 5.** Oito não cabem com texto legível em 390 px. Três não mostram bagunça virando ordem |
+ 50 | 6 | Como a cor do mundo entra | Reflexo de fora do vidro e símbolo gravado no aro | Luz de dentro, tingida por CSS, e ícone no primeiro cartão | **Mantenho.** Símbolo gravado num aro de metal some em 390 px e pede 5 artes. A luz tingida por CSS não pede nenhuma |
+ 51 | 7 | Texto de apoio por mundo | Fala de "levar dúvidas à consulta" | Repete os 3 verbos: você conta, a IA arruma, o médico decide | **Mantenho.** A frase dele muda o assunto da seção. Aceito o prefixo "Em breve." nos dois mundos sem data |
+ 52 | 8 | Movimento reduzido | Trocar "Repetir" por "Ler as etapas" | Esconder "Repetir" | **Mantenho.** As etapas já são uma lista na tela. Um botão para ler o que já está escrito não faz nada |
+ 53 | 9 | Dois quadros estáticos completos (960 × 480 e 600 × 560) | Produzir | Não produzir | **Mantenho.** Com túnel em 2 camadas e cartões HTML, o quadro parado se monta com as mesmas peças |
+ 54 
+ 55 ## 5. Questões que ainda pedem decisão
+ 56 
+ 57 1. **Ele e Ela: B (tipografia) ou D (etiqueta)?** Peço ao Astra que diga se a etiqueta atende ao "marcante" do Helio, e qual o defeito concreto de B.
+ 58 2. **Controle "Com IA" e "Sem IA" como demonstração na página.** Eu propus dois botões que mudam o caminho dos cartões. O Astra propõe só um botão "Como seguir sem IA". Risco que eu não tinha pesado: a pessoa pode achar que já recusou a IA ali mesmo. Vale manter com o nome "Ver o caminho sem IA", ou cortar?
+ 59 3. **O que acontece no médico no fim.** Sem selo e sem carimbo, o que dá movimento a "O médico decide"? Minha saída: a pilha encosta no crachá, um segundo cartão "Respostas originais" chega junto, e a legenda da estação 3 acende. Nenhum símbolo de veredito.
+ 60 4. **Texto e número dos cartões.** "Objetivo: cabelo" (nome do mundo à vista) ou frase vaga? 5 cartões ou 3?
+ 61 5. **Como a cor do mundo entra.** Luz interna por CSS ou reflexo externo com símbolo no aro? E cada mundo tem movimento de luz próprio, ou o mesmo em todos?
+ 62 6. **O verbo "organiza" é verdadeiro?** O compilado 6.2 descreve um copiloto que entrega ao médico hipóteses, alertas e sugestões, não só um resumo. Se a V1 fizer isso, "a IA organiza" diz menos do que a IA faz. Qual texto é seguro hoje, antes de o Helio responder? Minha proposta: trocar "A IA não dá diagnóstico" por "A IA não fala com você sobre diagnóstico nem receita. Quem fala é o médico.", que vale nos dois casos (art. 5º, §2º).
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$i=0
+Get-Content -Encoding UTF8 -LiteralPath '"'layout/site-conceito/revisao/secao-4/1-fable-revisao.md' | Select-Object -Skip 0 -First 200 | ForEach-Object { "'$i++; '"'{0} {1}' -f "'$i, $_ }' in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$i=775
+Get-Content -Encoding UTF8 -LiteralPath '"'layout/site-conceito/pagina.css' | Select-Object -Skip 775 -First 15 | ForEach-Object { "'$i++; '"'{0} {1}' -f "'$i, $_ }' in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$i=6
+Get-Content -Encoding UTF8 -LiteralPath '"'layout/plano/plano-final.md' | Select-Object -Skip 6 -First 51 | ForEach-Object { "'$i++; '"'{0} {1}' -f "'$i, $_ }' in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$i=754
+Get-Content -Encoding UTF8 -LiteralPath '"'docs/compilado-negocio.md' | Select-Object -Skip 754 -First 111 | ForEach-Object { "'$i++; '"'{0} {1}' -f "'$i, $_ }' in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$i=218
+Get-Content -Encoding UTF8 -LiteralPath '"'layout/site-conceito/index.html' | Select-Object -Skip 218 -First 41 | ForEach-Object { "'$i++; '"'{0} {1}' -f "'$i, $_ }' in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$i=469
+Get-Content -Encoding UTF8 -LiteralPath '"'layout/site-conceito/pagina.css' | Select-Object -Skip 469 -First 51 | ForEach-Object { "'$i++; '"'{0} {1}' -f "'$i, $_ }' in C:\Projetos\RedePill
+ succeeded in 172ms:
+1 # Seção 4 · IA e médico: revisão independente do Fable
+2 
+3 Escrita antes de ler a revisão do Astra. Evidências: `index.html` 222 a 258, `pagina.css` 474 a 517 e 780 a 782, `pagina.js` 363 a 416, capturas `palco-4-*` e o quadro `04-ia-medico.jpg`.
+4 
+5 ## a. Crítica da seção atual
+6 
+7 **O que funciona e fica**
+8 
+9 1. A frase "A IA organiza. O médico decide." É a decisão do plano (`plano-final.md`, linha 13) e repete a norma (Res. CFM 2.454/2026, arts. 4º e 15).
+10 2. Os 3 direitos em lista curta, com 18 px e bom contraste.
+11 3. O fundo escuro. Ele marca o "bastidor" do serviço e separa esta seção das de desejo.
+12 4. Cartões em HTML, leves, animados só com `transform` (js 403 a 408). Sem vídeo, sem biblioteca.
+13 5. Crachá com silhueta cinza, dentro da trava do rosto.
+14 
+15 **Problemas, em ordem de impacto**
+16 
+17 | # | Problema | Evidência | Correção |
+18 |---|---|---|---|
+19 | 1 | A cápsula-túnel virou uma pílula cinza chapada. Sem luz, sem anel de metal, sem vidro. É a peça mais fraca da seção e a mais distante do quadro | css 485 a 492; `palco-4-1440-ele.png` contra `04-ia-medico.jpg` | Trocar por render de estúdio da cápsula de vidro vazia, em 2 camadas (interior atrás, reflexos na frente). Os cartões HTML passam entre as duas. Largura de 230 px para 420 px no desktop |
+20 | 2 | A metade "O médico decide" não tem movimento. A pilha para no meio da zona "Resumo" e nunca chega ao crachá. A nota da própria página promete "seguem para o crachá do médico" | js 379 a 381 (`posPilha` usa o centro de `resumo`); js linha 31 | Último tempo da animação: a pilha desliza até encostar no crachá e um selo acende nele. O selo diz "Decisão do médico", nunca "Aprovado" |
+21 | 3 | No fim da animação a zona "Suas respostas" fica vazia: uma caixa de 320 px sem nada. Com movimento reduzido ela fica vazia sempre | `palco-4-1440-ele.png`; js 395 (`semMov()` vai direto para a pilha) | Os cartões originais ficam no lugar, com 40% de opacidade. Quem voa são cópias. Isso também mostra a regra 6.7 do compilado: o médico vê as respostas originais ao lado do resumo |
+22 | 4 | No celular a cena tem 730 px de altura (190 + 140 + 150 + 250). A animação dispara com 50% da cena visível e termina fora da tela. O botão Repetir fica no fim, longe do início do movimento | css 781; js 411 a 415; `palco-4-390-ele.png` (palco com 1.191 px) | Cena compacta de até 380 px: respostas 120 px, cápsula em pé 120 px, pilha e crachá deitado lado a lado 110 px. Controles acima da cena |
+23 | 5 | A seção diz o que o paciente pode fazer, mas não diz o que a IA é proibida de fazer. É o medo principal ("um robô vai me receitar?") | index 231 a 233; compilado 6.2 e 7.2 (art. 5º, §2º) | Uma linha sob a cena: "A IA não dá diagnóstico, não receita e não fala no lugar do médico." |
+24 | 6 | Leitor de tela não recebe a sequência. Os cartões são `aria-hidden`, a cena não é lista, e o botão "Repetir" repete algo invisível | index 236 a 256 | A cena vira `<ol>` de 3 passos, cada um com frase. Botão com nome "Repetir animação" |
+25 | 7 | O título quebra em "A IA organiza. O / médico decide.", com o "O" órfão. O prompt pedia duas linhas exatas | `palco-4-1440-ele.png` e `palco-4-390-ele.png`; css 334 (`text-wrap: balance`) | Dois `<span>` em bloco, um por frase. No celular, 32 px para "O médico decide." caber em 1 linha |
+26 | 8 | A cápsula não tem legenda. São 4 zonas e 3 legendas, e a etapa da IA é justamente a sem nome | index 237 a 248 | 3 estações numeradas, com as palavras do título: "1 Suas respostas", "2 A IA organiza", "3 O médico decide". Pilha e crachá ficam juntos na estação 3 |
+27 | 9 | "Seus dados nunca vão para anúncios" é absoluto e largo demais. E-mail usado em lista de anúncio também é "dado" | index 233; compilado 6.6 | "Suas respostas de saúde nunca vão para anúncios." Validar com a advogada |
+28 | 10 | O crachá daqui não tem a etiqueta "Exemplo". O da seção 7 tem | index 241 a 246 contra 366 | Mesma etiqueta "Exemplo" aqui. Na versão final: nome real, a palavra MÉDICO e CRM (Res. 2.336, arts. 4º a 6º) |
+29 | 11 | O botão Repetir encosta na borda da zona "Suas respostas" (1 px de folga) | `palco-4-1440-ele.png`, botão em y 601, zona até y 600 | Levar o botão para a linha de controles, acima da cena |
+30 
+31 ## b. A seção nos mundos
+32 
+33 Regra que proponho: **a seção fica escura (tinta `#101114`) em todos os mundos e nas duas linhas.** O mundo entra só como luz dentro da cápsula, faixa do primeiro cartão, ícone e selo. O título não muda nunca.
+34 
+35 Motivo medido: sobre tinta, 4 das 5 cores de mundo passam em AA como texto. Sobre branco, nenhuma passa.
+36 
+37 | Cor | Sobre tinta | Sobre branco |
+38 |---|---|---|
+39 | Verde `#2DBE60` | 7,8:1 | 2,4:1 |
+40 | Coral `#FF4D6D` | 5,9:1 | 3,2:1 |
+41 | Violeta `#7A5CFF` | 4,3:1 (falha por pouco) | 4,4:1 |
+42 | Âmbar `#FFB703` | 10,8:1 | 1,8:1 |
+43 | Turquesa `#12B5A6` | 7,4:1 | 2,6:1 |
+44 
+45 Para texto em Sono e mente sobre tinta: violeta claro `#9B85FF` (6,5:1).
+46 
+47 | Estado | Cor e fundo | Peça 3D | Movimento da luz | Título e texto de apoio |
+48 |---|---|---|---|---|
+49 | Neutro | Tinta. Luz branca. Detalhes em lima `#C8F031` | Cápsula de vidro vazia | Respira em 7 s (o `respira` atual) | Título fixo. Apoio: "Você responde. A IA arruma. O médico lê tudo e decide." |
+50 | Cabelo | Tinta. Luz verde `#2DBE60`. Ícone de pente | Mesma cápsula, luz verde | Brilho varre da esquerda para a direita em 6 s, como vento | "Você conta como está o seu cabelo. A IA arruma as respostas. O médico lê tudo e decide." |
+51 | Vida sexual | Tinta. Luz coral `#FF4D6D`. Ícone de coração | Mesma cápsula, luz coral | Duas batidas suaves a cada 2,4 s | "Você responde em privado, no seu celular. A IA arruma. O médico lê tudo e decide." |
+52 | Sono e mente | Tinta. Luz violeta `#7A5CFF`, texto em `#9B85FF`. Ícone de lua | Mesma cápsula, luz violeta | Respira em 7 s | "Você conta como tem dormido. A IA arruma. O médico lê tudo e decide." |
+53 | Energia e hormônios | Tinta. Luz âmbar `#FFB703`. Ícone de sol. Etiqueta "Em breve" | Mesma cápsula, luz âmbar | Luz sobe de baixo para cima em 5 s | "Você conta como anda a sua disposição. A IA arruma. O médico lê tudo e decide." |
+54 | Peso | Tinta. Luz turquesa `#12B5A6`. Ícone de estrada. Etiqueta "Em breve" | Mesma cápsula, luz turquesa | Luz atravessa em velocidade constante, 4 s | "Você conta a sua história com o peso. A IA arruma. O médico lê tudo e decide." |
+55 
+56 **Cartões com exemplo do segmento: sim, com 3 limites.**
+57 
+58 1. O cartão mostra o **nome da pergunta**, nunca a resposta. As respostas continuam como barras cinza.
+59 2. Só o primeiro cartão muda por mundo: ícone do mundo e "Objetivo: cabelo" (ou o nome do mundo). Os outros são iguais em todos: "Há quanto tempo", "Remédios que usa", "Alergias", "Exames recentes".
+60 3. Nada de critério clínico à vista. Fora: nomes de questionário, IMC, nitrato, testosterona, qualquer palavra de doença.
+61 
+62 O resumo que sai da cápsula mostra só "Resumo para o médico" e barras. A hipótese da IA fica na tela do médico (compilado 6.2).
+63 
+64 ## c. Ele e Ela: candidata B (tipografia)
+65 
+66 | Motivo | Detalhe |
+67 |---|---|
+68 | Funciona sobre qualquer cor | Não disputa com as 5 cores de mundo. A candidata A cria 10 combinações de cor para afinar (lima sobre verde, tangerina sobre coral e âmbar) |
+69 | Não depende de cor | Daltônico percebe. Aparece até nesta seção escura |
+70 | Custo zero de 3D | A candidata A pede cada cápsula em 2 versões (metade tinta e metade creme): 10 vídeos em vez de 5 |
+71 | Já está no plano | `plano-final.md`, linha 53 |
+72 
+73 Condição: a diferença vive só em títulos e rótulos. O texto corrido é igual. A palavra em itálico usa um recorte da Fraunces de até 15 KB.
+74 
+75 **Nesta seção**
+76 
+77 - Ele: "A IA ORGANIZA. / O MÉDICO DECIDE." Archivo estreita (largura 75), peso 800, caixa alta.
+78 - Ela: "A IA organiza. / O médico *decide*." Archivo normal, peso 700, com "decide" em itálico serifado.
+79 - Todo o resto é igual: fundo, luz do mundo, cartões, crachá. Os vistos e o clipe do crachá deixam de seguir a linha (lima ou tangerina) e passam a seguir o mundo.
+80 
+81 Consequência para o Helio saber: com B, ameixa, tangerina e creme saem da interface.
+82 
+83 ## d. Interação
+84 
+85 **Sequência (desktop, 2,8 s no total)**
+86 
+87 1. Parado: 8 cartões espalhados na estação 1. A cápsula respira.
+88 2. Com 50% da cena na tela, a estação 1 acende (200 ms).
+89 3. Cópias dos cartões voam para a cápsula, uma a cada 130 ms. A luz da cápsula sobe de 45% para 90%. A estação 2 acende.
+90 4. As cópias saem alinhadas e formam a pilha na estação 3, encostada no crachá.
+91 5. O selo "Decisão do médico" acende no crachá (300 ms). Os originais continuam na estação 1, a 40%.
+92 
+93 **Controle novo: "Com IA" e "Sem IA"** (dois botões lado a lado, 44 px de altura)
+94 
+95 1. "Com IA" é o padrão e roda a sequência acima.
+96 2. "Sem IA": a cápsula apaga para 20%. Os cartões passam por baixo dela e chegam ao crachá em leque, sem pilha. Mesma duração.
+97 3. Uma frase muda embaixo, com `aria-live="polite"`: "Com IA: o médico recebe suas respostas e um resumo." ou "Sem IA: o médico recebe só as suas respostas."
+98 4. Isso torna visível o direito nº 2. Só vai ao ar se o fluxo sem IA existir de verdade (pergunta 1).
+99 
+100 **Celular (390 px)**
+101 
+102 1. Cena em pé com até 380 px: estação 1 (120 px), cápsula em pé (120 px), estação 3 com pilha e crachá deitado (110 px).
+103 2. Controles ("Com IA", "Sem IA", "Repetir") acima da cena, para o toque ficar perto do início do movimento.
+104 3. A seção inteira cabe em 720 px, menos que uma tela de 844 px.
+105 
+106 **Teclado e leitor de tela**
+107 
+108 1. Ordem do Tab: "Com IA", "Sem IA", "Repetir animação".
+109 2. A cena é uma lista ordenada de 3 itens, lida mesmo sem animação.
+110 3. Foco visível na cor de destaque (já existe: css 339).
+111 
+112 **Movimento reduzido ou pausado**
+113 
+114 1. Nada voa. Aparece o estado final: originais na estação 1, pilha e selo na estação 3.
+115 2. Duas setas fixas ligam as estações, para a ordem ficar clara sem movimento.
+116 3. A luz da cápsula fica parada em 70%.
+117 
+118 ## e. Recursos novos a produzir
+119 
+120 | Recurso | Descrição | Formato |
+121 |---|---|---|
+122 | Cápsula-túnel, deitada | Vidro vazio, duas pontas redondas, anel de metal no meio, fundo `#101114`. Luz interna branca (o CSS tinge) | 2 camadas AVIF, 1600×900: interior e reflexos |
+123 | Cápsula-túnel, em pé | A mesma, para celular | 2 camadas AVIF, 720×900 |
+124 | 5 ícones de mundo | Pente, coração, lua, sol, estrada. Traço de 2 px | SVG, 24 px. Servem ao site todo |
+125 | Selo do crachá | Círculo com visto | SVG |
+126 | Opcional: clipe 3D | Cartões atravessando a cápsula, 2,5 s, no padrão da seção 2. Fundo tinta, então não precisa de transparência | MP4 de até 900 KB, com pôster |
+127 | Foto real do médico | Só na versão final (pendência 1 do plano) | Foto |
+128 
+129 ## f. Riscos
+130 
+131 | Tipo | Risco | Cuidado |
+132 |---|---|---|
+133 | Regulação | "Pode recusar" e "é avisado" viram promessa pública. Precisam existir no produto | Confirmar o fluxo sem IA antes de publicar |
+134 | Regulação | Selo no crachá pode ser lido como "aprovado" ou "receita garantida" | Texto "Decisão do médico". Manter perto a nota "A assinatura não garante receita" |
+135 | Regulação | "CRM-SC 00000" e silhueta irem para o ar | Etiqueta "Exemplo" agora. Dado real antes de publicar |
+136 | Regulação | A norma pede informar o nível de risco da IA ao usuário (arts. 12 e 13). A seção não diz. Não verifiquei se isso cabe na página ou só no termo | Pergunta para a advogada |
+137 | Privacidade | Cartão com nome do segmento fica visível para quem olha a tela | Só o nome do mundo, que a pessoa já escolheu. Nada de resposta |
+138 | Privacidade | Arquivo com nome de segmento (`luz-cabelo`) revela o mundo no pedido de rede | A cor vem do CSS. Nenhum arquivo por mundo nesta seção |
+139 | Desempenho | Render de estúdio pesado | 2 imagens AVIF de até 90 KB cada, com `loading="lazy"`. Sem vídeo na versão base |
+140 | Acessibilidade | Violeta `#7A5CFF` sobre tinta dá 4,3:1 | Texto em `#9B85FF`. O violeta original fica só na luz |
+141 | Acessibilidade | Pulso de Vida sexual pode incomodar | Duas batidas suaves, variação de opacidade de no máximo 30%, nunca piscar |
+142 
+143 ## g. Sugestões para o sistema de temas
+144 
+145 1. **Criar um terceiro tipo de seção: "bastidor".** Fundo tinta em todos os mundos. O mundo entra como luz e detalhe. Vale para esta seção e para o cartão do sigilo na seção 7 (`.conf-escuro`), que também é escuro.
+146 2. **Dois tokens de cor por mundo.** `--mundo` para preenchimento e luz. `--mundo-texto` para texto, com valor próprio sobre branco e sobre tinta. Nenhuma das 5 cores serve de texto sobre branco.
+147 3. **A assinatura de movimento do mundo é só ambiente.** Ela mexe em luz e fundo. Nunca muda a coreografia que explica processo, preço ou regra.
+148 4. **Título fixo nas seções de confiança.** O mundo troca só a linha de apoio e o exemplo. A advogada aprova 1 título, não 6.
+149 5. **Mundos "Em breve" tematizam cor e cápsula, mas não ganham exemplo clínico.** Em Energia e hormônios, nada de "testosterona" até o parecer (pendência 3 do plano).
+150 
+151 ## h. Perguntas para o Helio
+152 
+153 1. O caminho "sem IA" vai existir no lançamento, com o mesmo preço e prazo? Sem ele, a linha "Pode recusar" e o botão "Sem IA" não podem ir ao ar.
+154 2. Cápsula-túnel: imagem de estúdio parada com cartões em HTML (leve, texto muda por mundo) ou clipe 3D como na seção 2 (mais vistoso, texto fixo)?
+155 3. O primeiro cartão pode mostrar o nome do segmento ("Objetivo: cabelo") ou você prefere cartões sempre genéricos?
+
+ succeeded in 171ms:
+776   .tubo { left: calc(var(--domo) / 2 - 22px); right: auto; width: 44px; height: auto; top: calc(var(--domo) / 2); bottom: calc(var(--domo) / 2); }
+777   .tubo-luz { transform-origin: 50% 0; transform: scaleY(0); }
+778   .viajante .pilula { transform: rotate(90deg); }
+779 
+780   .ia-texto { grid-template-columns: 1fr; }
+781   .cena { grid-template-columns: 1fr; grid-template-rows: 190px 140px 150px 250px; height: auto; gap: 12px; }
+782   .tunel { width: 108px; height: 140px; max-width: none; border-radius: 999px; }
+783 
+784   .palco-ee { min-height: 0; }
+785   .ee-lado { grid-template-columns: 1fr; }
+786   html[data-tema="ele"] .ee-ele, html[data-tema="ela"] .ee-ela { display: grid; }
+787   .ee-texto { padding-block: 24px 8px; }
+788   .arco { width: min(300px, 82%); }
+789 
+790   .escada { grid-template-columns: 1fr; gap: 40px; max-width: 420px; }
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$i=0
+Get-Content -Encoding UTF8 -LiteralPath '"'layout/site-conceito/prompts/04-ia-medico.txt' | Select-Object -Skip 0 -First 40 | ForEach-Object { "'$i++; '"'{0} {1}' -f "'$i, $_ }' in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$i=344
+Get-Content -Encoding UTF8 -LiteralPath '"'layout/site-conceito/index.html' | Select-Object -Skip 344 -First 36 | ForEach-Object { "'$i++; '"'{0} {1}' -f "'$i, $_ }' in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$i=355
+Get-Content -Encoding UTF8 -LiteralPath '"'layout/site-conceito/pagina.js' | Select-Object -Skip 355 -First 64 | ForEach-Object { "'$i++; '"'{0} {1}' -f "'$i, $_ }' in C:\Projetos\RedePill
+ succeeded in 169ms:
+7 
+8 | Tema | Decisão |
+9 |---|---|
+10 | Ele / Ela | **Um domínio, duas landings em subpasta: `/ele` e `/ela`.** Raiz `/` é uma porta de uma tela. Anúncios caem direto na linha certa. Dois domínios no futuro saem por regra de reescrita, sem refazer código |
+11 | Componentes | As duas linhas usam os mesmos componentes. Mudam cor, largura da fonte, foto, ordem das seções e texto (atributo `data-linha="ele|ela"`) |
+12 | Marca trocável | Nome, logo, preço, CRM e cores ficam em `marca.config.ts` + tokens CSS. A Malu troca tudo sem mexer em componente |
+13 | IA | "A IA organiza o seu caso. O médico decide." A IA só trabalha nos bastidores (resumo para o médico). **Sem chatbot com o paciente na V1** |
+14 | Stack | **Next.js (App Router) + TypeScript + Tailwind v4 na Vercel (`gru1`)**, **Supabase em `sa-east-1`** (dado de saúde em São Paulo, RLS), **Asaas** (cartão recorrente + Pix), **Memed** para a receita com QR code |
+15 | Privacidade | Consentimento LGPD explícito e desmarcado antes de qualquer dado de saúde. Pixels de anúncio nunca recebem sintoma, pilar ou resposta. A IA recebe as respostas sem nome, CPF e contato |
+16 | Prova sem cliente | Médico real com foto, nome e CRM verificável. Exemplo de receita e de resumo marcados como "exemplo". Preço e cancelamento sem asterisco. Nada de depoimento inventado |
+17 | Fora do MVP | App nativo, vídeo/chat próprio, marketplace, personal/nutri, wearables, indicação/afiliados, blog, imagem "como você vai ficar" |
+18 
+19 ## 2. Onde divergiram e o que escolhi
+20 
+21 | Tema | Astra | Fable | Carbon | Escolha |
+22 |---|---|---|---|---|
+23 | Ordem do funil | Paga **antes** da anamnese | Anamnese **antes** de pagar | Anamnese antes de pagar, 2 passos anônimos | **Anamnese antes de pagar** (2 contra 1). Do Astra fica: o preço aparece na landing antes de qualquer cadastro |
+24 | Garantia | Não cita | Devolver o 1º mês se o caso não couber no online | "Garantia de 1ª Avaliação" com estorno | **Levar aos sócios e à advogada.** É a melhor resposta para "e se o médico negar?" |
+25 | Comparação de preço | Evita | Só com fonte pública | Barra "R$ 700+ x R$ 120" | **Só com fonte pública.** Até lá: "uma fração do preço de uma consulta particular" |
+26 | Remédio no site | Não cita | Proibido nome e foto (RDC Anvisa 96/2008) | "Receita sem venda casada" como benefício | **Sem nome e sem foto de remédio.** O "remédio à parte, compre onde quiser" do Carbon entra no preço |
+27 | Direção visual | Quadra de bairro | Feed | Rótulo Solar | **Feed como base**, com duas peças das outras (ver seção 4) |
+28 
+29 ## 3. Funil final
+30 
+31 | # | Passo | Dado |
+32 |---|---|---|
+33 | 0 | Anúncio por linha e por dor → `/ele` ou `/ela` | UTM |
+34 | 1 | Landing: dor, pilares, como funciona, **preço visível**, quem cuida | Nenhum |
+35 | 2 | "O que você quer resolver primeiro?" (toque rápido) | Só no navegador |
+36 | 3 | Cadastro curto + **consentimento LGPD** + aceite de telemedicina (marketing em caixa separada) | 1º envio ao servidor |
+37 | 4 | 3 perguntas de segurança (18+, urgência → 192/CVV 188, gravidez em Ela) | Saúde, com consentimento |
+38 | 5 | Anamnese padrão: uma pergunta por tela, salvamento automático | Saúde |
+39 | 6 | "Pronto. Seu caso está organizado." + preço | — |
+40 | 7 | **Pagamento** (cartão recorrente padrão, Pix) | Só cobrança vai ao gateway |
+41 | 8 | Área do paciente: linha do tempo do caso, receita, plano, cancelar em 2 toques | Saúde |
+42 | 9 | Lembrete para quem parou entre 3 e 7 (se aceitou mensagens) | Contato |
+43 
+44 Anamnese sem pagamento é apagada em 30 dias (prazo no texto do consentimento).
+45 
+46 ## 4. Direção visual recomendada: "Feed" com rótulo e receita
+47 
+48 | Item | Ele | Ela |
+49 |---|---|---|
+50 | Cor principal | Azul elétrico `#2340FF` | Ameixa `#4B1D6B` |
+51 | Destaque | Lima `#C8F031` | Tangerina `#FF8A3D` |
+52 | Fundo | Tinta `#101114`, branco | Creme `#FFF4E8` |
+53 | Título | Archivo, largura 75, peso 800, caixa alta | Archivo, largura 100, peso 700, uma palavra em Fraunces itálico |
+54 | Texto base | 16 px | 18 px (público de 40 a 55 anos) |
+55 
+56 - **Comum:** branco `#FFFFFF`, névoa `#F2F4F7`, grafite `#4A5160`, verde de confirmação `#0A7F55`. Uma fonte variável (Archivo) com duas larguras. A ideia de usar o eixo `wdth` veio do Carbon e do Fable.
+57 - **Fotografia:** pessoa brasileira comum, do peito para cima, recortada sobre cor do CSS. Sem academia espelhada, torso nu, músculo, jaleco de banco de imagem ou remédio. **Rosto do médico e do fundador: só foto real.**
+
+ succeeded in 173ms:
+755 10. **Consentimentos:** termo de telemedicina (ver 7.1), aviso de uso de IA com opção de recusar (ver 7.2) e termo de dados pessoais (ver 7.9).
+756 
+757 - **Formato que reduz o esforço.** A Form promete um "quiz de 3 minutos", com botões grandes e o botão de avançar travado até a resposta. A Hims usa uma pergunta por tela. A Doctronic usa opções de sintoma clicáveis ("dificuldade de ter ereção", "menos ereções pela manhã"), que ajudam quem tem vergonha de escrever.
+758   **Para o RedePill:** uma pergunta por tela, botões grandes para celular e opções clicáveis no lugar de texto livre. Menos texto livre também reduz o risco de injeção de prompt (ver 6.7). O portfólio da advogada indicada lista "ficha de anamnese guiada", então ela pode validar o formato (ver 7.12). Fontes: [analise/03](referencias/analise/03-assincrono-ia-brello-form-doctronic.md), [analise/05](referencias/analise/05-brasil-mercado-regulacao.md). (confirmado para as empresas; o ganho de segurança é inferência)
+759 
+760 ### 6.2 Copiloto médico
+761 
+762 - **O bastidor a copiar é o da Doctronic.** Lá, a IA faz a anamnese e entrega ao médico uma nota SOAP, um resumo em quatro partes: Subjetivo (queixa e objetivo), Objetivo (peso, IMC, exames), Avaliação (hipóteses e alertas) e Plano (sugestões). O médico entra na consulta com o caso preparado. É isso que permite fila média de uns 5 minutos e consulta a US$ 39.
+763   **Para o RedePill:** o copiloto recebe as respostas da anamnese e entrega ao médico:
+764   - a nota SOAP em 1 tela;
+765   - alertas de contraindicação em vermelho;
+766   - sugestões marcadas como "sugestão da IA".
+767 
+768   Controlados e casos com alerta ficam fora do fluxo rápido e pedem contato síncrono (ao vivo) ou presencial. Fonte: [analise/03](referencias/analise/03-assincrono-ia-brello-form-doctronic.md). (confirmado para a Doctronic; o desenho do copiloto é inferência a validar com a advogada)
+769 - **A vitrine da Doctronic não pode ser copiada.** Ela mostra ao paciente "diagnósticos possíveis com probabilidades e planos de tratamento" e, em Utah, renova receita sem médico (ver 3.7). As duas coisas são vedadas no Brasil (ver 7.2).
+770   **Para o RedePill:** a IA nunca fala de diagnóstico, prognóstico ou conduta com o paciente, nunca prescreve nem renova sozinha e nunca se passa por médico. A hipótese gerada pela IA fica só na tela do médico. O chat de IA, se existir, só coleta a anamnese e orienta o fluxo. Fontes: [analise/03](referencias/analise/03-assincrono-ia-brello-form-doctronic.md), [pesquisa/03](referencias/pesquisa/03-assincrono-ia-brello-form-doctronic.md). (confirmado)
+771 - **Como a IA aparece para o paciente.** A KINSYN escreve: "nossa IA sugere, não diagnostica. Um profissional licenciado decide". A Voy chama a IA de "Joy" e diz que é IA. A Doctronic se chama de "AI doctor" (médico de IA) no marketing e nega no rodapé que seja médico.
+772   **Para o RedePill:** IA com nome próprio, chamada de "assistente", nunca de "doutor". Texto sugerido: "Nosso assistente organiza suas respostas. Quem decide é sempre um médico com CRM." CRM é o registro do médico no Conselho Regional de Medicina. O paciente vê "seu caso está com o Dr. Fulano, CRM X", e a conduta chega pelo médico. Um botão claro de recusa da IA manda as respostas direto ao médico, sem resumo (ver 3.2). Fontes: [analise/02](referencias/analise/02-longevidade-kinsyn-hone-soul8-voy.md), [analise/03](referencias/analise/03-assincrono-ia-brello-form-doctronic.md), [analise/05](referencias/analise/05-brasil-mercado-regulacao.md). (confirmado)
+773   **Muda o briefing:** seção 11, item 2. A ideia de o paciente achar que fala com o médico está descartada.
+774 - **Risco de "supervisão de fachada".** Um copiloto que resume para o médico decidir é, provavelmente, de risco médio na classificação da norma de IA (ver 7.2). Se ele entregar a receita pronta e o médico só clicar em "aprovar", em escala de 2.000 pacientes, o caso pode ser lido como risco alto. Uma coluna da Forbes diz que 77% dos médicos contrariam a IA em mais da metade das vezes, sem citar a fonte do número.
+775   **Para o RedePill:** recusar a sugestão tem de ser tão fácil quanto aceitar, e a recusa fica registrada. A classificação final de risco vai para a advogada (pergunta 5 de 7.12). Fontes: [analise/05](referencias/analise/05-brasil-mercado-regulacao.md), [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md). (inferência; o número de 77% é não verificado)
+776 - **A proporção da Counsel não prova a do RedePill.** A Oura anunciou em 10/11/2026 um acordo para comprar a Counsel Health por US$ 625 milhões. Não foi verificado se a compra já foi concluída. A Counsel diz que um médico dela "pode cuidar de mais de 25 mil" pacientes. É capacidade alegada, sem validação independente, num atendimento quase todo por chat em que o membro só paga quando o médico entra. No RedePill, todo assinante espera consulta e receita.
+777   **Para o RedePill:** medir os minutos de médico por paciente ativo desde a 1ª semana, antes de prometer 1 médico para 1.500 pacientes. Fonte: [pesquisa/03](referencias/pesquisa/03-assincrono-ia-brello-form-doctronic.md). (confirmado para o anúncio da compra; não verificado para a proporção, que é alegação da empresa)
+778   **Muda o briefing:** seção 8 (Counsel como prova do 1 para 25 mil), seção 5, item 2, e seção 6 (remuneração que "só funciona com o copiloto"). A meta de 1 médico para 1.500 a 2.000 pacientes ainda não tem prova.
+779 - **Concordância entre médico e copiloto.** A Doctronic divulga 99,2% de alinhamento de tratamento com médicos. Num estudo de 500 consultas, o diagnóstico bateu em 80%. Uma análise independente da renovação em Utah achou 91%. São medidas diferentes, e o estudo da empresa não foi revisado de forma independente.
+780   **Para o RedePill:** medir a concordância desde o 1º dia, para o CRM e para os sócios, e não publicar o número sem estudo independente. A norma de IA exige indicadores comprovados (ver 7.2). Fontes: [analise/03](referencias/analise/03-assincrono-ia-brello-form-doctronic.md), [pesquisa/03](referencias/pesquisa/03-assincrono-ia-brello-form-doctronic.md), [analise/05](referencias/analise/05-brasil-mercado-regulacao.md). (confirmado para os números da empresa e para o estudo de 500 consultas; os 91% vêm de imprensa não lida na íntegra)
+781 
+782 ### 6.3 Painel do médico
+783 
+784 - **Referências.** O Painel Médico da Impulso+ lista os pacientes por prioridade, com alertas de tendência ("glicose subindo") e marcos de 1, 30 e 90 dias. A IA faz o rascunho, e "nenhuma decisão é comunicada sem validação profissional". A Hone colore o resultado do exame em três faixas: fora da faixa, na faixa e ótimo.
+785 - **Para o RedePill:**
+786   - fila ordenada por prioridade: alertas e controlados primeiro, renovações vencendo depois, casos simples no fim;
+787   - uma tela por caso, com a nota SOAP ao lado das respostas originais do paciente;
+788   - botões "aceito / edito / rejeito", com o motivo na recusa. Esse registro mede a concordância de 6.2;
+789   - registro automático no prontuário de que a IA foi usada como apoio, e indicação visível de quando o paciente recusou a IA;
+790   - exames em cores, numa visão que também alimenta a tela do paciente;
+791   - atalho para pedir vídeo ou exame;
+792   - nenhuma meta de aprovação imposta ao médico (ver 7.2).
+793 
+794   Fontes: [analise/04](referencias/analise/04-wearables-noom-naturalcycles-impulso-veryfit-blife.md), [analise/02](referencias/analise/02-longevidade-kinsyn-hone-soul8-voy.md), [pesquisa/03](referencias/pesquisa/03-assincrono-ia-brello-form-doctronic.md). (confirmado para as referências; o desenho do painel é inferência)
+795 
+796 ### 6.4 App e web
+797 
+798 - **Um site para as duas linhas.** A Joi + Blokes usa um domínio só, com o alternador "Women | Men" fixo no topo. A Hims usa dois domínios e duas marcas sobre o mesmo modelo visual. A Voy espalhou a experiência: menopausa em subdomínio, ajuda em outro sistema e um segundo app.
+799   **Para o RedePill:** um domínio com o alternador Ele/Ela, dois temas de cor sobre a mesma base técnica, e tudo num lugar só: perguntas frequentes, ajuda, cancelamento e histórico. É mais barato e mais rápido que dois sites para lançar em dezembro. Fontes: [analise/01](referencias/analise/01-hims-hers-joi-blokes.md), [analise/02](referencias/analise/02-longevidade-kinsyn-hone-soul8-voy.md). (confirmado para as empresas; a escolha é inferência)
+800   **Muda o briefing:** seção 1, item 4 ("marcas/sites separados"), e seção 8 (Hims como modelo de marcas separadas). As linguagens continuam separadas, mas o site é um só.
+801 - **O que a tela inicial do paciente mostra.**
+802   **Para o RedePill:** próximo retorno (ver 3.12), status do exame em cores (ver 6.3), data e valor da próxima cobrança e o botão de cancelar (ver 3.8 e 3.9). O WhatsApp é o canal de aviso e suporte, como na KINSYN e na Voy. Fontes: [analise/05](referencias/analise/05-brasil-mercado-regulacao.md), [analise/02](referencias/analise/02-longevidade-kinsyn-hone-soul8-voy.md). (inferência)
+803 - **Rodapé regulatório e termos prontos antes do ar.** A Voy mostra no rodapé o farmacêutico responsável e o registro dele. A Soul8 publicou "Termos" e "Política de privacidade" com links vazios. A Hone deixou no ar, por engano, uma ferramenta interna de desenvolvedor.
+804   **Para o RedePill:** rodapé com o diretor técnico e o CRM dele (exigência em 7.4), o CNPJ (Cadastro Nacional da Pessoa Jurídica) e o aviso "não use em emergência: ligue 192". Termos de uso e política de privacidade completos desde o 1º dia. Revisão visual antes de cada publicação. Fonte: [analise/02](referencias/analise/02-longevidade-kinsyn-hone-soul8-voy.md). (confirmado)
+805 
+806 ### 6.5 Integrações
+807 
+808 | Integração | Na V1 (primeira versão) | Da fase 2 em diante | Regra e detalhe |
+809 |---|---|---|---|
+810 | Receita digital | Contratar um prescritor eletrônico já integrado ao SNCR (Sistema Nacional de Controle de Receituários), o sistema da Anvisa (Agência Nacional de Vigilância Sanitária). Não construir | Mantém | 7.6 |
+811 | Assinatura digital | Cada médico com certificado ICP-Brasil (Infraestrutura de Chaves Públicas Brasileira, o padrão oficial de assinatura digital) desde o 1º dia | Mantém | 7.1 e 7.6 |
+812 | Prontuário | Sistema no nível de segurança exigido pela norma, com registro do uso da IA em cada atendimento | Mantém | 7.1, 7.2 e 7.8 |
+813 | Laboratório | Pedido de exame assinado + envio do resultado pelo paciente | Laboratório parceiro a preço de custo | 3.4 |
+814 | Farmácia | Receita aberta, sem integração comercial | Desconto para o assinante, sem comissão, depois do parecer | 3.11 e 7.5 |
+815 | Wearables (relógios e pulseiras) | Nada | Ler Apple Health e Google Fit. Pulseira própria só na fase 3 | 7.11 e seção 10 |
+816 
+817 - **Receita digital se compra pronta.** A Anvisa já liberou a documentação da API do SNCR e um ambiente de treinamento. API é a interface de programação que liga uma plataforma a outro sistema.
+818   **Para o RedePill:** exigir do fornecedor de prescrição a integração comprovada com o SNCR. Fontes: [pesquisa/03](referencias/pesquisa/03-assincrono-ia-brello-form-doctronic.md), [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md). (confirmado para as regras; comprar em vez de construir é recomendação da pesquisa)
+819   **Muda o briefing:** seção 5, item 4. A "receita com QR code" (o código quadrado lido pela câmera) não basta: é preciso prescritor integrado ao SNCR e certificado ICP-Brasil por médico.
+820 - **Wearables: integrar primeiro, fabricar depois.** A Natural Cycles só lançou pulseira própria em janeiro de 2026, 13 anos depois da fundação e com mais de 5 milhões de usuárias, depois de integrar Oura e Apple Watch. A Noom usa uma pulseira pronta, da Sensor Bio, e controla só a interpretação dos dados. Numa análise interna da Noom com 144 mil membros, sem revisão independente, quem usava wearable teve 34% mais chance de perder 20 libras (cerca de 9 kg) até o 4º mês. A pulseira chinesa Veryfit não declara temperatura de pele nem HRV (variabilidade da frequência cardíaca), e mede SpO2 (oxigênio no sangue), o que atrai a Anvisa (ver 7.11).
+821   **Para o RedePill:** na fase 2, ler Apple Health e Google Fit, sem estoque, e medir duas coisas: quantos usuários conectam um aparelho e se quem conecta fica mais tempo. Na fase 3, exigir sensor de temperatura para a linha feminina e esconder SpO2 e pressão. Não mostrar ao médico pressão "inferida" por pulseira: é dado sem validade clínica. O detalhe está na seção 10. Fontes: [analise/04](referencias/analise/04-wearables-noom-naturalcycles-impulso-veryfit-blife.md), [pesquisa/04](referencias/pesquisa/04-wearables-noom-naturalcycles-impulso-veryfit-blife.md). (confirmado para as empresas; a sequência sugerida é inferência)
+822   **Divergência:** a [analise/04](referencias/analise/04-wearables-noom-naturalcycles-impulso-veryfit-blife.md) e a [analise/05](referencias/analise/05-brasil-mercado-regulacao.md) confirmam a decisão do briefing de esperar 1.000 a 3.000 usuários para a pulseira própria. A [pesquisa/04](referencias/pesquisa/04-wearables-noom-naturalcycles-impulso-veryfit-blife.md) diz que esse número é pequeno demais e sugere trocar por um gatilho de dados: percentual de usuários conectados e ganho de retenção medido. Falta o dado próprio da fase 2. Se a segunda posição valer, mudam as seções 5 e 9 do briefing.
+823 
+824 ### 6.6 Dados e LGPD (Lei Geral de Proteção de Dados)
+825 
+826 - **Dado de saúde não vai para plataforma de anúncio.** No processo contra a Hims (ver 3.8), a FTC (Federal Trade Commission, a agência de defesa do consumidor dos Estados Unidos) acusa a empresa de enviar a plataformas de anúncio listas de clientes e eventos de navegação ligados a condições de saúde. A Noom foi criticada pela Privacy International, em 2021 e 2023, por compartilhar dados com o Facebook. A Doctronic promete: "não treinamos IA com seus dados, não vendemos".
+827   **Para o RedePill:** não vai para os pixels (os códigos de rastreamento) de Meta, Google e TikTok:
+828   - o pilar ou a condição do paciente;
+829   - nome de remédio;
+830   - qualquer resposta da anamnese;
+831   - resultado de exame;
+832   - eventos como "aprovado pelo médico" ou "receita emitida";
+833   - listas de clientes separadas por condição;
+834   - endereços de página que revelem a condição dentro da área logada.
+835 
+836   O pixel fica só nas páginas institucionais. Os eventos de conversão são genéricos ("cadastro iniciado", "assinatura feita"). Adotar e publicar a mesma promessa da Doctronic sobre treino de IA e venda de dados. Validar tudo com a advogada antes do lançamento (ver 7.9). Fontes: [pesquisa/01](referencias/pesquisa/01-hims-hers-joi-blokes.md), [pesquisa/04](referencias/pesquisa/04-wearables-noom-naturalcycles-impulso-veryfit-blife.md), [analise/03](referencias/analise/03-assincrono-ia-brello-form-doctronic.md). (confirmado para os casos, que são alegações ainda não julgadas; a lista do que bloquear é inferência)
+837 - **O que pode ir para a IA.** A norma de IA do CFM (Conselho Federal de Medicina) manda compartilhar com a IA só o estritamente necessário e veda usar IA sem segurança compatível com dado sensível (Resolução 2.454/2026, arts. 6º e 16).
+838   **Para o RedePill:** o copiloto recebe só os campos de que precisa, e o fornecedor de IA passa pelo mesmo crivo de segurança do prontuário. Fontes: [analise/05](referencias/analise/05-brasil-mercado-regulacao.md), [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md). (confirmado para a norma; a recomendação é inferência)
+839 - **Empresas e academias.** A Impulso+ mostra ao gestor só a faixa e o engajamento de cada pessoa. O dado de saúde chega agregado, em grupos de 10 ou mais.
+840   **Para o RedePill:** a mesma regra no canal de academias e empresas. Fonte: [analise/04](referencias/analise/04-wearables-noom-naturalcycles-impulso-veryfit-blife.md). (confirmado)
+841 - **Dado de wearable.** Os servidores do app genérico da pulseira chinesa ficam na China, segundo a análise.
+842   **Para o RedePill:** na fase 3, o contrato com o fabricante deve garantir que o dado vá direto para o servidor do RedePill, sem passar pela nuvem dele. A existência de um kit de integração do fabricante não foi confirmada. Fonte: [analise/04](referencias/analise/04-wearables-noom-naturalcycles-impulso-veryfit-blife.md). (inferência)
+843 
+844 ### 6.7 Segurança da IA: injeção de prompt
+845 
+846 "Injeção de prompt" é quando alguém escreve um texto que a IA confunde com uma ordem.
+847 
+848 - **O caso Doctronic.** Em 03/03/2026, a empresa de segurança Mindgard fez o chat da Doctronic revelar as instruções internas e aceitar ordens falsas, dizendo apenas que "a sessão ainda não tinha começado". Conseguiu desinformação sobre vacinas e a aceitação de um aviso falso de que a metanfetamina tinha sido legalizada. As notas SOAP manipuladas seguem para o médico e entram no prontuário permanente. A Mindgard diz que a falha continua.
+849   **Para o RedePill:**
+850   - o médico vê sempre as respostas originais ao lado do resumo, nunca só o resumo;
+851   - o texto livre do paciente e os arquivos enviados (exames, fotos) são tratados como dado, nunca como instrução;
+852   - a IA não executa nenhuma ação: não prescreve, não muda dose, não envia mensagem ao paciente;
+853   - registro completo de cada atendimento e revisão por amostra;
+854   - teste de ataque simulado antes do lançamento.
+855 
+856   Fonte: [pesquisa/03](referencias/pesquisa/03-assincrono-ia-brello-form-doctronic.md), que leu a matéria do The Register e não abriu o relato original da Mindgard. (confirmado para o caso e para as recomendações sobre respostas originais, texto livre, registro e teste; tratar arquivos enviados como risco e proibir ações da IA são inferência a partir da norma de 7.2)
+857 
+858 
+859 ## 7. Regulação e jurídico
+860 
+861 Tudo nesta seção é leitura de norma feita pelas pesquisas. Não é parecer jurídico. Cada item resume o que a norma exige e aponta para a parte do documento em que ela muda o produto. As resoluções aparecem abreviadas como "Res.".
+862 
+863 ### 7.1 Res. CFM 2.314/2022: telemedicina
+864 
+865 O CFM é o Conselho Federal de Medicina. Os CRMs são os Conselhos Regionais de Medicina, que fiscalizam em cada estado.
+
+ succeeded in 177ms:
+219   </div>
+220 </section>
+221 
+222 <!-- 4 IA E MÉDICO -->
+223 <section class="prancha" id="s4" data-secao="4">
+224   <div class="palco palco-ia" data-palco="ia">
+225     <div class="ia-texto">
+226       <div>
+227         <p class="rotulo">TECNOLOGIA COM REGRA</p>
+228         <p class="tit-palco">A IA organiza. O médico decide.</p>
+229       </div>
+230       <ul class="vistos">
+231         <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Você é avisado de todo uso de IA</li>
+232         <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Pode recusar e seguir só com o médico</li>
+233         <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Seus dados nunca vão para anúncios</li>
+234       </ul>
+235     </div>
+236     <div class="cena" data-cena>
+237       <div class="zona zona-respostas" data-zona="respostas"><span class="zona-leg">Suas respostas</span></div>
+238       <div class="zona zona-ia" data-zona="ia"><span class="tunel" aria-hidden="true"><span class="tunel-luz"></span></span></div>
+239       <div class="zona zona-resumo" data-zona="resumo"><span class="zona-leg">Resumo organizado pela IA</span></div>
+240       <div class="zona zona-medico" data-zona="medico">
+241         <div class="cracha cracha-ia">
+242           <span class="cracha-clipe" aria-hidden="true"></span>
+243           <span class="silhueta" aria-hidden="true"></span>
+244           <span class="cracha-nome">Médico responsável</span>
+245           <span class="cracha-crm">CRM-SC 00000</span>
+246         </div>
+247         <span class="zona-leg">Decisão do médico</span>
+248       </div>
+249       <div class="cartas" aria-hidden="true">
+250         <span class="carta"><i></i><i></i><i></i></span><span class="carta"><i></i><i></i><i></i></span>
+251         <span class="carta"><i></i><i></i><i></i></span><span class="carta"><i></i><i></i><i></i></span>
+252         <span class="carta"><i></i><i></i><i></i></span><span class="carta"><i></i><i></i><i></i></span>
+253         <span class="carta"><i></i><i></i><i></i></span><span class="carta"><i></i><i></i><i></i></span>
+254       </div>
+255     </div>
+256     <button type="button" class="btn btn-fantasma btn-repetir" data-repetir-ia><svg class="ic" aria-hidden="true"><use href="#i-repetir"/></svg>Repetir</button>
+257   </div>
+258 </section>
+259 
+
+ succeeded in 160ms:
+470 .controle label { font-weight: 700; font-size: 18px; }
+471 .controle input[type="range"] { flex: 1 1 260px; max-width: 560px; height: 44px; accent-color: var(--tinta); cursor: grab; }
+472 
+473 /* 4 IA e médico */
+474 .palco-ia { background: var(--tinta); color: #fff; padding: clamp(28px, 4.4vw, 64px); }
+475 .palco-ia .rotulo { color: var(--acento); margin-bottom: 16px; }
+476 .ia-texto { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 24px 48px; align-items: end; }
+477 .vistos { display: grid; gap: 12px; }
+478 .vistos li { display: flex; align-items: center; gap: 12px; font-size: 18px; }
+479 .vistos .ic { width: 28px; height: 28px; padding: 5px; border-radius: 50%; background: var(--acento); color: var(--tinta); stroke-width: 2.4; }
+480 .cena { position: relative; margin-top: clamp(32px, 4vw, 56px); display: grid; grid-template-columns: 1.35fr 1fr 1fr 1fr; gap: 16px; height: 320px; }
+481 .zona { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; padding-bottom: 4px; }
+482 .zona-leg { font-size: 16px; color: rgba(255, 255, 255, 0.78); text-align: center; }
+483 .zona-respostas, .zona-resumo { border-radius: 20px; background: rgba(255, 255, 255, 0.04); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08); padding-bottom: 14px; }
+484 .zona-ia { justify-content: center; }
+485 .tunel {
+486   position: relative; width: 100%; max-width: 230px; height: 108px; border-radius: 999px;
+487   background: linear-gradient(180deg, rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0.05) 50%, rgba(255, 255, 255, 0.14));
+488   box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.45), inset 0 10px 18px rgba(255, 255, 255, 0.1);
+489   overflow: hidden;
+490 }
+491 .tunel::before { content: ""; position: absolute; left: 12%; right: 12%; top: 12%; height: 14%; border-radius: 999px; background: rgba(255, 255, 255, 0.35); }
+492 .tunel-luz { position: absolute; inset: 0; background: radial-gradient(ellipse 55% 60% at 50% 55%, rgba(255, 255, 255, 0.26), rgba(255, 255, 255, 0.06) 50%, transparent 72%); animation: respira 7s ease-in-out infinite; }
+493 @keyframes respira { 0%, 100% { opacity: 0.45; transform: scale(0.92); } 50% { opacity: 0.9; transform: scale(1.04); } }
+494 .cartas { position: absolute; inset: 0; pointer-events: none; z-index: 3; }
+495 .carta {
+496   position: absolute; left: 0; top: 0; width: 78px; height: 54px; margin: -27px 0 0 -39px;
+497   border-radius: 9px; background: #fff; padding: 9px 10px; display: grid; align-content: start; gap: 6px;
+498   box-shadow: 0 10px 18px -8px rgba(0, 0, 0, 0.55);
+499   will-change: transform;
+500 }
+501 .carta i { display: block; height: 5px; border-radius: 3px; background: #D3D7DF; }
+502 .carta i:first-child { width: 46%; background: var(--marca); }
+503 .carta i:nth-child(2) { width: 88%; }
+504 .carta i:nth-child(3) { width: 64%; }
+505 .cracha {
+506   position: relative; display: grid; justify-items: center; gap: 4px;
+507   background: #fff; color: var(--tinta); border-radius: 18px; padding: 26px 18px 18px;
+508   box-shadow: 0 24px 40px -20px rgba(0, 0, 0, 0.6);
+509 }
+510 .cracha-clipe { position: absolute; top: -16px; left: 50%; width: 34px; height: 30px; margin-left: -17px; border-radius: 8px 8px 6px 6px; background: var(--acento); box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.12); }
+511 .cracha-clipe::after { content: ""; position: absolute; left: 50%; top: 7px; width: 12px; height: 8px; margin-left: -6px; border-radius: 4px; background: var(--tinta); opacity: 0.85; }
+512 .silhueta { position: relative; width: 74px; height: 74px; border-radius: 14px; background: #E7E9EE; overflow: hidden; margin-bottom: 8px; }
+513 .silhueta::before { content: ""; position: absolute; left: 50%; top: 14px; width: 26px; height: 28px; margin-left: -13px; border-radius: 50%; background: #9CA2AE; }
+514 .silhueta::after { content: ""; position: absolute; left: 50%; bottom: -18px; width: 56px; height: 44px; margin-left: -28px; border-radius: 50% 50% 0 0; background: #9CA2AE; }
+515 .cracha-nome { font-weight: 800; font-size: 17px; text-align: center; line-height: 1.15; }
+516 .cracha-crm { white-space: nowrap; font-size: 16px; font-weight: 600; letter-spacing: 0.04em; font-variant-numeric: tabular-nums; color: #3B404B; }
+517 .cracha-ia { width: 172px; margin-bottom: 14px; }
+518 
+519 /* 5 Ele e Ela */
+520 .palco-ee { background: var(--ee-fundo); min-height: 620px; padding: clamp(24px, 3vw, 40px) clamp(24px, 5vw, 72px) 0; display: grid; grid-template-rows: auto 1fr; }
+
+ succeeded in 162ms:
+1 paisagem 16:9
+2 Desktop landing page section about how artificial intelligence is used. Full-bleed ink #101114 background with a very faint dot grid.
+3 LEFT THIRD: a small uppercase lime #C8F031 label "TECNOLOGIA COM REGRA". Below it a large white extra-bold headline in exactly two lines: "A IA organiza." then "O médico decide." Below, three short white lines, each with a small lime check icon: "Você é avisado de todo uso de IA", "Pode recusar e seguir só com o médico", "Seus dados nunca vão para anúncios".
+4 RIGHT TWO THIRDS: one continuous 3D scene reading from left to right in three stages.
+5 Stage 1: a loose cloud of about eight thick glossy white rounded cards floating at different angles, each with a few grey placeholder bars instead of text, softly lit in electric blue #2340FF.
+6 Stage 2: the cards fly into a large horizontal clear glass capsule that works like a tunnel: a true pill-shaped capsule with two rounded hemispherical glass ends (not a cylinder, not a jar), a thin polished metal ring around its middle, a soft lime glow of light inside (not a solid block of colour) and realistic refraction. Inside the glass the cards are turning and lining up.
+7 Stage 3: the cards leave the capsule as one neat, perfectly aligned stack, standing next to a floating 3D identity badge card. The badge shows an empty grey silhouette placeholder instead of a face, the line "Médico responsável" and the monospace line "CRM-SC 00000", with a small lime verified seal in its corner.
+8 Under the three stages, three small white captions aligned to each stage: "Suas respostas", "Resumo organizado pela IA", "Decisão do médico".
+9 The glass capsule in this scene is empty except for the cards and the light: no miniature world, no liquid, no powder.
+
+ succeeded in 139ms:
+345       <span class="saltadora" data-saltadora aria-hidden="true"><span class="pilula pilula-salto"></span></span>
+346     </div>
+347     <ul class="garantias">
+348       <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Cobrança só depois da aprovação</li>
+349       <li><svg class="ic" aria-hidden="true"><use href="#i-volta"/></svg>Devolução se o médico não indicar</li>
+350       <li><svg class="ic" aria-hidden="true"><use href="#i-sair"/></svg>Cancele em 1 clique</li>
+351     </ul>
+352     <p class="precos-rodape">Preços provisórios. Remédio não incluído.</p>
+353   </div>
+354 </section>
+355 
+356 <!-- 7 CONFIANÇA -->
+357 <section class="prancha" id="s7" data-secao="7">
+358   <div class="palco palco-conf" data-palco="conf">
+359     <div class="conf-cartao conf-azul">
+360       <p class="tit-palco">Quem decide é o médico. Sempre.</p>
+361       <div class="cracha cracha-conf">
+362         <span class="cracha-clipe" aria-hidden="true"></span>
+363         <span class="silhueta" aria-hidden="true"></span>
+364         <span class="cracha-nome">Médico responsável</span>
+365         <span class="cracha-crm">CRM-SC 00000</span>
+366         <span class="cracha-ex">Exemplo</span>
+367       </div>
+368     </div>
+369     <div class="conf-cartao conf-branco">
+370       <p class="tit-palco tit-medio">O que a gente não faz</p>
+371       <ul class="naos">
+372         <li><span class="nao-ic"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></span>Não vendemos remédio</li>
+373         <li><span class="nao-ic"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></span>Não prometemos resultado</li>
+374         <li><span class="nao-ic"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></span>Não receitamos para estética</li>
+375         <li><span class="nao-ic"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></span>Não atendemos urgência</li>
+376       </ul>
+377     </div>
+378     <div class="conf-cartao conf-escuro" data-cofre>
+379       <div class="cofre-texto">
+380         <p class="tit-palco tit-medio">O que você conta fica entre você e o médico.</p>
+
+ succeeded in 136ms:
+356     const r = trilho.getBoundingClientRect();
+357     const vh = innerHeight;
+358     const cy = r.top + r.height / 2;
+359     pintarTrilho((vh * 0.9 - cy) / (vh * 0.9 - vh * 0.35));
+360   }
+361   new IntersectionObserver((ents) => { trilhoVisivel = ents[0].isIntersecting; if (trilhoVisivel) trilhoPorRolagem(); }).observe(trilho);
+362 
+363   /* ---------- 4 IA e médico ---------- */
+364   const cena = $("[data-cena]");
+365   const cartas = $$(".carta", cena);
+366   const ESPALHO = [[0.1, 0.06, -14], [0.5, 0.0, 9], [0.86, 0.14, -6], [0.26, 0.44, 12], [0.7, 0.48, -11], [0.06, 0.86, 7], [0.46, 0.92, -4], [0.88, 0.8, 13]];
+367   let estadoIA = "espalhado", iaTocou = false;
+368   function geoIA() {
+369     const rc = cena.getBoundingClientRect();
+370     const z = (n) => { const b = $(`[data-zona="${n}"]`, cena).getBoundingClientRect(); return { x: b.left - rc.left, y: b.top - rc.top, w: b.width, h: b.height }; };
+371     const tun = $(".tunel", cena).getBoundingClientRect();
+372     return { respostas: z("respostas"), resumo: z("resumo"), ia: { x: tun.left - rc.left + tun.width / 2, y: tun.top - rc.top + tun.height / 2, vert: tun.height > tun.width } };
+373   }
+374   const tf = (p) => `translate(${p.x.toFixed(1)}px, ${p.y.toFixed(1)}px) rotate(${p.r}deg) scale(${p.s || 1})`;
+375   function posEspalho(i, g) {
+376     const z = g.respostas, [fx, fy, r] = ESPALHO[i];
+377     return { x: z.x + 58 + fx * (z.w - 116), y: z.y + 44 + fy * (z.h - 44 - 78), r };
+378   }
+379   function posPilha(i, g) {
+380     const z = g.resumo;
+381     return { x: z.x + z.w / 2 + (i % 2 ? 2 : -2), y: z.y + z.h / 2 - 6 - i * 5, r: (i % 3 - 1) * 1.5 };
+382   }
+383   function assentarIA(forma) {
+384     const g = geoIA();
+385     if (forma) estadoIA = forma;
+386     cartas.forEach((c, i) => {
+387       c.getAnimations().forEach((a) => a.cancel());
+388       c.style.transform = tf(estadoIA === "pilha" ? posPilha(i, g) : posEspalho(i, g));
+389     });
+390   }
+391   function tocarIA() {
+392     const g = geoIA();
+393     estadoIA = "pilha";
+394     iaTocou = true;
+395     if (semMov() || !cartas[0].animate) { assentarIA(); return; }
+396     cartas.forEach((c, i) => {
+397       c.getAnimations().forEach((a) => a.cancel());
+398       const a = posEspalho(i, g), b = posPilha(i, g);
+399       const d = g.ia.vert ? { x: 0, y: 18 } : { x: 22, y: 0 };
+400       const m1 = { x: g.ia.x - d.x, y: g.ia.y - d.y, r: 0, s: 0.82 };
+401       const m2 = { x: g.ia.x + d.x, y: g.ia.y + d.y, r: 0, s: 0.82 };
+402       c.style.transform = tf(b);
+403       c.animate([
+404         { transform: tf(a) },
+405         { transform: tf(m1), offset: 0.42 },
+406         { transform: tf(m2), offset: 0.62 },
+407         { transform: tf(b) },
+408       ], { duration: 1150, delay: i * 130, easing: "cubic-bezier(0.45, 0, 0.2, 1)", fill: "backwards" });
+409     });
+410   }
+411   new IntersectionObserver((ents) => {
+412     const e = ents[0];
+413     if (e.isIntersecting && e.intersectionRatio >= 0.5 && !iaTocou) tocarIA();
+414     if (!e.isIntersecting) { iaTocou = false; if (!semMov()) assentarIA("espalhado"); }
+415   }, { threshold: [0, 0.5] }).observe(cena);
+416   $("[data-repetir-ia]").addEventListener("click", () => { assentarIA("espalhado"); requestAnimationFrame(() => tocarIA()); });
+417 
+418   /* ---------- 5 Ele e Ela ---------- */
+419   $$("[data-tema-btn]").forEach((b) => b.addEventListener("click", () => trocarTema(b.dataset.temaBtn)));
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "rg -n 'escolherMundo|mundoAtual|assentarIA|semMov\\(|function escolherMundo|s4:|seguem para o crachá' layout/site-conceito/pagina.js" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "rg -n 'text-wrap|focus-visible|--tinta:|"'^### 7'"\\.2|\\(art\\. 5º|2\\.454/2026|Nível de risco' layout/site-conceito/pagina.css docs/compilado-negocio.md | Select-Object -First 50" in C:\Projetos\RedePill
+ exited 1 in 844ms:
+. : O arquivo C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 n�o pode ser carregado porque 
+a execu��o de scripts foi desabilitada neste sistema. Para obter mais informa��es, consulte about_Execution_Policies 
+em https://go.microsoft.com/fwlink/?LinkID=135170.
+No linha:1 caractere:3
++ . 'C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_pro ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ErrodeSeguran�a: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+rg : O termo 'rg' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a 
+grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+No linha:2 caractere:1
++ rg -n 'escolherMundo|mundoAtual|assentarIA|semMov\(|function escolher ...
++ ~~
+    + CategoryInfo          : ObjectNotFound: (rg:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+ exited 1 in 861ms:
+rg : O termo 'rg' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a 
+grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+No linha:2 caractere:1
++ rg -n 'text-wrap|focus-visible|--tinta:|^### 7\.2|\(art\. 5º|2\.454/2 ...
++ ~~
+    + CategoryInfo          : ObjectNotFound: (rg:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Select-String -Encoding UTF8 -LiteralPath 'layout/site-conceito/pagina.css' -Pattern 'text-wrap|focus-visible|--tinta:|conf-escuro' | ForEach-Object { '{0} {1}' -f "'$_.LineNumber,$_.Line.Trim() }' in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Select-String -Encoding UTF8 -LiteralPath 'layout/site-conceito/index.html' -Pattern 'mundo|data-tema-btn|data-tratamento' | ForEach-Object { '{0} {1}' -f "'$_.LineNumber,$_.Line.Trim() }' in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Select-String -Encoding UTF8 -LiteralPath 'layout/site-conceito/pagina.js' -Pattern 'escolherMundo|assentarIA|semMov\\(|seguem para o crachá' | ForEach-Object { '{0} {1}' -f "'$_.LineNumber,$_.Line.Trim() }' in C:\Projetos\RedePill
+ succeeded in 68ms:
+8 --tinta: #101114;
+102 :focus-visible { outline: 3px solid var(--foco); outline-offset: 3px; border-radius: 10px; }
+109 .pular:focus-visible { transform: none; }
+215 text-wrap: balance;
+284 .btn-4k:focus-visible { outline-color: #fff; box-shadow: 0 0 0 6px var(--tinta); }
+328 .aprovacao textarea:focus-visible { outline-offset: 1px; border-radius: 12px; }
+334 .tit-palco { font-weight: 800; letter-spacing: -0.035em; line-height: 0.98; text-wrap: balance; font-size: clamp(34px, 4.4vw, 64px); }
+339 .palco-topo, .palco-ia, .conf-azul, .conf-escuro, .faixa-final, html[data-tema="ele"] .palco-ee, .plano-destaque { --foco: var(--acento); }
+376 .chip:focus-visible { --foco: var(--marca); }
+406 .painel:is(:hover, :focus-visible, [aria-expanded="true"]) { transform: translateY(-14px); box-shadow: 0 36px 46px -30px rgba(16, 17, 20, 0.7); }
+407 .painel:is(:hover, :focus-visible, [aria-expanded="true"]) .tampa { transform: translateY(-7%) rotate(-8deg); }
+408 .painel:is(:hover, :focus-visible, [aria-expanded="true"]) .luzes i { animation-play-state: running; }
+609 .conf-escuro { background: var(--carvao); color: #fff; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: 16px; align-items: center; min-height: 400px; padding-block: 28px 0; }
+621 .conf-escuro .btn-repetir { margin-top: 22px; }
+718 .visor :focus-visible { outline-color: var(--lima); }
+797 .conf-escuro { grid-template-columns: 1fr; padding-top: 28px; }
+
+ succeeded in 55ms:
+7 <meta name="description" content="Página de aprovação do conceito Mundos em cápsula, seção por seção.">
+56 <button type="button" data-tema-btn="ele" aria-pressed="true">Ele</button>
+57 <button type="button" data-tema-btn="ela" aria-pressed="false">Ela</button>
+73 <h1 id="ab-t">Mundos <span class="quebra">em cápsula</span></h1>
+74 <p class="abertura-lead">Cada cuidado é um mundo em miniatura, guardado numa cápsula de vidro.</p>
+77 <div class="vitrine-mundos" aria-hidden="true">
+78 <div class="vm r-cabelo"><div class="cap"><img src="escolhidas/r-cabelo.jpg" width="896" height="1200" alt="Cápsula com o mundo do cabelo"></div></div>
+79 <div class="vm r-vida"><div class="cap"><img src="escolhidas/r-vida-sexual.jpg" width="896" height="1200" alt="Cápsula com o mundo da vida sexual"></div></div>
+80 <div class="vm r-sono"><div class="cap"><img src="escolhidas/r-sono.jpg" width="896" height="1200" alt="Cápsula com o mundo do sono"></div></div>
+81 <div class="vm r-energia"><div class="cap"><img src="escolhidas/r-energia.jpg" width="896" height="1200" alt="Cápsula com o mundo da energia"></div></div>
+82 <div class="vm r-peso"><div class="cap"><img src="escolhidas/r-peso.jpg" width="896" height="1200" alt="Cápsula com o mundo do peso"></div></div>
+110 <div class="disco" data-disco data-mundo="energia">
+111 <div class="mundo r-cabelo" data-mundo="cabelo"><div class="cap"><img src="escolhidas/r-cabelo.jpg" width="896" height="1200" loading="lazy" alt="Cápsula com o mundo do cabelo: grama alta, riacho e um pente"></div></div>
+112 <div class="mundo r-vida" data-mundo="vida"><div class="cap"><img src="escolhidas/r-vida-sexual.jpg" width="896" height="1200" loading="lazy" alt="Cápsula com o mundo da vida sexual: um coração de vidro sobre dunas rosadas"></div></div>
+113 <div class="mundo r-sono" data-mundo="sono"><div class="cap"><img src="escolhidas/r-sono.jpg" width="896" height="1200" loading="lazy" alt="Cápsula com o mundo do sono: lua e nuvens"></div></div>
+114 <div class="mundo r-energia ativo" data-mundo="energia"><div class="cap"><img src="escolhidas/r-energia.jpg" width="896" height="1200" loading="lazy" alt="Cápsula com o mundo da energia: sol nascendo sobre colinas"></div></div>
+115 <div class="mundo r-peso" data-mundo="peso"><div class="cap"><img src="escolhidas/r-peso.jpg" width="896" height="1200" loading="lazy" alt="Cápsula com o mundo do peso: estrada sinuosa e fita métrica"></div></div>
+264 <button type="button" data-tema-btn="ele" aria-pressed="true">Ele</button>
+265 <button type="button" data-tema-btn="ela" aria-pressed="false">Ela</button>
+428 <span class="medalhao r-cabelo"><span class="cap"><img src="escolhidas/r-cabelo.jpg" width="896" height="1200" loading="lazy" alt="Medalhão do mundo do cabelo"></span></span>
+429 <span class="medalhao r-vida"><span class="cap"><img src="escolhidas/r-vida-sexual.jpg" width="896" height="1200" loading="lazy" alt="Medalhão do mundo da vida sexual"></span></span>
+430 <span class="medalhao r-sono"><span class="cap"><img src="escolhidas/r-sono.jpg" width="896" height="1200" loading="lazy" alt="Medalhão do mundo do sono"></span></span>
+431 <span class="medalhao r-energia"><span class="cap"><img src="escolhidas/r-energia.jpg" width="896" height="1200" loading="lazy" alt="Medalhão do mundo da energia"></span></span>
+432 <span class="medalhao r-peso"><span class="cap"><img src="escolhidas/r-peso.jpg" width="896" height="1200" loading="lazy" alt="Medalhão do mundo do peso"></span></span>
+
+ succeeded in 69ms:
+31 mov: ["Ao entrar na tela, os cartões atravessam a cápsula de vidro.", "Saem empilhados e seguem para o crachá do médico."],
+234 if (!rafId && !semMov() && lacos.some((l) => l.vis)) rafId = requestAnimationFrame(passo);
+238 if (semMov()) return;
+266 if (semMov() || !cortina.animate) { aplicarTema(t); return; }
+288 if (semMov()) { assentarIA(); }
+296 function escolherMundo(m) {
+301 $$("[data-chip]").forEach((c) => c.addEventListener("click", () => escolherMundo(c.dataset.chip)));
+305 if (semMov()) disco.style.setProperty("--rot", rotAlvo.toFixed(2) + "deg");
+307 topoVisual.addEventListener("pointerleave", () => { rotAlvo = 0; if (semMov()) disco.style.setProperty("--rot", "0deg"); });
+383 function assentarIA(forma) {
+395 if (semMov() || !cartas[0].animate) { assentarIA(); return; }
+414 if (!e.isIntersecting) { iaTocou = false; if (!semMov()) assentarIA("espalhado"); }
+416 $("[data-repetir-ia]").addEventListener("click", () => { assentarIA("espalhado"); requestAnimationFrame(() => tocarIA()); });
+438 if (instantaneo || i === planoAtual || semMov() || !saltadora.animate) { planoAtual = i; return; }
+487 if (semMov()) { pintarCofre(0); requestAnimationFrame(() => pintarCofre(1)); return; }
+548 vImg.style.transition = suave && !semMov() ? "transform 420ms cubic-bezier(0.16, 1, 0.3, 1)" : "none";
+634 if (estadoIA === "pilha" && !cartas[0].getAnimations().length) assentarIA(); else if (estadoIA === "espalhado") assentarIA();
+649 escolherMundo("energia");
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Select-String -Encoding UTF8 -LiteralPath 'layout/site-conceito/capsulas-3d.js' -Pattern 'mundo|selecion' | ForEach-Object { '{0} {1}' -f "'$_.LineNumber,$_.Line.Trim() }' in C:\Projetos\RedePill
+ succeeded in 36ms:
+11 const MUNDOS = [
+32 for (const cfg of MUNDOS) {
+36 painel.dataset.mundo3d = cfg.key;
+302 mundos: itens.map((s) => s.key),
+303 abrir(mundo) {
+304 const s = itens.find((x) => x.key === mundo);
+310 fechar(mundo) {
+311 const s = itens.find((x) => x.key === mundo);
+317 progresso(mundo, p) {
+318 const s = itens.find((x) => x.key === mundo);
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Select-String -Encoding UTF8 -LiteralPath 'docs/compilado-negocio.md' -Pattern '"'^### 7'"\\.2|art\\. 5º|art\\. 15|arts\\. 12' | ForEach-Object { '{0} {1}' -f "'$_.LineNumber,$_.Line.Trim() }' in C:\Projetos\RedePill
+ succeeded in 41ms:
+305 | Recusa o uso de IA | Res. CFM 2.454/2026, art. 5º, §3º: esse paciente **não pode ser recusado como cliente** | Oferecer um caminho em que o médico lê as respostas sem o copiloto | [analise/05](referencias/analise/05-brasil-mercado-regulacao.md) | confirmado |
+867 - **O que exige.** Empresa com sede no Brasil, inscrita no CRM do estado da sede e com médico responsável técnico (art. 17). Termo de consentimento do paciente, que faz parte do prontuário (art. 15). Prontuário em sistema com o nível de segurança NGS2 (Nível de Garantia de Segurança 2) (art. 3º, §2º). Receita com assinatura digital ICP-Brasil (Infraestrutura de Chaves Públicas Brasileira, o padrão oficial de certificado digital), ou outro padrão aceito em lei, e a menção de que foi emitida por telemedicina (art. 13). Aviso ao paciente de que não há exame físico completo (art. 6º, §4º). Em doença crônica, consulta presencial a cada 180 dias, no máximo (art. 6º, §2º). Honorários ajustados antes com o paciente (art. 16).
+872 ### 7.2 Res. CFM 2.454/2026: IA na medicina
+876 - o paciente é informado do uso de IA e pode recusar (art. 5º, §§1º e 3º, e art. 11);
+877 - é vedado delegar à IA a comunicação de diagnóstico, prognóstico ou decisão terapêutica (art. 5º, §2º);
+879 - a instituição faz uma avaliação preliminar de risco e informa o nível ao usuário (arts. 12 e 13). Risco baixo: agendamento e chatbot (robô de conversa) com informação geral, sem aconselhamento personalizado. Risco médio: sistema que apoia a decisão clínica sem executá-la. Risco alto: sistema que influencia decisão crítica ou executa ação automatizada. O nível "inaceitável" é citado, mas não definido;
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$i=639
+Get-Content -Encoding UTF8 -LiteralPath '"'layout/site-conceito/pagina.js' | Select-Object -Skip 639 -First 21 | ForEach-Object { "'$i++; '"'{0} {1}' -f "'$i, $_ }' in C:\Projetos\RedePill
+ succeeded in 80ms:
+640   }
+641   let rzT = 0;
+642   addEventListener("resize", () => { clearTimeout(rzT); rzT = setTimeout(recalcular, 120); });
+643 
+644   /* ---------- Início ---------- */
+645   ligarAprovacao();
+646   aplicarTema(dados.tema);
+647   aplicarPausa();
+648   atualizarTudo();
+649   escolherMundo("energia");
+650   $$(".palco, .vitrine-mundos, .cracha-conf").forEach((el) => ioFora.observe(el));
+651   recalcular();
+652   pintarCofre(0);
+653   if (document.fonts && document.fonts.ready) document.fonts.ready.then(recalcular);
+654   addEventListener("load", recalcular);
+655 
+656   window.__rp = { textoResumo, SECOES };
+657 })();
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$i=291
+Get-Content -Encoding UTF8 -LiteralPath '"'layout/site-conceito/pagina.js' | Select-Object -Skip 291 -First 11 | ForEach-Object { "'$i++; '"'{0} {1}' -f "'$i, $_ }' in C:\Projetos\RedePill
+ succeeded in 60ms:
+292   /* ---------- 1 Topo ---------- */
+293   const disco = $("[data-disco]");
+294   const topoVisual = $(".topo-visual");
+295   let rotAlvo = 0, rot = 0;
+296   function escolherMundo(m) {
+297     disco.dataset.mundo = m;
+298     $$(".mundo", disco).forEach((el) => el.classList.toggle("ativo", el.dataset.mundo === m));
+299     $$("[data-chip]").forEach((c) => c.setAttribute("aria-pressed", String(c.dataset.chip === m)));
+300   }
+301   $$("[data-chip]").forEach((c) => c.addEventListener("click", () => escolherMundo(c.dataset.chip)));
+302   topoVisual.addEventListener("pointermove", (e) => {
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$i=869
+Get-Content -Encoding UTF8 -LiteralPath '"'docs/compilado-negocio.md' | Select-Object -Skip 869 -First 13 | ForEach-Object { "'$i++; '"'{0} {1}' -f "'$i, $_ }' in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$i=0
+Get-Content -Encoding UTF8 -LiteralPath '"'layout/site-conceito/revisao/secao-4/2-astra-r1.md' | Select-Object -Skip 0 -First 5 | ForEach-Object { "'$i++; '"'{0} {1}' -f "'$i, $_ }' in C:\Projetos\RedePill
+ succeeded in 76ms:
+870   **Muda o briefing:** seção 11, item 1. Parte da pergunta já tem resposta no texto: a assíncrona é permitida, vídeo não é exigido e não há duração mínima. Continua aberto se formulário mais aprovação vale como consulta para prescrever.
+871 
+872 ### 7.2 Res. CFM 2.454/2026: IA na medicina
+873 
+874 - **O que exige.** A norma de IA (inteligência artificial) está em vigor desde 26/08/2026, 180 dias depois da publicação, e vale também para sistemas que já estavam em uso (art. 21). Os pontos que atingem o produto:
+875   - a IA é só apoio. A decisão sobre diagnóstico, prescrição ou qualquer ato médico cabe sempre ao médico, com supervisão humana obrigatória (arts. 4º, 15 e 18);
+876   - o paciente é informado do uso de IA e pode recusar (art. 5º, §§1º e 3º, e art. 11);
+877   - é vedado delegar à IA a comunicação de diagnóstico, prognóstico ou decisão terapêutica (art. 5º, §2º);
+878   - o uso da IA fica registrado no prontuário (art. 4º, V);
+879   - a instituição faz uma avaliação preliminar de risco e informa o nível ao usuário (arts. 12 e 13). Risco baixo: agendamento e chatbot (robô de conversa) com informação geral, sem aconselhamento personalizado. Risco médio: sistema que apoia a decisão clínica sem executá-la. Risco alto: sistema que influencia decisão crítica ou executa ação automatizada. O nível "inaceitável" é citado, mas não definido;
+880   - governança interna, com auditoria e monitoramento contínuos e avaliação de impacto algorítmico documentada (art. 9º, §2º, art. 14 e Anexo III);
+881   - Comissão de IA e Telemedicina, sob coordenação médica e ligada à diretoria técnica, só para quem adota sistema próprio de IA (art. 14, parágrafo único). A coluna da Forbes enviada no grupo dos sócios generaliza essa exigência, e o texto não diz isso;
+882   - a instituição não pode impor metas que subordinem a conduta do médico (art. 19, §2º);
+
+ succeeded in 73ms:
+1 ## a. Crítica da seção atual
+2 
+3 **Manter o fundo escuro, o título e os três direitos visíveis.** O melhor detalhe do quadro é que dá para entender a cena parada. Há respostas na entrada, cartões se alinhando dentro do vidro e um médico na saída. Essa deve ser a referência para desktop, celular e movimento reduzido. [Quadro de conceito](C:/Projetos/RedePill/layout/site-conceito/escolhidas/04-ia-medico.jpg)
+4 
+5 | Prioridade | Evidência | Correção proposta |
+
+codex
+## Parte 1 · As nove divergências
+
+| # | Tema | Concorda ou discorda | Motivo | Defende ou abandona |
+|---|---|---|---|---|
+| 1 | Ele e Ela | Discordo | Uma etiqueta pequena demais perde presença, mas “Ele” e “Ela” identificam a linha mesmo para quem só viu uma versão. Largura, caixa e itálico exigem que a pessoa aprenda qual tratamento tipográfico corresponde a cada linha. | **DEFENDO D** |
+| 2 | Selo e movimento no crachá | Concordo em retirar o selo. Discordo de mover o médico. | A chegada dos originais ao lado do resumo explica o trabalho do médico. Acender o crachá logo após a passagem pela IA sugere aprovação automática. | **DEFENDO** o crachá imóvel |
+| 3 | Número do CRM | Discordo | “Crachá de exemplo” e “CRM/UF” mostram ao Helio onde entra o registro. Os cinco zeros acrescentam aparência de credencial sem identificar ninguém. | **DEFENDO** retirar o número |
+| 4 | Texto dos cartões | Concordo | “Assuntos para conversar” parece pauta de consulta. Um campo como “Há quanto tempo?” explica de onde vem a informação, mesmo com a resposta representada por barras. | **ABANDONO** os rótulos vagos |
+| 5 | Quantidade de cartões | Discordo | Três cópias em ângulos diferentes já mostram a passagem de dispersão para ordem. Cinco disputam espaço com as legendas em 390 px. | **DEFENDO** três em 1.200 ms |
+| 6 | Cor do mundo | Concordo | A luz interna aparece em uma área maior. Um ícone com o nome do mundo no primeiro cartão continua legível quando o aro vira miniatura. | **ABANDONO** a gravação no aro e o reflexo externo como sinais principais |
+| 7 | Apoio por mundo | Concordo | A frase deve explicar o destino das respostas. O primeiro cartão já dá contexto suficiente para falar de cabelo, sono ou outro tema. | **ABANDONO** o apoio centrado em levar dúvidas |
+| 8 | Movimento reduzido | Concordo | Com as três etapas já expostas em uma lista, “Ler as etapas” repete uma ação que a pessoa já pode fazer. | **ABANDONO** o botão |
+| 9 | Dois quadros estáticos completos | Concordo | As duas camadas do vidro, os cartões e as legendas em HTML já compõem a cena parada. A mesma montagem pode crescer com o texto no celular. | **ABANDONO** os dois arquivos extras |
+
+## Parte 2 · Propostas do Fable
+
+| Proposta | Decisão | Motivo e aplicação |
+|---|---|---|
+| Três estações numeradas | **Aceito** | Usaria uma lista ordenada com “1 Suas respostas”, “2 A IA organiza” e “3 O médico decide”. A segunda legenda fica junto ao vidro. Na terceira, originais e resumo ficam ao alcance do médico. |
+| Linha sobre o limite da IA | **Aceito com ajuste** | Logo após os direitos, escreveria “A IA não prescreve. É o médico quem conversa com você sobre o diagnóstico e o tratamento.” A frase vale tanto para resumo quanto para sugestões internas. |
+| Tabela de contraste e violeta claro | **Aceito com ajuste** | O critério de 4,5:1 vale para texto comum. O violeta claro `#9B85FF` alcança **6,47:1 sobre tinta** e apenas **2,92:1 sobre branco**. Reservaria essa variante para o fundo escuro. |
+| Movimento só na luz da cápsula | **Aceito com ajuste** | Um gesto de luz por execução basta para reconhecer o mundo. A trajetória e o tempo de leitura dos cartões devem ser iguais nos cinco mundos. |
+| Tipo de seção “bastidor” | **Aceito** | Usaria tinta `#101114` nas duas linhas e em todos os mundos quando o bloco explica como o serviço funciona por dentro. A regra pode valer para um cartão, como o de sigilo, sem escurecer toda a seção de confiança. [Cartão de sigilo](C:/Projetos/RedePill/layout/site-conceito/index.html:378) |
+| Dois tokens de cor por mundo | **Aceito** | `--mundo` colore luz e preenchimento. `--mundo-texto` muda conforme o fundo. Para a primeira versão, texto em `#101114` sobre branco resolve os cinco mundos sem exigir cinco novas cores escuras. |
+
+**Contrastes recalculados** para as cores do briefing. Nenhuma das cinco atinge 4,5:1 sobre branco. [Paleta dos mundos](C:/Projetos/RedePill/layout/site-conceito/revisao/BRIEFING.md:26)
+
+| Fundo | Cabelo `#2DBE60` | Vida sexual `#FF4D6D` | Sono `#7A5CFF` | Energia `#FFB703` | Peso `#12B5A6` |
+|---|---:|---:|---:|---:|---:|
+| Tinta `#101114` | 7,77:1 | 5,87:1 | 4,32:1 | 10,81:1 | 7,36:1 |
+| Branco `#FFFFFF` | 2,43:1 | 3,21:1 | 4,37:1 | **1,75:1** | 2,57:1 |
+
+**Correções factuais e limites da evidência**
+
+| Ponto | O que a fonte sustenta |
+|---|---|
+| Luz e legenda | O túnel já tem luz radial animada. Ela é discreta nas capturas. Também existe a legenda “Resumo organizado pela IA”, mas ela fica sob a pilha. Falta identificar a ação **no vidro**. [Luz no CSS](C:/Projetos/RedePill/layout/site-conceito/pagina.css:492) · [Duas zonas no HTML](C:/Projetos/RedePill/layout/site-conceito/index.html:238) |
+| Altura e fim da animação | Os 730 px da primeira revisão contam só as quatro linhas. Com três intervalos de 12 px, a cena mede **766 px**, como a réplica já corrige. O disparo ocorre a 50% de visibilidade. Se o fim fica fora da tela depende da rolagem. Não verifiquei isso em movimento nem a previsão de 720 px para a seção redesenhada. [Grade](C:/Projetos/RedePill/layout/site-conceito/pagina.css:781) · [Disparo](C:/Projetos/RedePill/layout/site-conceito/pagina.js:411) |
+| Contraste do âmbar | Sobre branco, o valor bruto é aproximadamente 1,746:1. Com uma casa decimal, dá **1,7:1**. A tabela do Fable registra 1,8:1. A decisão de uso é a mesma. [Tabela original](C:/Projetos/RedePill/layout/site-conceito/revisao/secao-4/1-fable-revisao.md:42) |
+| Energia na abertura | Corrijo também a formulação da minha R1, acolhida na réplica. “Energia” inicia selecionada **no disco e nos atalhos do topo**. A função citada não aplica um mundo à página inteira. [Função](C:/Projetos/RedePill/layout/site-conceito/pagina.js:296) · [Chamada inicial](C:/Projetos/RedePill/layout/site-conceito/pagina.js:649) |
+| Lista e crachá | A lista numerada é uma proposta. Hoje a cena usa quatro `div`. O Fable acertou na comparação dos crachás. “Exemplo” aparece na seção 7. Na seção 4, o número vem sem essa indicação. [Cena e crachá da seção 4](C:/Projetos/RedePill/layout/site-conceito/index.html:236) · [Crachá da seção 7](C:/Projetos/RedePill/layout/site-conceito/index.html:366) |
+| Escopo e anúncios | Hipóteses, alertas e sugestões são um desenho a validar. O plano da V1 fala em resumo. A captura de cliques por ferramentas de anúncio é um risco a testar. Não verifiquei tráfego de anúncios nem o fluxo real de recusa. [Desenho do copiloto](C:/Projetos/RedePill/docs/compilado-negocio.md:763) · [Ressalva do compilado](C:/Projetos/RedePill/docs/compilado-negocio.md:768) · [Plano da V1 e privacidade](C:/Projetos/RedePill/layout/plano/plano-final.md:13) |
+
+## Parte 3 · Posição final nas seis questões
+
+| # | Questão | Decisão para o conceito |
+|---|---|---|
+| 1 | B ou D? | **D para o site todo.** Para atender ao “marcante”, usaria uma etiqueta de pelo menos **64 × 32 px**, texto de **18 px**, sempre na mesma posição junto ao rótulo da seção. “Ele” em tinta `#101114` sobre lima `#C8F031`. “Ela” em tinta sobre tangerina `#FF8A3D`. A pessoa reconhece a linha pelo nome em uma única visita. |
+| 2 | Demonstrar a recusa? | **Cortar o seletor “Com IA / Sem IA”.** Junto ao direito de recusa, manter apenas **“Como seguir sem IA”**, que abre a explicação “Na avaliação, antes de usar a IA, você pode escolher ‘Seguir sem IA’. Suas respostas vão direto ao médico.” A abertura só explica. A escolha real acontece na avaliação, antes de qualquer envio ao copiloto. Publicar esse texto após verificar o percurso completo. [Fluxo previsto](C:/Projetos/RedePill/docs/compilado-negocio.md:772) |
+| 3 | O que acontece no médico? | **O crachá fica imóvel.** Nos últimos **300 ms**, o resumo encosta nele. Uma cópia marcada “Respostas originais” chega por fora do vidro. A legenda “O médico confere o resumo e lê suas respostas” permanece visível. Assim, o movimento mostra a entrega dos dois documentos. No conceito, manter silhueta cinza, “Crachá de exemplo” e “CRM/UF”. [Originais ao lado do resumo](C:/Projetos/RedePill/docs/compilado-negocio.md:850) |
+| 4 | Quais cartões e quantos? | **Três**, sob “Exemplo ilustrativo”. No neutro, “Objetivo da consulta”, “Há quanto tempo?” e “Medicamentos em uso”. No mundo escolhido, o primeiro passa a “Objetivo: cabelo”, por exemplo. As respostas são barras fixas, sem dados pessoais. Energia e Peso recebem “Em breve”. A **390 px**, usar três linhas com miniatura e legenda de **16 px**, mirando **260–300 px** de cena e permitindo crescimento com zoom. |
+| 5 | Como entram cor e movimento? | **Luz interna por CSS**, ícone de **24 px** e nome do mundo junto ao primeiro cartão. Em **1.200 ms**, Cabelo faz uma ondulação, Vida sexual um pulso suave, Sono uma deriva lenta, Energia uma subida e Peso um percurso uniforme. No neutro, luz branca estável. Com pausa ou movimento reduzido, entram de imediato as três etapas completas, com a luz parada e sem “Repetir”. |
+| 6 | “Organiza” é verdadeiro? | **Manter “A IA organiza. O médico decide.”** O verbo descreve uma função comum aos dois escopos. Para o conceito, usar a linha de limite da Parte 2. Antes do uso real, o aviso deve nomear o que estiver ativo. **Só resumo:** “A IA prepara um resumo das suas respostas para o médico conferir.” **Com apoio clínico:** “Além do resumo, a IA apresenta ao médico hipóteses, alertas e sugestões. O médico compara essas informações com suas respostas e decide.” [Plano da V1](C:/Projetos/RedePill/layout/plano/plano-final.md:13) · [Escopo ampliado](C:/Projetos/RedePill/docs/compilado-negocio.md:763) · [Comunicação ao paciente](C:/Projetos/RedePill/docs/compilado-negocio.md:877) |
+tokens used
+40.662
+## Parte 1 · As nove divergências
+
+| # | Tema | Concorda ou discorda | Motivo | Defende ou abandona |
+|---|---|---|---|---|
+| 1 | Ele e Ela | Discordo | Uma etiqueta pequena demais perde presença, mas “Ele” e “Ela” identificam a linha mesmo para quem só viu uma versão. Largura, caixa e itálico exigem que a pessoa aprenda qual tratamento tipográfico corresponde a cada linha. | **DEFENDO D** |
+| 2 | Selo e movimento no crachá | Concordo em retirar o selo. Discordo de mover o médico. | A chegada dos originais ao lado do resumo explica o trabalho do médico. Acender o crachá logo após a passagem pela IA sugere aprovação automática. | **DEFENDO** o crachá imóvel |
+| 3 | Número do CRM | Discordo | “Crachá de exemplo” e “CRM/UF” mostram ao Helio onde entra o registro. Os cinco zeros acrescentam aparência de credencial sem identificar ninguém. | **DEFENDO** retirar o número |
+| 4 | Texto dos cartões | Concordo | “Assuntos para conversar” parece pauta de consulta. Um campo como “Há quanto tempo?” explica de onde vem a informação, mesmo com a resposta representada por barras. | **ABANDONO** os rótulos vagos |
+| 5 | Quantidade de cartões | Discordo | Três cópias em ângulos diferentes já mostram a passagem de dispersão para ordem. Cinco disputam espaço com as legendas em 390 px. | **DEFENDO** três em 1.200 ms |
+| 6 | Cor do mundo | Concordo | A luz interna aparece em uma área maior. Um ícone com o nome do mundo no primeiro cartão continua legível quando o aro vira miniatura. | **ABANDONO** a gravação no aro e o reflexo externo como sinais principais |
+| 7 | Apoio por mundo | Concordo | A frase deve explicar o destino das respostas. O primeiro cartão já dá contexto suficiente para falar de cabelo, sono ou outro tema. | **ABANDONO** o apoio centrado em levar dúvidas |
+| 8 | Movimento reduzido | Concordo | Com as três etapas já expostas em uma lista, “Ler as etapas” repete uma ação que a pessoa já pode fazer. | **ABANDONO** o botão |
+| 9 | Dois quadros estáticos completos | Concordo | As duas camadas do vidro, os cartões e as legendas em HTML já compõem a cena parada. A mesma montagem pode crescer com o texto no celular. | **ABANDONO** os dois arquivos extras |
+
+## Parte 2 · Propostas do Fable
+
+| Proposta | Decisão | Motivo e aplicação |
+|---|---|---|
+| Três estações numeradas | **Aceito** | Usaria uma lista ordenada com “1 Suas respostas”, “2 A IA organiza” e “3 O médico decide”. A segunda legenda fica junto ao vidro. Na terceira, originais e resumo ficam ao alcance do médico. |
+| Linha sobre o limite da IA | **Aceito com ajuste** | Logo após os direitos, escreveria “A IA não prescreve. É o médico quem conversa com você sobre o diagnóstico e o tratamento.” A frase vale tanto para resumo quanto para sugestões internas. |
+| Tabela de contraste e violeta claro | **Aceito com ajuste** | O critério de 4,5:1 vale para texto comum. O violeta claro `#9B85FF` alcança **6,47:1 sobre tinta** e apenas **2,92:1 sobre branco**. Reservaria essa variante para o fundo escuro. |
+| Movimento só na luz da cápsula | **Aceito com ajuste** | Um gesto de luz por execução basta para reconhecer o mundo. A trajetória e o tempo de leitura dos cartões devem ser iguais nos cinco mundos. |
+| Tipo de seção “bastidor” | **Aceito** | Usaria tinta `#101114` nas duas linhas e em todos os mundos quando o bloco explica como o serviço funciona por dentro. A regra pode valer para um cartão, como o de sigilo, sem escurecer toda a seção de confiança. [Cartão de sigilo](C:/Projetos/RedePill/layout/site-conceito/index.html:378) |
+| Dois tokens de cor por mundo | **Aceito** | `--mundo` colore luz e preenchimento. `--mundo-texto` muda conforme o fundo. Para a primeira versão, texto em `#101114` sobre branco resolve os cinco mundos sem exigir cinco novas cores escuras. |
+
+**Contrastes recalculados** para as cores do briefing. Nenhuma das cinco atinge 4,5:1 sobre branco. [Paleta dos mundos](C:/Projetos/RedePill/layout/site-conceito/revisao/BRIEFING.md:26)
+
+| Fundo | Cabelo `#2DBE60` | Vida sexual `#FF4D6D` | Sono `#7A5CFF` | Energia `#FFB703` | Peso `#12B5A6` |
+|---|---:|---:|---:|---:|---:|
+| Tinta `#101114` | 7,77:1 | 5,87:1 | 4,32:1 | 10,81:1 | 7,36:1 |
+| Branco `#FFFFFF` | 2,43:1 | 3,21:1 | 4,37:1 | **1,75:1** | 2,57:1 |
+
+**Correções factuais e limites da evidência**
+
+| Ponto | O que a fonte sustenta |
+|---|---|
+| Luz e legenda | O túnel já tem luz radial animada. Ela é discreta nas capturas. Também existe a legenda “Resumo organizado pela IA”, mas ela fica sob a pilha. Falta identificar a ação **no vidro**. [Luz no CSS](C:/Projetos/RedePill/layout/site-conceito/pagina.css:492) · [Duas zonas no HTML](C:/Projetos/RedePill/layout/site-conceito/index.html:238) |
+| Altura e fim da animação | Os 730 px da primeira revisão contam só as quatro linhas. Com três intervalos de 12 px, a cena mede **766 px**, como a réplica já corrige. O disparo ocorre a 50% de visibilidade. Se o fim fica fora da tela depende da rolagem. Não verifiquei isso em movimento nem a previsão de 720 px para a seção redesenhada. [Grade](C:/Projetos/RedePill/layout/site-conceito/pagina.css:781) · [Disparo](C:/Projetos/RedePill/layout/site-conceito/pagina.js:411) |
+| Contraste do âmbar | Sobre branco, o valor bruto é aproximadamente 1,746:1. Com uma casa decimal, dá **1,7:1**. A tabela do Fable registra 1,8:1. A decisão de uso é a mesma. [Tabela original](C:/Projetos/RedePill/layout/site-conceito/revisao/secao-4/1-fable-revisao.md:42) |
+| Energia na abertura | Corrijo também a formulação da minha R1, acolhida na réplica. “Energia” inicia selecionada **no disco e nos atalhos do topo**. A função citada não aplica um mundo à página inteira. [Função](C:/Projetos/RedePill/layout/site-conceito/pagina.js:296) · [Chamada inicial](C:/Projetos/RedePill/layout/site-conceito/pagina.js:649) |
+| Lista e crachá | A lista numerada é uma proposta. Hoje a cena usa quatro `div`. O Fable acertou na comparação dos crachás. “Exemplo” aparece na seção 7. Na seção 4, o número vem sem essa indicação. [Cena e crachá da seção 4](C:/Projetos/RedePill/layout/site-conceito/index.html:236) · [Crachá da seção 7](C:/Projetos/RedePill/layout/site-conceito/index.html:366) |
+| Escopo e anúncios | Hipóteses, alertas e sugestões são um desenho a validar. O plano da V1 fala em resumo. A captura de cliques por ferramentas de anúncio é um risco a testar. Não verifiquei tráfego de anúncios nem o fluxo real de recusa. [Desenho do copiloto](C:/Projetos/RedePill/docs/compilado-negocio.md:763) · [Ressalva do compilado](C:/Projetos/RedePill/docs/compilado-negocio.md:768) · [Plano da V1 e privacidade](C:/Projetos/RedePill/layout/plano/plano-final.md:13) |
+
+## Parte 3 · Posição final nas seis questões
+
+| # | Questão | Decisão para o conceito |
+|---|---|---|
+| 1 | B ou D? | **D para o site todo.** Para atender ao “marcante”, usaria uma etiqueta de pelo menos **64 × 32 px**, texto de **18 px**, sempre na mesma posição junto ao rótulo da seção. “Ele” em tinta `#101114` sobre lima `#C8F031`. “Ela” em tinta sobre tangerina `#FF8A3D`. A pessoa reconhece a linha pelo nome em uma única visita. |
+| 2 | Demonstrar a recusa? | **Cortar o seletor “Com IA / Sem IA”.** Junto ao direito de recusa, manter apenas **“Como seguir sem IA”**, que abre a explicação “Na avaliação, antes de usar a IA, você pode escolher ‘Seguir sem IA’. Suas respostas vão direto ao médico.” A abertura só explica. A escolha real acontece na avaliação, antes de qualquer envio ao copiloto. Publicar esse texto após verificar o percurso completo. [Fluxo previsto](C:/Projetos/RedePill/docs/compilado-negocio.md:772) |
+| 3 | O que acontece no médico? | **O crachá fica imóvel.** Nos últimos **300 ms**, o resumo encosta nele. Uma cópia marcada “Respostas originais” chega por fora do vidro. A legenda “O médico confere o resumo e lê suas respostas” permanece visível. Assim, o movimento mostra a entrega dos dois documentos. No conceito, manter silhueta cinza, “Crachá de exemplo” e “CRM/UF”. [Originais ao lado do resumo](C:/Projetos/RedePill/docs/compilado-negocio.md:850) |
+| 4 | Quais cartões e quantos? | **Três**, sob “Exemplo ilustrativo”. No neutro, “Objetivo da consulta”, “Há quanto tempo?” e “Medicamentos em uso”. No mundo escolhido, o primeiro passa a “Objetivo: cabelo”, por exemplo. As respostas são barras fixas, sem dados pessoais. Energia e Peso recebem “Em breve”. A **390 px**, usar três linhas com miniatura e legenda de **16 px**, mirando **260–300 px** de cena e permitindo crescimento com zoom. |
+| 5 | Como entram cor e movimento? | **Luz interna por CSS**, ícone de **24 px** e nome do mundo junto ao primeiro cartão. Em **1.200 ms**, Cabelo faz uma ondulação, Vida sexual um pulso suave, Sono uma deriva lenta, Energia uma subida e Peso um percurso uniforme. No neutro, luz branca estável. Com pausa ou movimento reduzido, entram de imediato as três etapas completas, com a luz parada e sem “Repetir”. |
+| 6 | “Organiza” é verdadeiro? | **Manter “A IA organiza. O médico decide.”** O verbo descreve uma função comum aos dois escopos. Para o conceito, usar a linha de limite da Parte 2. Antes do uso real, o aviso deve nomear o que estiver ativo. **Só resumo:** “A IA prepara um resumo das suas respostas para o médico conferir.” **Com apoio clínico:** “Além do resumo, a IA apresenta ao médico hipóteses, alertas e sugestões. O médico compara essas informações com suas respostas e decide.” [Plano da V1](C:/Projetos/RedePill/layout/plano/plano-final.md:13) · [Escopo ampliado](C:/Projetos/RedePill/docs/compilado-negocio.md:763) · [Comunicação ao paciente](C:/Projetos/RedePill/docs/compilado-negocio.md:877) |

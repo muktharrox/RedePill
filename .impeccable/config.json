@@ -1,0 +1,89 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "layout/site-conceito/index.html"
+        ],
+        "createdAt": "2026-11-29T13:19:25.468Z",
+        "reason": "Falso positivo: o texto do tema Ela so e exibido sobre fundo creme (.ee-lado fica display:none no outro tema). Conferido nas capturas dos dois temas."
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "layout/site-conceito/index.html"
+        ],
+        "createdAt": "2026-11-29T13:19:25.614Z",
+        "reason": "Excecao aprovada: luzes que escapam da capsula aberta em Tratamentos, como no quadro de conceito aprovado. So aparecem no foco ou no cursor."
+      },
+      {
+        "rule": "pulsing-dot",
+        "value": "*",
+        "files": [
+          "layout/site-conceito/index.html"
+        ],
+        "createdAt": "2026-11-29T13:19:25.798Z",
+        "reason": "Falso positivo: particulas de luz da capsula aberta, nao indicador de status. O ponto pulsante de Ao vivo foi removido."
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "layout/site-conceito/index.html"
+        ],
+        "createdAt": "2026-11-29T13:19:25.953Z",
+        "reason": "Falso positivo: o respiro vem de variaveis CSS e clamp(), ou do bloco interno do palco. Conferido nas capturas em 1440 e 390."
+      },
+      {
+        "rule": "nested-cards",
+        "value": "*",
+        "files": [
+          "layout/site-conceito/index.html"
+        ],
+        "createdAt": "2026-11-29T13:19:26.105Z",
+        "reason": "Excecao aprovada: o palco emoldura uma secao do site, que tem seus proprios cartoes (atalhos, planos, grade de confianca)."
+      },
+      {
+        "rule": "clipped-overflow-container",
+        "value": "*",
+        "files": [
+          "layout/site-conceito/index.html"
+        ],
+        "createdAt": "2026-11-29T13:19:26.297Z",
+        "reason": "Por desenho: o body usa overflow-x clip contra rolagem horizontal e o palco de Precos mantem a capsula dentro da moldura. Nao ha menus nem dicas dentro deles."
+      },
+      {
+        "rule": "skipped-heading",
+        "value": "*",
+        "files": [
+          "layout/site-conceito/index.html"
+        ],
+        "createdAt": "2026-11-29T13:19:26.483Z",
+        "reason": "Falso positivo: os titulos h2 e h3 das pranchas sao criados pelo pagina.js. Ordem conferida no DOM final: nenhum salto de nivel."
+      },
+      {
+        "rule": "undersized-ui-text",
+        "value": "*",
+        "files": [
+          "layout/site-conceito/index.html"
+        ],
+        "createdAt": "2026-11-29T13:19:26.657Z",
+        "reason": "Falso positivo: 12x tem 0.66em de um preco com clamp(36px, 3.4vw, 46px), ou seja, 23.8 px ou mais."
+      },
+      {
+        "rule": "radial-halo",
+        "value": "*",
+        "files": [
+          "layout/site-conceito/index.html"
+        ],
+        "createdAt": "2026-11-29T13:19:26.832Z",
+        "reason": "Falso positivo: o gradiente desenha o sol dentro da capsula em CSS, nao um brilho de fundo."
+      }
+    ]
+  }
+}

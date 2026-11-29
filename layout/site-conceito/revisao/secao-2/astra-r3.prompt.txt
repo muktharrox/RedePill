@@ -1,0 +1,21 @@
+Você é revisor de design e produto no projeto RedePill. Responda em português do Brasil. Modo só leitura: não crie nem edite arquivos. Sua resposta final é o texto, em markdown.
+
+Contexto: rodada 3 (ratificação) da revisão da SEÇÃO 2 · TRATAMENTOS. O Fable juntou as duas revisões e o debate num texto de consenso.
+
+Leia:
+1. layout/site-conceito/revisao/BRIEFING.md (travas na seção 5, candidatas A, B, C e D na seção 3)
+2. layout/site-conceito/revisao/secao-2/5-consenso.md (a proposta combinada e a tabela de divergências)
+3. Se precisar conferir o que você disse: layout/site-conceito/revisao/secao-2/2-astra-r1.md e layout/site-conceito/revisao/secao-2/4-astra-r2.md
+
+Entregue, em no máximo 40 linhas, com estes títulos:
+
+## 1. Aceita?
+Sim, sim com ressalvas, ou não. Uma frase de motivo.
+
+## 2. O que ainda contesta
+Lista curta. Para cada item: o que está no consenso, o que você defende e por quê. Diga também se alguma posição sua foi descrita de forma errada na tabela de divergências.
+
+## 3. Os 3 erros mais prováveis da proposta
+Em ordem de probabilidade. Para cada um: o erro, como ele apareceria na prática e como testar cedo e barato.
+
+Regras: frases curtas, sem jargão, sem repetir o consenso. Não edite nenhum arquivo.

@@ -1,0 +1,23 @@
+1024x1536
+layout/site-conceito/escolhidas/r-retrato-ele.jpg|layout/site-conceito/escolhidas/r-retrato-ela.jpg|layout/site-conceito/midia/cap-cabelo-fechado.jpg
+SECTION 5, "Ele e Ela", now proposed as the FRONT DOOR of the site (the root page). STATE: always neutral. MOBILE view: one tall phone-width page, about 390 pixels wide, shown filling the whole portrait frame (no phone body, no notch, no status bar).
+What this image must prove: on a phone the two entries are stacked, both visible without choosing first, each with one full-width button. The only difference between them is the LETTERING of the headline.
+The first two attached images show the two people to use. The third shows the look of the capsule terrariums.
+
+BACKGROUND: full-bleed light mist grey #F2F4F7, flat. All text is dark ink #101114. No blue, no plum, no lime, no tangerine anywhere in the interface. Side margins are small and equal.
+TOP LEFT: the ink wordmark "RedePill".
+Below it, one ink headline in bold grotesque, sentence case, in two lines: "Qual linha você" / "quer conhecer?"
+Then exactly two WHITE rounded cards stacked one above the other, same width, same structure, with a thin ink outline.
+FIRST CARD:
+- top row: a small round portrait of the man from the first reference image (ordinary Brazilian man in his forties, simple t-shirt, light friendly smile, plain light grey background), and beside it a small uppercase ink label with wide letter spacing: "PARA ELE"
+- a big headline in the ELE headline style (CONDENSED, extra-bold, ALL CAPS), in two lines: "CABELO, SONO" / "E VIDA SEXUAL."
+- one small support line: "Consulta online com médico. Avaliação por R$ 79."
+- one full-width pill button filled ink #101114 with white text: "Entrar na linha Ele"
+SECOND CARD:
+- top row: a small round portrait of the woman from the second reference image (ordinary Brazilian woman around fifty with some grey hair, simple blouse, light friendly smile, plain light grey background), and beside it a small uppercase ink label with wide letter spacing: "PARA ELA"
+- a big headline in the ELA headline style (WIDE, bold grotesque, sentence case, NOT all caps), in two lines: "Cabelo, sono" / "e vida sexual."
+- the same small support line: "Consulta online com médico. Avaliação por R$ 79."
+- one full-width pill button filled ink #101114 with white text: "Entrar na linha Ela"
+BELOW THE CARDS: a row of exactly three small capsule terrariums standing upright, each with its name in small ink text under it: tall grass with a comb, "Cabelo"; a glowing glass heart, "Vida sexual"; a crescent moon with clouds, "Sono e mente".
+Under that row, one small grey line: "Em breve: Energia e hormônios, Peso". And one small underlined ink text link: "Não sabe qual escolher?"
+Everything is still and calm. Large readable text, generous touch targets.

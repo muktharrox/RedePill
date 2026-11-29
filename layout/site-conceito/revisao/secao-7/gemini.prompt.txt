@@ -1,0 +1,39 @@
+Você é avaliador independente de produto, design e front-end. Responda em português do Brasil.
+
+Tarefa: avaliar a proposta de melhoria da seção 7 · Confiança do conceito do site RedePill (assinatura brasileira de telemedicina). Dois revisores, o Fable e o Astra, revisaram a seção, debateram em três rodadas e escreveram um consenso. Você é o terceiro olhar: avalie a proposta com independência e sem ceder por educação.
+
+Regras de trabalho, obrigatórias:
+- Use só a ferramenta de leitura de arquivo; não use terminal, não liste pastas, não crie nem edite arquivos.
+- Leia somente os arquivos listados abaixo, pelos caminhos exatos.
+- Responda só com o texto final da avaliação, em markdown.
+
+Arquivos para ler, nesta ordem (caminhos a partir da pasta do projeto):
+1. layout/site-conceito/revisao/BRIEFING.md (pedido do Helio, dono do projeto; rascunho do sistema de temas com os eixos mundo e linha; candidatas A, B, C e D para Ele e Ela; travas legais)
+2. layout/site-conceito/revisao/secao-7/5-consenso.md (a proposta combinada do Fable e do Astra e a tabela de divergências)
+3. layout/site-conceito/revisao/secao-7/6-astra-r3.md (ratificação do Astra, com o que ele ainda contesta e os erros mais prováveis)
+4. layout/site-conceito/escolhidas/07-confianca.jpg (imagem: quadro de conceito da seção)
+5. layout/site-conceito/logs/ver/palco-7-1440-ele.png (imagem: palco ao vivo no desktop, linha Ele)
+6. layout/site-conceito/logs/ver/palco-7-1440-ela.png (imagem: palco ao vivo no desktop, linha Ela)
+7. layout/site-conceito/logs/ver/palco-7-390-ele.png (imagem: palco ao vivo no celular de 390 px, linha Ele)
+
+Contexto curto da seção 7. Ela traz o título Quem decide é o médico. Sempre., um crachá com CRM, o bloco O que a gente não faz e o sigilo. Uma redoma de vidro desce e protege a cápsula conforme a pessoa rola a página. É uma seção de confiança, de fundo branco. O segmento que a pessoa escolhe (Cabelo, Vida sexual, Sono e mente, Energia e hormônios ou Peso) é dado sensível de saúde.
+
+O que entregar, com no máximo 120 linhas, nestas seis partes e com estes títulos:
+
+1. Notas. Uma tabela com nota de 0 a 10 e uma linha de motivo para cada critério: clareza, originalidade, viabilidade técnica, acessibilidade e conformidade com as travas.
+
+2. As 5 melhorias de maior impacto, em ordem. Podem ser melhorias que a proposta já traz e você reforça, ou melhorias novas. Para cada uma: o que fazer e por quê, de forma específica.
+
+3. O que cortar. O que a proposta tem de sobra, de arriscado ou de caro demais para o ganho.
+
+4. Voto em Ele e Ela. Escolha uma candidata (A, B, C ou D) para o site todo, com o motivo. Diga como ela aparece nesta seção. Se você votar em D, descreva a sua D.
+
+5. Riscos que ninguém citou. Regulação médica brasileira, privacidade e LGPD, desempenho no 4G, acessibilidade, custo de produção.
+
+6. Onde você discorda de como a seção fica em cada mundo. Passe por neutro, Cabelo, Vida sexual, Sono e mente, Energia e hormônios e Peso. Se concordar com uma linha, diga só concordo.
+
+Regras da resposta:
+- Seja específico. Dizer melhorar a hierarquia não serve. Dizer reduzir o título de 56 para 44 px no celular serve.
+- Se você não conseguiu abrir um arquivo ou uma imagem, diga qual foi, em vez de supor o conteúdo.
+- Frases curtas, palavras do dia a dia, tabelas e listas numeradas.
+- Não invente fatos sobre a página atual: apoie-se no que está nos arquivos lidos e nas imagens.

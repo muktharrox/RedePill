@@ -1,0 +1,170 @@
+/* RedePill · Cápsulas 3D Fotorrealistas (Seção 2 · Tratamentos)
+   Fidelidade 100% ao Conceito Cápsulas 3D: animações de estúdio (fechada <-> aberta),
+   inclinação 3D interativa ao cursor/arraste, brilho especular e pílula inferior idêntica. */
+
+/* Cores exatas amostradas das bordas de cada vídeo de estúdio (fusão 100% invisível) */
+html.tem-3d .painel.r-cabelo  { background: linear-gradient(180deg, #2ca960 0%, #2da861 100%); }
+html.tem-3d .painel.r-vida    { background: linear-gradient(180deg, #f86a62 0%, #f96a64 100%); }
+html.tem-3d .painel.r-sono    { background: linear-gradient(180deg, #775bee 0%, #8064f4 100%); }
+html.tem-3d .painel.r-energia { background: linear-gradient(180deg, #f8b60a 0%, #f8b60b 100%); }
+html.tem-3d .painel.r-peso    { background: linear-gradient(180deg, #22ada8 0%, #37c5be 100%); }
+
+html.tem-3d .painel {
+  border-radius: 26px;
+  perspective: 960px;
+}
+
+/* Mantém .cap-abre no DOM (compatibilidade total com testar-pagina.mjs e fallback),
+   ocultando visualmente apenas quando o palco 3D fotorrealista está ativo. */
+html.tem-3d .painel .cap-abre {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Palco 3D interno ao card (acima do fundo, abaixo do botão pílula e "Em breve") */
+.cap-3d-palco {
+  --rx: 0deg;
+  --ry: 0deg;
+  --ty: 0%;
+  --sc: 1;
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+  pointer-events: none;
+  transform-style: preserve-3d;
+  transform: translate3d(0, var(--ty), 0) scale(var(--sc)) rotateX(var(--rx)) rotateY(var(--ry));
+  transition: transform 380ms cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform;
+}
+
+.painel.interagindo-3d .cap-3d-palco {
+  transition: transform 90ms linear;
+}
+
+.painel[aria-expanded="true"] .cap-3d-palco {
+  --ty: -5.5%;
+  --sc: 0.94;
+}
+
+.cap-3d-video,
+.cap-3d-still {
+  position: absolute;
+  left: 50%;
+  top: 44%;
+  width: 112%;
+  height: 112%;
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+  object-position: 50% 48%;
+  display: block;
+  pointer-events: none;
+  -webkit-mask-image: radial-gradient(ellipse 56% 54% at 50% 50%, #000 76%, transparent 100%);
+  mask-image: radial-gradient(ellipse 56% 54% at 50% 50%, #000 76%, transparent 100%);
+}
+
+/* Still aberto usado quando "Pausar movimento" / prefers-reduced-motion está ligado */
+.cap-3d-still {
+  opacity: 0;
+  transition: opacity 280ms ease;
+}
+
+html.sem-movimento .painel:is(:hover, :focus-visible, [aria-expanded="true"]) .cap-3d-still {
+  opacity: 1;
+}
+
+/* Brilho especular suave que acompanha o cursor dando sensação física de vidro 3D */
+.cap-3d-reflexo {
+  --gx: 50%;
+  --gy: 35%;
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(
+    circle 190px at var(--gx) var(--gy),
+    rgba(255, 255, 255, 0.22) 0%,
+    rgba(255, 255, 255, 0.06) 42%,
+    rgba(255, 255, 255, 0) 74%
+  );
+  mix-blend-mode: screen;
+  transition: opacity 320ms ease;
+}
+
+.painel:is(:hover, :focus-visible, [aria-expanded="true"]) .cap-3d-reflexo {
+  opacity: 1;
+}
+
+/* Micro-estrelas vivas sutis quando a cápsula permanece aberta */
+.cap-3d-estrelas {
+  position: absolute;
+  inset: 14% 10% 34% 10%;
+  z-index: 2;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 520ms ease;
+}
+
+.painel.aberta-3d .cap-3d-estrelas {
+  opacity: 1;
+}
+
+.cap-3d-estrelas i {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 0 10px 2px rgba(255, 255, 255, 0.85);
+  animation: capBrilha 2.4s ease-in-out infinite;
+  animation-play-state: paused;
+}
+
+.painel.aberta-3d .cap-3d-estrelas i {
+  animation-play-state: running;
+}
+
+.cap-3d-estrelas i:nth-child(1) { left: 16%; top: 52%; animation-delay: 0s; width: 5px; height: 5px; }
+.cap-3d-estrelas i:nth-child(2) { left: 82%; top: 44%; animation-delay: -0.7s; width: 6px; height: 6px; }
+.cap-3d-estrelas i:nth-child(3) { left: 26%; top: 26%; animation-delay: -1.4s; width: 4px; height: 4px; }
+.cap-3d-estrelas i:nth-child(4) { left: 74%; top: 22%; animation-delay: -1.9s; width: 5px; height: 5px; }
+.cap-3d-estrelas i:nth-child(5) { left: 12%; top: 68%; animation-delay: -1.1s; width: 4px; height: 4px; }
+
+@keyframes capBrilha {
+  0%, 100% { opacity: 0.15; transform: translateY(0) scale(0.75); }
+  50% { opacity: 0.92; transform: translateY(-7px) scale(1.15); }
+}
+
+html.sem-movimento .cap-3d-estrelas i {
+  animation: none;
+  opacity: 0.55;
+}
+
+/* Botão pílula inferior idêntico aos cards do Conceito Cápsulas 3D */
+html.tem-3d .painel .painel-rotulo {
+  left: 10px;
+  right: 10px;
+  bottom: 10px;
+  border-radius: 999px;
+  padding: 6px 8px 6px 20px;
+  min-height: 58px;
+  box-shadow: 0 12px 26px -14px rgba(16, 17, 20, 0.36);
+}
+
+html.tem-3d .painel .painel-rotulo > span:first-child {
+  white-space: normal;
+  line-height: 1.08;
+}
+
+html.tem-3d .painel .seta {
+  width: 42px;
+  height: 42px;
+}
+
+html.tem-3d .painel .painel-desc {
+  left: 10px;
+  right: 10px;
+  bottom: 76px;
+  border-radius: 18px;
+}

@@ -1,0 +1,16 @@
+Você é o revisor Astra da seção 3 · Como funciona (ID 03-como-funciona) do conceito do site RedePill. Esta é a rodada 3: ratificação. Responda em português do Brasil.
+
+Trabalho em modo só leitura: não edite, não crie e não apague nenhum arquivo. Sua resposta final (texto em markdown) é o único resultado.
+
+Leia (caminhos a partir da raiz do repositório C:\Projetos\RedePill):
+
+1. layout/site-conceito/revisao/secao-3/5-consenso.md (a proposta combinada que o Fable escreveu depois do debate, com a tabela de divergências que sobraram).
+2. Se precisar conferir: layout/site-conceito/revisao/BRIEFING.md, layout/site-conceito/revisao/secao-3/2-astra-r1.md e layout/site-conceito/revisao/secao-3/4-astra-r2.md (as suas duas respostas anteriores).
+
+Responda em até 40 linhas, em markdown, com estas três partes:
+
+1. Aceita ou não aceita. Diga se você ratifica a proposta como está. Se o texto do consenso atribuir a você uma posição que você não tomou, aponte.
+2. O que ainda contesta. Lista curta, cada item com motivo em uma linha.
+3. Os 3 erros mais prováveis da proposta. O que tem mais chance de dar errado quando isso for construído ou publicado, e como detectar cedo.
+
+Regras: frases curtas, sem elogio de cortesia, sem repetir o consenso. Respeite as travas da seção 5 do briefing.

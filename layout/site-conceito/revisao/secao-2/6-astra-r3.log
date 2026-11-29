@@ -1,0 +1,581 @@
+OpenAI Codex v0.171.0-alpha.13.2
+--------
+workdir: C:\Projetos\RedePill
+model: gpt-6.2-astra
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: high
+reasoning summaries: none
+session id: 01a227e6-7453-74a3-8f78-fc5cec433e2d
+--------
+user
+Você é revisor de design e produto no projeto RedePill. Responda em português do Brasil. Modo só leitura: não crie nem edite arquivos. Sua resposta final é o texto, em markdown.
+
+Contexto: rodada 3 (ratificação) da revisão da SEÇÃO 2 · TRATAMENTOS. O Fable juntou as duas revisões e o debate num texto de consenso.
+
+Leia:
+1. layout/site-conceito/revisao/BRIEFING.md (travas na seção 5, candidatas A, B, C e D na seção 3)
+2. layout/site-conceito/revisao/secao-2/5-consenso.md (a proposta combinada e a tabela de divergências)
+3. Se precisar conferir o que você disse: layout/site-conceito/revisao/secao-2/2-astra-r1.md e layout/site-conceito/revisao/secao-2/4-astra-r2.md
+
+Entregue, em no máximo 40 linhas, com estes títulos:
+
+## 1. Aceita?
+Sim, sim com ressalvas, ou não. Uma frase de motivo.
+
+## 2. O que ainda contesta
+Lista curta. Para cada item: o que está no consenso, o que você defende e por quê. Diga também se alguma posição sua foi descrita de forma errada na tabela de divergências.
+
+## 3. Os 3 erros mais prováveis da proposta
+Em ordem de probabilidade. Para cada um: o erro, como ele apareceria na prática e como testar cedo e barato.
+
+Regras: frases curtas, sem jargão, sem repetir o consenso. Não edite nenhum arquivo.
+
+codex
+Vou ler o briefing e o consenso e conferir a tabela de divergências com as duas rodadas anteriores.
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding UTF8 -LiteralPath 'layout/site-conceito/revisao/secao-2/4-astra-r2.md'" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding UTF8 -LiteralPath 'layout/site-conceito/revisao/BRIEFING.md'" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding UTF8 -LiteralPath 'layout/site-conceito/revisao/secao-2/5-consenso.md'" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding UTF8 -LiteralPath 'layout/site-conceito/revisao/secao-2/2-astra-r1.md'" in C:\Projetos\RedePill
+ succeeded in 81ms:
+. : O arquivo C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 n�o pode ser carregado porque 
+a execu��o de scripts foi desabilitada neste sistema. Para obter mais informa��es, consulte about_Execution_Policies 
+em https://go.microsoft.com/fwlink/?LinkID=135170.
+No linha:1 caractere:3
++ . 'C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_pro ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ErrodeSeguran�a: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+## 1. Pontos de concordância (C1 a C7 da réplica)
+
+| Ponto | Confirmação ou correção |
+|---|---|
+| C1 | **Confirmo.** O clique no cartão abre uma descrição. O atalho do Topo muda o disco. Um toque em qualquer dos dois deve escolher o mundo para a página inteira, sem deslocar a pessoa. [`pagina.js`, linhas 296 e 318](C:/Projetos/RedePill/layout/site-conceito/pagina.js:296) |
+| C2 | **Confirmo.** Após a escolha, ficam uma cápsula grande, “Começar avaliação”, quatro alternativas e “Ver todos os cuidados” para voltar ao neutro. |
+| C3 | **Confirmo.** Energia aparece aberta e levantada em Ele e Ela, com a mesma seta de Cabelo. Reservaria a demonstração para Sono, como no conceito. Tocar em “Em breve” só abre os detalhes. [Conceito](C:/Projetos/RedePill/layout/site-conceito/escolhidas/02-tratamentos.jpg) · [Ele](C:/Projetos/RedePill/layout/site-conceito/logs/ver/palco-2-1440-ele.png) · [Ela](C:/Projetos/RedePill/layout/site-conceito/logs/ver/palco-2-1440-ela.png) |
+| C4 | **Confirmo.** Os cinco quadros fechados somam 116 kB. Os cinco vídeos somam 3,66 MB em disco. Começaria pelos quadros fechados e exibiria no máximo um vídeo por vez. [Arquivos de mídia](C:/Projetos/RedePill/layout/site-conceito/midia) |
+| C5 | **Confirmo com precisão.** A 390 px há um nome inteiro e parte do segundo. Os cinco nomes devem ficar legíveis sem arraste lateral. [Captura de celular](C:/Projetos/RedePill/layout/site-conceito/logs/ver/palco-2-390-ele.png) |
+| C6 | **Confirmo.** `aria-pressed` indica qual mundo foi escolhido. `aria-expanded` indica se um detalhe está aberto. Topo, cartões e avaliação devem consultar a mesma ficha de nome, símbolo, cor, texto e disponibilidade. |
+| C7 | **Confirmo para o violeta do briefing.** Sobre `#7A5CFF`, branco dá 4,37:1 e tinta dá 4,32:1. Ambos ficam abaixo de 4,5:1 para texto comum. Usaria um rótulo de fundo sólido nos cinco mundos. [Briefing, tabela de cores](C:/Projetos/RedePill/layout/site-conceito/revisao/BRIEFING.md:30) |
+
+## 2. O que o Fable viu e você não (itens 1 a 5 da seção 3 da réplica, e os problemas 5, 7, 8, 10, 11 e 12 da revisão dele)
+
+| Item da réplica ou problema da revisão | O que confere e qual correção aceito |
+|---|---|
+| 1 · Imagens antigas | **Confere no código.** São cinco JPGs distintos, 2,07 MB em disco. Cada cartão usa o mesmo JPG duas vezes. O modo 3D os deixa invisíveis e o Topo também usa os arquivos. Aceito tirar a duplicação e manter uma imagem de reserva. Download adicional causado pela seção 2, **não verifiquei**. [`index.html`, linhas 111 e 139](C:/Projetos/RedePill/layout/site-conceito/index.html:111) · [`capsulas-3d.css`, linha 19](C:/Projetos/RedePill/layout/site-conceito/capsulas-3d.css:19) |
+| 2 · Peso do vídeo | **Confere nos cinco arquivos.** Medi 41 quadros completos por clipe, duração de 1,37 s e média de 4,27 megabits por segundo. Aceito testar outra compressão e comparar a qualidade e a resposta ao tirar o cursor no meio da abertura. Redução para um terço, **não verifiquei**. [Mídia](C:/Projetos/RedePill/layout/site-conceito/midia) · [Configuração de vídeo, linha 10](C:/Projetos/RedePill/layout/site-conceito/COORDENACAO-3D.md:10) |
+| 3 · Problema 10 · Foco | **Confere sob uma condição.** No primeiro clique, o cartão expandido continua levantado. A diferença pode aparecer ao fechar com outro clique e tirar o cursor, se o botão conservar o foco do mouse. Aceito usar a mesma regra de foco visível na cápsula e no cartão. Em navegador, **não verifiquei**. [`pagina.js`, linha 319](C:/Projetos/RedePill/layout/site-conceito/pagina.js:319) · [`pagina.css`, linha 406](C:/Projetos/RedePill/layout/site-conceito/pagina.css:406) · [`capsulas-3d.js`, linhas 108 e 149](C:/Projetos/RedePill/layout/site-conceito/capsulas-3d.js:108) |
+| 4 · Problema 7 · Escala, base e cor | **Confere.** As cápsulas têm larguras diferentes. Em Energia fechada, há espaço entre a cerâmica e a sombra no próprio JPG. Aceito alinhar o tamanho aparente e corrigir a sombra na arte, pois deslocar o cartão move as duas juntas. Para Vida, há três referências de coral, incluindo dois degradês. Usaria a cor do briefing como alvo para a arte e o painel. [Captura com Sono aberto](C:/Projetos/RedePill/layout/site-conceito/logs/ver/teste-tratamentos-aberto.png) · [Energia fechada](C:/Projetos/RedePill/layout/site-conceito/midia/cap-energia-fechado.jpg) · [Briefing, linha 29](C:/Projetos/RedePill/layout/site-conceito/revisao/BRIEFING.md:29) · [`pagina.css`, linha 70](C:/Projetos/RedePill/layout/site-conceito/pagina.css:70) · [`capsulas-3d.css`, linha 7](C:/Projetos/RedePill/layout/site-conceito/capsulas-3d.css:7) |
+| 5 · Problema 12 · Arraste | **Confere com ajuste.** A inclinação chega a 15°. O código pode cancelar o clique quando o deslocamento **passa de** 8 px. Aceito retirar o arraste do botão e manter a inclinação leve com o mouse, respeitando a pausa de movimento. [`capsulas-3d.js`, linhas 169, 178 e 205](C:/Projetos/RedePill/layout/site-conceito/capsulas-3d.js:176) |
+| Problema 5 · Fluidez | **O mecanismo confere.** O código muda a posição do vídeo e pula atualizações enquanto busca um quadro. Engasgos em iPhone ou Android simples, **não verifiquei**. Aceito testar em aparelho e usar imagens paradas se a abertura atrasar o toque. [`capsulas-3d.js`, linha 219](C:/Projetos/RedePill/layout/site-conceito/capsulas-3d.js:219) |
+| Problema 8 · Frase sobre a cápsula | **Confere em parte.** Em Sono, a caixa encosta no pé da cápsula e disputa espaço com a sombra. A cerâmica ainda é reconhecível. Aceito colocar a frase ao lado no computador e abaixo da imagem no celular. [Captura com Sono aberto](C:/Projetos/RedePill/layout/site-conceito/logs/ver/teste-tratamentos-aberto.png) · [`capsulas-3d.css`, linha 165](C:/Projetos/RedePill/layout/site-conceito/capsulas-3d.css:165) |
+| Problema 11 · Leitor de tela | **A ordem no código confere.** A descrição vem antes de “Cabelo”. Em Energia, “Em breve” vem primeiro. A descrição recolhida fica transparente. Aceito dar ao botão o nome do cuidado, seguido da situação, e associar a descrição à parte. A fala exata do leitor, **não verifiquei**. [`index.html`, linhas 143 e 171](C:/Projetos/RedePill/layout/site-conceito/index.html:143) · [`pagina.css`, linha 424](C:/Projetos/RedePill/layout/site-conceito/pagina.css:424) |
+
+## 3. Divergências D1 a D7
+
+| Divergência | Minha posição na rodada 1 | Defendo ou abandono | Motivo | Meio-termo que aceito |
+|---|---|---|---|---|
+| D1 · Ele e Ela | B, pelos títulos | **Abandono B como primeira escolha.** | Ao comparar os cinco cartões, a pessoa olha repetidamente para cápsula, nome e seta. A corrigida leva a diferença até esse ponto de decisão. | Provar A em Cabelo com as duas cerâmicas antes de produzir os outros quatro mundos. |
+| D2 · Celular | Uma cápsula de 240 px e cinco nomes | **Abandono no neutro.** | Cinco faixas ligam cada nome à sua miniatura antes da escolha. A cápsula grande ganha mais espaço depois do toque. | Aceito rolagem vertical e altura flexível para nomes longos ou letra ampliada. |
+| D3 · Anúncio | Chegada em neutro | **Defendo.** | Um código como `?c=a3` chega ao servidor no primeiro pedido. Apagá-lo depois deixa intacto qualquer registro já feito. | Abrir na linha anunciada, junto à pergunta de escolha, com um toque até o mundo. [Plano, linha 33](C:/Projetos/RedePill/layout/plano/plano-final.md:33) |
+| D4 · Antes do consentimento | Escolha na memória e imagens comuns | **Defendo.** | O nome do mundo pode aparecer no pedido do vídeo e nos registros de quem entrega os arquivos. Isso também acontece sem código de terceiros na página. | Mostrar a imagem aberta do mundo escolhido a partir de um conjunto comum. Liberar o vídeo específico após o aceite. |
+| D5 · Em breve | Aviso local | **Defendo para o lançamento.** | A pessoa precisa saber se pode começar uma avaliação. Medir procura exige outra decisão sobre contato e interesse em saúde. | Aviso com volta aos disponíveis. “Avise-me” fica para uma etapa com consentimento próprio e parecer da advogada. |
+| D6 · Foco | Levar ao novo título | **Abandono como regra geral.** | Escolher Cabelo no Topo deve preservar o lugar de leitura. Na seção 2, o botão usado pode desaparecer ao mudar o desenho. | Manter o foco se o botão continuar presente e anunciar a escolha uma vez. Se ele sumir, focar o novo título da própria seção. |
+| D7 · Vídeo fora da seção 2 | Vídeo só em Tratamentos | **Defendo para o lançamento.** | Uma imagem no Topo permite priorizar a primeira tela. O ganho de repetir a abertura no Fechamento ainda precisa ser demonstrado. | Testar o Fechamento com o mesmo arquivo já carregado, sem novo download e com a pausa respeitada. |
+
+## 4. Posição final nas 6 questões abertas (seção 5 da réplica)
+
+**1. Ele e Ela — escolho A corrigida para o site.** Para uma pessoa leiga, minha aposta é que a troca da cerâmica e dos controles será mais marcante, inclusive quando o título sair da tela. **B custa menos nos cinco mundos**, pois reaproveita todos os vídeos e imagens. Percepção com usuários, **não verifiquei**.
+
+| Componente | A corrigida | B |
+|---|---|---|
+| Título | Mesma letra. Tinta em Ele, ameixa-escuro em Ela. | Maior diferença aqui. Ele usa Archivo estreita, maiúscula e peso 800. Ela usa Archivo larga, peso 700 e *primeiro* em itálico serifado. |
+| Painéis | Cada painel conserva a cor do mundo. O fundo ao redor usa névoa ou creme. | Painéis e fundo seguem o mundo nas duas linhas. |
+| Rótulo em pílula | Ele usa fundo tinta e nome branco. Ela usa fundo creme e nome ameixa. A diferença se repete cinco vezes. | Mesma pílula branca e mesmo nome legível nas duas linhas. |
+| Botão | Em Ele, seta tinta sobre lima. Em Ela, seta ameixa sobre tangerina. O botão “Começar avaliação” segue o mesmo par. | Seta e botão de avaliação têm a mesma aparência nas duas linhas. |
+| Cápsula | Base tinta em Ele e creme em Ela. O vidro preserva o mundo. A produção precisa cobrir clipes e imagens paradas das duas linhas. | Uma cerâmica e um conjunto de arquivos por mundo atendem às duas linhas. |
+
+| Questão | Decisão e motivo |
+|---|---|
+| **2. Celular** | **Cinco faixas com miniatura e nome inteiro.** A pessoa compara os cuidados antes de abrir um deles. Os 96 px são um ponto de partida, com espaço para o texto crescer. |
+| **3. Anúncio** | **Chegada em neutro, na linha certa.** O anúncio pode levar direto à escolha. Assim o endereço inicial já atende à regra de manter o segmento fora da medição publicitária. [Plano, linhas 15 e 33](C:/Projetos/RedePill/layout/plano/plano-final.md:15) |
+| **4. Privacidade** | **Antes do aceite, escolha só na memória da página e mesmos arquivos para todos.** Recarregar volta ao neutro. A página mostra a cápsula escolhida a partir das imagens comuns e mantém o segmento fora de endereços, pedidos de mídia e ferramentas de medição. |
+| **5. Em breve** | **Só aviso, com saída útil.** Usaria “Este cuidado ainda não está disponível para avaliação” e “Ver cuidados disponíveis”, preservando a escolha anterior. |
+| **6. Vídeo 3D** | **Só na seção 2 no lançamento.** Topo e Fechamento usam imagens do mesmo mundo. Reavaliaria o Fechamento após medir em 4G o tempo até aparecer o maior conteúdo da primeira tela, cuja meta é 2,5 s. [Plano, linha 83](C:/Projetos/RedePill/layout/plano/plano-final.md:83) |
+
+## 5. Erros ou exageros na revisão do Fable
+
+1. **“A seção baixa cerca de 6 MB.”** A soma descreve arquivos em disco. Os JPGs antigos também aparecem antes de Tratamentos e o navegador pode reaproveitá-los. Tráfego real e cinco vídeos decodificando juntos, **não verifiquei**. [`index.html`, linhas 78 e 139](C:/Projetos/RedePill/layout/site-conceito/index.html:78) · [`capsulas-3d.js`, linha 48](C:/Projetos/RedePill/layout/site-conceito/capsulas-3d.js:48)
+2. **“Branco não passa em nenhum.”** Isso vale para as cinco cores do briefing. Na ponta `#775BEE` do degradê real de Sono, branco dá **4,65:1**. Na outra ponta, `#8064F4`, cai para **4,16:1**. A pílula sólida resolve a variação. [`capsulas-3d.css`, linha 8](C:/Projetos/RedePill/layout/site-conceito/capsulas-3d.css:8)
+3. **“Os cinco cabem numa tela.”** Cinco faixas de 96 px já somam 480 px antes dos espaços, título e texto médico. A largura de 390 px não informa a altura útil. “Quatro arrastes” também depende do gesto. [Captura de celular](C:/Projetos/RedePill/layout/site-conceito/logs/ver/palco-2-390-ele.png)
+4. **“Sem script de terceiro, nada vaza.”** O próprio servidor de mídia pode registrar um pedido de `cap-vida.mp4`. O código confirma que o nome está no endereço. Retenção ou envio desses registros, **não verifiquei**. [`capsulas-3d.js`, linha 44](C:/Projetos/RedePill/layout/site-conceito/capsulas-3d.js:44)
+5. **A objeção à serifa de B vai longe demais.** O briefing proíbe serifa editorial **como base** e propõe expressamente uma palavra em itálico serifado em B. Escolho A pela diferença visível nos cartões. B também respeita a trava. [Briefing, linhas 57 e 101](C:/Projetos/RedePill/layout/site-conceito/revisao/BRIEFING.md:57)
+
+ succeeded in 68ms:
+. : O arquivo C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 n�o pode ser carregado porque 
+a execu��o de scripts foi desabilitada neste sistema. Para obter mais informa��es, consulte about_Execution_Policies 
+em https://go.microsoft.com/fwlink/?LinkID=135170.
+No linha:1 caractere:3
++ . 'C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_pro ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ErrodeSeguran�a: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+# Briefing da revisão por seção · RedePill, conceito do site
+
+Este arquivo é lido por três tipos de leitor: o subagente Fable da seção, o Astra 6.2 (Codex) e o Gemini (Carbon e Neon).
+Tudo o que você precisa saber está aqui ou nos arquivos listados.
+
+## 1. O que o Helio pediu (29/11/2026)
+
+O Helio é o dono do projeto. Ele aprovou o conceito "Mundos em cápsula" e gostou muito das cápsulas 3D da seção 2.
+Agora quer revisar o site inteiro, seção por seção, para melhorar. Palavras dele:
+
+> "Um conceito que seria interessante seria quando o usuário escolher por exemplo Cabelo o site fica todo na pegada do estilo, conceito, cores, animações, segmentos do cabelo e os outros da mesma forma, com uma única diferença marcante o ELE e ELA."
+
+O pedido tem duas partes:
+1. **Revisão:** o que pode melhorar em cada seção (visual, UX/UI, movimento, 3D, texto, celular, acessibilidade).
+2. **Proposta nova, "site temático por segmento":** quando a pessoa escolhe um segmento, o site inteiro assume o mundo daquele segmento. Ele e Ela passam a ser **uma única diferença marcante**, não mais uma troca completa de paleta.
+
+"Segmento" aqui é o mesmo que tratamento ou pilar: Cabelo, Vida sexual, Sono e mente, Energia e hormônios, Peso.
+
+## 2. O que existe hoje
+
+- **RedePill** (nome provisório): assinatura brasileira de telemedicina. Linhas Ele e Ela. Cinco segmentos.
+- **Direção de arte "Mundos em cápsula":** cada segmento é um mundo em miniatura dentro de uma cápsula-terrário (metade de cerâmica branca, metade de vidro, anel de metal na emenda). A cápsula mostra o que a pessoa quer de volta, nunca remédio.
+- **Página de conceito e aprovação:** `layout/site-conceito/index.html`. Cada uma das 8 seções tem um quadro de conceito (imagem do Gemini Neon) e um palco "Ao vivo" com a interação funcionando.
+- **Seção 2 em 3D de estúdio:** outro agente (Antigravity) trocou as cápsulas da seção 2 por vídeos 3D fotorrealistas que abrem e fecham. Leia `layout/site-conceito/COORDENACAO-3D.md`. O Helio citou essa seção como exemplo do nível que ele quer.
+
+| Segmento | Mundo dentro da cápsula | Cor do mundo | Situação |
+|---|---|---|---|
+| Cabelo | Campo de capim alto ao vento, pente como ponte | Verde `#2DBE60` | Disponível |
+| Vida sexual | Coração de vidro que pulsa com luz | Coral `#FF4D6D` | Disponível |
+| Sono e mente | Céu noturno, lua crescente e nuvens | Violeta `#7A5CFF` | Disponível |
+| Energia e hormônios | Nascer do sol sobre morros pequenos | Âmbar `#FFB703` | Em breve |
+| Peso | Fita métrica que vira estrada entre colinas | Turquesa `#12B5A6` | Em breve |
+
+Paleta atual das linhas: Ele azul elétrico `#2340FF` com lima `#C8F031` e tinta `#101114`. Ela ameixa `#4B1D6B` com tangerina `#FF8A3D` e creme `#FFF4E8`. Comum: branco, névoa `#F2F4F7`.
+
+As 8 seções: 1 Topo · 2 Tratamentos · 3 Como funciona · 4 IA e médico · 5 Ele e Ela · 6 Preços · 7 Confiança · 8 Fechamento.
+
+## 3. Rascunho do sistema de temas (hipótese do orquestrador, para ser criticada)
+
+Dois eixos independentes:
+
+- **Mundo** (`data-mundo`): `neutro`, `cabelo`, `vida`, `sono`, `energia`, `peso`.
+- **Linha** (`data-linha`): `ele`, `ela`.
+
+Quando a pessoa escolhe um segmento (atalho do Topo, cartão de Tratamentos, ou chegada por anúncio), o site inteiro entra naquele mundo. O mundo decide cinco coisas:
+
+1. **Cor:** a cor do mundo assume o papel de cor principal nas seções de desejo (topo, tratamentos, chamada final). As seções de confiança (médico, preço, sigilo, rodapé) continuam brancas, com a cor do mundo só em detalhe.
+2. **Peça 3D:** a peça 3D de cada seção ganha os elementos do mundo. Exemplo em Cabelo: capim, pente, vento.
+3. **Movimento:** cada mundo tem uma assinatura de movimento. Cabelo: ondulação de vento. Vida sexual: pulso. Sono e mente: deriva lenta, como respiração. Energia e hormônios: subida, como nascer do sol. Peso: percurso constante, como estrada.
+4. **Texto:** título, dores, exemplos dos passos e dúvidas daquele segmento, dentro das travas da seção 5.
+5. **Persistência:** a escolha vale para a página toda e segue para o funil (ela já responde "O que você quer resolver primeiro?").
+
+Estado `neutro`: ninguém escolheu ainda. Usa as cores da marca e mostra os cinco mundos.
+
+**Ele e Ela, a diferença única.** O Helio quer uma só diferença marcante entre as linhas. Qual? Candidatas:
+- **A.** A metade opaca da cápsula e o par de destaque da interface (Ele: tinta com lima. Ela: creme com tangerina). O mundo mantém a própria cor.
+- **B.** A tipografia (Ele: Archivo estreita, caixa alta, peso 800. Ela: Archivo larga, peso 700, com uma palavra em itálico serifado).
+- **C.** Só foto e texto. Nada muda no visual da interface.
+- **D.** Outra, se você tiver uma melhor.
+
+Cada revisão deve recomendar **uma** candidata para o site todo e mostrar como ela aparece na sua seção.
+
+Pontos em aberto que toda revisão deve considerar:
+- Quem manda na cor principal quando mundo e linha disputam (hoje a linha troca a paleta inteira).
+- Contraste AA do texto sobre as cinco cores de mundo. Âmbar e lima pedem texto em tinta.
+- O mundo não pode ser comunicado só por cor (daltonismo): precisa de nome, ícone ou forma.
+- O que o site temático faz com os segmentos "Em breve" (Energia e hormônios, Peso).
+- Privacidade: o plano diz que pixel de anúncio nunca recebe sintoma nem pilar. Um endereço como `/ele/cabelo` expõe o segmento. Como tematizar sem vazar?
+- Desempenho no 4G: LCP até 2,5 s e pouco JavaScript. Cinco mundos com vídeo 3D não podem carregar de uma vez.
+- Movimento reduzido, teclado, leitor de tela e celular de 390 px.
+- Como a pessoa troca de mundo ou volta ao neutro sem se perder.
+
+## 4. Arquivos para ler
+
+Caminhos a partir da raiz do repositório `C:\Projetos\RedePill`. Troque `N` pelo número da sua seção e `ID` pelo identificador (exemplo: `03-como-funciona`).
+
+| Arquivo | O que é |
+|---|---|
+| `layout/site-conceito/revisao/BRIEFING.md` | Este briefing |
+| `layout/site-conceito/escolhidas/ID.jpg` | Quadro de conceito da seção |
+| `layout/site-conceito/prompts/ID.txt` | Prompt que gerou o quadro (mostra a intenção) |
+| `layout/site-conceito/estilo.txt` | Bloco de estilo comum |
+| `layout/site-conceito/logs/ver/prancha-N-1440-ele.png` e `prancha-N-1440-ela.png` | Captura da seção inteira na página, em Ele e em Ela |
+| `layout/site-conceito/logs/ver/palco-N-1440-ele.png`, `palco-N-1440-ela.png`, `palco-N-390-ele.png` | Captura do palco ao vivo, desktop e celular |
+| `layout/site-conceito/index.html` | Página. Cada seção é `<section class="prancha" id="sN">` |
+| `layout/site-conceito/pagina.css` e `pagina.js` | Estilo e interação. Busque pelos seletores da sua seção em vez de ler tudo |
+| `layout/site-conceito/COORDENACAO-3D.md` | Como a seção 2 virou 3D de estúdio |
+| `layout/site-conceito/escolhidas/r-cabelo.jpg`, `r-vida-sexual.jpg`, `r-sono.jpg`, `r-energia.jpg`, `r-peso.jpg` | As cinco cápsulas-mundo isoladas |
+| `layout/plano/plano-final.md` | Funil, linhas Ele e Ela, direção visual, pendências |
+| `docs/compilado-negocio.md` | Negócio e regulação. Leia 2.3, 4.5, 5.2, 5.3 e 7.3 a 7.6 (use busca pelos títulos, o arquivo tem 1.492 linhas) |
+
+## 5. Travas (valem para qualquer proposta)
+
+- Sem nome, caixa, frasco, caneta ou seringa de remédio (RDC Anvisa 96/2008).
+- Sem corpo sem camisa, músculo ou antes e depois (Res. CFM 2.333/2023).
+- Sem promessa de resultado e sem "consulta grátis" (Res. CFM 2.336/2023).
+- "Consulta online com médico", sem prometer vídeo ou chat.
+- Rosto de médico só como silhueta cinza (na versão final, só foto real).
+- Preços provisórios: Avaliação R$ 79, Mensal R$ 150, Anual 12x R$ 120.
+- Nada de depoimento inventado. Nada de "como você vai ficar".
+- Visual colorido e acessível. Nada de luxo, preto com dourado, serifa editorial como base, bege de laboratório.
+
+## 6. Regras de trabalho
+
+- **Só leitura** em tudo o que já existe. Não edite `index.html`, `pagina.css`, `pagina.js`, `capsulas-3d.*`, `midia/`, prompts ou imagens. Outro agente está trabalhando nesses arquivos.
+- Escreva **somente** dentro de `layout/site-conceito/revisao/secao-N/`.
+- Não gere imagem nem vídeo nesta rodada. Liste o que precisaria ser produzido.
+- Não use ferramenta paga (Higgsfield, Kling). Não faça commit. Não apague nada.
+- Não abra arquivos de credencial (`~/.codex/auth.json`, `~/.gemini/oauth_creds.json`, `~/.gemini/google_accounts.json`).
+
+## 7. O que cada revisão responde
+
+a. **Crítica da seção atual** (quadro de conceito e palco ao vivo): o que funciona e deve ficar, e os problemas em ordem de impacto. Cada problema com evidência (arquivo, linha ou captura) e correção.
+b. **A seção nos mundos:** como ela fica em `neutro` e em cada um dos 5 mundos. Cor e fundo, peça 3D, movimento, título e texto de apoio.
+c. **Ele e Ela:** qual candidata (A, B, C ou D) para o site todo, e como aparece nesta seção.
+d. **Interação:** o passo a passo do movimento, incluindo celular, teclado e movimento reduzido.
+e. **Recursos novos a produzir:** imagens ou vídeos, com descrição curta de cada um.
+f. **Riscos:** regulação, privacidade, desempenho, acessibilidade.
+g. **Sugestões para o sistema de temas** (seção 3 deste briefing): o que mudar na regra geral.
+h. **Até 3 perguntas para o Helio**, só as que travam decisão.
+
+Seja específico. "Melhorar a hierarquia" não serve. "O título compete com a cápsula: reduzir de 96 para 72 px e subir a cápsula 40 px" serve.
+
+## 8. Como escrever
+
+- Português do Brasil, frases curtas, palavras do dia a dia. O Helio tem TDAH: ele lê tabelas e listas numeradas, não parágrafos longos.
+- Termo técnico, se inevitável, vem explicado em poucas palavras na primeira vez.
+- Listas com no máximo 5 itens por grupo. Se houver mais, agrupe.
+- Afirmação sobre a página atual precisa de evidência. Se você não verificou, diga "não verifiquei".
+
+
+ succeeded in 66ms:
+. : O arquivo C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 n�o pode ser carregado porque 
+a execu��o de scripts foi desabilitada neste sistema. Para obter mais informa��es, consulte about_Execution_Policies 
+em https://go.microsoft.com/fwlink/?LinkID=135170.
+No linha:1 caractere:3
++ . 'C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_pro ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ErrodeSeguran�a: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+# Seção 2 · Tratamentos: consenso Fable e Astra
+
+Base: `1-fable-revisao.md`, `2-astra-r1.md`, `3-fable-replica.md`, `4-astra-r2.md`.
+Nada aqui foi testado em navegador nem em celular real. As contas de peso são dos arquivos em disco.
+
+Dois termos:
+- **Espiar:** passar o cursor ou focar. A cápsula abre. Nada mais muda.
+- **Escolher:** clicar, tocar ou dar Enter. O site inteiro entra no mundo.
+
+## Quem cedeu o quê
+
+| Tema | Quem cedeu | Ficou |
+|---|---|---|
+| Ele e Ela | Astra largou B | A corrigida, com prova em Cabelo antes de produzir o resto |
+| Celular no neutro | Astra largou "uma cápsula e 5 botões" | 5 faixas com miniatura e nome |
+| Foco depois de escolher | Astra largou "sempre no título" | Foco fica no botão. Só vai ao título se o botão sumir |
+| Arquivos antes do consentimento | Fable largou "um vídeo sob demanda" e os clipes grandes de 1080 px | Mesmo pacote de arquivos para todos |
+| Títulos dos mundos | Fable largou os dele | Perguntas do Astra, com o nome do mundo como rótulo |
+| Contas | Fable corrigiu três: "6 MB", "branco não passa em nenhum", "cabem numa tela" | Ver itens a.3, f e d.7 |
+
+## a. Crítica da seção atual
+
+**Fica:** a abertura da cápsula em vídeo, o abrir e fechar de qualquer ponto, a imagem parada para quem pausa o movimento, o rótulo sólido com o nome, a pergunta do funil como título e a frase "O médico avalia o seu caso e decide o tratamento."
+
+| # | Problema | Evidência | Correção |
+|---|---|---|---|
+| 1 | O clique não escolhe nada. Mostra uma frase e para. O atalho do Topo é outra escolha, desligada desta | `pagina.js` 296 e 317–322 | Uma ação só para Topo e painéis: escolher o mundo na página inteira, sem rolar |
+| 2 | "Em breve" tem a mesma seta e o mesmo destaque. Nas capturas, o painel aberto é Energia | `index.html` 170–191, `palco-2-1440-ele.png` e `-ela.png` | Sem seta de avanço. Espiar abre só uma fresta. Tocar abre um aviso. A demonstração no neutro é Sono e mente |
+| 3 | A seção pede 3,66 MB de vídeo e 165 kB de quadros abertos já na carga da página | `capsulas-3d.js` 42–48 e 62 | Na carga, só imagens. Vídeo depois (ver d.1) |
+| 4 | No celular aparece um nome inteiro e um pedaço do segundo | `pagina.css` 764–766, `palco-2-390-ele.png` | 5 faixas empilhadas, sem arraste lateral |
+| 5 | Três valores de cor por mundo. O coral virou salmão. Energia flutua sobre a sombra mesmo fechada | Briefing `#FF4D6D`, `pagina.css` 70, `capsulas-3d.css` 7, `cap-energia-fechado.jpg` | Cor do briefing como alvo da arte e do painel. Corrigir a sombra de Energia na arte |
+| 6 | Falta a frase de apoio do quadro. O título é parágrafo, não título | Prompt, linha 3. `index.html` 134 | `h2` com teto de 52 px e "Cada cuidado começa com uma avaliação." ao lado. Nomes dos cuidados em 20 px |
+| 7 | Foco: depois de fechar com o mouse, a cápsula pode ficar aberta com o painel abaixado (lido no código) | `capsulas-3d.js` 107–108, 148–156. `pagina.css` 406 | Mesma regra de foco visível nos dois arquivos |
+| 8 | Leitor de tela lê a descrição antes do nome. Em Energia, lê "Em breve" antes | `index.html` 143–144 e 171 | Nome, depois situação. Descrição associada à parte |
+| 9 | Arrastar inclina 15° um vídeo plano e pode cancelar o clique | `capsulas-3d.js` 176–211 | Tirar o arraste. Manter a inclinação leve do cursor |
+
+Fora da seção, mas pesa: as 5 imagens `r-*.jpg` somam 2,07 MB e são usadas na abertura, no Topo e aqui (invisíveis). Vale reduzir no site final.
+
+**A técnica de vídeo aguenta ir para as outras seções?** Não como está. Cada clipe tem 41 quadros completos (4,3 megabits por segundo) para poder voltar. Vídeo em 8 seções × 5 mundos seriam 40 clipes, perto de 29 MB. Decisão: no lançamento, vídeo só nesta seção. As outras usam imagens paradas dos mesmos mundos.
+
+## b. A seção nos mundos
+
+Depois da escolha, no computador: o painel escolhido ocupa 8 de 12 colunas (cápsula aberta à esquerda; rótulo, pergunta, apoio e "Começar avaliação" à direita). Os outros quatro viram uma fila de troca em 4 colunas, só imagem. "Ver todos os cuidados" volta ao neutro.
+
+| Estado | Cor e fundo | Peça 3D | Movimento (uma vez, por cima da imagem) | Rótulo, título e apoio |
+|---|---|---|---|---|
+| Neutro | Papel da linha (névoa ou creme). 5 painéis nas cores próprias | 5 cápsulas fechadas | Painéis sobem em sequência. Sono e mente abre 35% e fecha, uma vez | "O que você quer resolver primeiro?" · "Cada cuidado começa com uma avaliação." |
+| Cabelo | Painel verde. Fundo com 10% de verde | Aberta: capim, pente, riacho | Vento: 5 folhas cruzam em 6 s | CABELO · "Quer conversar sobre queda de cabelo?" · "Na consulta online com médico, você conta quando percebeu a queda." |
+| Vida sexual | Painel coral. Fundo com 10% de coral | Aberta: coração de vidro | Pulso: o brilho bate duas vezes | VIDA SEXUAL · "O que mudou na sua vida sexual?" · "Você conversa com o médico sobre desejo ou desempenho." |
+| Sono e mente | Painel violeta. Fundo com 10% de violeta | Aberta: lua, nuvens, estrelas | Deriva: uma nuvem passa devagar e para | SONO E MENTE · "Como têm sido suas noites?" · "Conte ao médico como estão seu sono e seu dia a dia." |
+| Energia e hormônios | O site não entra neste mundo. Âmbar só no painel | Fresta de 40% | Subida: o brilho do sol sobe 8 px | "Energia e hormônios · Em breve" · "Este cuidado ainda não está disponível para avaliação." |
+| Peso | O site não entra neste mundo. Turquesa só no painel | Fresta de 40% | Percurso: um tracejado avança no pé do painel | "Peso · Em breve" · "O acompanhamento de peso ainda não está disponível." |
+
+Regras: nenhum título promete resultado. Nenhum texto pequeno fica direto sobre a cor do mundo. O aviso de "Em breve" não descreve o serviço futuro.
+
+## c. Ele e Ela
+
+**Candidata A, corrigida.** Regra: o mundo pinta o vidro e o fundo. A linha pinta o que é sólido.
+
+| Peça nesta seção | Ele | Ela | Custo |
+|---|---|---|---|
+| Rótulo em pílula (5 vezes) | Fundo tinta, nome branco | Fundo creme, nome ameixa | CSS |
+| Bolinha da seta e botão "Começar avaliação" | Lima com seta tinta (14,3:1) | Tangerina com seta ameixa (5,3:1) | CSS |
+| Fundo da seção e título | Névoa, título tinta | Creme, título ameixa-escuro | Já existe |
+| Metade opaca da cápsula | Cerâmica tinta | Cerâmica creme (perto da atual) | Vídeos e imagens novos para Ele |
+
+Correções à candidata A do briefing:
+1. Lima e tangerina nunca encostam na cor do mundo (lima: 1,3 a 3,5:1; tangerina: 1,0 a 2,0:1).
+2. Tangerina não é cor de texto sobre creme (2,2:1). O texto de Ela é ameixa.
+3. **Prova antes de produzir:** fazer só Cabelo com a cerâmica tinta. Se ficar bom, fazer os outros quatro. Se não, A fica só na interface.
+
+B não foi escolhida porque só muda o título: os 5 painéis ficariam iguais nas duas linhas. B respeita as travas e custa menos (um conjunto de vídeos serve às duas linhas). C não muda nada aqui, porque a seção não tem foto.
+
+## d. Interação
+
+**Carga e arquivos**
+1. Todo mundo recebe o mesmo pacote: 15 imagens (fechada, fresta e aberta dos 5 mundos). Os 5 vídeos vêm juntos ou não vêm: só com a seção perto da tela, a primeira tela pronta, conexão boa e movimento ligado. Nunca um vídeo escolhido a dedo. Meta: até 300 kB por clipe depois de recodificar (a testar).
+
+**Computador**
+2. Espiar: o painel sobe 14 px, a cápsula abre em 1,1 s e inclina até 7,5°. Ao sair, fecha em 0,8 s.
+3. Escolher (clique, Enter ou Espaço): a cápsula termina de abrir. A cor se espalha em círculo a partir do painel (600 ms). O painel cresce e os outros deslizam para a fila (450 ms). A página não rola.
+4. O cabeçalho ganha a etiqueta do mundo: símbolo, nome e "Trocar".
+5. Trocar: clique num mundo da fila. "Ver todos os cuidados" volta ao neutro.
+6. Em breve: espiar abre a fresta. Tocar abre o aviso com "Ver cuidados disponíveis". Fechar ou Esc devolve o foco ao painel. O mundo anterior continua.
+
+**Celular**
+7. Neutro: 5 faixas empilhadas a partir de 96 px, com miniatura, nome inteiro e seta. A altura cresce se o texto crescer. Disponíveis primeiro. Rolagem só vertical.
+8. Toque: a faixa cresce para cerca de 400 px e a cápsula abre. Sem vídeo carregado, troca suave entre as imagens fechada e aberta. Sem inclinação.
+
+**Teclado e leitor de tela**
+9. Cada painel é um botão com `aria-pressed`. O aviso de "Em breve" usa `aria-expanded`.
+10. Ao escolher, um anúncio único: "Cabelo escolhido. A página agora fala de cabelo." O foco fica no botão. Se o botão sumir no novo desenho, vai para o título da seção.
+
+**Movimento reduzido ou pausado**
+11. Nenhum vídeo é baixado. Troca direta de imagem. Cor muda de uma vez. Sem respiro, folhas ou estrelas.
+
+**Depois**
+12. "Começar avaliação" leva ao cadastro com o cuidado visível e editável (passo 2 do funil já respondido).
+
+## e. Recursos novos a produzir
+
+| Recurso | Descrição | Formato |
+|---|---|---|
+| 5 clipes recodificados | "Abre e fecha" para tocar sem voltar quadro a quadro. Meta de 300 kB | MP4, 540 × 960 |
+| Prova de Ele em Cabelo | 1 clipe e 3 imagens com cerâmica tinta | MP4 e AVIF |
+| 15 imagens paradas | Fechada, fresta e aberta por mundo, em dois tamanhos | AVIF com JPG de reserva |
+| 5 símbolos de mundo | Pente, coração, lua, sol, estrada. Legíveis a 24 px | SVG |
+| Correção de arte | Cor de fundo dos clipes igual à do briefing. Sombra de Energia | Nos 5 clipes |
+
+## f. Riscos
+
+| Tipo | Risco | Cuidado |
+|---|---|---|
+| Regulação | Título virar promessa. "Peso · Em breve" sugerir caneta | Perguntas, não resultados. Aviso sem descrever o serviço |
+| Privacidade | A escolha do mundo é interesse em saúde. O plano diz: só no navegador até o consentimento | Fora do endereço, dos pedidos de mídia e da medição. Sem script de terceiro nas páginas com mundo. O evento `redepill:capsula-toggle` não pode ir para ferramenta de medição |
+| Desempenho | Recodificação não chegar a 300 kB. Engasgo em iPhone e Android simples | Testar um clipe antes. Plano B: só imagens no celular |
+| Acessibilidade | Branco e tinta reprovam no violeta do briefing (4,37 e 4,32:1). Branco reprova nos outros quatro (1,8 a 3,2:1) | Texto sempre sobre rótulo sólido |
+| Produção | Cerâmica tinta ficar com cara de luxo sobre âmbar | Decidir pela prova em Cabelo e por um teste em Energia |
+
+## g. Sugestões para o sistema de temas
+
+1. **Uma ação de escolha** para Topo, painéis e funil, com `data-mundo` e `data-linha` na raiz.
+2. **Uma ficha por mundo:** nome, nome curto, símbolo, cor, textos e situação. Hoje há "Sono", "Sono e mente" e "Sono e cabeça".
+3. **Só mundo disponível tematiza o site.** "Em breve" tem prévia local.
+4. **Papéis de cor fixos:** mundo = fundo e vidro; linha = sólido e detalhe. Cada mundo ganha cor cheia, versão escura para texto e névoa de 10%.
+5. **Orçamento de 3D:** vídeo só na porta de escolha. Assinatura de movimento em CSS, por cima de imagem, uma vez, desligável.
+
+Também: trocar de linha preserva o mundo. Voltar ao neutro limpa a escolha. Página própria por segmento (para o Google) fica fora desta proposta.
+
+## h. Perguntas para o Helio
+
+1. **Quem clica num anúncio de cabelo chega já no mundo Cabelo ou no neutro?** (ver divergência 1; pede opinião da advogada)
+2. **A cápsula de Ele pode ter a metade escura?** Aprova fazer a prova só em Cabelo?
+3. **"Em breve" pode pedir contato ("Avise-me")?** Ou fica só o aviso?
+
+## Divergências que sobraram
+
+| # | Tema | Fable | Astra | Situação |
+|---|---|---|---|---|
+| 1 | Chegada por anúncio | Já no mundo do anúncio, por código que não diz o nome, apagado do endereço. O plano já prevê anúncio "por dor" com UTM (plano, linha 33) | Sempre em neutro, na linha certa, a um toque da escolha. O código chega ao servidor antes do consentimento | **Aberta.** Vai para o Helio e a advogada |
+| 2 | Guardar a escolha | `sessionStorage`: vale só naquela aba e não vai ao servidor. Recarregar mantém o mundo | Só na memória. Recarregar volta ao neutro | **Aberta**, impacto pequeno |
+| 3 | "Avise-me" em "Em breve" | Perguntar ao Helio já. Mede a procura por Peso e Energia | Só aviso no lançamento. Contato fica para depois, com consentimento próprio | **Quase fechada:** os dois exigem a advogada. Difere o momento |
+| 4 | Vídeo fora da seção 2 | Depois do lançamento, reusar o mesmo arquivo no Fechamento e no Topo (com a imagem parada como primeira pintura) | Só reavaliar o Fechamento depois de medir o 4G. Topo fica em imagem | **Fechada para o lançamento**, aberta para depois |
+
+
+ succeeded in 81ms:
+. : O arquivo C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 n�o pode ser carregado porque 
+a execu��o de scripts foi desabilitada neste sistema. Para obter mais informa��es, consulte about_Execution_Policies 
+em https://go.microsoft.com/fwlink/?LinkID=135170.
+No linha:1 caractere:3
++ . 'C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_pro ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ErrodeSeguran�a: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+## a. Crítica da seção atual
+
+**Manter a pergunta, as cinco miniaturas e a abertura do vidro.** O pente sobre o riacho e a fita que vira estrada dão identidade até a quem não distingue as cores. A faixa branca mantém o nome legível sobre cada cena. O salto de produto está no toque seguinte. A pessoa deve conseguir escolher Cabelo e reconhecer essa escolha até a avaliação. [Quadro de conceito](C:/Projetos/RedePill/layout/site-conceito/escolhidas/02-tratamentos.jpg) · [Palco Ele](C:/Projetos/RedePill/layout/site-conceito/logs/ver/palco-2-1440-ele.png)
+
+| Prioridade | O que acontece hoje | Correção proposta |
+|---|---|---|
+| 1 | Tocar em Cabelo abre uma frase. Tocar de novo a fecha. O atalho do topo altera só o disco. São duas escolhas desconectadas. [pagina.js, linha 296](C:/Projetos/RedePill/layout/site-conceito/pagina.js:296) · [linha 317](C:/Projetos/RedePill/layout/site-conceito/pagina.js:317) | Um toque escolhe Cabelo na página inteira. A seção passa a mostrar a cápsula aberta, “Começar avaliação” e as quatro alternativas compactas. A pessoa continua no mesmo ponto da página. |
+| 2 | Energia e Peso têm a mesma seta dos disponíveis. Nas duas capturas de 1440 px, Energia é a cápsula levantada e aberta. O maior destaque recai sobre um cuidado futuro. [Palco Ele](C:/Projetos/RedePill/layout/site-conceito/logs/ver/palco-2-1440-ele.png) · [Palco Ela](C:/Projetos/RedePill/layout/site-conceito/logs/ver/palco-2-1440-ela.png) · [index.html, linha 170](C:/Projetos/RedePill/layout/site-conceito/index.html:170) | Nos dois futuros, trocar a seta de avanço por “Ver detalhes”. O toque explica a disponibilidade ali mesmo. Conservar a escolha anterior. Para demonstrar a abertura no neutro, usar Sono e mente, como no conceito. |
+| 3 | O código atribui endereço e `preload="auto"` aos cinco vídeos. Também solicita de imediato os cinco quadros abertos. A pausa fora da tela controla a animação, mas os endereços já foram atribuídos. [capsulas-3d.js, linha 42](C:/Projetos/RedePill/layout/site-conceito/capsulas-3d.js:42) · [linha 271](C:/Projetos/RedePill/layout/site-conceito/capsulas-3d.js:271) | Mostrar primeiro os quadros fechados quando a seção se aproximar da tela. Dar resposta imediata ao toque com o quadro aberto. Reservar o vídeo para uma cápsula por vez. |
+| 4 | A 390 px, Cabelo ocupa 440 px de altura. Do próximo cuidado aparece uma faixa com o nome cortado. Para descobrir Sono e mente é preciso arrastar. [Captura de celular](C:/Projetos/RedePill/layout/site-conceito/logs/ver/palco-2-390-ele.png) · [pagina.css, linha 764](C:/Projetos/RedePill/layout/site-conceito/pagina.css:764) | No celular, usar uma cápsula grande e cinco botões com os nomes por extenso, distribuídos em linhas. Começar com uma área de imagem de 240 px de altura. Os cinco nomes devem ficar acessíveis por toque, sem rolagem lateral. |
+| 5 | No quadro, a frase “Cada cuidado começa com uma avaliação” acompanha a pergunta. No palco, o título ocupa quase toda a largura e os nomes dos cuidados estão em 17 px. A orientação médica só aparece depois dos cartões. [Quadro](C:/Projetos/RedePill/layout/site-conceito/escolhidas/02-tratamentos.jpg) · [index.html, linha 134](C:/Projetos/RedePill/layout/site-conceito/index.html:134) · [pagina.css, linha 414](C:/Projetos/RedePill/layout/site-conceito/pagina.css:414) | Usar a pergunta como título de seção (`h2`), com até 52 px no desktop e 34 px no celular. Recuperar a frase de apoio junto ao título. Subir os nomes para 20 px e reservar duas linhas para “Energia e hormônios”. |
+
+## b. A seção no neutro e nos cinco mundos
+
+Nos três cuidados disponíveis, a escolha deixa **uma cápsula grande e quatro botões de troca rápida**, cada um com nome e símbolo. “Ver todos os cuidados” recompõe a vitrine. Energia e Peso têm prévia local enquanto estiverem “Em breve”.
+
+| Mundo | Cor e fundo | Peça 3D e movimento proposto | Título | Texto de apoio |
+|---|---|---|---|---|
+| Neutro | Névoa `#F2F4F7`, cinco cartões nas cores próprias | Cinco terrários fechados. No desktop, o vidro pode subir na prévia. No celular, uma peça em destaque e os cinco nomes visíveis. | O que você quer resolver primeiro? | Cada cuidado começa com uma avaliação. |
+| Cabelo | Verde `#2DBE60`, fundo verde muito claro | Capim ondula uma vez. O pente permanece visível como ponte sobre o riacho. | Quer conversar sobre queda de cabelo? | Na consulta online com médico, você pode contar quando percebeu a queda. |
+| Vida sexual | Coral `#FF4D6D`, fundo coral muito claro | Coração de vidro sobre dunas. Um pulso de luz ao abrir. | O que mudou na sua vida sexual? | Você pode conversar com o médico sobre desejo ou desempenho. |
+| Sono e mente | Violeta `#7A5CFF`, fundo lilás claro | A tampa revela a lua. Uma nuvem passa devagar e para. | Como têm sido suas noites? | Conte ao médico como estão seu sono e seu dia a dia. |
+| Energia e hormônios | Âmbar `#FFB703` apenas na prévia, fundo claro | Sol sobe uma vez atrás dos morros. Selo “Em breve” junto ao nome. | Energia e hormônios · Em breve | Este cuidado ainda não está disponível para avaliação. |
+| Peso | Turquesa `#12B5A6` apenas na prévia, fundo claro | Fita desenrola um trecho da estrada. Sem números de peso. | Peso · Em breve | O acompanhamento de peso ainda não está disponível. |
+
+## c. Ele e Ela
+
+**Escolho B para o site todo.** A diferença marcante fica nos títulos. Ele usa Archivo estreita, peso 800 e caixa alta. Ela usa Archivo larga, peso 700, com uma palavra em itálico serifado. Na seção 2, a palavra é *primeiro*. A 390 px, reservar até três linhas para a pergunta.
+
+Hoje, alternar a linha muda o fundo do palco de cinza-azulado para creme. Na proposta, quem escolheu Cabelo continua vendo o mesmo campo verde ao alternar entre Ele e Ela. Rótulos e botões usam a mesma letra legível nas duas linhas. O seletor exibe “Ele” ou “Ela” por escrito. [Palco Ele](C:/Projetos/RedePill/layout/site-conceito/logs/ver/palco-2-1440-ele.png) · [Palco Ela](C:/Projetos/RedePill/layout/site-conceito/logs/ver/palco-2-1440-ela.png)
+
+## d. Interação passo a passo
+
+1. **Explorar.** No desktop, passar o mouse ou chegar com Tab destaca a cápsula. Sair fecha a prévia. Isso permite percorrer as cinco opções sem escolher por acidente. No celular, cada nome funciona com um toque.
+2. **Escolher.** Clique, toque, Enter ou Espaço em Cabelo aplica o mundo imediatamente. O vidro abre uma vez. Topo, seção 2 e chamada final assumem o verde. Os passos e as dúvidas passam a usar exemplos de cabelo. Médico, preço e sigilo seguem em fundo branco.
+3. **Reconhecer a escolha.** Levar o foco ao novo título da seção. Abaixo dele ficam “Começar avaliação”, as quatro alternativas e “Ver todos os cuidados”. O leitor de tela encontra “Cabelo, selecionado”. Com movimento reduzido ou “Pausar movimento”, trocar os quadros de imediato, sem inclinação, estrelas ou vídeo.
+4. **Trocar ou voltar.** Escolher Sono atualiza a mesma seção. Tocar em Peso abre o aviso “Em breve”. “Fechar” ou Esc devolve o foco a Peso e conserva o mundo anterior. “Ver todos os cuidados” volta ao neutro e devolve o foco ao cartão de origem.
+5. **Continuar.** “Começar avaliação” leva ao cadastro com o cuidado visível e editável. A escolha segue na memória da aba até o consentimento explícito. Depois do aceite, o funil aproveita a resposta e segue para as perguntas de segurança. [Plano final, linha 35](C:/Projetos/RedePill/layout/plano/plano-final.md:35)
+
+## e. Recursos novos a produzir
+
+| Recurso | Entrega |
+|---|---|
+| Cinco símbolos de troca rápida | Extrair pente, coração, lua, sol e estrada das artes aprovadas. Testar a leitura a 24 px ao lado do nome. |
+| Recortes para celular | Derivar dos quadros existentes uma composição por mundo para a área de 240 px. Conferir se pente, lua e fita continuam reconhecíveis e se a tampa aberta cabe inteira. |
+| Uma demonstração leve | Fazer uma versão curta da abertura de Sono a partir do vídeo existente. Reutilizar os dez JPGs de estúdio nos estados fechado e aberto. As demais seções podem usar recortes estáticos desses mesmos mundos. |
+
+## f. Riscos
+
+**Desempenho.** Tamanhos medidos em `midia/`, em kB decimais. Cada linha corresponde a `cap-{mundo}.mp4`, `cap-{mundo}-fechado.jpg` e `cap-{mundo}-aberto.jpg`. [Arquivos de mídia](C:/Projetos/RedePill/layout/site-conceito/midia)
+
+| Mundo | Vídeo | Fechado | Aberto |
+|---|---:|---:|---:|
+| Cabelo | 768,4 | 26,9 | 40,7 |
+| Vida sexual | 737,0 | 22,4 | 30,7 |
+| Sono e mente | 692,7 | 22,4 | 28,7 |
+| Energia e hormônios | 712,8 | 20,3 | 29,7 |
+| Peso | 744,6 | 23,8 | 35,4 |
+| **Total** | **3.655,4** | **115,8** | **165,2** |
+
+- **4G.** As cinco imagens fechadas somam 116 kB. Os cinco vídeos somam 3,66 MB. Levar a direção de arte às oito seções é viável com imagens derivadas. Reservaria a animação de estúdio para esta porta de escolha. Medir em Android real com cache vazio. O plano pede até 2,5 s para aparecer o maior conteúdo visível e menos de 80 kB de JavaScript. Tráfego real, tempo de carga e fluidez em 4G, **não verifiquei**. [Plano final, linha 83](C:/Projetos/RedePill/layout/plano/plano-final.md:83)
+- **Privacidade.** O evento `redepill:capsula-toggle` contém o segmento. Baixar só `cap-vida.mp4` após o toque também pode revelar a escolha no registro do servidor. Antes do consentimento, usar um conjunto comum de quadros para todos. Se houver demonstração, servir a mesma de Sono independentemente do cuidado escolhido. Excluir o segmento de endereços, parâmetros de campanha, pixels, gravações de sessão e eventos de medição. O envio real a terceiros, **não verifiquei**. [capsulas-3d.js, linha 119](C:/Projetos/RedePill/layout/site-conceito/capsulas-3d.js:119) · [Plano final, linha 15](C:/Projetos/RedePill/layout/plano/plano-final.md:15)
+- **Acessibilidade.** Nas cores propostas, texto branco sobre violeta dá **4,37:1** e tinta `#101114` sobre violeta dá **4,32:1**. Ambos ficam abaixo da meta de 4,5:1 para texto comum. Usar nome em tinta sobre faixa branca nos cinco mundos, foco visível e controles com pelo menos 44 × 44 px. Verificar a descrição recolhida, hoje ocultada por `opacity: 0`, que pode entrar no nome anunciado do botão. Leitor de tela e teclado em aparelho real, **não verifiquei**. [pagina.css, linha 420](C:/Projetos/RedePill/layout/site-conceito/pagina.css:420)
+- **Regulação.** Substituir “Avaliação hormonal, com exame” pelo aviso de indisponibilidade. Nos disponíveis, falar da consulta online com médico e do que a pessoa pode relatar. Preservar os terrários. Evitar imagens de remédio, transformação corporal, promessa de prescrição ou resultado. Os valores provisórios ficam na seção de preços, visíveis antes do cadastro. [index.html, linha 177](C:/Projetos/RedePill/layout/site-conceito/index.html:177) · [Briefing, seção 5](C:/Projetos/RedePill/layout/site-conceito/revisao/BRIEFING.md)
+
+## g. Sugestões para o sistema de temas
+
+1. **Uma escolha para topo, tratamentos e funil.** Aplicar `data-mundo` e `data-linha` na raiz da página. O topo e a seção 2 usam a mesma ação de escolha. Reservar `aria-expanded` para um detalhe que abre e `aria-pressed` para um botão de mundo selecionado.
+2. **Disponibilidade definida em um só lugar.** Cada mundo tem nome, símbolo, cor, texto aprovado e situação. Topo, cartões e chamada final consultam essa mesma lista. Enquanto a situação for “Em breve”, qualquer entrada oferece apenas a prévia local.
+3. **Entrada e saída previsíveis.** Anúncios chegam a `/ele` ou `/ela` em neutro. A primeira escolha explícita personaliza a página. Trocar de linha preserva o mundo. Voltar ao neutro limpa a escolha. Recarregar antes do consentimento reabre o neutro.
+4. **Uma regra visual por tipo de seção.** O mundo dá cor e movimento às áreas de escolha. Nas áreas de confiança, basta um símbolo ou detalhe da mesma cor. Assim, escolher Cabelo muda a experiência inteira sem exigir um novo vídeo por seção ou sugerir outro preço.
+
+## h. Perguntas para o Helio
+
+1. Você aprova a tipografia dos títulos como a única diferença visual marcante entre Ele e Ela, inclusive no topo?
+2. Para campanhas por segmento, você aprova a chegada em neutro e a escolha em um toque dentro do site, para manter o interesse de saúde fora do endereço do anúncio?
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Get-Content -Encoding UTF8 -LiteralPath 'layout/site-conceito/revisao/secao-2/5-consenso.md' | Select-Object -Skip 99" in C:\Projetos\RedePill
+ succeeded in 61ms:
+## e. Recursos novos a produzir
+
+| Recurso | Descrição | Formato |
+|---|---|---|
+| 5 clipes recodificados | "Abre e fecha" para tocar sem voltar quadro a quadro. Meta de 300 kB | MP4, 540 × 960 |
+| Prova de Ele em Cabelo | 1 clipe e 3 imagens com cerâmica tinta | MP4 e AVIF |
+| 15 imagens paradas | Fechada, fresta e aberta por mundo, em dois tamanhos | AVIF com JPG de reserva |
+| 5 símbolos de mundo | Pente, coração, lua, sol, estrada. Legíveis a 24 px | SVG |
+| Correção de arte | Cor de fundo dos clipes igual à do briefing. Sombra de Energia | Nos 5 clipes |
+
+## f. Riscos
+
+| Tipo | Risco | Cuidado |
+|---|---|---|
+| Regulação | Título virar promessa. "Peso · Em breve" sugerir caneta | Perguntas, não resultados. Aviso sem descrever o serviço |
+| Privacidade | A escolha do mundo é interesse em saúde. O plano diz: só no navegador até o consentimento | Fora do endereço, dos pedidos de mídia e da medição. Sem script de terceiro nas páginas com mundo. O evento `redepill:capsula-toggle` não pode ir para ferramenta de medição |
+| Desempenho | Recodificação não chegar a 300 kB. Engasgo em iPhone e Android simples | Testar um clipe antes. Plano B: só imagens no celular |
+| Acessibilidade | Branco e tinta reprovam no violeta do briefing (4,37 e 4,32:1). Branco reprova nos outros quatro (1,8 a 3,2:1) | Texto sempre sobre rótulo sólido |
+| Produção | Cerâmica tinta ficar com cara de luxo sobre âmbar | Decidir pela prova em Cabelo e por um teste em Energia |
+
+## g. Sugestões para o sistema de temas
+
+1. **Uma ação de escolha** para Topo, painéis e funil, com `data-mundo` e `data-linha` na raiz.
+2. **Uma ficha por mundo:** nome, nome curto, símbolo, cor, textos e situação. Hoje há "Sono", "Sono e mente" e "Sono e cabeça".
+3. **Só mundo disponível tematiza o site.** "Em breve" tem prévia local.
+4. **Papéis de cor fixos:** mundo = fundo e vidro; linha = sólido e detalhe. Cada mundo ganha cor cheia, versão escura para texto e névoa de 10%.
+5. **Orçamento de 3D:** vídeo só na porta de escolha. Assinatura de movimento em CSS, por cima de imagem, uma vez, desligável.
+
+Também: trocar de linha preserva o mundo. Voltar ao neutro limpa a escolha. Página própria por segmento (para o Google) fica fora desta proposta.
+
+## h. Perguntas para o Helio
+
+1. **Quem clica num anúncio de cabelo chega já no mundo Cabelo ou no neutro?** (ver divergência 1; pede opinião da advogada)
+2. **A cápsula de Ele pode ter a metade escura?** Aprova fazer a prova só em Cabelo?
+3. **"Em breve" pode pedir contato ("Avise-me")?** Ou fica só o aviso?
+
+## Divergências que sobraram
+
+| # | Tema | Fable | Astra | Situação |
+|---|---|---|---|---|
+| 1 | Chegada por anúncio | Já no mundo do anúncio, por código que não diz o nome, apagado do endereço. O plano já prevê anúncio "por dor" com UTM (plano, linha 33) | Sempre em neutro, na linha certa, a um toque da escolha. O código chega ao servidor antes do consentimento | **Aberta.** Vai para o Helio e a advogada |
+| 2 | Guardar a escolha | `sessionStorage`: vale só naquela aba e não vai ao servidor. Recarregar mantém o mundo | Só na memória. Recarregar volta ao neutro | **Aberta**, impacto pequeno |
+| 3 | "Avise-me" em "Em breve" | Perguntar ao Helio já. Mede a procura por Peso e Energia | Só aviso no lançamento. Contato fica para depois, com consentimento próprio | **Quase fechada:** os dois exigem a advogada. Difere o momento |
+| 4 | Vídeo fora da seção 2 | Depois do lançamento, reusar o mesmo arquivo no Fechamento e no Topo (com a imagem parada como primeira pintura) | Só reavaliar o Fechamento depois de medir o 4G. Topo fica em imagem | **Fechada para o lançamento**, aberta para depois |
+
+codex
+## 1. Aceita?
+
+Sim, com ressalvas. A proposta distingue espiar uma cápsula de escolher um cuidado, mas ainda deixa em aberto como proteger essa escolha antes do consentimento.
+
+## 2. O que ainda contesta
+
+- **Anúncios.** O consenso admite testar um código que abre o mundo anunciado. Defendo chegar à linha Ele ou Ela, direto na pergunta de escolha. Mesmo sem dizer “Cabelo”, o código chega ao servidor antes de ser apagado.
+- **Memória da escolha.** O consenso trata como pequena a diferença entre manter e limpar a escolha ao recarregar. Defendo voltar ao neutro antes do aceite. Em um aparelho compartilhado, reabrir a página pode expor o cuidado escolhido.
+- **“Avise-me”.** O consenso ainda leva a coleta de contato para decisão no lançamento. Defendo só o aviso com “Ver cuidados disponíveis”. Associar contato e interesse em saúde merece uma decisão própria depois.
+- **Tabela de divergências.** As quatro linhas descrevem minha posição corretamente. Minha ressalva é com o peso dado à persistência da escolha.
+
+## 3. Os 3 erros mais prováveis da proposta
+
+1. **“Em breve” parecer disponível no celular.** A regra das cinco faixas pede seta em todas, embora a regra de Energia e Peso mande retirá-la. Mostre um esboço de 390 px e pergunte, antes do toque, quais cuidados permitem começar uma avaliação hoje.
+2. **O vídeo perder a resposta ao gesto.** Um clipe que já contém abertura e fechamento pode dar um salto quando o cursor sai no meio. Teste só Cabelo em um aparelho simples, entrando e saindo em três pontos da abertura. A cápsula deve fechar do ponto em que estava.
+3. **A cerâmica escura dar aparência de luxo a Energia.** Uma prova verde pode funcionar em Cabelo e esconder o efeito de preto com dourado no painel âmbar. Antes de encomendar os demais clipes, mostre um quadro parado de Energia ao lado de Cabelo e peça que as pessoas descrevam a aparência dos dois.
+tokens used
+17.744
+## 1. Aceita?
+
+Sim, com ressalvas. A proposta distingue espiar uma cápsula de escolher um cuidado, mas ainda deixa em aberto como proteger essa escolha antes do consentimento.
+
+## 2. O que ainda contesta
+
+- **Anúncios.** O consenso admite testar um código que abre o mundo anunciado. Defendo chegar à linha Ele ou Ela, direto na pergunta de escolha. Mesmo sem dizer “Cabelo”, o código chega ao servidor antes de ser apagado.
+- **Memória da escolha.** O consenso trata como pequena a diferença entre manter e limpar a escolha ao recarregar. Defendo voltar ao neutro antes do aceite. Em um aparelho compartilhado, reabrir a página pode expor o cuidado escolhido.
+- **“Avise-me”.** O consenso ainda leva a coleta de contato para decisão no lançamento. Defendo só o aviso com “Ver cuidados disponíveis”. Associar contato e interesse em saúde merece uma decisão própria depois.
+- **Tabela de divergências.** As quatro linhas descrevem minha posição corretamente. Minha ressalva é com o peso dado à persistência da escolha.
+
+## 3. Os 3 erros mais prováveis da proposta
+
+1. **“Em breve” parecer disponível no celular.** A regra das cinco faixas pede seta em todas, embora a regra de Energia e Peso mande retirá-la. Mostre um esboço de 390 px e pergunte, antes do toque, quais cuidados permitem começar uma avaliação hoje.
+2. **O vídeo perder a resposta ao gesto.** Um clipe que já contém abertura e fechamento pode dar um salto quando o cursor sai no meio. Teste só Cabelo em um aparelho simples, entrando e saindo em três pontos da abertura. A cápsula deve fechar do ponto em que estava.
+3. **A cerâmica escura dar aparência de luxo a Energia.** Uma prova verde pode funcionar em Cabelo e esconder o efeito de preto com dourado no painel âmbar. Antes de encomendar os demais clipes, mostre um quadro parado de Energia ao lado de Cabelo e peça que as pessoas descrevam a aparência dos dois.

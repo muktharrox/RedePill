@@ -1,0 +1,529 @@
+OpenAI Codex v0.171.0-alpha.13.2
+--------
+workdir: C:\Projetos\RedePill
+model: gpt-6.2-astra
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: high
+reasoning summaries: none
+session id: 01a227e5-eabc-78c1-ac82-8fd9bbe57625
+--------
+user
+Você é o revisor Astra da SEÇÃO 6 · PREÇOS do conceito do site RedePill. Esta é a RODADA 3 (ratificação).
+Responda em português do Brasil. Não edite nem crie arquivos: só leia e responda.
+
+LEIA:
+- layout/site-conceito/revisao/secao-6/5-consenso.md (a proposta combinada, escrita pelo Fable depois do debate, com a tabela de divergências)
+Se precisar, consulte: layout/site-conceito/revisao/BRIEFING.md, layout/site-conceito/revisao/secao-6/4-astra-r2.md (a sua rodada 2) e layout/site-conceito/revisao/secao-6/3-fable-replica.md.
+
+RESPONDA, em até 40 linhas de markdown:
+1. ACEITA? Diga "aceito", "aceito com ressalvas" ou "não aceito", e por quê, em até 3 frases.
+2. O QUE AINDA CONTESTA. Lista numerada, até 5 itens. Para cada um: o trecho do consenso, a sua posição e o motivo. Diga também se alguma posição sua foi descrita de forma errada na tabela de divergências.
+3. OS 3 ERROS MAIS PROVÁVEIS DA PROPOSTA. O que tem mais chance de dar errado quando isso for construído ou publicado, e como reduzir cada risco.
+
+Frases curtas. Seja direto. Não repita o consenso.
+
+codex
+Vou ler o consenso e conferir se a tabela representa minha posição na rodada 2.
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding UTF8 -LiteralPath 'layout/site-conceito/revisao/secao-6/4-astra-r2.md'" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding UTF8 -LiteralPath 'layout/site-conceito/revisao/BRIEFING.md'" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding UTF8 -LiteralPath 'layout/site-conceito/revisao/secao-6/5-consenso.md'" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding UTF8 -LiteralPath 'layout/site-conceito/revisao/secao-6/3-fable-replica.md'" in C:\Projetos\RedePill
+ succeeded in 87ms:
+. : O arquivo C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 n�o pode ser carregado porque 
+a execu��o de scripts foi desabilitada neste sistema. Para obter mais informa��es, consulte about_Execution_Policies 
+em https://go.microsoft.com/fwlink/?LinkID=135170.
+No linha:1 caractere:3
++ . 'C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_pro ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ErrodeSeguran�a: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+## 1. Ponto a ponto
+
+**Divergências da seção 4 da réplica**
+
+| Tema | Posição do Astra após o debate |
+|---|---|
+| Mostrar o Anual | **Concordo com Fable. ABANDONO a chave da rodada 1.** Quando houver oferta anual, a pessoa deve conseguir comparar R$ 150 por mês com o compromisso de R$ 1.440 por ano antes de tocar em qualquer opção. |
+| Degraus de acrílico | **Discordo. DEFENDO retirar os degraus sob os preços.** A avaliação vem primeiro, mas Mensal e Anual são alternativas entre si. A linha 571 descreve a estrutura comercial. O briefing registra a aprovação de “Mundos em cápsula”, sem registrar aprovação específica da escada. [Compilado, §4.5](C:/Projetos/RedePill/docs/compilado-negocio.md:564) · [Briefing, §1](C:/Projetos/RedePill/layout/site-conceito/revisao/BRIEFING.md) |
+| Ele e Ela | **Concordo com B. ABANDONO a tarja como assinatura da linha.** A tipografia distingue Ele e Ela em vários pontos da página, inclusive quando a pessoa chega direto a Preços. |
+| Cápsula neutra | **Concordo em simplificar. ABANDONO os cinco motivos juntos.** A 56 px de largura, escolheria uma única paisagem sem segmento definido, com chão e horizonte sob o vidro. Só um brilho perde a pista visual de que aquilo é um terrário. |
+
+**Mudanças de posição da seção 5 da réplica**
+
+| Tema | Posição do Astra após o debate |
+|---|---|
+| Cápsula saltadora | **Concordo em parte. DEFENDO a peça parada no cabeçalho nas duas larguras.** A lateral do último degrau funciona no quadro, mas vincula o terrário ao Anual, justamente a oferta que pode sair do lançamento. [Quadro de conceito](C:/Projetos/RedePill/layout/site-conceito/escolhidas/06-precos.jpg) |
+| Mundos “Em breve” | **Concordo. DEFENDO “Ver cuidados disponíveis”.** A pessoa pode explorar o mundo e consultar os preços do atendimento já aberto, sem receber oferta de um cuidado futuro. |
+| Garantias | **Concordo. DEFENDO explicar cartão, Pix e avaliação separadamente.** Adoto a configuração por condição aprovada. Cada texto precisa dizer qual valor está em jogo e o que a pessoa verá no extrato. [Compilado, §§3.8 e 3.10](C:/Projetos/RedePill/docs/compilado-negocio.md:422) |
+
+## 2. Fatos conferidos
+
+| Item da seção 3 | Veredito e evidência |
+|---|---|
+| 1. Nove linhas de inclusos | **Certo.** São os mesmos três benefícios em três cartões. O plano pede uma tabela “rótulo”. Adoto uma só tabela para a assinatura, com “Inclui” e “Fica fora”. A avaliação merece descrição própria. [HTML, linhas 307–340](C:/Projetos/RedePill/layout/site-conceito/index.html:307) · [Plano, linha 58](C:/Projetos/RedePill/layout/plano/plano-final.md:58) |
+| 2. Aparência de gráfico | **Certo quanto às medidas.** Os blocos têm 56, 124 e 196 px no desktop e 36 px cada no celular. A leitura de que o Anual “custa mais” é uma interpretação plausível da imagem. Com usuários, **não verifiquei**. [CSS desktop](C:/Projetos/RedePill/layout/site-conceito/pagina.css:559) · [CSS celular](C:/Projetos/RedePill/layout/site-conceito/pagina.css:790) |
+| 3. Contraste dos cinco mundos | **Certos os arredondamentos.** Recalculei branco sobre verde **2,43:1**, turquesa **2,57:1**, coral **3,21:1**, violeta **4,37:1** e âmbar **1,75:1**, omitido pelo Fable. É errada a afirmação de que nenhuma cor serve para texto pequeno no violeta. Tinta `#101114` dá **4,32:1**, mas preto `#000000` dá **4,80:1**, acima de 4,5:1. [Cores do briefing](C:/Projetos/RedePill/layout/site-conceito/revisao/BRIEFING.md) |
+| 4. A candidata A dobra a produção 3D | **Errado como certeza.** Conferi os cinco MP4. Dez versões finais seriam necessárias **se** a cor da cerâmica estivesse gravada em dois clipes por mundo. Isso não demonstra o dobro do trabalho de produção. [Acervo e técnica da seção 2](C:/Projetos/RedePill/layout/site-conceito/COORDENACAO-3D.md) |
+
+| Item da seção 3 | Veredito e evidência |
+|---|---|
+| 5. Três garantias prontas para publicar | **Errado tratá-las como prontas.** O compilado recomenda mensal sem fidelidade e aviso por WhatsApp três dias antes de cada **renovação**. A pergunta jurídica 20 deixa aberta a aplicação dos sete dias após a consulta. A entrega dos avisos, **não verifiquei**. [Renovação](C:/Projetos/RedePill/docs/compilado-negocio.md:423) · [Cancelamento](C:/Projetos/RedePill/docs/compilado-negocio.md:441) · [Pergunta 20](C:/Projetos/RedePill/docs/compilado-negocio.md:1008) |
+| 6. Altura no celular | **Certo para o palco, errado para a seção inteira.** Conferi as dimensões dos PNGs de Ele e Ela. O palco mede **358 × 1.558 px** e a prancha inteira **390 × 2.956 px**. Os 900 px são uma meta proposta. [Palco](C:/Projetos/RedePill/layout/site-conceito/logs/ver/palco-6-390-ele.png) · [Prancha](C:/Projetos/RedePill/layout/site-conceito/logs/ver/prancha-6-390-ele.png) |
+| 7. Preço sem contagem animada | **Certo.** As cifras já estão escritas no HTML. A interação da seção move a cápsula e os cartões. Defendo manter os valores legíveis desde o primeiro instante. [HTML](C:/Projetos/RedePill/layout/site-conceito/index.html:305) · [JavaScript](C:/Projetos/RedePill/layout/site-conceito/pagina.js:430) |
+
+**Outras correções de fato**
+
+1. **Inclinação e orientação.** No cálculo do cursor, o intervalo de −0,5 a +0,5 produz até **5° por lado em Y e 4° em X**. Os 10° são o percurso completo em Y. A cápsula de aproximadamente **28 × 64 px** aparece **em pé** após a rotação. [JavaScript, linhas 453–456](C:/Projetos/RedePill/layout/site-conceito/pagina.js:453) · [CSS da cápsula](C:/Projetos/RedePill/layout/site-conceito/pagina.css:585) · [Captura desktop](C:/Projetos/RedePill/layout/site-conceito/logs/ver/palco-6-1440-ele.png)
+2. **Cobrança e devolução podem coexistir.** A reserva no cartão pode ser liberada antes do débito. Já um Pix pago pode exigir devolução. O problema real das garantias atuais é omitir **meio, valor e momento**. [Texto da página](C:/Projetos/RedePill/layout/site-conceito/index.html:347) · [Fluxos propostos](C:/Projetos/RedePill/docs/compilado-negocio.md:422)
+3. **Exame de laboratório.** O compilado menciona **pedidos de exame**. Isso não basta para publicar que toda realização de exame fica por conta do paciente. Os quatro itens de cobertura ainda estão pendentes. [Compilado, linha 561](C:/Projetos/RedePill/docs/compilado-negocio.md:561) · [Plano, linha 89](C:/Projetos/RedePill/layout/plano/plano-final.md:89)
+
+## 3. Posição final nas seis questões
+
+| Questão | Decisão |
+|---|---|
+| **1. Dois itens ou três no lançamento?** | **Dois.** Primeira avaliação de **R$ 79** e acompanhamento de **R$ 150 por mês**, valores provisórios. Um botão, **“Começar minha avaliação”**. O conceito de teste conserva o Anual do briefing. Sua publicação depende de preço, abatimento, renovação e saída aprovados. [Compilado, linha 424](C:/Projetos/RedePill/docs/compilado-negocio.md:424) |
+| **2. Como mostrar o Anual?** | **Dois cartões de seleção sempre visíveis**, sob “Acompanhamento”, com Mensal marcado de início. **1440 px:** cartões de 336 px lado a lado, intervalo de 16 px. **390 px:** cartões de 326 px empilhados, intervalo de 12 px, área inteira selecionável e altura livre para o texto. Escrever no próprio cartão **“R$ 1.440 por ano em 12 parcelas de R$ 120”**. |
+| **3. Os degraus ficam?** | **Saem.** Com duas ofertas ou três, os títulos “Primeira avaliação” e “Depois, acompanhamento” explicam a ordem. **1440 px:** 32 px entre etapas e base acrílica de 8 px só sob o terrário. **390 px:** 24 px entre etapas e base de 4 px. Nenhuma opção de assinatura ganha altura por custar mais ou durar mais. |
+| **4. Onde fica a cápsula?** | **No cabeçalho.** Ela identifica o mundo de toda a oferta. **1440 px:** peça de 96 × 162 px à direita do título, com 24 px de separação. **390 px:** peça de 56 × 96 px ao lado do título, com 12 px de intervalo. O subtítulo ocupa toda a largura abaixo. A imagem tem espaço reservado e fica fora da área dos botões. |
+
+| Questão | Decisão |
+|---|---|
+| **5. Ele e Ela no site todo?** | **B, tipografia dos títulos.** **Presença:** a tarja muda um canto do cabeçalho. A Archivo estreita, em caixa alta e peso 800 para Ele, e larga, em peso 700 com uma palavra em itálico para Ela, distingue a linha ao longo da página. **Cor:** a tarja propunha duas cores por linha, quatro no sistema. Retiro os dois pares e deixo a cor do mundo no detalhe. **Nome:** a pendência da linha 91 é a marca **RedePill**. Os rótulos “Ele” e “Ela” podem seguir escritos no seletor, com o mesmo tratamento neutro. Em Preços, cifras e condições usam o mesmo desenho nas duas linhas para facilitar a comparação. [Tipografia prevista](C:/Projetos/RedePill/layout/plano/plano-final.md:53) · [Pendência do nome](C:/Projetos/RedePill/layout/plano/plano-final.md:91) |
+| **6. O mundo “Em breve” volta ao neutro?** | **Preservar o mundo e delimitar a oferta.** Mostrar “Peso · Em breve” ou “Energia e hormônios · Em breve” no cabeçalho. A tabela recebe o título **“Preços dos cuidados disponíveis”** e identifica Cabelo, Vida sexual e Sono e mente. O botão **“Ver cuidados disponíveis”** leva à escolha de um cuidado aberto. |
+
+## 4. O que faltou nas duas revisões
+
+1. **O que autoriza a mensalidade.** Antes do botão de R$ 79, dizer se a aprovação médica inicia a assinatura automaticamente ou se a pessoa confirma em outro passo. Essa decisão muda o significado de “Começar minha avaliação”.
+2. **Como o Pix renova.** Se cada mês exigir um novo pagamento manual, explicar isso junto à periodicidade. O plano ainda pede confirmação de Pix Automático na conta. [Plano, linha 92](C:/Projetos/RedePill/layout/plano/plano-final.md:92)
+3. **O que acontece se o médico faltar.** É um caso diferente de avaliação sem indicação clínica. O compilado propõe reembolso também por falta ou atraso do médico. A regra aprovada merece uma resposta curta junto às condições da avaliação. [Compilado, linha 455](C:/Projetos/RedePill/docs/compilado-negocio.md:455)
+
+ succeeded in 72ms:
+. : O arquivo C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 n�o pode ser carregado porque 
+a execu��o de scripts foi desabilitada neste sistema. Para obter mais informa��es, consulte about_Execution_Policies 
+em https://go.microsoft.com/fwlink/?LinkID=135170.
+No linha:1 caractere:3
++ . 'C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_pro ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ErrodeSeguran�a: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+# Briefing da revisão por seção · RedePill, conceito do site
+
+Este arquivo é lido por três tipos de leitor: o subagente Fable da seção, o Astra 6.2 (Codex) e o Gemini (Carbon e Neon).
+Tudo o que você precisa saber está aqui ou nos arquivos listados.
+
+## 1. O que o Helio pediu (29/11/2026)
+
+O Helio é o dono do projeto. Ele aprovou o conceito "Mundos em cápsula" e gostou muito das cápsulas 3D da seção 2.
+Agora quer revisar o site inteiro, seção por seção, para melhorar. Palavras dele:
+
+> "Um conceito que seria interessante seria quando o usuário escolher por exemplo Cabelo o site fica todo na pegada do estilo, conceito, cores, animações, segmentos do cabelo e os outros da mesma forma, com uma única diferença marcante o ELE e ELA."
+
+O pedido tem duas partes:
+1. **Revisão:** o que pode melhorar em cada seção (visual, UX/UI, movimento, 3D, texto, celular, acessibilidade).
+2. **Proposta nova, "site temático por segmento":** quando a pessoa escolhe um segmento, o site inteiro assume o mundo daquele segmento. Ele e Ela passam a ser **uma única diferença marcante**, não mais uma troca completa de paleta.
+
+"Segmento" aqui é o mesmo que tratamento ou pilar: Cabelo, Vida sexual, Sono e mente, Energia e hormônios, Peso.
+
+## 2. O que existe hoje
+
+- **RedePill** (nome provisório): assinatura brasileira de telemedicina. Linhas Ele e Ela. Cinco segmentos.
+- **Direção de arte "Mundos em cápsula":** cada segmento é um mundo em miniatura dentro de uma cápsula-terrário (metade de cerâmica branca, metade de vidro, anel de metal na emenda). A cápsula mostra o que a pessoa quer de volta, nunca remédio.
+- **Página de conceito e aprovação:** `layout/site-conceito/index.html`. Cada uma das 8 seções tem um quadro de conceito (imagem do Gemini Neon) e um palco "Ao vivo" com a interação funcionando.
+- **Seção 2 em 3D de estúdio:** outro agente (Antigravity) trocou as cápsulas da seção 2 por vídeos 3D fotorrealistas que abrem e fecham. Leia `layout/site-conceito/COORDENACAO-3D.md`. O Helio citou essa seção como exemplo do nível que ele quer.
+
+| Segmento | Mundo dentro da cápsula | Cor do mundo | Situação |
+|---|---|---|---|
+| Cabelo | Campo de capim alto ao vento, pente como ponte | Verde `#2DBE60` | Disponível |
+| Vida sexual | Coração de vidro que pulsa com luz | Coral `#FF4D6D` | Disponível |
+| Sono e mente | Céu noturno, lua crescente e nuvens | Violeta `#7A5CFF` | Disponível |
+| Energia e hormônios | Nascer do sol sobre morros pequenos | Âmbar `#FFB703` | Em breve |
+| Peso | Fita métrica que vira estrada entre colinas | Turquesa `#12B5A6` | Em breve |
+
+Paleta atual das linhas: Ele azul elétrico `#2340FF` com lima `#C8F031` e tinta `#101114`. Ela ameixa `#4B1D6B` com tangerina `#FF8A3D` e creme `#FFF4E8`. Comum: branco, névoa `#F2F4F7`.
+
+As 8 seções: 1 Topo · 2 Tratamentos · 3 Como funciona · 4 IA e médico · 5 Ele e Ela · 6 Preços · 7 Confiança · 8 Fechamento.
+
+## 3. Rascunho do sistema de temas (hipótese do orquestrador, para ser criticada)
+
+Dois eixos independentes:
+
+- **Mundo** (`data-mundo`): `neutro`, `cabelo`, `vida`, `sono`, `energia`, `peso`.
+- **Linha** (`data-linha`): `ele`, `ela`.
+
+Quando a pessoa escolhe um segmento (atalho do Topo, cartão de Tratamentos, ou chegada por anúncio), o site inteiro entra naquele mundo. O mundo decide cinco coisas:
+
+1. **Cor:** a cor do mundo assume o papel de cor principal nas seções de desejo (topo, tratamentos, chamada final). As seções de confiança (médico, preço, sigilo, rodapé) continuam brancas, com a cor do mundo só em detalhe.
+2. **Peça 3D:** a peça 3D de cada seção ganha os elementos do mundo. Exemplo em Cabelo: capim, pente, vento.
+3. **Movimento:** cada mundo tem uma assinatura de movimento. Cabelo: ondulação de vento. Vida sexual: pulso. Sono e mente: deriva lenta, como respiração. Energia e hormônios: subida, como nascer do sol. Peso: percurso constante, como estrada.
+4. **Texto:** título, dores, exemplos dos passos e dúvidas daquele segmento, dentro das travas da seção 5.
+5. **Persistência:** a escolha vale para a página toda e segue para o funil (ela já responde "O que você quer resolver primeiro?").
+
+Estado `neutro`: ninguém escolheu ainda. Usa as cores da marca e mostra os cinco mundos.
+
+**Ele e Ela, a diferença única.** O Helio quer uma só diferença marcante entre as linhas. Qual? Candidatas:
+- **A.** A metade opaca da cápsula e o par de destaque da interface (Ele: tinta com lima. Ela: creme com tangerina). O mundo mantém a própria cor.
+- **B.** A tipografia (Ele: Archivo estreita, caixa alta, peso 800. Ela: Archivo larga, peso 700, com uma palavra em itálico serifado).
+- **C.** Só foto e texto. Nada muda no visual da interface.
+- **D.** Outra, se você tiver uma melhor.
+
+Cada revisão deve recomendar **uma** candidata para o site todo e mostrar como ela aparece na sua seção.
+
+Pontos em aberto que toda revisão deve considerar:
+- Quem manda na cor principal quando mundo e linha disputam (hoje a linha troca a paleta inteira).
+- Contraste AA do texto sobre as cinco cores de mundo. Âmbar e lima pedem texto em tinta.
+- O mundo não pode ser comunicado só por cor (daltonismo): precisa de nome, ícone ou forma.
+- O que o site temático faz com os segmentos "Em breve" (Energia e hormônios, Peso).
+- Privacidade: o plano diz que pixel de anúncio nunca recebe sintoma nem pilar. Um endereço como `/ele/cabelo` expõe o segmento. Como tematizar sem vazar?
+- Desempenho no 4G: LCP até 2,5 s e pouco JavaScript. Cinco mundos com vídeo 3D não podem carregar de uma vez.
+- Movimento reduzido, teclado, leitor de tela e celular de 390 px.
+- Como a pessoa troca de mundo ou volta ao neutro sem se perder.
+
+## 4. Arquivos para ler
+
+Caminhos a partir da raiz do repositório `C:\Projetos\RedePill`. Troque `N` pelo número da sua seção e `ID` pelo identificador (exemplo: `03-como-funciona`).
+
+| Arquivo | O que é |
+|---|---|
+| `layout/site-conceito/revisao/BRIEFING.md` | Este briefing |
+| `layout/site-conceito/escolhidas/ID.jpg` | Quadro de conceito da seção |
+| `layout/site-conceito/prompts/ID.txt` | Prompt que gerou o quadro (mostra a intenção) |
+| `layout/site-conceito/estilo.txt` | Bloco de estilo comum |
+| `layout/site-conceito/logs/ver/prancha-N-1440-ele.png` e `prancha-N-1440-ela.png` | Captura da seção inteira na página, em Ele e em Ela |
+| `layout/site-conceito/logs/ver/palco-N-1440-ele.png`, `palco-N-1440-ela.png`, `palco-N-390-ele.png` | Captura do palco ao vivo, desktop e celular |
+| `layout/site-conceito/index.html` | Página. Cada seção é `<section class="prancha" id="sN">` |
+| `layout/site-conceito/pagina.css` e `pagina.js` | Estilo e interação. Busque pelos seletores da sua seção em vez de ler tudo |
+| `layout/site-conceito/COORDENACAO-3D.md` | Como a seção 2 virou 3D de estúdio |
+| `layout/site-conceito/escolhidas/r-cabelo.jpg`, `r-vida-sexual.jpg`, `r-sono.jpg`, `r-energia.jpg`, `r-peso.jpg` | As cinco cápsulas-mundo isoladas |
+| `layout/plano/plano-final.md` | Funil, linhas Ele e Ela, direção visual, pendências |
+| `docs/compilado-negocio.md` | Negócio e regulação. Leia 2.3, 4.5, 5.2, 5.3 e 7.3 a 7.6 (use busca pelos títulos, o arquivo tem 1.492 linhas) |
+
+## 5. Travas (valem para qualquer proposta)
+
+- Sem nome, caixa, frasco, caneta ou seringa de remédio (RDC Anvisa 96/2008).
+- Sem corpo sem camisa, músculo ou antes e depois (Res. CFM 2.333/2023).
+- Sem promessa de resultado e sem "consulta grátis" (Res. CFM 2.336/2023).
+- "Consulta online com médico", sem prometer vídeo ou chat.
+- Rosto de médico só como silhueta cinza (na versão final, só foto real).
+- Preços provisórios: Avaliação R$ 79, Mensal R$ 150, Anual 12x R$ 120.
+- Nada de depoimento inventado. Nada de "como você vai ficar".
+- Visual colorido e acessível. Nada de luxo, preto com dourado, serifa editorial como base, bege de laboratório.
+
+## 6. Regras de trabalho
+
+- **Só leitura** em tudo o que já existe. Não edite `index.html`, `pagina.css`, `pagina.js`, `capsulas-3d.*`, `midia/`, prompts ou imagens. Outro agente está trabalhando nesses arquivos.
+- Escreva **somente** dentro de `layout/site-conceito/revisao/secao-N/`.
+- Não gere imagem nem vídeo nesta rodada. Liste o que precisaria ser produzido.
+- Não use ferramenta paga (Higgsfield, Kling). Não faça commit. Não apague nada.
+- Não abra arquivos de credencial (`~/.codex/auth.json`, `~/.gemini/oauth_creds.json`, `~/.gemini/google_accounts.json`).
+
+## 7. O que cada revisão responde
+
+a. **Crítica da seção atual** (quadro de conceito e palco ao vivo): o que funciona e deve ficar, e os problemas em ordem de impacto. Cada problema com evidência (arquivo, linha ou captura) e correção.
+b. **A seção nos mundos:** como ela fica em `neutro` e em cada um dos 5 mundos. Cor e fundo, peça 3D, movimento, título e texto de apoio.
+c. **Ele e Ela:** qual candidata (A, B, C ou D) para o site todo, e como aparece nesta seção.
+d. **Interação:** o passo a passo do movimento, incluindo celular, teclado e movimento reduzido.
+e. **Recursos novos a produzir:** imagens ou vídeos, com descrição curta de cada um.
+f. **Riscos:** regulação, privacidade, desempenho, acessibilidade.
+g. **Sugestões para o sistema de temas** (seção 3 deste briefing): o que mudar na regra geral.
+h. **Até 3 perguntas para o Helio**, só as que travam decisão.
+
+Seja específico. "Melhorar a hierarquia" não serve. "O título compete com a cápsula: reduzir de 96 para 72 px e subir a cápsula 40 px" serve.
+
+## 8. Como escrever
+
+- Português do Brasil, frases curtas, palavras do dia a dia. O Helio tem TDAH: ele lê tabelas e listas numeradas, não parágrafos longos.
+- Termo técnico, se inevitável, vem explicado em poucas palavras na primeira vez.
+- Listas com no máximo 5 itens por grupo. Se houver mais, agrupe.
+- Afirmação sobre a página atual precisa de evidência. Se você não verificou, diga "não verifiquei".
+
+
+ succeeded in 63ms:
+. : O arquivo C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 n�o pode ser carregado porque 
+a execu��o de scripts foi desabilitada neste sistema. Para obter mais informa��es, consulte about_Execution_Policies 
+em https://go.microsoft.com/fwlink/?LinkID=135170.
+No linha:1 caractere:3
++ . 'C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_pro ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ErrodeSeguran�a: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+# Seção 6 · Preços: réplica do Fable à rodada 1 do Astra
+
+Li `2-astra-r1.md` depois de gravar `1-fable-revisao.md`. As duas revisões são independentes.
+
+## 1. Onde concordamos (sem debate)
+
+| Tema | Posição comum |
+|---|---|
+| Avaliação não é um plano | É a entrada. Fica separada da assinatura, com conteúdo próprio (questionário, análise de exames, consulta online com médico). |
+| Um botão só | "Começar minha avaliação". Os três "Começar" de hoje levam ao mesmo lugar (`pagina.js:531`). |
+| Mensal é o padrão | O Anual não pode ser o destaque inicial (`pagina.js:425`; compilado, linha 424). |
+| Anual com total | "R$ 1.440 em 12 parcelas de R$ 120", com regra de renovação e de saída. |
+| Conta do primeiro mês | "R$ 79 na avaliação, R$ 71 na 1ª mensalidade", se o abatimento integral for aprovado. |
+| Garantias | Hoje são promessas sem aprovação. Só publicar o que os sócios e a advogada aprovarem. Há conflito entre "1 clique" e "2 toques" (`plano-final.md:41`). |
+| Preço e mundo | O preço e a cobertura não mudam com o mundo. Título e fundo branco iguais nas seis versões. |
+| Texto sobre cor de mundo | Não. Valores e textos em tinta `#101114` sobre branco. Os dois calculamos o violeta: reprova com branco e com tinta. |
+| Movimento do mundo | Um gesto só, curto, sem repetição. |
+| Privacidade | Mundo fora do endereço, dos parâmetros de campanha e dos eventos de pixel. |
+| Recursos | Cápsulas recortadas para fundo branco. Nenhum vídeo novo nesta seção. |
+| Sem inclinação | Tirar a inclinação do cartão com o cursor. |
+
+## 2. O que o Astra viu e eu não
+
+1. **A inclinação continua com movimento reduzido.** O `pointermove` (`pagina.js:451-457`) não consulta `semMov()`. Conferi: é verdade. O cartão inclina mesmo com "Pausar movimento". Entra na lista de problemas.
+2. **Reserva no cartão, devolução de Pix e os R$ 79 são três situações diferentes** no extrato. A seção precisa explicar cada uma, e não só dizer "cobrança só depois".
+3. **Curiosidade não é escolha.** Abrir uma cápsula para olhar não deve trocar o tema do site. Vale para o sistema todo.
+4. **"Trocar cuidado" e "Ver todos"** como as duas saídas do mundo.
+5. **Oferta como terceiro eixo.** Mundo, linha e catálogo comercial separados. "Uma troca visual nunca recalcula o preço."
+6. **Gravação de sessão** também vaza o mundo, não só o pixel.
+7. **"Em breve" não pode ganhar preço.** Minha frase "O plano será este" promete preço para um serviço que não existe. Retiro.
+8. **Provisório junto da cifra**, e não só no rodapé.
+
+## 3. O que eu vi e o Astra não
+
+1. **A lista de inclusos repete 9 linhas** e o plano final pedia uma "tabela rótulo" (`plano-final.md:58`). O Astra pede uma tabela de conteúdo, mas não diz que ela aparece uma vez só, com a coluna "Fica fora".
+2. **Os degraus de hoje parecem gráfico de barras** em que o Anual "custa mais" (56, 124 e 196 px em `pagina.css:559-561`).
+3. **Contraste dos cinco mundos**, não só do violeta: branco sobre verde 2,4:1, turquesa 2,6:1, coral 3,2:1.
+4. **A candidata A dobra a produção 3D** (10 vídeos na seção 2 em vez de 5).
+5. **Garantias de reserva** que não dependem de parecer: 7 dias para desistir, aviso 3 dias antes de cada cobrança, mensal sem fidelidade.
+6. **Altura no celular:** 1.558 px hoje. Meta de 900 px.
+7. **Preço não conta até o valor.** Número de preço nunca anima.
+
+## 4. Onde discordo, e por quê
+
+| Tema | Astra | Fable | Meu motivo |
+|---|---|---|---|
+| Mostrar o Anual | Chave de duas opções que troca o preço no mesmo lugar. Um preço some quando o outro aparece. | Dois cartões de marcar, os dois preços sempre à vista. | "Sem surpresa" pede comparar sem clicar. Funciona sem JavaScript. A chave esconde justo o número que a pessoa quer comparar. |
+| Degraus de acrílico | Saem. Sobra uma base de 8 px sob o terrário. | Ficam, mais baixos (36, 72 e 108 px), como caminho: entrada, mês a mês, ano. | O degrau é a ideia aprovada da seção e o compilado fala em "escada de três degraus" (linha 571). Mostra ordem: primeiro a avaliação. Dois blocos alinhados viram tabela comum. |
+| Ele e Ela | D: tarja escrita "RedePill Ele" (tinta e lima) e "RedePill Ela" (creme e ameixa). | B: tipografia. | A tarja é um rótulo, não uma diferença marcante: o site não muda de cara. Ela traz de volta quatro cores de linha ao lado da cor do mundo. E apoia a diferença no nome "RedePill Ela", que o plano final manda rever (`plano-final.md:91`). O nome da linha escrito é obrigatório em qualquer candidata, por acessibilidade. |
+| Cápsula neutra | Um terrário com os cinco motivos. | Vidro com luz, sem mundo. | Cinco motivos em 56 px viram ruído. O próprio Astra pede para testar. |
+
+## 5. Onde mudo de posição
+
+| Tema | Antes | Agora | Motivo |
+|---|---|---|---|
+| Cápsula saltadora | Salto no desktop, com a cápsula a 64 × 108 px e o cartão a 76% do degrau. | **Sem salto.** Cápsula parada, 96 × 162 px, no último degrau (como no quadro). No celular, 56 × 96 px ao lado do título. | O Astra tem razão: com um botão só, o salto não confirma nada. E encolher o cartão para caber a cápsula piora o preço. Mantenho a cápsula no degrau, e não no cabeçalho, para ficar fiel ao quadro. |
+| "Em breve" | Botão "Avisar quando abrir" e frase "O plano será este". | Botão "Ver cuidados disponíveis". Sem preço atribuído ao mundo fechado. | Lista de espera por segmento é dado de saúde: pede consentimento. Preço prometido para serviço futuro é risco. |
+| Garantias | Config com estado. | Config com estado **e** explicação separada de reserva no cartão, Pix e destino dos R$ 79. | Ponto 2 do Astra. |
+
+## 6. Questões que ainda pedem decisão
+
+1. **Lançamento com dois itens ou três?** Avaliação + Mensal (como o Astra e o compilado sugerem) ou os três valores do briefing? Os dois achamos que é decisão do Helio. O desenho precisa servir aos dois casos.
+2. **Com o Anual: chave que troca o preço ou dois cartões visíveis?**
+3. **Degraus de acrílico ficam ou saem?** Se o lançamento tiver só dois itens, dois degraus ainda contam a história?
+4. **Cápsula no último degrau (quadro) ou no cabeçalho (Astra)?**
+5. **Ele e Ela: B (tipografia) ou D (tarja escrita)?** Existe uma forma de somar as duas sem virar "duas diferenças"?
+6. **Mundo "Em breve" nesta seção:** mostrar a tabela com o título "Preços dos cuidados disponíveis" (Astra) ou voltar a seção ao neutro?
+
+
+ succeeded in 80ms:
+. : O arquivo C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 n�o pode ser carregado porque 
+a execu��o de scripts foi desabilitada neste sistema. Para obter mais informa��es, consulte about_Execution_Policies 
+em https://go.microsoft.com/fwlink/?LinkID=135170.
+No linha:1 caractere:3
++ . 'C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_pro ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ErrodeSeguran�a: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+# Seção 6 · Preços: consenso Fable e Astra (depois de 2 rodadas)
+
+Base: `1-fable-revisao.md`, `2-astra-r1.md`, `3-fable-replica.md`, `4-astra-r2.md`.
+O que está marcado **(pendente)** depende dos sócios ou da advogada. As divergências que sobraram estão no fim. Dois pontos da proposta (degraus e lugar da cápsula) são uma síntese nova do Fable, que o Astra ainda não ratificou.
+
+## Correções de fato aceitas no debate
+
+| Quem errou | Erro | Correto |
+|---|---|---|
+| Fable | "Inclina até 10 graus" | Até 5 graus para cada lado no eixo Y e 4 no X (`pagina.js:453-456`) |
+| Fable | "Cápsula deitada" | Ela aparece em pé, com cerca de 28 × 64 px (`pagina.css:585`) |
+| Fable | "O violeta não aceita texto de nenhuma cor" | Tinta `#101114` dá 4,32:1 e reprova. Preto puro `#000000` dá 4,80:1 e passa. Como o site usa tinta, a regra prática não muda |
+| Fable | "Candidata A dobra a produção 3D" | É risco, não certeza. Depende de a cor da cerâmica estar gravada no vídeo |
+| Fable | "Cobrança só depois e devolução se anulam" | Podem coexistir: reserva no cartão é liberada, Pix pago é devolvido. O problema é não dizer meio, valor e momento |
+| Fable | "Exame de laboratório fica fora" | Não está decidido. O compilado só fala em "pedidos de exame" |
+| Fable | "Três garantias de reserva prontas" | Também pedem validação (os 7 dias depois da consulta estão na pergunta 20 da advogada) |
+| Fable | "A seção mede 1.558 px no celular" | Esse é o palco. A prancha inteira mede 2.956 px |
+| Astra | Chave que troca o preço no lugar | Abandonada: os dois preços ficam sempre visíveis |
+| Astra | Tarja escrita como diferença de Ele e Ela (D) | Abandonada: voto em B |
+| Astra | Cápsula neutra com cinco motivos | Abandonada: uma paisagem só, sem segmento |
+
+## a. Crítica da seção atual
+
+**Fica:** título "Preço claro, sem surpresa"; frase "A mensalidade paga o médico. O remédio é à parte."; fundo branco; preço grande em tinta; "Receita digital, se indicada"; o terrário ao lado da oferta, como no quadro.
+
+| # | Problema | Evidência | Correção |
+|---|---|---|---|
+| 1 | Três "planos" lado a lado, mas é um caminho: avaliação primeiro, assinatura depois. Três botões iguais. | `index.html:312, 326, 341`; `pagina.js:531` | Duas etapas com título: "Primeira avaliação" e "Depois, acompanhamento". Um botão: "Começar minha avaliação". |
+| 2 | As garantias aparecem como promessa firmada. Faltam meio, valor e momento. "1 clique" contradiz "2 toques". | `index.html:347-351`; `plano-final.md:24, 41, 90` | Condições vêm de configuração. Só aparecem as aprovadas. Cada uma diz o valor em jogo e o que a pessoa vê no extrato (cartão, Pix, os R$ 79). |
+| 3 | O Anual é o destaque e o foco inicial. O compilado pede mensal na primeira versão. | `index.html:331`; `pagina.js:425`; compilado, linha 424 | Lançamento com avaliação e mensal. Anual só como teste, com Mensal marcado. |
+| 4 | "12x R$ 120 por mês" sem total nem regra de saída. | `index.html:334-335` | "R$ 1.440 por ano em 12 parcelas de R$ 120" e "R$ 360 a menos que 12 mensalidades", com renovação e saída escritas. |
+| 5 | Lista de inclusos repetida 3 vezes e errada na avaliação. Falta a tabela "rótulo". | `index.html:307-340`; `plano-final.md:58, 89` | Avaliação com descrição própria. Uma tabela só para a assinatura: "Inclui" e "Fica fora". |
+| 6 | Cápsula de 28 × 64 px: não se vê o mundo, lembra comprimido. No celular cai sobre os cartões. | `pagina.css:585`; `palco-6-390-ele.png` | Imagem real do mundo, parada, 96 × 162 px (desktop) e 56 × 96 px (celular). Sem salto. |
+| 7 | Degraus de 56, 124 e 196 px parecem gráfico em que o Anual custa mais (leitura plausível, não testada com usuários). | `pagina.css:559-561` | Nenhuma opção de assinatura ganha altura. Ver "Estrutura". |
+| 8 | Inclinação do cartão, que continua com movimento reduzido. | `pagina.js:451-457` | Tirar a inclinação. |
+| 9 | Leitor de tela: título em `<p>`, botões com o mesmo nome, "12x" sem texto falado. | `index.html:298, 312, 334` | Título de nível correto. Texto oculto com o total. |
+
+## Estrutura proposta
+
+1. **Cabeçalho.** Título, frase de apoio e uma linha com o nome do mundo.
+2. **Etapa 1 · Primeira avaliação.** "R$ 79" (provisório, escrito junto da cifra). "Questionário, análise dos exames que você já tem e consulta online com médico." Se aprovado: "Valor abatido na 1ª mensalidade."
+3. **Etapa 2 · Depois, acompanhamento.**
+   - Lançamento: um cartão, "R$ 150 por mês", "sem fidelidade" **(pendente)**.
+   - Teste com Anual: dois cartões de marcar, sempre visíveis, Mensal marcado. Desktop: 336 px cada, 16 px entre eles. Celular: 326 px, empilhados, 12 px entre eles, área inteira tocável.
+4. **Rótulo, uma vez só.** "A mensalidade inclui" (4 itens, **pendente**) e "Fica fora" (remédio: você escolhe a farmácia; os outros itens são **pendentes**).
+5. **A conta.** "Hoje: R$ 79 · 1ª mensalidade: R$ 71 · Depois: R$ 150 por mês" **(pendente: abatimento integral)**.
+6. **Botão único** e, abaixo, as condições aprovadas.
+
+**Degraus (síntese do Fable, a ratificar):** dois degraus para duas etapas. Degrau baixo (40 px) sob a avaliação. Degrau alto (88 px) e largo sob o acompanhamento, com Mensal e Anual na mesma altura. No celular, uma base de acrílico de 8 px sob cada etapa.
+
+## b. A seção nos mundos
+
+Regra comum: **preço, cobertura, título e condições não mudam com o mundo.** Fundo `#FFFFFF`, texto e cifras em `#101114`. A cor do mundo entra no interior da cápsula, no acrílico, nos ícones de visto e num filete de 3 px junto ao nome do mundo. Nenhum texto sobre cor de mundo (branco reprova em todas: âmbar 1,75, verde 2,43, turquesa 2,57, coral 3,21, violeta 4,37).
+
+| Mundo | Cor do detalhe | Peça 3D | Movimento (uma vez, até 600 ms) | Linha de apoio abaixo do título |
+|---|---|---|---|---|
+| Neutro | Cor da linha (em aberto, ver divergências) | Terrário com uma paisagem sem segmento: chão e horizonte | Parado | "Veja quanto custa a primeira avaliação e quanto custa continuar." |
+| Cabelo | `#2DBE60` | Capim e pente | Uma ondulação do capim | "Você pode começar por Cabelo. A mensalidade também cobre os demais cuidados disponíveis." **(pendente: cobertura)** |
+| Vida sexual | `#FF4D6D` | Coração de vidro | Um pulso suave de luz | "Você pode começar por Vida sexual. O acompanhamento tem o mesmo preço." |
+| Sono e mente | `#7A5CFF` | Lua e nuvens | Uma nuvem desliza 4 px | "Você pode começar por Sono e mente. O acompanhamento tem o mesmo preço." |
+| Energia e hormônios | `#FFB703` | Sol entre morros | A luz sobe uma vez | "Energia e hormônios · Em breve." Tabela com o título "Preços dos cuidados disponíveis". Botão "Ver cuidados disponíveis". |
+| Peso | `#12B5A6` | Fita-estrada | Um reflexo percorre a curva | "Peso · Em breve." Mesmo tratamento de Energia. |
+
+O movimento acontece só depois de a pessoa escolher o mundo, nunca em repetição. As cifras nunca animam.
+
+## c. Ele e Ela
+
+**Voto dos dois: B, tipografia dos títulos, para o site todo.** Foto e texto mudam por serem conteúdo. O nome da linha segue escrito no seletor, por acessibilidade.
+
+| Item nesta seção | Ele | Ela |
+|---|---|---|
+| Título | "PREÇO CLARO, SEM SURPRESA": Archivo estreita, caixa alta, peso 800 | "Preço claro, sem *surpresa*": Archivo larga, peso 700, uma palavra em itálico serifado |
+| Texto base | 16 px | 18 px (`plano-final.md:54`) |
+| Cifras e condições | Mesmo desenho nas duas linhas, para comparar | Mesmo desenho |
+| Cor, cápsula, estrutura | Iguais | Iguais |
+
+## d. Interação
+
+1. **Chegada.** Título, avaliação, abatimento e mensalidade legíveis de imediato, antes de qualquer cadastro. O aviso do remédio vem antes do botão.
+2. **Escolha (só no teste com Anual).** Tocar em Mensal ou Anual marca o cartão: contorno de 3 px e nada mais. Total e regra de renovação aparecem no próprio cartão.
+3. **A conta.** A linha "Hoje, 1ª mensalidade, depois" muda com a escolha e é anunciada uma vez ao leitor de tela.
+4. **Começar.** O botão abre o funil com o mundo já escolhido e editável. Antes do cartão, o funil repete valor, data e próxima cobrança.
+
+- **Celular 390 px:** uma coluna, margens de 16 px, cápsula de 56 × 96 px ao lado do título, botão de largura total.
+- **Teclado:** Tab chega ao grupo, setas trocam Mensal e Anual, Tab segue ao botão. Alvos de 44 × 44 px no mínimo.
+- **Movimento reduzido ou "Pausar movimento":** imagem parada desde o início. Sem inclinação, sem salto.
+
+## e. Recursos novos a produzir
+
+| Recurso | Descrição | Formato |
+|---|---|---|
+| 5 recortes de cápsula | Derivados das cápsulas de estúdio, em fundo branco, com emenda metálica e sombra de contato | 112 e 192 px de largura, WebP |
+| 1 cápsula neutra | Paisagem sem segmento. Testar se ainda parece terrário a 56 px | Mesmos tamanhos |
+| Tabela de conteúdo aprovada | Avaliação, abatimento, inclusos, custos externos, periodicidade, cancelamento. Uma fonte só para a página e para o pagamento | Arquivo de configuração |
+| 5 ícones de mundo | Para a linha com o nome do mundo. Servem ao site todo | SVG 24 px |
+| Quadro novo da seção | Estrutura em duas etapas, desktop e 390 px, para aprovação | 2 imagens |
+
+Nenhum vídeo novo nesta seção.
+
+## f. Riscos
+
+1. **Regulação.** "Devolução se o médico não indicar" pode ser lida como serviço gratuito (pergunta 17 da advogada). Garantia nunca ligada a resultado. Sem estimar preço de remédio.
+2. **Cobrança.** É a maior queixa do setor (compilado 3.8 e 9.3). Anual sem total e sem regra de saída repete o erro dos concorrentes.
+3. **Privacidade.** Mundo fora do endereço, de parâmetros de campanha, de eventos de pixel e de gravação de sessão. Imagens servidas no próprio domínio.
+4. **Desempenho.** Só a imagem do mundo ativo, carregada perto da tela, com espaço reservado. Desempenho real em 4G: não verificamos.
+5. **Acessibilidade.** Teclado, leitor de tela e ampliação a 200%: não verificamos.
+
+Três lacunas que o Astra apontou na rodada 2, sem resposta ainda:
+1. A aprovação do médico inicia a assinatura sozinha, ou a pessoa confirma em outro passo?
+2. Como o Pix renova (Pix Automático ainda não confirmado, `plano-final.md:92`)?
+3. O que acontece se o médico faltar ou atrasar?
+
+## g. Sugestões para o sistema de temas
+
+1. **Três eixos, não dois:** mundo, linha e oferta. Uma troca visual nunca recalcula preço. Preço, condições, texto legal e CRM vêm de uma fonte só.
+2. **Curiosidade não é escolha.** Abrir uma cápsula para olhar não troca o tema. Só uma ação explícita ("Escolher Cabelo") troca.
+3. **Duas saídas sempre visíveis:** "Trocar cuidado" e "Ver todos" (volta ao neutro e mantém a posição de leitura).
+4. **Regra das seções de confiança:** fundo branco, preço em tinta, um objeto e um detalhe de cor. Nenhum texto sobre cor de mundo. Um gesto de movimento, sem repetição.
+5. **"Em breve":** o site pode vestir o mundo, mas a oferta é sempre a dos cuidados abertos. Sem preço e sem pagamento para cuidado futuro.
+
+## h. Perguntas para o Helio
+
+1. **Lançamos com avaliação e mensal, e deixamos o Anual para teste?** Os dois revisores recomendam que sim.
+2. **Quais são os quatro itens que a mensalidade cobre?** Ela vale para todos os cuidados abertos? Quem paga a realização dos exames e uma eventual consulta presencial?
+3. **Qual política os sócios e a advogada aprovam?** O que acontece com os R$ 79 se o médico não indicar; reserva no cartão ou Pix; cancelamento; e se a aprovação do médico já inicia a mensalidade.
+
+## Divergências que sobraram
+
+| Tema | Fable | Astra | Estado |
+|---|---|---|---|
+| Degraus de acrílico | Ficam como dois degraus para duas etapas (40 e 88 px). Mensal e Anual na mesma altura. Sem eles a seção vira tabela comum e perde o 3D. | Saem. Títulos de etapa bastam. Base de acrílico de 8 px só sob o terrário. A escada não foi aprovada em separado pelo Helio (a prancha está "Sem resposta"). | Aberta. A síntese de dois degraus é nova e vai à rodada 3. |
+| Cápsula no desktop | Apoiada no degrau do acompanhamento, com sombra de contato, como no quadro. No celular, no cabeçalho. | No cabeçalho nas duas larguras, à direita do título. Identifica o mundo de toda a oferta, sem se prender a um plano. | Aberta. |
+| Cor do neutro em Ela | A paleta da linha continua no neutro (ameixa e tangerina) e sai quando há mundo. | Na rodada 1 usou `#2340FF` no neutro, sem tratar de Ela. | Não debatida a fundo. É decisão do sistema, não desta seção. |
+| Custo da candidata A | Risco de dobrar a produção 3D. | Não demonstrado. | Sem efeito no voto: os dois escolhem B. |
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "rg -n -i '2340ff|neutro|ameixa' layout/site-conceito/revisao/secao-6/2-astra-r1.md" in C:\Projetos\RedePill
+ exited 1 in 886ms:
+rg : O termo 'rg' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a 
+grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+No linha:2 caractere:1
++ rg -n -i '2340ff|neutro|ameixa' layout/site-conceito/revisao/secao-6/ ...
++ ~~
+    + CategoryInfo          : ObjectNotFound: (rg:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Select-String -Path 'layout/site-conceito/revisao/secao-6/2-astra-r1.md' -Pattern '2340FF|ameixa|neutro' -Encoding UTF8" in C:\Projetos\RedePill
+ succeeded in 66ms:
+
+layout\site-conceito\revisao\secao-6\2-astra-r1.md:15:## b. A seção no neutro e nos cinco mundos
+layout\site-conceito\revisao\secao-6\2-astra-r1.md:23:| Neutro | `#2340FF` | Terrário de vidro e cerâmica com cinco 
+pequenos motivos | Estático | “Veja quanto custa a primeira avaliação e quanto custa continuar.” |
+layout\site-conceito\revisao\secao-6\2-astra-r1.md:34:**Escolho D para o site todo.** A diferença marcante seria a 
+assinatura escrita da linha: **RedePill Ele** com uma tarja tinta `#101114` e letras lima `#C8F031`; **RedePill Ela** 
+com uma tarja creme `#FFF4E8` e letras ameixa `#4B1D6B`. O nome torna a linha reconhecível mesmo em preto e branco.
+layout\site-conceito\revisao\secao-6\2-astra-r1.md:64:3. **Oferecer “Trocar cuidado” e “Ver todos”.** A segunda ação 
+volta ao neutro, limpa a escolha e preserva a posição de leitura. Em chegada por anúncio sem escolha privada 
+confiável, abrir a linha no neutro.
+
+
+
+codex
+## 1. Aceita?
+
+**aceito com ressalvas**. Separar avaliação e acompanhamento esclarece o que a pessoa paga para começar. Ratifico o conceito, mas a publicação depende de definir e explicar o que autoriza a primeira cobrança da assinatura.
+
+## 2. O que ainda contesta
+
+1. **“Dois degraus para duas etapas.”** Manter Mensal e Anual na mesma altura resolve a hierarquia entre planos. Ainda retiraria os degraus de 40 e 88 px. Os títulos já explicam a sequência. A tabela omitiu um detalhe da minha posição. A base sob o terrário teria 8 px no desktop e 4 px no celular.
+2. **“Apoiada no degrau do acompanhamento.”** Manteria a cápsula no cabeçalho nas duas larguras. Ela identifica o mundo desde a avaliação. Ao lado da assinatura, pode parecer exclusiva dessa etapa. A tabela descreve minha posição corretamente.
+3. **“Cor da linha” no neutro.** A tabela cita corretamente o azul da rodada 1, mas deixa de registrar que retirei os pares de cores na rodada 2. Em Preços, usaria o mesmo detalhe neutro em Ele e Ela. A tipografia já distingue as linhas.
+
+## 3. Os três erros mais prováveis
+
+1. **A pessoa paga R$ 79 sem saber quando começa a assinatura.** Antes do botão, dizer se a aprovação médica inicia a cobrança ou se haverá nova confirmação. Mostrar o próximo valor e a data. Exibir R$ 71 só com o abatimento aprovado e explicar como o Pix será renovado.
+2. **Peso ou Energia parecem contratáveis.** O título “Preços dos cuidados disponíveis” deixa em aberto quais são eles. Nomear Cabelo, Vida sexual e Sono e mente junto aos valores. O botão deve abrir essa escolha antes do pagamento.
+3. **O total anual ou a regra de saída fica cortado no celular.** Permitir que os cartões cresçam com o texto. Testar a 390 px e com ampliação de 200%. Conferir se a pessoa consegue ler o compromisso de R$ 1.440 e as condições antes de escolher.
+tokens used
+17.494
+## 1. Aceita?
+
+**aceito com ressalvas**. Separar avaliação e acompanhamento esclarece o que a pessoa paga para começar. Ratifico o conceito, mas a publicação depende de definir e explicar o que autoriza a primeira cobrança da assinatura.
+
+## 2. O que ainda contesta
+
+1. **“Dois degraus para duas etapas.”** Manter Mensal e Anual na mesma altura resolve a hierarquia entre planos. Ainda retiraria os degraus de 40 e 88 px. Os títulos já explicam a sequência. A tabela omitiu um detalhe da minha posição. A base sob o terrário teria 8 px no desktop e 4 px no celular.
+2. **“Apoiada no degrau do acompanhamento.”** Manteria a cápsula no cabeçalho nas duas larguras. Ela identifica o mundo desde a avaliação. Ao lado da assinatura, pode parecer exclusiva dessa etapa. A tabela descreve minha posição corretamente.
+3. **“Cor da linha” no neutro.** A tabela cita corretamente o azul da rodada 1, mas deixa de registrar que retirei os pares de cores na rodada 2. Em Preços, usaria o mesmo detalhe neutro em Ele e Ela. A tipografia já distingue as linhas.
+
+## 3. Os três erros mais prováveis
+
+1. **A pessoa paga R$ 79 sem saber quando começa a assinatura.** Antes do botão, dizer se a aprovação médica inicia a cobrança ou se haverá nova confirmação. Mostrar o próximo valor e a data. Exibir R$ 71 só com o abatimento aprovado e explicar como o Pix será renovado.
+2. **Peso ou Energia parecem contratáveis.** O título “Preços dos cuidados disponíveis” deixa em aberto quais são eles. Nomear Cabelo, Vida sexual e Sono e mente junto aos valores. O botão deve abrir essa escolha antes do pagamento.
+3. **O total anual ou a regra de saída fica cortado no celular.** Permitir que os cartões cresçam com o texto. Testar a 390 px e com ampliação de 200%. Conferir se a pessoa consegue ler o compromisso de R$ 1.440 e as condições antes de escolher.

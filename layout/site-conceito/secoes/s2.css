@@ -1,0 +1,67 @@
+/* Seção 2 · Tratamentos · dono: agente da seção 2.
+   Código antigo, só separado de pagina.css. Ainda usa tokens LEGADO (--marca, --acento...)
+   e seletores sem #s2. Ao reescrever: comece todo seletor por #s2 e use os tokens do contrato. */
+
+.painel { background: linear-gradient(180deg, var(--a) 12%, var(--b) 88%); }
+
+.palco-trat { background: var(--palco-nevoa); padding: clamp(24px, 3.4vw, 48px) clamp(16px, 2.4vw, 32px); }
+.palco-trat .tit-palco { padding-inline: 8px; }
+.paineis { margin-top: var(--e6); display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; padding-top: 16px; }
+.paineis li { display: flex; }
+.painel {
+  position: relative; width: 100%; height: 500px; border-radius: 22px; overflow: hidden; text-align: left;
+  box-shadow: 0 20px 34px -28px rgba(16, 17, 20, 0.6);
+  transition: transform var(--t-lento) var(--saida), box-shadow var(--t-lento) var(--saida);
+}
+.painel .cap { top: 44%; height: 88%; transition: transform var(--t-lento) var(--saida); }
+.painel .cap img { position: absolute; inset: 0; transition: transform var(--t-lento) var(--saida); }
+.cap-abre .tampa { clip-path: inset(0 0 calc(100% - var(--j)) 0); transform-origin: 30% var(--j); }
+.cap-abre .base { clip-path: inset(calc(var(--j) - 0.5%) 0 0 0); }
+.luzes { position: absolute; left: 50%; top: var(--j); width: 0; height: 0; }
+.luzes i {
+  position: absolute; left: 0; top: 0; width: 7px; height: 7px; margin: -3px 0 0 -3px; border-radius: 50%;
+  background: #FFFBEA; box-shadow: 0 0 10px 2px rgba(255, 246, 200, 0.9);
+  opacity: 0; animation: sobe 2.2s var(--saida-suave) infinite; animation-play-state: paused;
+}
+.luzes i:nth-child(1) { --x: -26px; animation-delay: 0s; }
+.luzes i:nth-child(2) { --x: 14px; animation-delay: -0.4s; }
+.luzes i:nth-child(3) { --x: -6px; animation-delay: -0.8s; width: 5px; height: 5px; }
+.luzes i:nth-child(4) { --x: 28px; animation-delay: -1.2s; }
+.luzes i:nth-child(5) { --x: -18px; animation-delay: -1.6s; width: 5px; height: 5px; }
+.luzes i:nth-child(6) { --x: 4px; animation-delay: -2s; }
+@keyframes sobe { 0% { opacity: 0; transform: translate(0, 0) scale(0.6); } 25% { opacity: 1; } 100% { opacity: 0; transform: translate(var(--x), -120px) scale(1); } }
+.painel:is(:hover, :focus-visible, [aria-expanded="true"]) { transform: translateY(-14px); box-shadow: 0 36px 46px -30px rgba(16, 17, 20, 0.7); }
+.painel:is(:hover, :focus-visible, [aria-expanded="true"]) .tampa { transform: translateY(-7%) rotate(-8deg); }
+.painel:is(:hover, :focus-visible, [aria-expanded="true"]) .luzes i { animation-play-state: running; }
+.painel[aria-expanded="true"] .cap { transform: translate(-50%, -50%) translateY(-9%) scale(0.9); }
+.painel-rotulo {
+  position: absolute; left: 8px; right: 8px; bottom: 8px; z-index: 2;
+  display: flex; align-items: center; justify-content: space-between; gap: 6px;
+  min-height: 58px; padding: 6px 6px 6px 16px; border-radius: 16px; background: #fff; color: var(--tinta);
+  font-weight: 800; font-size: 17px; font-stretch: 88%; letter-spacing: -0.01em; line-height: 1.1;
+}
+.painel-rotulo > span:first-child { white-space: nowrap; }
+.seta { flex: none; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--tinta); color: #fff; transition: transform var(--t-medio) var(--saida); }
+.seta .ic { width: 18px; height: 18px; }
+.painel[aria-expanded="true"] .seta { transform: rotate(90deg); }
+.painel-desc {
+  position: absolute; left: 8px; right: 8px; bottom: 72px; z-index: 2;
+  padding: 14px 16px; border-radius: 16px; background: rgba(255, 255, 255, 0.96); color: var(--tinta);
+  font-size: 16px; font-weight: 600; line-height: 1.35;
+  opacity: 0; transform: translateY(14px);
+  transition: opacity var(--t-medio) var(--saida), transform var(--t-medio) var(--saida);
+}
+.painel[aria-expanded="true"] .painel-desc { opacity: 1; transform: none; }
+.em-breve { position: absolute; top: 12px; right: 12px; z-index: 2; padding: 5px 12px; border-radius: 999px; background: #fff; color: var(--tinta); font-size: 14px; font-weight: 800; }
+.trat-pe { margin-top: var(--e6); text-align: center; font-size: 18px; color: var(--texto-2); }
+
+/* Responsivo e movimento desta seção */
+@media (max-width: 900px) {
+  .paineis { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 12px; padding: 18px 4px 8px; margin-inline: -4px; scrollbar-width: thin; }
+  .paineis li { flex: 0 0 min(64vw, 260px); scroll-snap-align: center; }
+  .painel { height: 440px; }
+}
+/* Movimento pausado: luzes paradas não devem ficar visíveis */
+html.sem-movimento .luzes { opacity: 0.999; }
+html.sem-movimento .luzes i { display: none; }
+@media (prefers-reduced-motion: reduce) { .luzes i { display: none; } }

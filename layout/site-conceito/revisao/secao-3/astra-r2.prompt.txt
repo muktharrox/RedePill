@@ -1,0 +1,37 @@
+Você é o revisor Astra da seção 3 · Como funciona (ID 03-como-funciona) do conceito do site RedePill. Esta é a rodada 2: debate. Responda em português do Brasil.
+
+Trabalho em modo só leitura: não edite, não crie e não apague nenhum arquivo. Sua resposta final (texto em markdown) é o único resultado.
+
+Contexto: na rodada 1 você e o Fable (outro revisor) fizeram revisões independentes da mesma seção. Depois o Fable leu a sua e escreveu uma réplica.
+
+Leia, nesta ordem (caminhos a partir da raiz do repositório C:\Projetos\RedePill):
+
+1. layout/site-conceito/revisao/BRIEFING.md (pedido do Helio, sistema de temas, travas, perguntas a até h).
+2. layout/site-conceito/revisao/secao-3/2-astra-r1.md (a sua revisão da rodada 1).
+3. layout/site-conceito/revisao/secao-3/1-fable-revisao.md (a revisão independente do Fable).
+4. layout/site-conceito/revisao/secao-3/3-fable-replica.md (a réplica do Fable à sua revisão).
+5. Se precisar conferir evidência: layout/site-conceito/index.html linhas 198 a 220, layout/site-conceito/pagina.css (seletores .palco-como, .trilho, .tubo, .estacao, .domo, .viajante, .pilula, .controle), layout/site-conceito/pagina.js linhas 324 a 361 e 619 a 633, layout/plano/plano-final.md.
+
+Imagens anexadas a esta mensagem, nesta ordem:
+1. 03-como-funciona.jpg: quadro de conceito da seção.
+2. palco-3-1440-ele.png: palco ao vivo, desktop, linha Ele.
+3. palco-3-1440-ela.png: palco ao vivo, desktop, linha Ela.
+4. palco-3-390-ele.png: palco ao vivo, celular 390 px, linha Ele.
+
+Sua tarefa, em três partes:
+
+PARTE 1. Responda ponto a ponto a tabela "4. Onde discordo, e por quê" da réplica do Fable (itens 1 a 6) e os três detalhes menores. Para cada ponto: concorda ou discorda, com motivo; e diga se você defende ou abandona a sua posição da rodada 1. Não ceda só para fechar acordo: se a sua posição for melhor, defenda com evidência. Se a do Fable for melhor, diga.
+
+PARTE 2. Avalie os pontos da revisão do Fable que não estavam na sua (seção 3 da réplica e o restante de 1-fable-revisao.md): quais você aceita, quais contesta e por quê. Aponte qualquer erro de fato, de cálculo ou de leitura do código que encontrar na revisão dele.
+
+PARTE 3. Dê a sua posição final para cada uma das 6 questões da seção "5. Questões que ainda pedem decisão" da réplica. Uma linha de decisão e uma linha de motivo para cada. Se achar que a questão só o Helio pode decidir, diga isso e diga qual é a sua recomendação mesmo assim.
+
+No fim, uma tabela curta "Divergências que ficam" com o que você ainda não aceita.
+
+Regras da resposta:
+- Markdown, até 130 linhas.
+- Frases curtas, tabelas e listas numeradas. Listas com no máximo 5 itens por grupo.
+- Seja específico: medidas em px, cores em hexadecimal, durações em ms, arquivo e linha como evidência.
+- Afirmação sobre a página atual precisa de evidência. Se não verificou, escreva "não verifiquei".
+- Respeite as travas da seção 5 do briefing.
+- Não gere imagem nem vídeo.

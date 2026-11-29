@@ -1,0 +1,55 @@
+/* Seção 1 · Topo · dono: agente da seção 1.
+   Código antigo, só separado de pagina.css. Ainda usa tokens LEGADO (--marca, --acento...)
+   e seletores sem #s1. Ao reescrever: comece todo seletor por #s1 e use os tokens do contrato. */
+
+.palco-topo { --foco: var(--acento); }
+.mundo { background: linear-gradient(180deg, var(--a) 12%, var(--b) 88%); }
+
+.palco-topo {
+  background: var(--marca); color: #fff;
+  display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); align-items: center;
+  gap: var(--e6); padding: clamp(28px, 5vw, 72px); min-height: 640px;
+}
+.palco-topo .rotulo { color: var(--acento); }
+.topo-titulo { margin-top: 18px; font-size: clamp(40px, 4.8vw, 72px); line-height: 0.96; }
+.palco-topo .frase-palco { margin-top: 20px; max-width: 28ch; color: rgba(255, 255, 255, 0.9); }
+.palco-topo .btn { margin-top: 32px; }
+.topo-visual { position: relative; display: grid; place-items: center; padding-bottom: 116px; }
+.disco {
+  --fy: 0px; --rot: 0deg;
+  position: relative; width: min(440px, 100%); aspect-ratio: 1; border-radius: 50%;
+  box-shadow: 0 50px 80px -40px rgba(0, 0, 20, 0.55), 0 0 0 10px rgba(255, 255, 255, 0.08);
+}
+.mundo { position: absolute; inset: 0; border-radius: 50%; overflow: hidden; opacity: 0; transition: opacity var(--t-lento) var(--saida-suave); }
+.mundo.ativo { opacity: 1; }
+.mundo .cap { top: 47%; height: 112%; transform: translate(-50%, -50%) translate3d(0, var(--fy), 0) rotate(var(--rot)); }
+.topo-cartao {
+  position: absolute; left: -8%; bottom: 0; z-index: 2;
+  width: min(360px, 92%); padding: 20px; border-radius: var(--raio-m);
+  background: #fff; color: var(--tinta); box-shadow: 0 30px 50px -24px rgba(0, 0, 20, 0.5);
+}
+.topo-cartao-t { font-weight: 800; font-size: 19px; letter-spacing: -0.01em; margin-bottom: 12px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px;
+  border-radius: 999px; font-weight: 600; font-size: 16px;
+  box-shadow: inset 0 0 0 1.5px #D7DBE3;
+  transition: background-color var(--t-rapido), color var(--t-rapido), transform var(--t-rapido) var(--saida);
+}
+.chip:hover { transform: translateY(-1px); box-shadow: inset 0 0 0 1.5px #9AA1AE; }
+.chip[aria-pressed="true"] { background: var(--tinta); color: #fff; box-shadow: none; }
+.chip:focus-visible { --foco: var(--marca); }
+.ponto { width: 10px; height: 10px; border-radius: 50%; background: var(--c); box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.9); }
+
+/* Responsivo e movimento desta seção */
+@media (max-width: 900px) {
+  .palco-topo { grid-template-columns: 1fr; min-height: 0; }
+  .topo-visual { padding-bottom: 150px; }
+  .topo-cartao { left: 50%; transform: translateX(-50%); bottom: 0; }
+}
+@media (max-width: 560px) {
+  .topo-titulo { font-size: 38px; }
+  .disco { width: min(300px, 100%); }
+  .topo-cartao { width: 100%; padding: 16px; }
+  .chip { padding: 0 13px; }
+}

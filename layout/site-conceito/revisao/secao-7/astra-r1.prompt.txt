@@ -1,0 +1,47 @@
+Você é revisor de produto, design e front-end. Trabalhe em português do Brasil.
+Tarefa: revisão independente da seção 7 · Confiança (ID 07-confianca) do conceito do site RedePill.
+Você está em modo só leitura. Não edite, não crie e não apague nenhum arquivo. Responda só com o texto final.
+
+PASSO 1. Leia inteiro o arquivo layout/site-conceito/revisao/BRIEFING.md. Ele traz o pedido do Helio (dono do projeto), o rascunho do sistema de temas (site temático por segmento, com os eixos mundo e linha), as travas legais, as regras de trabalho e as 8 perguntas (a até h) que toda revisão responde.
+
+PASSO 2. Leia os arquivos da seção 7 (caminhos a partir da raiz do repositório C:\Projetos\RedePill):
+- layout/site-conceito/index.html, linhas 357 a 397 (section id="s7"). Olhe também o começo do arquivo para entender a estrutura comum das pranchas e a troca Ele e Ela.
+- layout/site-conceito/pagina.css: busque os seletores da seção 7 (s7, redoma, cracha, sigilo, nao-faz e parecidos; descubra os nomes reais a partir do HTML) em vez de ler tudo.
+- layout/site-conceito/pagina.js: busque o trecho que anima a seção 7 (a redoma de vidro que desce na rolagem).
+- layout/site-conceito/prompts/07-confianca.txt (prompt que gerou o quadro de conceito)
+- layout/site-conceito/prompts/r-capsula-escuro.txt
+- layout/site-conceito/estilo.txt
+- layout/site-conceito/COORDENACAO-3D.md
+- layout/plano/plano-final.md
+- docs/compilado-negocio.md: leia as partes 1.3, 2.3, 2.5, 4.5, 5.2, 5.3, 6.6 e 7.3 a 7.9 (use busca pelos títulos; o arquivo tem 1.492 linhas).
+Se quiser, veja também estas imagens no disco: layout/site-conceito/logs/ver/prancha-7-1440-ele.png, layout/site-conceito/logs/ver/prancha-7-1440-ela.png, layout/site-conceito/escolhidas/r-capsula-escuro.jpg e as cinco cápsulas-mundo em layout/site-conceito/escolhidas/ (r-cabelo.jpg, r-vida-sexual.jpg, r-sono.jpg, r-energia.jpg, r-peso.jpg).
+
+PASSO 3. Olhe as 4 imagens anexadas a esta mensagem, nesta ordem:
+1. escolhidas/07-confianca.jpg: o quadro de conceito da seção.
+2. logs/ver/palco-7-1440-ele.png: o palco ao vivo no desktop, linha Ele.
+3. logs/ver/palco-7-1440-ela.png: o palco ao vivo no desktop, linha Ela.
+4. logs/ver/palco-7-390-ele.png: o palco ao vivo no celular de 390 px, linha Ele.
+
+Contexto da seção 7. Ela traz: o título Quem decide é o médico. Sempre.; um crachá com CRM; o bloco O que a gente não faz; e o sigilo. Uma redoma de vidro desce e protege a cápsula conforme a pessoa rola a página. Defeito já conhecido: no meio da descida a redoma mostra o topo chato. É uma seção de confiança, de fundo branco.
+
+Além das perguntas gerais, pense nestes três pontos próprios da seção:
+1. Quanto do mundo escolhido (Cabelo, Vida sexual, Sono e mente, Energia e hormônios, Peso) deve entrar numa seção de confiança.
+2. Se o bloco O que a gente não faz deve ganhar itens próprios de cada segmento. Baseie-se nas partes 1.3, 2.5, 5.3, 6.6 e 7.3 a 7.9 do compilado de negócio.
+3. Como mostrar sigilo de forma concreta, já que o segmento escolhido pela pessoa é dado sensível de saúde.
+
+PASSO 4. Responda em markdown, com no máximo 150 linhas, as perguntas a até h da parte 7 do briefing, nesta ordem e com estes títulos:
+a. Crítica da seção atual (o que funciona e fica; problemas em ordem de impacto, cada um com evidência de arquivo e linha ou de captura, e com a correção)
+b. A seção nos mundos (tabela com 6 linhas: neutro e os 5 mundos; colunas: cor e fundo, peça 3D, movimento, título e texto de apoio)
+c. Ele e Ela (uma candidata, A, B, C ou D, para o site todo; e como ela aparece nesta seção)
+d. Interação (passo a passo numerado; inclui celular, teclado e movimento reduzido)
+e. Recursos novos a produzir (tabela: recurso, descrição, formato)
+f. Riscos (regulação, privacidade, desempenho, acessibilidade)
+g. Sugestões para o sistema de temas (o que mudar na regra geral da parte 3 do briefing)
+h. Até 3 perguntas para o Helio (só as que travam decisão)
+
+Regras da resposta:
+- Seja específico. Dizer melhorar a hierarquia não serve. Dizer o título compete com a cápsula: reduzir de 96 para 72 px e subir a cápsula 40 px serve.
+- Toda afirmação sobre a página atual precisa de evidência (arquivo e linha, ou nome da captura). Se você não verificou, escreva não verifiquei.
+- Respeite as travas da parte 5 do briefing.
+- Frases curtas, palavras do dia a dia, tabelas e listas numeradas. Listas com no máximo 5 itens por grupo.
+- Dê a sua opinião própria. Outra revisão independente está sendo feita em paralelo e as duas serão comparadas depois.

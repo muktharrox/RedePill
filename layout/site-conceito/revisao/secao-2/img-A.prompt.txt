@@ -1,0 +1,19 @@
+1536x1024
+layout/site-conceito/escolhidas/02-tratamentos.jpg|layout/site-conceito/midia/cap-cabelo-fechado.jpg|layout/site-conceito/midia/cap-energia-fechado.jpg
+SECTION 2, "Tratamentos" (the five treatments). STATE: no world chosen yet (neutral). LINE: ELE.
+What this image must prove: the three available treatments invite a click, and the two "Em breve" treatments are clearly closed and quiet. In the ELE line, the controls (name tag, arrow dot) use ink and lime.
+Keep the composition of the first attached image (five tall colour panels in a row, one capsule per panel), with the changes below.
+
+BACKGROUND: light mist grey #F2F4F7, flat.
+TOP, left: a large ink #101114 headline in bold grotesque, sentence case, one line: "O que você quer resolver primeiro?". To its right, on the same baseline, a smaller grey sentence: "Cada cuidado começa com uma avaliação."
+MAIN: a row of exactly FIVE tall rounded panels of equal width, with small gaps, in this order from left to right:
+1. Green #2DBE60 panel, capsule terrarium with tall grass and a comb bridge. Name tag: "Cabelo".
+2. Coral #FF4D6D panel, capsule terrarium with a glowing glass heart. Name tag: "Vida sexual".
+3. Violet #7A5CFF panel, capsule terrarium with a crescent moon and clouds. Name tag: "Sono e mente".
+4. Amber #FFB703 panel, capsule terrarium with a small sunrise over hills. Name tag: "Energia e hormônios".
+5. Turquoise #12B5A6 panel, capsule terrarium with a winding road between green hills. Name tag: "Peso".
+Every capsule is CLOSED, standing upright on its white ceramic half, resting on the floor of its panel with a soft contact shadow, all the same size and at the same height. No capsule is open, lifted or highlighted.
+NAME TAGS: at the bottom of each panel, a wide pill tag filled ink #101114 with the name in WHITE bold text.
+On panels 1, 2 and 3 only: at the right end of the name tag, a round LIME #C8F031 dot with a small ink arrow pointing right.
+On panels 4 and 5: NO arrow dot at all. Instead, a small white pill at the top right corner of the panel with the ink text "Em breve". These two panels look calm and closed, clearly not clickable.
+BOTTOM, centred, small grey text: "O médico avalia o seu caso e diz se há tratamento indicado."

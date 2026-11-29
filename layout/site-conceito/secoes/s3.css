@@ -1,0 +1,61 @@
+/* Seção 3 · Como funciona · dono: agente da seção 3.
+   Código antigo, só separado de pagina.css. Ainda usa tokens LEGADO (--marca, --acento...)
+   e seletores sem #s3. Ao reescrever: comece todo seletor por #s3 e use os tokens do contrato. */
+
+.palco-como { --foco: var(--tinta); }
+
+.palco-como { background: var(--acento); color: var(--tinta); padding: clamp(28px, 4.4vw, 64px); }
+.como-cab { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px 40px; }
+.tit-gigante { font-size: clamp(48px, 7.4vw, 112px); font-weight: 900; letter-spacing: -0.045em; word-spacing: 0.1em; line-height: 0.9; }
+.como-nota { font-size: 19px; line-height: 1.4; max-width: 26ch; font-weight: 500; }
+.trilho { position: relative; margin-top: clamp(40px, 5vw, 72px); --domo: 156px; }
+.tubo {
+  position: absolute; z-index: 0; left: 12.5%; right: 12.5%; top: calc(var(--domo) / 2 - 30px); height: 60px; border-radius: 30px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.62), rgba(255, 255, 255, 0.16) 46%, rgba(255, 255, 255, 0.34));
+  box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.8), inset 0 -8px 14px rgba(16, 17, 20, 0.06), 0 16px 26px -18px rgba(16, 17, 20, 0.35);
+  overflow: hidden;
+}
+.tubo-luz { position: absolute; inset: 7px; border-radius: 24px; background: rgba(255, 255, 255, 0.75); transform-origin: 0 50%; transform: scaleX(0); }
+.estacoes { position: relative; z-index: 2; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.estacao { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 22px; }
+.domo {
+  position: relative; display: grid; place-items: center; flex: none;
+  width: var(--domo); height: var(--domo); border-radius: 50% 50% 44% 44%;
+  background: radial-gradient(circle at 34% 28%, rgba(255, 255, 255, 0.92), rgba(255, 255, 255, 0.55) 40%, rgba(255, 255, 255, 0.42) 72%, rgba(255, 255, 255, 0.62));
+  box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.85), inset 0 -14px 22px rgba(255, 255, 255, 0.4), 0 22px 30px -18px rgba(16, 17, 20, 0.4);
+  transition: transform var(--t-medio) var(--saida);
+}
+.domo::after {
+  content: ""; position: absolute; left: 50%; bottom: -14px; width: 118%; height: 30px; transform: translateX(-50%); z-index: -1;
+  border-radius: 50%; background: linear-gradient(180deg, #FFFFFF, #E2E4E8);
+  box-shadow: 0 12px 18px -10px rgba(16, 17, 20, 0.35);
+}
+.domo .ic { position: relative; width: 60px; height: 60px; stroke-width: 1.6; }
+.domo-brilho { position: absolute; inset: 8%; border-radius: 50%; background: radial-gradient(circle, rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0) 68%); opacity: 0; transform: scale(0.5); transition: opacity var(--t-lento) var(--saida), transform var(--t-lento) var(--saida); }
+.estacao.acesa .domo { transform: translateY(-4px); }
+.estacao.acesa .domo-brilho { opacity: 1; transform: scale(1); }
+.est-txt { display: grid; gap: 4px; }
+.est-txt strong { font-size: 22px; font-weight: 800; letter-spacing: -0.02em; }
+.est-txt span { font-size: 17px; }
+.estacao:not(.acesa) .est-txt { opacity: 0.62; }
+.est-txt { transition: opacity var(--t-medio); }
+.viajante { position: absolute; left: 0; top: 0; z-index: 1; width: 0; height: 0; will-change: transform; }
+.viajante .pilula { position: absolute; left: -63px; top: -28px; --pw: 126px; }
+.controle { margin-top: var(--e7); display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; }
+.controle label { font-weight: 700; font-size: 18px; }
+.controle input[type="range"] { flex: 1 1 260px; max-width: 560px; height: 44px; accent-color: var(--tinta); cursor: grab; }
+
+/* Responsivo e movimento desta seção */
+@media (max-width: 900px) {
+  .trilho { --domo: 96px; }
+  .estacoes { grid-template-columns: 1fr; gap: 28px; }
+  .estacao { flex-direction: row; text-align: left; gap: 24px; }
+  .domo .ic { width: 40px; height: 40px; }
+  .est-txt strong { font-size: 18px; white-space: nowrap; }
+  .estacao { gap: 16px; }
+  .est-txt span { font-size: 16px; }
+  .domo::after { bottom: -10px; height: 22px; }
+  .tubo { left: calc(var(--domo) / 2 - 22px); right: auto; width: 44px; height: auto; top: calc(var(--domo) / 2); bottom: calc(var(--domo) / 2); }
+  .tubo-luz { transform-origin: 50% 0; transform: scaleY(0); }
+  .viajante .pilula { transform: rotate(90deg); }
+}

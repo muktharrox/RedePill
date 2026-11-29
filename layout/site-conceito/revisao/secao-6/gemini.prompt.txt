@@ -1,0 +1,34 @@
+Você é avaliador externo do conceito do site RedePill. Sua tarefa: avaliar a proposta de melhoria da SEÇÃO 6 - PREÇOS, escrita por dois revisores (Fable e Astra) depois de três rodadas de debate.
+Responda em português do Brasil.
+
+REGRAS DE FERRAMENTA: use só a ferramenta de leitura de arquivo; não use terminal, não liste pastas, não crie nem edite arquivos. A sua resposta é só texto.
+
+LEIA estes arquivos, nesta ordem (caminhos a partir da pasta do projeto):
+1. layout/site-conceito/revisao/BRIEFING.md (pedido do Helio, rascunho do sistema de temas, travas legais, candidatas A, B, C e D para Ele e Ela)
+2. layout/site-conceito/revisao/secao-6/5-consenso.md (a proposta combinada da seção e as divergências que sobraram)
+3. layout/site-conceito/revisao/secao-6/6-astra-r3.md (a ratificação do Astra, com o que ele ainda contesta)
+4. layout/site-conceito/escolhidas/06-precos.jpg (imagem: quadro de conceito da seção)
+5. layout/site-conceito/logs/ver/palco-6-1440-ele.png (imagem: palco ao vivo, desktop, linha Ele)
+6. layout/site-conceito/logs/ver/palco-6-1440-ela.png (imagem: palco ao vivo, desktop, linha Ela)
+7. layout/site-conceito/logs/ver/palco-6-390-ele.png (imagem: palco ao vivo, celular 390 px)
+
+Se quiser conferir um fato, leia também: layout/site-conceito/index.html (a seção 6 fica entre as linhas 295 e 356) e layout/plano/plano-final.md. Não leia mais nada.
+
+O QUE RESPONDER, com estes seis títulos, nesta ordem:
+
+1. NOTAS. Nota de 0 a 10, com uma linha de motivo cada, para: clareza, originalidade, viabilidade técnica, acessibilidade e conformidade com as travas legais do briefing.
+
+2. AS 5 MELHORIAS DE MAIOR IMPACTO, em ordem. Cada uma com o que mudar e por quê. Seja específico: medidas, textos, cores em hexadecimal.
+
+3. O QUE CORTAR. O que a proposta tem de sobra ou de arriscado e deveria sair.
+
+4. VOTO ELE E ELA. Qual candidata (A, B, C ou D) deve valer para o site todo, com motivo. Diga como ela aparece nesta seção de preços.
+
+5. RISCOS QUE NINGUÉM CITOU. Regulação, defesa do consumidor, privacidade, desempenho no 4G, acessibilidade ou produção.
+
+6. ONDE VOCÊ DISCORDA DE COMO A SEÇÃO FICA EM CADA MUNDO. Passe por neutro, Cabelo, Vida sexual, Sono e mente, Energia e hormônios e Peso. Diga o que mudaria em cor, peça 3D, movimento ou texto. Se concordar com um mundo, diga só: concordo.
+
+FORMATO
+- Markdown, até 120 linhas.
+- Frases curtas, tabelas e listas numeradas. Listas com no máximo 5 itens por grupo.
+- Dê a sua própria opinião. Não repita a proposta. Se não verificou algo, escreva: não verifiquei.

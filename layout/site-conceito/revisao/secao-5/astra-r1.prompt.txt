@@ -1,0 +1,46 @@
+Você é revisor independente do conceito do site RedePill. Sua tarefa: revisar a SEÇÃO 5 · ELE E ELA.
+Responda em português do Brasil. Não edite nem crie arquivos: só leia e responda.
+
+PRIMEIRO leia inteiro este arquivo, que traz o pedido do dono do projeto (Helio), o rascunho do sistema de temas, as travas legais e as 8 perguntas (a até h):
+- layout/site-conceito/revisao/BRIEFING.md
+
+DEPOIS leia os arquivos da seção 5:
+- layout/site-conceito/index.html, linhas 261 a 294 (a seção é <section class="prancha" id="s5">)
+- layout/site-conceito/pagina.css (busque os seletores da seção 5 e da troca de linha: s5, ele-ela, linha, tema, alternador, retrato, metade; não precisa ler tudo)
+- layout/site-conceito/pagina.js (busque a lógica da seção 5 e do alternador Ele e Ela)
+- layout/site-conceito/prompts/05-ele-ela.txt (prompt que gerou o quadro de conceito)
+- layout/site-conceito/estilo.txt
+- layout/site-conceito/COORDENACAO-3D.md
+- layout/plano/plano-final.md (funil, linhas Ele e Ela, um domínio com /ele e /ela, texto base maior em Ela, ordem de seções diferente, alerta sobre o nome RedePill na linha Ela)
+- docs/compilado-negocio.md (leia só 2.3, 4.5, 5.2, 5.3 e 7.3 a 7.6; busque pelos títulos)
+
+IMAGENS ANEXADAS, nesta ordem:
+1. layout/site-conceito/escolhidas/05-ele-ela.jpg (quadro de conceito da seção)
+2. layout/site-conceito/logs/ver/palco-5-1440-ele.png (palco ao vivo, desktop, linha Ele)
+3. layout/site-conceito/logs/ver/palco-5-1440-ela.png (palco ao vivo, desktop, linha Ela)
+4. layout/site-conceito/logs/ver/palco-5-390-ele.png (palco ao vivo, celular 390 px, linha Ele)
+Se conseguir, veja também: layout/site-conceito/logs/ver/prancha-5-1440-ele.png, prancha-5-1440-ela.png, layout/site-conceito/escolhidas/r-retrato-ele.jpg e r-retrato-ela.jpg.
+
+O QUE RESPONDER
+Responda as perguntas a até h da seção 7 do briefing, uma por título, nesta ordem:
+a. Crítica da seção atual (o que fica; problemas em ordem de impacto, cada um com evidência de arquivo, linha ou captura, e correção específica).
+b. A seção nos mundos: neutro e os 5 mundos (cor e fundo, peça 3D, movimento, título e texto de apoio). Use tabela.
+c. Ele e Ela: qual candidata (A, B, C ou D) para o site todo, e como aparece nesta seção.
+d. Interação: passo a passo, incluindo celular, teclado e movimento reduzido.
+e. Recursos novos a produzir.
+f. Riscos: regulação, privacidade, desempenho, acessibilidade.
+g. Sugestões para o sistema de temas (seção 3 do briefing).
+h. Até 3 perguntas para o Helio.
+
+FOCO PRÓPRIO DESTA SEÇÃO
+Esta é a seção central para a pergunta do Helio sobre uma única diferença marcante entre Ele e Ela. Hoje o alternador troca cor, fonte e foto da página inteira, e a cápsula se abre em duas metades. Com o site temático por segmento, a cor passa a ser do mundo. Responda com profundidade:
+1. Qual é a diferença única entre Ele e Ela (candidatas A, B, C, D do briefing) e por quê.
+2. Como ela aparece em cada um dos 5 mundos sem brigar com a cor do mundo.
+3. Se esta seção ainda faz sentido como está ou deve mudar de papel (fundir com outra, mover de lugar, transformar em outra coisa). Leve em conta o que o plano-final.md decidiu e o alerta sobre o nome.
+
+FORMATO
+- Markdown, até 150 linhas.
+- Frases curtas, tabelas e listas numeradas. Listas com no máximo 5 itens por grupo.
+- Seja específico: medidas, cores em hexadecimal, seletores, linhas de arquivo.
+- Afirmação sobre a página atual precisa de evidência. Se não verificou, escreva "não verifiquei".
+- Dê a sua própria opinião. Não tente adivinhar a de outro revisor.

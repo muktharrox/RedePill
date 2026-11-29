@@ -1,0 +1,20 @@
+1536x1024
+layout/site-conceito/escolhidas/08-fechamento.jpg|layout/site-conceito/revisao/secao-1/img-A-t1.png
+SECTION 8, "Fechamento" (closing: questions, final call to action, legal footer). STATE: no world chosen (neutral). LINE: ELE.
+What this image must prove: with no world chosen, the final band uses the brand colours and shows the five capsules whole, standing in a fan, with the two "Em breve" ones at the back; the line is signed by one written tag; and the legal footer is complete.
+The second attached image shows the look of the upright capsules to use.
+
+The frame is divided in three horizontal bands.
+BAND 1, top (about 30 percent of the height), WHITE background, ink #101114 text. Left: a large bold title "Dúvidas". Right: a list of exactly four rows separated by thin lines, each row a bold question with a small plus or minus icon at the right end. The first row is OPEN and shows a small answer under the question:
+"A assinatura garante a receita?" with the answer "Não. O médico avalia o seu caso e só receita se houver indicação."
+"O remédio está incluído?"
+"Como é a consulta?"
+"Posso cancelar quando quiser?"
+BAND 2, middle (about 48 percent of the height), full-bleed electric blue #2340FF, white text.
+Left side, top to bottom: a row with two small pills: first a pill filled ink #101114 with white text "RedePill · Ele", then an outlined white pill with the text "Escolher cuidado". Then a large white headline in the ELE headline style (condensed, extra-bold, ALL CAPS): "COMECE PELA AVALIAÇÃO." Then one white support line: "Você começa por um questionário, antes da consulta online com médico." Then one large pill button filled LIME #C8F031 with ink text "Começar avaliação". Under the button, one small white line: "Avaliação R$ 79".
+Right side: a fan of exactly FIVE capsule terrariums standing upright, each one whole and clearly visible, all with white ceramic lower halves. In FRONT, larger: tall grass with a comb; a glowing glass heart; a crescent moon with clouds. At the BACK, smaller and slightly faded: a sunrise over hills, and a winding road between green hills. Above each of the two back capsules, a small white pill with the ink text "Em breve". No discs, no circles, no orbit lines.
+BAND 3, bottom (about 22 percent of the height), WHITE background, small ink #101114 text in three tidy columns:
+Column 1: the wordmark "RedePill"; "Razão social e CNPJ"; "Endereço · CRM da empresa".
+Column 2: "Diretor técnico · Médico: nome e CRM/UF"; "Remédio não incluído."; "Para maiores de 18 anos."
+Column 3: "Emergência: ligue 192"; "Apoio emocional · CVV 188"; "Termos de uso · Privacidade · Cookies".
+There is no pill-shaped icon and no logo symbol in the footer, only text.

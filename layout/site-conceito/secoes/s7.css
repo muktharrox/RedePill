@@ -1,0 +1,72 @@
+/* Seção 7 · Confiança · dono: agente da seção 7.
+   Código antigo, só separado de pagina.css. Ainda usa tokens LEGADO (--marca, --acento...)
+   e seletores sem #s7. Ao reescrever: comece todo seletor por #s7 e use os tokens do contrato. */
+
+.conf-azul, .conf-escuro { --foco: var(--acento); }
+
+.palco-conf { background: var(--palco-nevoa); padding: clamp(16px, 2.6vw, 32px); display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.3fr); grid-template-rows: auto auto; gap: 18px; }
+.conf-cartao { position: relative; border-radius: 24px; padding: clamp(24px, 3vw, 44px); overflow: hidden; }
+.conf-azul { grid-row: 1 / span 2; background: var(--marca); color: #fff; display: flex; flex-direction: column; gap: 40px; }
+.conf-azul .tit-palco { font-size: clamp(36px, 3.8vw, 56px); }
+.cracha-conf { align-self: center; margin-top: auto; width: 230px; padding: 32px 22px 22px; transform: rotate(-6deg); transform-origin: 50% -30px; animation: balanca 8s ease-in-out infinite; }
+.cracha-conf .silhueta { width: 104px; height: 104px; border-radius: 18px; }
+.cracha-conf .silhueta::before { width: 36px; height: 38px; margin-left: -18px; top: 20px; }
+.cracha-conf .silhueta::after { width: 78px; height: 60px; margin-left: -39px; bottom: -24px; }
+.cracha-conf .cracha-nome { font-size: 22px; }
+.cracha-conf .cracha-crm { font-size: 18px; }
+.cracha-conf .cracha-clipe { width: 44px; height: 40px; margin-left: -22px; top: -22px; }
+.cracha-ex { margin-top: 8px; padding: 4px 14px; border-radius: 999px; background: var(--acento); color: var(--sobre-acento); font-size: 15px; font-weight: 800; }
+@keyframes balanca { 0%, 100% { transform: rotate(-6deg); } 50% { transform: rotate(-3deg); } }
+.conf-branco { background: #fff; color: var(--tinta); }
+.naos { margin-top: 26px; display: grid; grid-template-columns: 1fr 1fr; gap: 18px 24px; }
+.naos li { display: flex; align-items: center; gap: 14px; font-size: 19px; font-weight: 600; line-height: 1.25; }
+.nao-ic { flex: none; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: var(--tinta); color: #fff; }
+.nao-ic .ic { width: 22px; height: 22px; stroke-width: 2.4; }
+.conf-escuro { background: var(--carvao); color: #fff; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: 16px; align-items: center; min-height: 400px; padding-block: 28px 0; }
+.cofre-texto { align-self: center; padding-bottom: 28px; }
+.etiquetas { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 10px; }
+.etiquetas li {
+  padding: 9px 16px; border-radius: 999px; font-size: 16px; font-weight: 600;
+  box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.55);
+  opacity: 0; transform: translateY(10px) scale(0.96);
+  transition: opacity var(--t-medio) var(--saida), transform var(--t-medio) var(--saida);
+}
+.fechada .etiquetas li { opacity: 1; transform: none; }
+.fechada .etiquetas li:nth-child(2) { transition-delay: 90ms; }
+.fechada .etiquetas li:nth-child(3) { transition-delay: 180ms; }
+.conf-escuro .btn-repetir { margin-top: 22px; }
+.cofre-visual { position: relative; height: 380px; align-self: end; overflow: hidden; }
+.cap-cofre { top: auto; bottom: 6px; height: 400px; transform: translateX(-50%); z-index: 1; }
+.cofre-base {
+  position: absolute; z-index: 2; left: 50%; bottom: 14px; width: 230px; height: 52px; margin-left: -115px;
+  border-radius: 50%; background: linear-gradient(180deg, #F7F8FA 0%, #D9DCE1 60%, #B9BDC4 100%);
+  box-shadow: 0 18px 30px -12px rgba(0, 0, 0, 0.8), inset 0 2px 0 rgba(255, 255, 255, 0.9);
+}
+.cadeado {
+  position: absolute; left: 50%; top: 50%; width: 36px; height: 36px; margin: -14px 0 0 -18px;
+  display: grid; place-items: center; border-radius: 50%; background: #2B2F36; color: #fff;
+  transition: background-color var(--t-medio), color var(--t-medio), transform var(--t-medio) var(--saida);
+}
+.cadeado .ic { width: 20px; height: 20px; }
+.fechada .cadeado { background: var(--acento); color: var(--tinta); transform: scale(1.12); }
+.redoma {
+  position: absolute; z-index: 3; left: 50%; bottom: 46px; width: 186px; height: 318px; margin-left: -93px;
+  border-radius: 93px 93px 16px 16px;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.03) 24%, rgba(255, 255, 255, 0) 60%, rgba(255, 255, 255, 0.12));
+  box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.42), inset 0 18px 30px rgba(255, 255, 255, 0.06);
+  transform: translate3d(0, -420px, 0); opacity: 0.4; will-change: transform;
+}
+.redoma::before { content: ""; position: absolute; left: 18%; top: 14%; width: 9px; height: 52%; border-radius: 999px; background: linear-gradient(180deg, rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0)); }
+.redoma::after { content: ""; position: absolute; left: -6px; right: -6px; bottom: -6px; height: 14px; border-radius: 8px; background: linear-gradient(180deg, #E9EBEE, #A9AEB6); }
+
+/* Responsivo e movimento desta seção */
+@media (max-width: 900px) {
+  .palco-conf { grid-template-columns: 1fr; }
+  .conf-azul { grid-row: auto; }
+  .cracha-conf { margin-top: 8px; }
+  .conf-escuro { grid-template-columns: 1fr; padding-top: 28px; }
+  .cofre-visual { height: 340px; }
+}
+@media (max-width: 560px) {
+  .naos { grid-template-columns: 1fr; }
+}

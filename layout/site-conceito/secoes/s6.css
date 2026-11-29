@@ -1,0 +1,57 @@
+/* Seção 6 · Preços · dono: agente da seção 6.
+   Código antigo, só separado de pagina.css. Ainda usa tokens LEGADO (--marca, --acento...)
+   e seletores sem #s6. Ao reescrever: comece todo seletor por #s6 e use os tokens do contrato. */
+
+.plano-destaque { --foco: var(--acento); }
+
+.palco-precos { background: #fff; color: var(--tinta); padding: clamp(28px, 4.4vw, 64px) clamp(16px, 4vw, 64px); }
+.precos-cab { text-align: center; }
+.precos-cab .frase-palco { margin-top: 14px; color: #474C58; }
+.escada { position: relative; margin: clamp(80px, 8vw, 112px) auto 0; max-width: 1040px; display: grid; grid-template-columns: repeat(3, 1fr); align-items: end; }
+.degrau { position: relative; display: flex; flex-direction: column; align-items: center; }
+.bloco {
+  display: block; width: 100%; border-radius: 10px 10px 4px 4px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.5) 0 12px, rgba(255, 255, 255, 0) 12px 100%), linear-gradient(180deg, var(--c1), var(--c2));
+  box-shadow: inset 0 0 0 1px rgba(16, 17, 20, 0.06), 0 30px 40px -30px rgba(16, 17, 20, 0.5);
+}
+.degrau + .degrau .bloco { border-left: 1px solid rgba(255, 255, 255, 0.6); }
+.d1 .bloco { height: 56px; --c1: color-mix(in srgb, var(--acento) 70%, #fff); --c2: var(--acento); }
+.d2 .bloco { height: 124px; --c1: color-mix(in srgb, var(--marca-clara) 70%, #fff); --c2: var(--marca-clara); }
+.d3 .bloco { height: 196px; --c1: color-mix(in srgb, var(--marca) 82%, #fff); --c2: var(--marca); }
+.plano {
+  --rx: 0deg; --ry: 0deg; --ly: 0px;
+  position: relative; z-index: 2; width: 86%; margin-bottom: -26px;
+  padding: 24px 22px 22px; border-radius: 20px; background: #fff; color: var(--tinta);
+  box-shadow: inset 0 0 0 1px #E1E4EA, 0 24px 40px -24px rgba(16, 17, 20, 0.45);
+  transform: perspective(900px) translateY(var(--ly)) rotateX(var(--rx)) rotateY(var(--ry));
+  transition: transform var(--t-medio) var(--saida), box-shadow var(--t-medio) var(--saida);
+}
+.plano:is(:hover, :focus-within, .em-foco) { --ly: -12px; box-shadow: inset 0 0 0 1px #E1E4EA, 0 40px 50px -26px rgba(16, 17, 20, 0.5); }
+.plano-destaque { background: var(--marca); color: #fff; box-shadow: 0 30px 50px -24px color-mix(in srgb, var(--marca) 70%, #000); }
+.plano-destaque:is(:hover, :focus-within, .em-foco) { box-shadow: 0 44px 60px -26px color-mix(in srgb, var(--marca) 70%, #000); }
+.plano-nome { font-size: 21px; font-weight: 800; letter-spacing: -0.01em; }
+.plano-preco { margin-top: 6px; font-size: clamp(36px, 3.4vw, 46px); font-weight: 900; letter-spacing: -0.03em; line-height: 1; font-variant-numeric: tabular-nums; }
+.plano-x { font-size: 0.66em; font-weight: 800; }
+.plano-sub { margin-top: 6px; font-size: 16px; color: #545A66; }
+.plano-destaque .plano-sub { color: rgba(255, 255, 255, 0.86); }
+.plano-lista { margin: 18px 0 20px; display: grid; gap: 8px; }
+.plano-lista li { display: flex; align-items: center; gap: 10px; font-size: 16px; }
+.plano-lista .ic { width: 20px; height: 20px; stroke-width: 2.2; }
+.plano-destaque .plano-lista .ic { color: var(--acento); }
+.plano .btn { width: 100%; }
+.economia { position: absolute; top: -14px; right: 16px; padding: 6px 12px; border-radius: 999px; background: var(--acento); color: var(--sobre-acento); font-size: 14px; font-weight: 800; box-shadow: 0 8px 14px -8px rgba(0, 0, 0, 0.4); }
+.saltadora { position: absolute; left: 0; top: 0; z-index: 3; width: 0; height: 0; will-change: transform; }
+.saltadora .pilula-salto { position: absolute; --pw: 64px; left: -32px; top: -46px; transform: rotate(-90deg); }
+.garantias { margin-top: clamp(40px, 4vw, 56px); display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 36px; }
+.garantias li { display: inline-flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 600; }
+.precos-rodape { margin-top: 20px; text-align: center; font-size: 15px; color: #545A66; }
+
+/* Responsivo e movimento desta seção */
+@media (max-width: 900px) {
+  .escada { grid-template-columns: 1fr; gap: 40px; max-width: 420px; }
+  .plano { width: 92%; }
+  .d1 .bloco, .d2 .bloco, .d3 .bloco { height: 36px; }
+}
+@media (max-width: 560px) {
+  .garantias { flex-direction: column; align-items: flex-start; padding-inline: 8px; }
+}

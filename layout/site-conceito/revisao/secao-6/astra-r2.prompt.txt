@@ -1,0 +1,32 @@
+Você é o revisor Astra da SEÇÃO 6 · PREÇOS do conceito do site RedePill. Esta é a RODADA 2 (debate).
+Responda em português do Brasil. Não edite nem crie arquivos: só leia e responda.
+
+Contexto: na rodada 1 você e o outro revisor (Fable) escreveram revisões independentes. Depois o Fable leu a sua e escreveu uma réplica.
+
+LEIA, nesta ordem:
+- layout/site-conceito/revisao/BRIEFING.md (o pedido do Helio, as travas e as perguntas a até h)
+- layout/site-conceito/revisao/secao-6/2-astra-r1.md (a sua revisão da rodada 1)
+- layout/site-conceito/revisao/secao-6/1-fable-revisao.md (a revisão independente do Fable)
+- layout/site-conceito/revisao/secao-6/3-fable-replica.md (a réplica do Fable à sua revisão)
+Se precisar conferir um fato, releia: layout/site-conceito/index.html (linhas 295 a 356), layout/site-conceito/pagina.css (linhas 548 a 588 e 790 a 792), layout/site-conceito/pagina.js (linhas 421 a 459), layout/plano/plano-final.md e docs/compilado-negocio.md (3.8, 3.9, 3.10, 4.5).
+
+IMAGENS ANEXADAS, nesta ordem:
+1. layout/site-conceito/escolhidas/06-precos.jpg (quadro de conceito)
+2. layout/site-conceito/logs/ver/palco-6-1440-ele.png
+3. layout/site-conceito/logs/ver/palco-6-1440-ela.png
+4. layout/site-conceito/logs/ver/palco-6-390-ele.png
+
+O QUE RESPONDER
+
+1. PONTO A PONTO. Para cada linha da tabela da seção 4 da réplica (Onde discordo) e cada linha da seção 5 (Onde mudo de posição): você concorda ou discorda, com motivo em uma ou duas frases. Diga com clareza se DEFENDE ou ABANDONA a sua posição da rodada 1. Não ceda só para fechar acordo: se o argumento do Fable for fraco, diga por quê.
+
+2. FATOS. A seção 3 da réplica lista o que o Fable viu e você não. Confira os que puder nos arquivos e diga se cada um está certo, errado ou não verificado. Aponte qualquer erro de fato na revisão do Fable (linha de arquivo, medida, conta de contraste, leitura do compilado).
+
+3. POSIÇÃO FINAL nas 6 questões abertas da seção 6 da réplica. Uma resposta direta por questão, com o motivo. Nas questões 2, 3 e 4, descreva a solução com medidas (px) para desktop 1440 e celular 390. Na questão 5 (Ele e Ela), diga a sua candidata final (A, B, C ou D) para o site todo e responda às três críticas do Fable à tarja escrita: não muda a cara do site; traz quatro cores de linha ao lado da cor do mundo; depende de um nome que o plano manda rever.
+
+4. O QUE FALTA. Até 3 pontos que nenhuma das duas revisões tratou e que mudam a proposta desta seção.
+
+FORMATO
+- Markdown, até 110 linhas. Tabelas e listas numeradas. Frases curtas.
+- Listas com no máximo 5 itens por grupo.
+- Afirmação sobre a página atual precisa de evidência. Se não verificou, escreva "não verifiquei".

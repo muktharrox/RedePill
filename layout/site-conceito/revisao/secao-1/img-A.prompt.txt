@@ -1,0 +1,17 @@
+1536x1024
+layout/site-conceito/escolhidas/r-cabelo.jpg|layout/site-conceito/escolhidas/r-vida-sexual.jpg|layout/site-conceito/escolhidas/r-sono.jpg
+SECTION 1, "Topo" (hero of the landing page). STATE: no world chosen yet (neutral). LINE: ELE.
+What this image must prove: the site now opens NEUTRAL, in the brand colours, showing only the three available worlds as shortcuts.
+
+BACKGROUND: full-bleed electric blue #2340FF, flat, edge to edge.
+TOP BAR (thin, on the blue): left, the white wordmark "RedePill". Right, in this order: a small segmented toggle with two options "Ele" and "Ela" where "Ele" is the selected one (white pill with ink text) and "Ela" is plain white text; then two small white text links "Ver preços" and "Entrar".
+LEFT HALF, top to bottom, left aligned, all in white:
+1. A small uppercase label with wide letter spacing: "CONSULTA ONLINE COM MÉDICO".
+2. A very large headline in the ELE headline style (condensed, extra-bold, ALL CAPS), in exactly three lines: "UM MÉDICO QUE" / "ACOMPANHA VOCÊ" / "TODO MÊS".
+3. One line of support text, regular weight: "Avaliação online e receita digital quando o médico indicar."
+4. A small bold question: "O que você quer melhorar?"
+5. A row of exactly three rounded pill chips with a white outline, each with a tiny white line icon and a name. None of them is selected. In this order: a grass-blade icon with "Cabelo"; a heart icon with "Vida sexual"; a crescent-moon icon with "Sono e mente".
+6. Under the chips, one quiet small line of text, slightly transparent white: "Em breve: Energia e hormônios · Peso".
+7. A large WHITE pill button with ink #101114 text "Começar avaliação", and beside it a plain white text link "Ver preços · Avaliação R$ 79".
+RIGHT HALF: a fan of exactly THREE capsule terrariums standing upright, side by side and slightly overlapping, the middle one a little forward and larger. Each capsule stands in front of its own tall rounded colour card: the left card is green #2DBE60 and its capsule holds the tall-grass field with the comb bridge; the middle card is coral #FF4D6D and its capsule holds the glowing glass heart; the right card is violet #7A5CFF and its capsule holds the crescent moon with clouds. The three capsules are closed, calm and perfectly still, with soft contact shadows. They are big: together they fill about 70 percent of the frame height.
+There are no other capsules, no amber or turquoise capsule, no disc behind the capsules.

@@ -1,0 +1,17 @@
+1536x1024
+layout/site-conceito/escolhidas/06-precos.jpg|layout/site-conceito/escolhidas/r-cabelo.jpg
+SECTION 6, "Preços" (pricing). STATE: world "Cabelo" chosen. LINE: ELE.
+What this image must prove: pricing becomes TWO STEPS with ONE button instead of three plan cards on stairs; the capsule of the chosen world stands large and still beside the prices; the section stays white, and the world appears only in the capsule, in its base and in one small icon.
+The first attached image is the OLD version (three cards on acrylic stairs): do NOT repeat the stairs or the three cards. The second shows the capsule to use.
+
+BACKGROUND: pure white #FFFFFF, flat. All text is dark ink #101114. Check icons are dark green #0A7F55.
+TOP, left aligned: a large headline in the ELE headline style (condensed, extra-bold, ALL CAPS): "PREÇO CLARO, SEM SURPRESA". Under it one small grey sentence: "A mensalidade paga o médico. O remédio é à parte." Under it, a small line with a tiny dark green grass-blade icon: "Você escolheu: Cabelo · Trocar".
+LEFT COLUMN (about one fifth of the width): one tall capsule terrarium standing upright, large (about half of the frame height): white ceramic lower half, glass dome with a field of tall green grass and a small comb bridge inside. It stands on a low, wide slab of translucent green acrylic that casts a soft green shadow on the white floor. The capsule is perfectly still. There are no stairs and no other capsule.
+RIGHT AREA, top row: exactly TWO white rounded cards side by side with a hairline ink border, same height, and a small ink arrow between them pointing from the first to the second.
+Card 1: a small ink circle with the number "1"; the title "Primeira avaliação"; a very large price "R$ 79"; a small caption "Questionário e consulta online com médico".
+Card 2: a small ink circle with the number "2"; the title "Depois, acompanhamento"; a very large price "R$ 150" followed by small text "por mês"; a small caption "Só começa se o médico indicar e você confirmar".
+RIGHT AREA, under the two cards: one wide rounded box in mist grey #F2F4F7 with a small ink text: "Você paga R$ 79 depois de responder o questionário."
+RIGHT AREA, under the box: one simple two-column table with thin lines. Left column, heading "A mensalidade inclui", three lines with small dark green check icons: "Médico e retornos" / "Pedidos de exame" / "Receita digital, se indicada". Right column, heading "Fica fora", one line with a small ink dash icon: "Remédio: você compra na farmácia que escolher".
+BOTTOM RIGHT: exactly ONE pill button filled ink #101114 with white text: "Começar minha avaliação". No other buttons anywhere.
+BOTTOM, small grey text: "Preços provisórios."
+There is no annual plan, no "12x", no discount tag and no guarantee row in the image.

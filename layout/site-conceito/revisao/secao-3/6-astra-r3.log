@@ -1,0 +1,570 @@
+OpenAI Codex v0.171.0-alpha.13.2
+--------
+workdir: C:\Projetos\RedePill
+model: gpt-6.2-astra
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: high
+reasoning summaries: none
+session id: 01a227e6-fa44-7f70-9bcc-da01abb96f2d
+--------
+user
+Você é o revisor Astra da seção 3 · Como funciona (ID 03-como-funciona) do conceito do site RedePill. Esta é a rodada 3: ratificação. Responda em português do Brasil.
+
+Trabalho em modo só leitura: não edite, não crie e não apague nenhum arquivo. Sua resposta final (texto em markdown) é o único resultado.
+
+Leia (caminhos a partir da raiz do repositório C:\Projetos\RedePill):
+
+1. layout/site-conceito/revisao/secao-3/5-consenso.md (a proposta combinada que o Fable escreveu depois do debate, com a tabela de divergências que sobraram).
+2. Se precisar conferir: layout/site-conceito/revisao/BRIEFING.md, layout/site-conceito/revisao/secao-3/2-astra-r1.md e layout/site-conceito/revisao/secao-3/4-astra-r2.md (as suas duas respostas anteriores).
+
+Responda em até 40 linhas, em markdown, com estas três partes:
+
+1. Aceita ou não aceita. Diga se você ratifica a proposta como está. Se o texto do consenso atribuir a você uma posição que você não tomou, aponte.
+2. O que ainda contesta. Lista curta, cada item com motivo em uma linha.
+3. Os 3 erros mais prováveis da proposta. O que tem mais chance de dar errado quando isso for construído ou publicado, e como detectar cedo.
+
+Regras: frases curtas, sem elogio de cortesia, sem repetir o consenso. Respeite as travas da seção 5 do briefing.
+
+codex
+Vou conferir o consenso, as travas do briefing e as duas rodadas anteriores para verificar quais posições foram atribuídas ao Astra.
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding UTF8 -LiteralPath 'layout/site-conceito/revisao/secao-3/2-astra-r1.md'" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding UTF8 -LiteralPath 'layout/site-conceito/revisao/BRIEFING.md'" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding UTF8 -LiteralPath 'layout/site-conceito/revisao/secao-3/5-consenso.md'" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding UTF8 -LiteralPath 'layout/site-conceito/revisao/secao-3/4-astra-r2.md'" in C:\Projetos\RedePill
+ succeeded in 75ms:
+. : O arquivo C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 n�o pode ser carregado porque 
+a execu��o de scripts foi desabilitada neste sistema. Para obter mais informa��es, consulte about_Execution_Policies 
+em https://go.microsoft.com/fwlink/?LinkID=135170.
+No linha:1 caractere:3
++ . 'C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_pro ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ErrodeSeguran�a: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+# Briefing da revisão por seção · RedePill, conceito do site
+
+Este arquivo é lido por três tipos de leitor: o subagente Fable da seção, o Astra 6.2 (Codex) e o Gemini (Carbon e Neon).
+Tudo o que você precisa saber está aqui ou nos arquivos listados.
+
+## 1. O que o Helio pediu (29/11/2026)
+
+O Helio é o dono do projeto. Ele aprovou o conceito "Mundos em cápsula" e gostou muito das cápsulas 3D da seção 2.
+Agora quer revisar o site inteiro, seção por seção, para melhorar. Palavras dele:
+
+> "Um conceito que seria interessante seria quando o usuário escolher por exemplo Cabelo o site fica todo na pegada do estilo, conceito, cores, animações, segmentos do cabelo e os outros da mesma forma, com uma única diferença marcante o ELE e ELA."
+
+O pedido tem duas partes:
+1. **Revisão:** o que pode melhorar em cada seção (visual, UX/UI, movimento, 3D, texto, celular, acessibilidade).
+2. **Proposta nova, "site temático por segmento":** quando a pessoa escolhe um segmento, o site inteiro assume o mundo daquele segmento. Ele e Ela passam a ser **uma única diferença marcante**, não mais uma troca completa de paleta.
+
+"Segmento" aqui é o mesmo que tratamento ou pilar: Cabelo, Vida sexual, Sono e mente, Energia e hormônios, Peso.
+
+## 2. O que existe hoje
+
+- **RedePill** (nome provisório): assinatura brasileira de telemedicina. Linhas Ele e Ela. Cinco segmentos.
+- **Direção de arte "Mundos em cápsula":** cada segmento é um mundo em miniatura dentro de uma cápsula-terrário (metade de cerâmica branca, metade de vidro, anel de metal na emenda). A cápsula mostra o que a pessoa quer de volta, nunca remédio.
+- **Página de conceito e aprovação:** `layout/site-conceito/index.html`. Cada uma das 8 seções tem um quadro de conceito (imagem do Gemini Neon) e um palco "Ao vivo" com a interação funcionando.
+- **Seção 2 em 3D de estúdio:** outro agente (Antigravity) trocou as cápsulas da seção 2 por vídeos 3D fotorrealistas que abrem e fecham. Leia `layout/site-conceito/COORDENACAO-3D.md`. O Helio citou essa seção como exemplo do nível que ele quer.
+
+| Segmento | Mundo dentro da cápsula | Cor do mundo | Situação |
+|---|---|---|---|
+| Cabelo | Campo de capim alto ao vento, pente como ponte | Verde `#2DBE60` | Disponível |
+| Vida sexual | Coração de vidro que pulsa com luz | Coral `#FF4D6D` | Disponível |
+| Sono e mente | Céu noturno, lua crescente e nuvens | Violeta `#7A5CFF` | Disponível |
+| Energia e hormônios | Nascer do sol sobre morros pequenos | Âmbar `#FFB703` | Em breve |
+| Peso | Fita métrica que vira estrada entre colinas | Turquesa `#12B5A6` | Em breve |
+
+Paleta atual das linhas: Ele azul elétrico `#2340FF` com lima `#C8F031` e tinta `#101114`. Ela ameixa `#4B1D6B` com tangerina `#FF8A3D` e creme `#FFF4E8`. Comum: branco, névoa `#F2F4F7`.
+
+As 8 seções: 1 Topo · 2 Tratamentos · 3 Como funciona · 4 IA e médico · 5 Ele e Ela · 6 Preços · 7 Confiança · 8 Fechamento.
+
+## 3. Rascunho do sistema de temas (hipótese do orquestrador, para ser criticada)
+
+Dois eixos independentes:
+
+- **Mundo** (`data-mundo`): `neutro`, `cabelo`, `vida`, `sono`, `energia`, `peso`.
+- **Linha** (`data-linha`): `ele`, `ela`.
+
+Quando a pessoa escolhe um segmento (atalho do Topo, cartão de Tratamentos, ou chegada por anúncio), o site inteiro entra naquele mundo. O mundo decide cinco coisas:
+
+1. **Cor:** a cor do mundo assume o papel de cor principal nas seções de desejo (topo, tratamentos, chamada final). As seções de confiança (médico, preço, sigilo, rodapé) continuam brancas, com a cor do mundo só em detalhe.
+2. **Peça 3D:** a peça 3D de cada seção ganha os elementos do mundo. Exemplo em Cabelo: capim, pente, vento.
+3. **Movimento:** cada mundo tem uma assinatura de movimento. Cabelo: ondulação de vento. Vida sexual: pulso. Sono e mente: deriva lenta, como respiração. Energia e hormônios: subida, como nascer do sol. Peso: percurso constante, como estrada.
+4. **Texto:** título, dores, exemplos dos passos e dúvidas daquele segmento, dentro das travas da seção 5.
+5. **Persistência:** a escolha vale para a página toda e segue para o funil (ela já responde "O que você quer resolver primeiro?").
+
+Estado `neutro`: ninguém escolheu ainda. Usa as cores da marca e mostra os cinco mundos.
+
+**Ele e Ela, a diferença única.** O Helio quer uma só diferença marcante entre as linhas. Qual? Candidatas:
+- **A.** A metade opaca da cápsula e o par de destaque da interface (Ele: tinta com lima. Ela: creme com tangerina). O mundo mantém a própria cor.
+- **B.** A tipografia (Ele: Archivo estreita, caixa alta, peso 800. Ela: Archivo larga, peso 700, com uma palavra em itálico serifado).
+- **C.** Só foto e texto. Nada muda no visual da interface.
+- **D.** Outra, se você tiver uma melhor.
+
+Cada revisão deve recomendar **uma** candidata para o site todo e mostrar como ela aparece na sua seção.
+
+Pontos em aberto que toda revisão deve considerar:
+- Quem manda na cor principal quando mundo e linha disputam (hoje a linha troca a paleta inteira).
+- Contraste AA do texto sobre as cinco cores de mundo. Âmbar e lima pedem texto em tinta.
+- O mundo não pode ser comunicado só por cor (daltonismo): precisa de nome, ícone ou forma.
+- O que o site temático faz com os segmentos "Em breve" (Energia e hormônios, Peso).
+- Privacidade: o plano diz que pixel de anúncio nunca recebe sintoma nem pilar. Um endereço como `/ele/cabelo` expõe o segmento. Como tematizar sem vazar?
+- Desempenho no 4G: LCP até 2,5 s e pouco JavaScript. Cinco mundos com vídeo 3D não podem carregar de uma vez.
+- Movimento reduzido, teclado, leitor de tela e celular de 390 px.
+- Como a pessoa troca de mundo ou volta ao neutro sem se perder.
+
+## 4. Arquivos para ler
+
+Caminhos a partir da raiz do repositório `C:\Projetos\RedePill`. Troque `N` pelo número da sua seção e `ID` pelo identificador (exemplo: `03-como-funciona`).
+
+| Arquivo | O que é |
+|---|---|
+| `layout/site-conceito/revisao/BRIEFING.md` | Este briefing |
+| `layout/site-conceito/escolhidas/ID.jpg` | Quadro de conceito da seção |
+| `layout/site-conceito/prompts/ID.txt` | Prompt que gerou o quadro (mostra a intenção) |
+| `layout/site-conceito/estilo.txt` | Bloco de estilo comum |
+| `layout/site-conceito/logs/ver/prancha-N-1440-ele.png` e `prancha-N-1440-ela.png` | Captura da seção inteira na página, em Ele e em Ela |
+| `layout/site-conceito/logs/ver/palco-N-1440-ele.png`, `palco-N-1440-ela.png`, `palco-N-390-ele.png` | Captura do palco ao vivo, desktop e celular |
+| `layout/site-conceito/index.html` | Página. Cada seção é `<section class="prancha" id="sN">` |
+| `layout/site-conceito/pagina.css` e `pagina.js` | Estilo e interação. Busque pelos seletores da sua seção em vez de ler tudo |
+| `layout/site-conceito/COORDENACAO-3D.md` | Como a seção 2 virou 3D de estúdio |
+| `layout/site-conceito/escolhidas/r-cabelo.jpg`, `r-vida-sexual.jpg`, `r-sono.jpg`, `r-energia.jpg`, `r-peso.jpg` | As cinco cápsulas-mundo isoladas |
+| `layout/plano/plano-final.md` | Funil, linhas Ele e Ela, direção visual, pendências |
+| `docs/compilado-negocio.md` | Negócio e regulação. Leia 2.3, 4.5, 5.2, 5.3 e 7.3 a 7.6 (use busca pelos títulos, o arquivo tem 1.492 linhas) |
+
+## 5. Travas (valem para qualquer proposta)
+
+- Sem nome, caixa, frasco, caneta ou seringa de remédio (RDC Anvisa 96/2008).
+- Sem corpo sem camisa, músculo ou antes e depois (Res. CFM 2.333/2023).
+- Sem promessa de resultado e sem "consulta grátis" (Res. CFM 2.336/2023).
+- "Consulta online com médico", sem prometer vídeo ou chat.
+- Rosto de médico só como silhueta cinza (na versão final, só foto real).
+- Preços provisórios: Avaliação R$ 79, Mensal R$ 150, Anual 12x R$ 120.
+- Nada de depoimento inventado. Nada de "como você vai ficar".
+- Visual colorido e acessível. Nada de luxo, preto com dourado, serifa editorial como base, bege de laboratório.
+
+## 6. Regras de trabalho
+
+- **Só leitura** em tudo o que já existe. Não edite `index.html`, `pagina.css`, `pagina.js`, `capsulas-3d.*`, `midia/`, prompts ou imagens. Outro agente está trabalhando nesses arquivos.
+- Escreva **somente** dentro de `layout/site-conceito/revisao/secao-N/`.
+- Não gere imagem nem vídeo nesta rodada. Liste o que precisaria ser produzido.
+- Não use ferramenta paga (Higgsfield, Kling). Não faça commit. Não apague nada.
+- Não abra arquivos de credencial (`~/.codex/auth.json`, `~/.gemini/oauth_creds.json`, `~/.gemini/google_accounts.json`).
+
+## 7. O que cada revisão responde
+
+a. **Crítica da seção atual** (quadro de conceito e palco ao vivo): o que funciona e deve ficar, e os problemas em ordem de impacto. Cada problema com evidência (arquivo, linha ou captura) e correção.
+b. **A seção nos mundos:** como ela fica em `neutro` e em cada um dos 5 mundos. Cor e fundo, peça 3D, movimento, título e texto de apoio.
+c. **Ele e Ela:** qual candidata (A, B, C ou D) para o site todo, e como aparece nesta seção.
+d. **Interação:** o passo a passo do movimento, incluindo celular, teclado e movimento reduzido.
+e. **Recursos novos a produzir:** imagens ou vídeos, com descrição curta de cada um.
+f. **Riscos:** regulação, privacidade, desempenho, acessibilidade.
+g. **Sugestões para o sistema de temas** (seção 3 deste briefing): o que mudar na regra geral.
+h. **Até 3 perguntas para o Helio**, só as que travam decisão.
+
+Seja específico. "Melhorar a hierarquia" não serve. "O título compete com a cápsula: reduzir de 96 para 72 px e subir a cápsula 40 px" serve.
+
+## 8. Como escrever
+
+- Português do Brasil, frases curtas, palavras do dia a dia. O Helio tem TDAH: ele lê tabelas e listas numeradas, não parágrafos longos.
+- Termo técnico, se inevitável, vem explicado em poucas palavras na primeira vez.
+- Listas com no máximo 5 itens por grupo. Se houver mais, agrupe.
+- Afirmação sobre a página atual precisa de evidência. Se você não verificou, diga "não verifiquei".
+
+
+ succeeded in 88ms:
+. : O arquivo C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 n�o pode ser carregado porque 
+a execu��o de scripts foi desabilitada neste sistema. Para obter mais informa��es, consulte about_Execution_Policies 
+em https://go.microsoft.com/fwlink/?LinkID=135170.
+No linha:1 caractere:3
++ . 'C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_pro ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ErrodeSeguran�a: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+## a. Crítica da seção atual · quadro de conceito e palco ao vivo
+
+**Manteria as quatro estações ligadas por vidro. Mudaria o que acontece dentro delas.** No quadro, dá para entender a ordem antes de ler. No palco de 390 px, a sequência vertical preserva essa qualidade. Também ficam a lista numerada e o aviso junto ao título, “A assinatura não garante receita. Quem decide é o médico.” [Quadro de conceito](C:/Projetos/RedePill/layout/site-conceito/escolhidas/03-como-funciona.jpg) · [Captura de 390 px](C:/Projetos/RedePill/layout/site-conceito/logs/ver/palco-3-390-ele.png) · [HTML, linha 203](C:/Projetos/RedePill/layout/site-conceito/index.html:203)
+
+| Prioridade | Evidência e impacto | Correção |
+|---|---|---|
+| 1. A sequência omite a consulta | “Avaliação → Médico → Receita → Acompanhamento” esconde o papel da IA. “Um médico com CRM analisa” pode parecer apenas leitura do formulário. “Retorno todo mês” antecipa uma condição comercial pendente. [HTML, linha 208](C:/Projetos/RedePill/layout/site-conceito/index.html:208) · [Pendências do plano, linha 88](C:/Projetos/RedePill/layout/plano/plano-final.md:88) | **Vale a sequência do plano.** ① Você responde. ② A IA organiza suas respostas para o médico. ③ Você tem uma consulta online com médico. ④ Se houver indicação médica, a receita digital chega ao seu celular. Levar o acompanhamento para “O que o plano inclui”. Retirar “3 minutos” até medir o tempo real. [Plano, linha 71](C:/Projetos/RedePill/layout/plano/plano-final.md:71) |
+| 2. A cápsula deitada pode parecer remédio | No quadro, a peça branca cabe inteira dentro do tubo. No palco, mede 126 × 55 px e chega atrás dos ícones. Em 390 px, a rotação a transforma numa faixa branca comprida. A paisagem perde justamente o detalhe que explica a marca. [Quadro](C:/Projetos/RedePill/layout/site-conceito/escolhidas/03-como-funciona.jpg) · [CSS, linha 468](C:/Projetos/RedePill/layout/site-conceito/pagina.css:468) · [Captura de 390 px](C:/Projetos/RedePill/layout/site-conceito/logs/ver/palco-3-390-ele.png) | Abrir a face superior do trilho. Fazer o terrário viajar **em pé sobre o vidro**, com base cerâmica, aro de metal, paisagem e sombra de contato. Reservar uma faixa própria para a viagem. Os quatro objetos das estações continuam visíveis. |
+| 3. Rolagem e controle disputam a posição, inclusive em pausa | O controle escreve o progresso de 0 a 100. A próxima rolagem com o trilho visível recalcula esse valor e reposiciona a peça. O código desse caminho não consulta `semMov()`. Encurtar as transições no CSS ainda permite o deslocamento por JavaScript. [HTML, linha 217](C:/Projetos/RedePill/layout/site-conceito/index.html:217) · [JS, linha 346](C:/Projetos/RedePill/layout/site-conceito/pagina.js:346) · [JS, linha 626](C:/Projetos/RedePill/layout/site-conceito/pagina.js:626) · [CSS, linha 734](C:/Projetos/RedePill/layout/site-conceito/pagina.css:734) | Retirar o controle deslizante. A pessoa escolhe uma das quatro estações por clique, toque ou teclado. Rolar a página preserva a escolha. |
+| 4. As últimas legendas parecem desabilitadas | As etapas ainda não alcançadas usam opacidade de 62%. Pelas cores do CSS, o contraste das legendas é aproximadamente **4,81:1 em Ele e 3,79:1 em Ela**. A legenda de 17 px em Ela fica abaixo dos 4,5:1 exigidos para texto comum. [CSS, linha 464](C:/Projetos/RedePill/layout/site-conceito/pagina.css:464) · [Captura Ela](C:/Projetos/RedePill/layout/site-conceito/logs/ver/palco-3-1440-ela.png) · [Critério de contraste do W3C](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) | Manter todas as legendas em `#101114` a 100%. Marcar a estação escolhida com contorno de 3 px e o texto “Etapa 2 de 4”, por exemplo. |
+| 5. O quadro convida a começar, o palco termina no arraste | “Começar avaliação” está no quadro. Dentro do palco, o último elemento é o controle da animação. A ação mais destacada acaba sendo experimentar o desenho. [Quadro](C:/Projetos/RedePill/layout/site-conceito/escolhidas/03-como-funciona.jpg) · [HTML, linha 215](C:/Projetos/RedePill/layout/site-conceito/index.html:215) | Colocar “Começar avaliação” após a lista, com 48 px de altura. Disponível desde a primeira leitura. No neutro, abre a escolha do segmento. Nos três mundos disponíveis, leva a escolha adiante. |
+
+## b. A seção nos mundos
+
+Manter o título **“Como funciona”** e os quatro verbos em todos os mundos. Mostrar o nome do segmento ao lado do título. O exemplo muda no passo 1, onde a pessoa se reconhece. Nos passos 2 a 4, manter por extenso quem organiza, quem avalia e em que condição existe receita.
+
+| Mundo | Cor do trilho / fundo | Trilho e terrário 3D | Movimento ao escolher uma etapa | Texto de apoio |
+|---|---|---|---|---|
+| Neutro | Azul `#2340FF` / névoa `#F2F4F7` | Guia de vidro com cinco pequenos relevos. O terrário leva uma maquete com os cinco motivos. | Desliza em linha reta, 320 ms. | “Você conta o que quer conversar com o médico.” |
+| Cabelo | Verde `#2DBE60` / branco `#FFFFFF` | Uma ponte em forma de pente atravessa o trilho. Dentro do vidro cresce capim alto. | O capim inclina uma vez na chegada, 280 ms. | “Você conta quando começou a perceber a queda de cabelo.” |
+| Vida sexual | Coral `#FF4D6D` / branco `#FFFFFF` | Dois arcos de vidro contornam a guia. O terrário leva um coração de vidro. | Um pulso suave de luz, 360 ms. | “Você pode contar se percebeu mudanças no desejo.” |
+| Sono e mente | Violeta `#7A5CFF` / névoa `#F2F4F7` | A guia recebe luas em relevo. Uma lua crescente e uma nuvem ocupam o terrário. | A nuvem deriva 4 px, uma vez, em 480 ms. | “Você descreve como costuma dormir e se acorda durante a noite.” |
+| Energia e hormônios · Em breve | Âmbar `#FFB703` / branco `#FFFFFF` | A guia acompanha o contorno de morros. Dentro do terrário, o sol aparece no horizonte. | O sol sobe 4 px em 400 ms. | “Em breve. Um exemplo de assunto para a consulta é a disposição ao longo do dia.” |
+| Peso · Em breve | Turquesa `#12B5A6` / branco `#FFFFFF` | Uma fita métrica vira estrada entre colinas. A curva continua dentro do terrário, sem números ou meta de peso. | A peça percorre a curva em velocidade constante, 320 ms. | “Em breve. Um exemplo de assunto para a consulta são as mudanças de peso ao longo do tempo.” |
+
+## c. Ele e Ela
+
+**Recomendo D para o site todo.** A única diferença visual marcante seria um selo de linha, sempre com o nome por extenso. **Ele** em lima `#C8F031` sobre tinta `#101114`. **Ela** em tinta sobre tangerina `#FF8A3D`. Aplicar o mesmo selo no seletor global e, nesta seção, junto ao título. Assim, “Ela · Cabelo” conserva o campo verde e a mesma cerâmica de “Ele · Cabelo”. A linha continua identificável até em uma captura sem o cabeçalho. Hoje a troca recolore o palco inteiro. [CSS, linha 31](C:/Projetos/RedePill/layout/site-conceito/pagina.css:31) · [CSS, linha 49](C:/Projetos/RedePill/layout/site-conceito/pagina.css:49) · [CSS, linha 432](C:/Projetos/RedePill/layout/site-conceito/pagina.css:432)
+
+## d. Interação
+
+1. **Entrada.** Exibir a lista completa e o terrário parado na estação 1. Cada estação tem número, título, legenda e um botão com o nome da etapa. A pessoa já pode seguir para a avaliação.
+2. **Desktop.** Ao clicar numa estação, deslocar a peça até ela em 320 ms. Executar o pequeno movimento do mundo uma única vez na chegada. Um segundo clique durante a viagem redireciona a peça da posição atual. A roda do mouse continua rolando a página.
+3. **Celular.** Em 390 px, manter a lista vertical da captura. Reservar 72 px à esquerda para a peça em pé, 16 px de intervalo e o restante para o texto. Tocar no título seleciona a etapa. Deslizar o dedo sobre o trilho rola a página normalmente.
+4. **Teclado e leitor de tela.** `Tab` percorre os botões na ordem da lista. `Enter` ou `Espaço` escolhe a etapa. Manter o foco no botão com anel de 3 px. Anunciar uma vez “Etapa 3 de 4, consulta online com médico”. Arte decorativa fica fora da leitura.
+5. **Pausa ou movimento reduzido do sistema.** Interromper imediatamente a viagem e mostrar o quadro fixo. As próximas escolhas atualizam apenas texto e contorno, em 0 ms. Ao retomar, aguardar nova escolha para animar. Aproveitar o botão de pausa já presente no cabeçalho. [HTML, linha 59](C:/Projetos/RedePill/layout/site-conceito/index.html:59)
+
+## e. Recursos novos a produzir
+
+1. **Quatro miniaturas de estúdio reutilizáveis.** Celular com formulário, cartões organizados pela IA, estetoscópio com crachá e celular com documento marcado “Exemplo”. Luz e sombra coerentes com a seção 2. Sem texto essencial gravado na imagem.
+2. **Seis terrários em pé e seis trechos de trilho combináveis.** Um conjunto neutro e um por mundo. Exportar imagens com transparência em duas escalas. Conferir se cada paisagem continua reconhecível a 64 px.
+3. **Quadro estático primeiro.** Separar a peça móvel do cenário para animar seu deslocamento sem vídeo. Se um detalhe pedir clipe, produzir só o detalhe, com quadro fixo equivalente. A seção 2 já documenta o uso de imagens estáticas para pausa e movimento reduzido. [Coordenação 3D, linha 15](C:/Projetos/RedePill/layout/site-conceito/COORDENACAO-3D.md:15)
+
+## f. Riscos
+
+1. **Regulação.** A estação final deve mostrar um documento ilustrativo com “Se houver indicação médica” sempre visível. Evitar embalagem, comprimido, QR funcional, selo de aprovação ou celebração na chegada. Usar “consulta online com médico”. Submeter arte e texto finais ao diretor técnico, sobretudo nos mundos de Energia e Peso. [Plano, linha 90](C:/Projetos/RedePill/layout/plano/plano-final.md:90) · [Compilado, seção 5.3](C:/Projetos/RedePill/docs/compilado-negocio.md:658)
+2. **Privacidade.** Guardar a escolha em memória na aba. Usar `/ele` ou `/ela` na chegada por anúncio. Excluir segmento e sintomas do endereço, parâmetros de campanha, pixels, gravações de sessão e eventos de clique. Servir a arte pelo próprio domínio. O primeiro envio da escolha ao servidor acompanha o cadastro e o consentimento explícito. [Funil, linhas 33–36](C:/Projetos/RedePill/layout/plano/plano-final.md:33)
+3. **Desempenho.** Servir primeiro o texto. Carregar somente a arte do mundo visível quando a seção se aproximar da tela. A seção 2 documenta cerca de 700 KB por clipe. Para esta seção, propor até 150 KB de imagens na primeira exibição móvel. Medir no Android em 4G contra as metas da página inteira, conteúdo principal visível em até 2,5 s e JavaScript abaixo de 80 KB. [Coordenação 3D, linha 10](C:/Projetos/RedePill/layout/site-conceito/COORDENACAO-3D.md:10) · [Plano, linha 83](C:/Projetos/RedePill/layout/plano/plano-final.md:83)
+4. **Acessibilidade.** Manter número, nome e forma em cada etapa. Permitir quebra nos títulos ao ampliar o texto. Hoje a regra móvel usa `white-space: nowrap`. Testar ampliação de 200%, áreas de toque de pelo menos 44 × 44 px e leitura sequencial. **Não verifiquei** teclado, leitor de tela, Android real ou tempo de carga em execução. As constatações sobre movimento vêm do código. [CSS, linha 772](C:/Projetos/RedePill/layout/site-conceito/pagina.css:772)
+
+## g. Sugestões para o sistema de temas
+
+1. **Classificar “Como funciona” como seção de confiança.** O mundo governa a arte e o trilho. A área de leitura usa tinta sobre branco ou névoa. Isso resolve inclusive o violeta `#7A5CFF`, que com tinta `#101114` dá cerca de 4,32:1 para texto comum.
+2. **Separar mundo, linha e disponibilidade.** Trocar Ele/Ela preserva o mundo, a estação escolhida e a posição da página. “Em breve” permite explorar a arte e oferece “Ver segmentos disponíveis”. A avaliação só abre para um segmento disponível escolhido pela pessoa.
+3. **Distinguir explorar de escolher.** Passar o mouse, rolar ou abrir uma prévia não deve preencher o funil. Só uma escolha explícita vale como resposta. Oferecer “Trocar segmento” e “Ver todos” no mesmo lugar. “Ver todos” limpa a escolha e restaura o neutro. Numa chegada por anúncio sem escolha privada já feita, começar no neutro da linha.
+4. **Fixar o conteúdo clínico entre temas.** Segmento muda o exemplo do relato. Linha muda o selo. Ordem das etapas, papel da IA, consulta e condição para receita permanecem iguais. Usar a mesma fonte de texto para a página, o nome dos botões e o anúncio ao leitor de tela. Hoje os nomes estão repetidos no HTML e no JavaScript. [HTML, linha 208](C:/Projetos/RedePill/layout/site-conceito/index.html:208) · [JS, linha 331](C:/Projetos/RedePill/layout/site-conceito/pagina.js:331)
+
+## h. Perguntas para o Helio
+
+1. A assinatura inclui uma consulta de retorno todo mês ou o médico define o intervalo? Essa resposta determina o que podemos escrever em “O que o plano inclui”.
+2. O selo com “Ele” ou “Ela” por extenso é a diferença visual única que você quer aprovar para o site todo? Essa decisão fecha a direção de arte antes de produzir as seis versões do trilho.
+
+ succeeded in 79ms:
+. : O arquivo C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 n�o pode ser carregado porque 
+a execu��o de scripts foi desabilitada neste sistema. Para obter mais informa��es, consulte about_Execution_Policies 
+em https://go.microsoft.com/fwlink/?LinkID=135170.
+No linha:1 caractere:3
++ . 'C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_pro ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ErrodeSeguran�a: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+# Seção 3 · Como funciona: consenso Fable e Astra (depois de 2 rodadas)
+
+Base: `1-fable-revisao.md`, `2-astra-r1.md`, `3-fable-replica.md`, `4-astra-r2.md`.
+Ninguém abriu a página no navegador. O que se diz sobre toque, rolagem e teclado vem do código e das capturas.
+
+## Resumo em 5 linhas
+
+1. A cápsula passa a andar **em pé**, sobre um **trilho aberto**. Sai o tubo fechado, que fazia a cápsula parecer comprimido.
+2. Os passos seguem o **plano**: Você responde · A IA organiza · Consulta online com médico · Receita, se houver indicação médica.
+3. **Sai o controle deslizante.** A cápsula segue só a rolagem. A lista fica legível mesmo com tudo parado.
+4. Nos mundos, o fundo é a **cor clara do mundo** com texto em tinta. Um trilho só, com um enfeite 3D por mundo.
+5. Ele e Ela: voto dos dois na **candidata B** (tipografia dos títulos).
+
+## a. Crítica da seção atual
+
+**Fica:** as quatro estações ligadas por vidro; o aviso "A assinatura não garante receita. Quem decide é o médico."; a lista numerada; a coluna vertical no celular.
+
+| # | Problema | Evidência | Correção |
+|---|---|---|---|
+| 1 | Cápsula deitada no tubo parece comprimido. No celular vira uma faixa branca | Quadro; `pagina.css` 468 (126 x 55 px) e 778 (`rotate(90deg)`); `palco-3-390-ele.png` | Cápsula sempre em pé, com base de cerâmica, aro, paisagem e sombra. Trilho aberto. Faixa própria para a viagem |
+| 2 | Os passos não seguem o plano. A IA sumiu e "analisa" parece leitura de formulário | `index.html` 208 a 211; `plano-final.md` 71 | Sequência do plano (ver b) |
+| 3 | Rolagem e controle disputam a posição. Com o trilho visível, cada rolagem regrava o valor | `pagina.js` 351, 359 e 626 | Tirar o controle. Só a rolagem move a peça |
+| 4 | "Pausar movimento" não para a cápsula | `pagina.js` 338 a 361 não consulta `semMov()`; `pagina.css` 734 a 739 só encurta transições | Em pausa ou movimento reduzido: deslocamento de 0 px |
+| 5 | Passos apagados a 62% parecem desligados. Em Ela a legenda fica em 3,79:1 (AA pede 4,5:1). Sem JavaScript, os quatro ficam apagados | `pagina.css` 464 e 465; `pagina.js` 348; `palco-3-1440-ela.png` | Texto sempre a 100% em `#101114`. A estação alcançada ganha contorno de 3 px e luz |
+| 6 | A cápsula some atrás das redomas e o tubo cruza os ícones | `pagina.css` 438, 444 e 467; `palco-3-1440-ele.png` | Trilho na altura da base. A cápsula para em frente de cada redoma, sem cobrir o objeto |
+| 7 | Palco plano (ícone de linha) contra quadro 3D | `palco-3-1440-ele.png` contra o quadro | Quatro objetos 3D de estúdio em redoma, como imagem transparente |
+| 8 | O viajante mostra um nascer do sol, que é o mundo de Energia ("Em breve") | Prompt, linha 9; `pagina.css` 141 a 143 | A cápsula mostra o mundo escolhido. No neutro, a cápsula neutra do site |
+| 9 | Falta "Começar avaliação" no palco | Quadro; `index.html` 215 a 218 | Botão com altura mínima de 52 px, visível desde a entrada |
+| 10 | "Responda em 3 minutos" e "Retorno todo mês" não têm confirmação | `index.html` 208 e 211; `plano-final.md` 89 | Saem até a operação confirmar |
+
+Correções de fato feitas no debate: o teclado gasta 32, 34 e 33 setas por estação (não "34 em todas"); a faixa de rolagem atual vai de 90% a 35% da altura da janela; preto puro `#000000` passa sobre o violeta (4,80:1), a tinta `#101114` não (4,32:1).
+
+## b. A seção nos mundos
+
+**Passos (iguais em todos os mundos e nas duas linhas)**
+
+| # | Título | Legenda | Objeto na redoma |
+|---|---|---|---|
+| 1 | Você responde | muda por mundo (tabela abaixo) | Celular com lista marcada, sem palavras |
+| 2 | A IA organiza | "Só organiza suas respostas para o médico. Não decide nada." | Cartões arrumados. Redoma menor: 120 px |
+| 3 | Consulta online com médico | "Um médico com CRM avalia o seu caso." | Estetoscópio e crachá em branco. Redoma maior: 156 px |
+| 4 | Receita, se houver indicação médica | "Quem decide é o médico." | Documento com a marca "Exemplo". QR sem destino |
+
+- O trecho do trilho entre 3 e 4 é **tracejado**.
+- "Digital, no seu celular" volta para a legenda 4 quando a operação confirmar o canal, inclusive para controlados (compilado 7.6).
+- Acompanhamento sai desta seção. Vai para "O que o plano inclui" quando o benefício for confirmado.
+
+| Mundo | Cor e fundo (texto em `#101114`) | Peça 3D | Movimento na chegada (uma vez, sem laço) | Legenda do passo 1 |
+|---|---|---|---|---|
+| Neutro | Em aberto: lima `#C8F031` (Fable) ou névoa `#F2F4F7` (Astra) | Cápsula neutra do site. Trilho liso | Redoma sobe 4 px e acende em 560 ms | "Você conta o que quer conversar com o médico." |
+| Cabelo | `#9BE8B4` (13,12:1). Luz do trilho `#2DBE60` | Cápsula do capim. Enfeite: pente como ponte sobre o trilho | O capim inclina uma vez, 280 ms | "Você conta quando começou a perceber a queda de cabelo." |
+| Vida sexual | `#FFB3C0` (11,20:1). Luz `#FF4D6D` | Cápsula do coração de vidro. Enfeite: arco de vidro sobre o trilho | Um pulso de luz, 360 ms | "Você responde sozinho, em sigilo." |
+| Sono e mente | `#C4B5FF` (10,25:1). Luz `#7A5CFF` | Cápsula da lua. Enfeite: lua em relevo no trilho | A nuvem desliza 4 px, 480 ms | "Você descreve como costuma dormir." |
+| Energia e hormônios | Não tematiza a seção enquanto for "Em breve" | Só prévia no cartão da seção 2 | Nenhum | Nenhuma |
+| Peso | Não tematiza a seção enquanto for "Em breve" | Só prévia no cartão da seção 2 | Nenhum | Nenhuma |
+
+- Título "Como funciona" em todos. Acima dele, ícone e nome do mundo (o mundo não depende só de cor).
+- Quando Energia e Peso abrirem: fundos `#FFD75E` e `#8FE0D8`; em Peso, faixas de estrada sem número.
+- Os hexadecimais claros foram calculados, não testados em tela.
+
+## c. Ele e Ela
+
+**Voto dos dois: B.** O Astra abandonou o selo (D) na rodada 2. Ele acrescenta: a decisão de identidade é do Helio.
+
+| Linha | Título desta seção |
+|---|---|
+| Ele | "COMO FUNCIONA", Archivo largura 75, peso 800, caixa alta |
+| Ela | "Como *funciona*", Archivo largura 100, peso 700, uma palavra em itálico serifado |
+
+- O nome da linha aparece por extenso no seletor do cabeçalho, com o mesmo estilo nas duas opções.
+- Trilho, cápsula, cores, passos e legendas são iguais nas duas linhas.
+- Motivos: não disputa cor com o mundo; não pede render novo (a candidata A dobraria as cápsulas); serve para daltônico; já está no plano.
+- Não verificado: se o título estreito cabe em uma linha a 390 px. A quebra continua permitida.
+
+## d. Interação
+
+1. **Entrada:** lista completa, texto a 100%, cápsula em pé na estação 1, botão "Começar avaliação" já disponível.
+2. **Rolagem:** com o trilho visível, a cápsula avança conforme a página rola. A seção não fica presa na tela.
+3. **Chegada:** a redoma sobe 4 px, ganha contorno de 3 px e roda o efeito do mundo uma vez. Igual nas quatro. Sem comemoração na receita.
+4. **Troca de linha:** preserva mundo e posição da página.
+
+| Situação | Comportamento |
+|---|---|
+| Celular 390 px | Trilho vertical. Faixa da cápsula de 64 px à esquerda, cápsula de 48 x 64 px em pé, sem girar. Sem controle. Medidas a validar na tela |
+| Teclado | Nada para operar no trilho. O Tab vai direto para "Começar avaliação" |
+| Leitor de tela | Lista ordenada com 4 itens. Arte com `aria-hidden`. Na landing final o título é `h2` |
+| Pausa, movimento reduzido ou sem JavaScript | Cápsula parada na estação 1. Quatro passos acesos |
+| Texto ampliado a 200% | Títulos podem quebrar (tirar o `nowrap` de `pagina.css` 772) |
+
+## e. Recursos novos a produzir
+
+| Recurso | Descrição | Formato |
+|---|---|---|
+| 4 objetos de estúdio em redoma | Celular, cartões, estetoscópio com crachá, documento "Exemplo". Sem texto essencial na imagem | WebP transparente, até 40 KB cada |
+| 4 cápsulas em pé | Neutra, cabelo, vida sexual, sono. Paisagem legível a 64 px | WebP transparente, até 35 KB cada |
+| 3 enfeites de trilho | Pente-ponte, arco, lua | WebP transparente, até 25 KB cada |
+| 3 texturas de luz | Fios de capim, pontos, estrelas | SVG em código, até 2 KB cada |
+| 2 quadros de conceito novos | Neutro e Cabelo, já com cápsula em pé e trecho tracejado | Imagem 16:9 |
+
+Sem vídeo. Peso por mundo: até 222 KB pelos tetos. Alvo no celular: 150 KB.
+
+## f. Riscos
+
+| Tipo | Risco | Como evitar |
+|---|---|---|
+| Regulação | Cápsula lida como remédio | Sempre em pé, nunca em tubo fechado |
+| Regulação | O caminho termina na receita e parece garantia | Trecho tracejado, "se houver indicação médica" escrito, aviso no alto, sem comemoração |
+| Regulação | Texto por mundo precisa do diretor técnico | Só a legenda do passo 1 muda: 3 textos novos |
+| Privacidade | Segmento vaza por URL, pixel, evento de clique ou gravação de sessão | Escolha fica só na aba. Chegada por anúncio usa `/ele` ou `/ela` |
+| Desempenho | Peso abaixo da dobra | Texto primeiro. Carregar só o mundo ativo, perto da tela. Medir em Android no 4G |
+
+Acessibilidade: contraste medido por fundo, alvos de 44 x 44 px, teste com ampliação de 200%.
+
+## g. Sugestões para o sistema de temas
+
+1. Cada mundo tem **três cores**: cheia, clara de leitura (tinta com 7:1 ou mais) e a regra "texto nunca é branco sobre cor de mundo".
+2. **Três tipos de seção:** desejo (cor cheia), explicação (cor clara: seção 3) e confiança (branco).
+3. **Regra da cápsula:** sempre em pé, nunca em tubo fechado, nunca menor que 48 px de altura.
+4. **Explorar não é escolher.** Só escolha explícita muda o mundo e segue para o funil. "Em breve" é prévia no cartão e não tematiza o site.
+5. **O conteúdo clínico é fixo entre temas.** O segmento muda só o exemplo do relato. Uma fonte única de texto para página, botões e leitor de tela.
+
+Mais dois: movimento do mundo é efeito curto de chegada, nunca laço; a cápsula neutra é uma só para o site, com os cinco motivos reconhecíveis pela forma.
+
+## h. Perguntas para o Helio
+
+1. Com a tipografia como diferença única, a paleta ameixa e tangerina da Ela deixa de pintar o site. Você aceita?
+2. O que a assinatura inclui depois da receita (retorno, e de quanto em quanto tempo)? Sem isso a seção não fala de acompanhamento.
+3. No estado neutro, o fundo desta seção é lima (cor da marca) ou névoa (cinza claro)?
+
+## Divergências que sobraram
+
+| Tema | Fable | Astra | Situação |
+|---|---|---|---|
+| Fundo no neutro | Lima `#C8F031`. Vidro precisa de cor para aparecer | Névoa `#F2F4F7`. O lima identifica Ele na paleta de origem | Aberta. Depende da pergunta 1 |
+| Acompanhamento | Quando confirmado, uma frase depois da estação 4, nesta seção | Só em "O que o plano inclui" | Aberta para depois. Hoje os dois deixam fora |
+| Onde guardar o mundo | `sessionStorage`, para a escolha chegar ao funil se ele for outra página | Memória da aba. `sessionStorage` só se precisar sobreviver à recarga | Aberta. Depende de como o funil é montado |
+| "Quero ser avisado" em mundo fechado | A favor | Só se existir um serviço de aviso com escolha separada de contato | Fable aceitou a condição. Ninguém verificou se o serviço existe |
+| Cápsula presa a 55% da tela no celular | Proposta do Fable | Não comentou | Não debatido |
+| Peso dos arquivos | Teto de 250 KB | Alvo de 150 KB no celular | Convivem: alvo e teto |
+
+**Posições que o Fable abandonou:** IA como marco pequeno fora das estações; acompanhamento como estação 4; botão "Rever o caminho"; subida e descida contínua em Sono; piscar do anel da IA; realce do botão na chegada; legenda da consulta diferente por mundo; passos apagados a 75%.
+**Posições que o Astra abandonou:** selo D; fundo branco como regra; quatro botões de estação; seis trilhos desenhados; legendas clínicas para Energia e Peso; 320 ms por viagem; botão de 48 px.
+
+
+ succeeded in 94ms:
+. : O arquivo C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 n�o pode ser carregado porque 
+a execu��o de scripts foi desabilitada neste sistema. Para obter mais informa��es, consulte about_Execution_Policies 
+em https://go.microsoft.com/fwlink/?LinkID=135170.
+No linha:1 caractere:3
++ . 'C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_pro ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ErrodeSeguran�a: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+# Seção 3 · Como funciona — debate da rodada 2
+
+**Manteria as quatro etapas do plano. Mudaria minha posição sobre a interação.** A pessoa precisa entender quem decide sobre a receita mesmo com a página parada. A cápsula pode acompanhar a rolagem sem exigir quatro cliques para explicar o percurso.
+
+## Parte 1 · Resposta à réplica
+
+| Ponto do Fable | Meu voto e o que muda na rodada 1 | Motivo |
+|---|---|---|
+| 1. Sequência | **Concordo em parte. Defendo a sequência da R1.** Aceito redomas de 120 px para a IA e 156 px para o médico no desktop. Discordo da frase de acompanhamento após a estação 4. | “A IA organiza suas respostas” explica o trabalho de bastidor. “Consulta online com médico” identifica quem avalia. A mesma frase sobre acompanhamento, mesmo fora da redoma, promete um serviço ainda pendente. Confirmado o benefício, ele entra em “O que o plano inclui”. [Plano, linhas 13, 71 e 89](C:/Projetos/RedePill/layout/plano/plano-final.md:71) |
+| 2. Ele e Ela | **Concordo com B. Abandono o selo D junto aos títulos.** Usaria o nome da linha no seletor, com o mesmo estilo nas duas opções. | O seletor já diz “Ele” e “Ela”. A tipografia distingue as linhas no restante da página sem repetir a identificação oito vezes. A proposta de título já está desenhada no plano. [HTML, linha 55](C:/Projetos/RedePill/layout/site-conceito/index.html:55) · [Plano, linha 53](C:/Projetos/RedePill/layout/plano/plano-final.md:53) |
+| 3. Fundo | **Concordo para os mundos disponíveis. Abandono o branco como regra da seção.** Adoto fundo claro do segmento e mantenho a névoa `#F2F4F7` no neutro. | No quadro, a cor aparece através do vidro e ajuda a ler seu contorno. No palco Ele, o reflexo já é predominantemente branco. O lilás `#C4B5FF` com tinta `#101114` preserva o vidro e dá 10,25:1 ao texto. O plano não classifica “Como funciona” entre as seções obrigatoriamente brancas. [Quadro](C:/Projetos/RedePill/layout/site-conceito/escolhidas/03-como-funciona.jpg) · [CSS, linha 449](C:/Projetos/RedePill/layout/site-conceito/pagina.css:449) · [Plano, linha 59](C:/Projetos/RedePill/layout/plano/plano-final.md:59) |
+| 4. Movimento | **Concordo com a rolagem. Abandono os quatro botões da R1.** Retiraria também o controle deslizante. | Se os quatro textos já estão visíveis, escolher uma estação só para mover a peça custa quatro paradas de teclado. A rolagem preserva o gesto descrito no roteiro. Em pausa ou movimento reduzido, o viajante fica parado e a lista continua completa. `pagina.js:26` documenta o roteiro. A aprovação específica desse gesto pelo Helio, **não verifiquei**. [JS, linhas 23–27](C:/Projetos/RedePill/layout/site-conceito/pagina.js:23) |
+| 5. Trilho | **Concordo. Abandono os seis trilhos da R1.** Uma base adaptável, horizontal no desktop e vertical no celular. Cada mundo disponível ganha um motivo em posição fixa. | O problema visível é a sobreposição. A cápsula passa atrás da terceira redoma no desktop e atrás do documento no celular. Uma faixa própria junto à base resolve os dois casos. O pente ainda pode formar uma ponte. Seis desenhos aumentariam a produção, mas quebrar o layout é um risco, não um fato demonstrado. [CSS, linhas 438, 444 e 467](C:/Projetos/RedePill/layout/site-conceito/pagina.css:438) · [Captura de 390 px](C:/Projetos/RedePill/layout/site-conceito/logs/ver/palco-3-390-ele.png) |
+| 6. “Em breve” | **Concordo com a prévia local. Abandono as legendas clínicas da R1 para Energia e Peso.** A seção 3 conserva o último mundo disponível escolhido, ou o neutro. | A pessoa pode ver o nascer do sol ou a estrada no cartão marcado “Em breve” e seguir por “Ver segmentos disponíveis”. “Quero ser avisado” depende de uma operação de aviso e de uma escolha separada de contato. Sua disponibilidade, **não verifiquei**. [Briefing, linhas 28–32](C:/Projetos/RedePill/layout/site-conceito/revisao/BRIEFING.md:28) · [Plano, linha 36](C:/Projetos/RedePill/layout/plano/plano-final.md:36) |
+
+| Detalhe menor | Meu voto |
+|---|---|
+| Duração | **Concordo que a rolagem dispensa duração fixa. Abandono os 320 ms por viagem.** Os 480 ms só fariam sentido se o toque abrisse conteúdo útil. A distância de 300 px, sozinha, não demonstra que 320 ms sejam insuficientes. |
+| Botão | **Concordo. Abandono os 48 px.** “Começar avaliação” usa **altura mínima** de 52 px e pode crescer com o texto. Fica disponível desde a entrada, como no quadro. O CSS define `min-height`, não altura fixa. [CSS, linha 114](C:/Projetos/RedePill/layout/site-conceito/pagina.css:114) |
+| Legendas | **Concordo com a réplica e defendo os 100% da R1.** Texto em `#101114`, número visível e contorno de 3 px na estação alcançada. Na captura Ela, as etapas 3 e 4 parecem indisponíveis. A composição a 62% dá cerca de 3,79:1 em Ela e 4,81:1 em Ele. [Captura Ela](C:/Projetos/RedePill/layout/site-conceito/logs/ver/palco-3-1440-ela.png) · [CSS, linhas 464–465](C:/Projetos/RedePill/layout/site-conceito/pagina.css:464) |
+
+## Parte 2 · Achados novos e correções
+
+| Achado novo da seção 3 da réplica | Avaliação |
+|---|---|
+| 1. O neutro parece Energia | **Aceito.** O prompt pede um nascer do sol. Os gradientes desenham sol, morro e céu. É precisamente o motivo atribuído a Energia. Usaria uma única arte neutra para o site, com motivos distinguíveis pela forma. Cinco morros iguais diferenciados só pela cor perderiam essa qualidade. [Prompt, linha 9](C:/Projetos/RedePill/layout/site-conceito/prompts/03-como-funciona.txt:9) · [CSS, linhas 141–143](C:/Projetos/RedePill/layout/site-conceito/pagina.css:141) · [Briefing, linha 31](C:/Projetos/RedePill/layout/site-conceito/revisao/BRIEFING.md:31) |
+| 2. Sem JavaScript, tudo fica apagado | **Aceito com precisão.** Os quatro textos ficam a 62% e nenhuma redoma acende. A lista continua no HTML. `data-ativa="0"` sozinho não aplica `.acesa`. O padrão deve exibir as quatro legendas integrais e a peça já posicionada na primeira estação. [HTML, linhas 205–213](C:/Projetos/RedePill/layout/site-conceito/index.html:205) · [CSS, linhas 459–467](C:/Projetos/RedePill/layout/site-conceito/pagina.css:459) · [JS, linha 348](C:/Projetos/RedePill/layout/site-conceito/pagina.js:348) |
+| 3. Contraste nos cinco mundos | **Aceito o cálculo para texto comum.** Branco dá 1,75:1 no âmbar e 4,37:1 no violeta, os extremos. A frase “violeta sem cor de texto que passe” é ampla demais. Preto `#000000` dá 4,80:1 sobre `#7A5CFF`. Manteria a tinta da marca sobre lilás claro. Recalculei também os cinco fundos claros de Fable. Todos superam 10:1 com `#101114`. [Cores do briefing, linhas 28–32](C:/Projetos/RedePill/layout/site-conceito/revisao/BRIEFING.md:28) |
+| 4. Receita no celular em Sono | **Aceito a ressalva e corrijo minha R1.** O compilado trata dos requisitos de **emissão** e registra pendências com o prescritor. Isso não demonstra impedimento de **entrega** no celular por pertencer ao segmento Sono. Até confirmar o canal, usaria a mesma frase nos mundos abertos: “Se houver indicação médica, o médico emite a receita.” [Compilado, linhas 929–933](C:/Projetos/RedePill/docs/compilado-negocio.md:929) · [Pendência operacional, linha 1076](C:/Projetos/RedePill/docs/compilado-negocio.md:1076) |
+| 5. Tracejado antes da receita | **Aceito.** Com a sequência do plano, o tracejado fica **entre 3 e 4**. “Se houver indicação médica” permanece escrito junto ao documento, inclusive na versão estática. Manteria “Exemplo”, QR sem destino e chegada sem comemoração. [Plano, linhas 16 e 71](C:/Projetos/RedePill/layout/plano/plano-final.md:16) |
+
+| Outros pontos da revisão independente | O que aceito ou corrijo |
+|---|---|
+| Teclado e rolagem | **Corrijo “34 setas por estação”.** A partir de zero, as estações 2, 3 e 4 acendem nos valores **32, 66 e 99**. São 32, 34 e 33 incrementos. O teste envia 40 setas e verifica que chegou à segunda. Também é impreciso dizer “toda rolagem”: o código só recalcula com o trilho visível. A faixa atual vai de **90% a 35%** da altura da janela. Os 85% a 40% são proposta. [HTML, linha 217](C:/Projetos/RedePill/layout/site-conceito/index.html:217) · [JS, linhas 341–361](C:/Projetos/RedePill/layout/site-conceito/pagina.js:341) · [JS, linha 626](C:/Projetos/RedePill/layout/site-conceito/pagina.js:626) · [Teste, linhas 122–127](C:/Projetos/RedePill/layout/site-conceito/testar-pagina.mjs:122) |
+| 3D e celular | **Aceito** as miniaturas de estúdio, o terrário em pé e a parada diante de cada redoma. Os objetos devem seguir a ordem nova: celular, cartões organizados, estetoscópio e documento. Uma peça de 42 × 56 px cabe na coluna proposta de 48 px, mas sobram só 3 px por lado. Validaria a silhueta, a sombra e a leitura da paisagem a 390 px antes de fixar essa medida. [Captura móvel](C:/Projetos/RedePill/layout/site-conceito/logs/ver/palco-3-390-ele.png) |
+| Título e leitura assistida | **Aceito** lista ordenada, arte decorativa fora da leitura e `h2` na landing final. Na prancha, o JS já cria um `h2` com o nome da seção. Promover também o título do palco duplicaria o cabeçalho. A captura móvel mostra duas linhas. O encaixe da futura Archivo estreita em uma linha, **não verifiquei**. Permitiria quebra inclusive a 200% de ampliação. [HTML, linhas 202–208](C:/Projetos/RedePill/layout/site-conceito/index.html:202) · [JS, linha 95](C:/Projetos/RedePill/layout/site-conceito/pagina.js:95) · [CSS, linha 772](C:/Projetos/RedePill/layout/site-conceito/pagina.css:772) |
+| Movimento por mundo | **Aceito** um efeito curto de chegada por mundo. **Contesto** a oscilação de Sono a cada 6 s, o piscar da IA e o realce final de 300 ms no botão. A consulta e a condição da receita merecem atenção durante toda a leitura. Em pausa ou movimento reduzido, deslocamento de **0 px**. Encurtar a transição no CSS não impede o JS de reposicionar a peça. [CSS, linhas 734–739](C:/Projetos/RedePill/layout/site-conceito/pagina.css:734) · [JS, linha 346](C:/Projetos/RedePill/layout/site-conceito/pagina.js:346) |
+| Texto por mundo | **Aceito** variar o exemplo da primeira resposta. **Contesto** reescrever a consulta por segmento. Na própria tabela de Fable, “consulta online” desaparece em Cabelo. Também há uma contradição em sua análise de risco: ele diz que o caminho termina em receita, embora sua estação 4 seja acompanhamento. Manteria o aviso do alto e retiraria “3 minutos” e “todo mês” até confirmação. [HTML, linhas 203–211](C:/Projetos/RedePill/layout/site-conceito/index.html:203) · [Plano, linha 71](C:/Projetos/RedePill/layout/plano/plano-final.md:71) |
+
+| Produção e privacidade | Posição |
+|---|---|
+| Peso dos arquivos | **Aceito** imagens transparentes, trilho em código e carga só do mundo ativo. Pelos tetos do Fable, quatro objetos de 40 KB, uma cápsula de 35 KB e uma textura de 2 KB somam **197 KB**. Com o enfeite opcional de 25 KB, **222 KB**. Cabe nos 250 KB propostos. Os 150 KB da minha R1 continuam como alvo móvel. Peso exportado e carga em 4G, **não verifiquei**. [Meta da página, plano, linha 83](C:/Projetos/RedePill/layout/plano/plano-final.md:83) |
+| Escolha do segmento | **Aceito** manter a escolha na aba, fora da URL, do pixel e da gravação de sessão. Prefiro memória para este percurso. `sessionStorage` só acrescenta valor se a escolha precisar sobreviver ao recarregamento. Ambos são acessíveis a scripts da página. Só a escolha explícita segue para o funil. O plano situa o primeiro envio ao servidor no cadastro com consentimento. [Plano, linhas 15 e 33–36](C:/Projetos/RedePill/layout/plano/plano-final.md:33) |
+
+## Parte 3 · Seis decisões finais
+
+| Questão | Decisão | Motivo |
+|---|---|---|
+| 1. Sequência | **Você responde → A IA organiza → Consulta online com médico → Receita, se houver indicação médica.** IA com 120 px e médico com 156 px no desktop. | A consulta é a decisão clínica. Acompanhamento entra nos benefícios quando a operação confirmar o que está incluído. |
+| 2. Ele e Ela | **Helio decide a identidade do site. Recomendo B.** Nome por extenso no seletor. Títulos em Archivo com largura 75 e peso 800 em Ele, largura 100 e peso 700 em Ela, com uma palavra em itálico. | O nome identifica a opção do controle. A tipografia é a única diferença de estilo. Acrescentar um selo colorido exclusivo por linha criaria uma segunda diferença. |
+| 3. Fundo | **Névoa `#F2F4F7` no neutro. Cabelo `#9BE8B4`, Vida sexual `#FFB3C0` e Sono `#C4B5FF`.** Texto em `#101114`. | São 13,12:1, 11,20:1 e 10,25:1 nos três mundos disponíveis. O vidro recebe cor e o aviso permanece legível. |
+| 4. Gatilho | **Só rolagem para a arte.** Lista estática e botão disponível desde a entrada. Em pausa ou movimento reduzido, peça fixa. | Um único gesto evita a disputa de posição. O teclado chega diretamente a “Começar avaliação”. |
+| 5. Trilho | **Uma base aberta, com um motivo por mundo disponível.** Faixa de viagem separada dos quatro objetos. | As mesmas quatro posições servem ao desktop e ao celular. A paisagem, o nome e o motivo identificam o segmento. |
+| 6. “Em breve” | **Energia e Peso aparecem como prévia nos cartões. A seção 3 mantém o mundo disponível ou neutro.** | A pessoa distingue o que pode explorar do atendimento que já pode iniciar. |
+
+## Divergências que ficam
+
+| Tema | O que ainda contesto |
+|---|---|
+| Acompanhamento e consulta | Frase de acompanhamento antes da confirmação comercial e legenda da consulta diferente por mundo. |
+| Movimento | Botão “Rever o caminho”, oscilação contínua em Sono e destaque do botão condicionado à chegada. |
+| Neutro | Prefiro névoa `#F2F4F7` e motivos reconhecíveis pela forma. O lima `#C8F031` já identifica Ele na paleta de origem. |
+| Prévia e aviso | Apoio a prévia de Energia e Peso. “Quero ser avisado” só cabe quando houver um serviço de aviso confirmado. |
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "rg -A 22 '"'^## 5'"\\.' layout/site-conceito/revisao/BRIEFING.md" in C:\Projetos\RedePill
+ exited 1 in 847ms:
+. : O arquivo C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 n�o pode ser carregado porque 
+a execu��o de scripts foi desabilitada neste sistema. Para obter mais informa��es, consulte about_Execution_Policies 
+em https://go.microsoft.com/fwlink/?LinkID=135170.
+No linha:1 caractere:3
++ . 'C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_pro ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ErrodeSeguran�a: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+rg : O termo 'rg' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a 
+grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+No linha:2 caractere:1
++ rg -A 22 '^## 5\.' layout/site-conceito/revisao/BRIEFING.md
++ ~~
+    + CategoryInfo          : ObjectNotFound: (rg:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Select-String -Encoding UTF8 -Path 'layout/site-conceito/revisao/BRIEFING.md' -Pattern '"'^## 5'"\\.' -Context 0,22" in C:\Projetos\RedePill
+ succeeded in 79ms:
+
+> layout\site-conceito\revisao\BRIEFING.md:92:## 5. Travas (valem para qualquer proposta)
+  layout\site-conceito\revisao\BRIEFING.md:93:
+  layout\site-conceito\revisao\BRIEFING.md:94:- Sem nome, caixa, frasco, caneta ou seringa de remédio (RDC Anvisa 
+96/2008).
+  layout\site-conceito\revisao\BRIEFING.md:95:- Sem corpo sem camisa, músculo ou antes e depois (Res. CFM 2.333/2023).
+  layout\site-conceito\revisao\BRIEFING.md:96:- Sem promessa de resultado e sem "consulta grátis" (Res. CFM 
+2.336/2023).
+  layout\site-conceito\revisao\BRIEFING.md:97:- "Consulta online com médico", sem prometer vídeo ou chat.
+  layout\site-conceito\revisao\BRIEFING.md:98:- Rosto de médico só como silhueta cinza (na versão final, só foto real).
+  layout\site-conceito\revisao\BRIEFING.md:99:- Preços provisórios: Avaliação R$ 79, Mensal R$ 150, Anual 12x R$ 120.
+  layout\site-conceito\revisao\BRIEFING.md:100:- Nada de depoimento inventado. Nada de "como você vai ficar".
+  layout\site-conceito\revisao\BRIEFING.md:101:- Visual colorido e acessível. Nada de luxo, preto com dourado, serifa 
+editorial como base, bege de laboratório.
+  layout\site-conceito\revisao\BRIEFING.md:102:
+  layout\site-conceito\revisao\BRIEFING.md:103:## 6. Regras de trabalho
+  layout\site-conceito\revisao\BRIEFING.md:104:
+  layout\site-conceito\revisao\BRIEFING.md:105:- **Só leitura** em tudo o que já existe. Não edite `index.html`, 
+`pagina.css`, `pagina.js`, `capsulas-3d.*`, `midia/`, prompts ou imagens. Outro agente está trabalhando nesses 
+arquivos.
+  layout\site-conceito\revisao\BRIEFING.md:106:- Escreva **somente** dentro de `layout/site-conceito/revisao/secao-N/`.
+  layout\site-conceito\revisao\BRIEFING.md:107:- Não gere imagem nem vídeo nesta rodada. Liste o que precisaria ser 
+produzido.
+  layout\site-conceito\revisao\BRIEFING.md:108:- Não use ferramenta paga (Higgsfield, Kling). Não faça commit. Não 
+apague nada.
+  layout\site-conceito\revisao\BRIEFING.md:109:- Não abra arquivos de credencial (`~/.codex/auth.json`, 
+`~/.gemini/oauth_creds.json`, `~/.gemini/google_accounts.json`).
+  layout\site-conceito\revisao\BRIEFING.md:110:
+  layout\site-conceito\revisao\BRIEFING.md:111:## 7. O que cada revisão responde
+  layout\site-conceito\revisao\BRIEFING.md:112:
+  layout\site-conceito\revisao\BRIEFING.md:113:a. **Crítica da seção atual** (quadro de conceito e palco ao vivo): o 
+que funciona e deve ficar, e os problemas em ordem de impacto. Cada problema com evidência (arquivo, linha ou captura) 
+e correção.
+  layout\site-conceito\revisao\BRIEFING.md:114:b. **A seção nos mundos:** como ela fica em `neutro` e em cada um dos 5 
+mundos. Cor e fundo, peça 3D, movimento, título e texto de apoio.
+
+
+
+codex
+### 1. Aceita ou não aceita
+
+**Aceito.** Ratifico a proposta da seção 3 com as divergências registradas. Meu voto pela tipografia B está correto. A decisão de identidade cabe ao Helio. Também está correto registrar que não votei em prender a cápsula a 55% da tela.
+
+### 2. O que ainda contesto
+
+- **Fundo neutro.** Mantenho a névoa `#F2F4F7`. O lima já identifica a linha Ele.
+- **Acompanhamento.** A seção b apresenta o destino como decidido, mas a tabela final registra divergência. Meu voto é incluí-lo em “O que o plano inclui” após confirmação do benefício.
+- **Persistência do segmento.** Prefiro memória da aba. Só adotaria `sessionStorage` se o funil precisar recuperar a escolha após recarregar a página.
+
+### 3. Os 3 erros mais prováveis
+
+1. **A receita parecer garantida.** Mostre a seção parada e pergunte em que situação há receita e quem decide. Se a resposta for “quando assino”, o tracejado e a legenda falharam.
+2. **A cápsula cobrir o texto no celular.** Role o protótipo a 390 px com texto a 200%. Confira a leitura integral da condição da receita. Ative a pausa no meio do percurso e verifique se a cápsula continua imóvel ao rolar.
+3. **O segmento vazar antes do consentimento.** Escolha Cabelo e abra a avaliação. Inspecione a URL, os eventos de pixel e a gravação de sessão. Qualquer menção ao segmento nesses canais revela a falha.
+tokens used
+18.226
+### 1. Aceita ou não aceita
+
+**Aceito.** Ratifico a proposta da seção 3 com as divergências registradas. Meu voto pela tipografia B está correto. A decisão de identidade cabe ao Helio. Também está correto registrar que não votei em prender a cápsula a 55% da tela.
+
+### 2. O que ainda contesto
+
+- **Fundo neutro.** Mantenho a névoa `#F2F4F7`. O lima já identifica a linha Ele.
+- **Acompanhamento.** A seção b apresenta o destino como decidido, mas a tabela final registra divergência. Meu voto é incluí-lo em “O que o plano inclui” após confirmação do benefício.
+- **Persistência do segmento.** Prefiro memória da aba. Só adotaria `sessionStorage` se o funil precisar recuperar a escolha após recarregar a página.
+
+### 3. Os 3 erros mais prováveis
+
+1. **A receita parecer garantida.** Mostre a seção parada e pergunte em que situação há receita e quem decide. Se a resposta for “quando assino”, o tracejado e a legenda falharam.
+2. **A cápsula cobrir o texto no celular.** Role o protótipo a 390 px com texto a 200%. Confira a leitura integral da condição da receita. Ative a pausa no meio do percurso e verifique se a cápsula continua imóvel ao rolar.
+3. **O segmento vazar antes do consentimento.** Escolha Cabelo e abra a avaliação. Inspecione a URL, os eventos de pixel e a gravação de sessão. Qualquer menção ao segmento nesses canais revela a falha.

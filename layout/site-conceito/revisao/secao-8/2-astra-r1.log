@@ -1,0 +1,1795 @@
+OpenAI Codex v0.171.0-alpha.13.2
+--------
+workdir: C:\Projetos\RedePill
+model: gpt-6.2-astra
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: high
+reasoning summaries: none
+session id: 01a227dd-b584-7250-bd34-1e235c44583a
+--------
+user
+Você é o revisor GPT-6.2-Astra da seção 8 · Fechamento (ID 08-fechamento) na revisão do conceito do site RedePill.
+Trabalhe em português do Brasil. Você está em modo só leitura: não crie, não edite e não apague nenhum arquivo. Responda só com o texto final em markdown.
+
+Esta é a rodada 1: uma revisão independente. Outro revisor (Fable) faz a dele em paralelo, sem ver a sua. Depois vocês debatem.
+
+## Passo 1. Leia inteiro
+- layout/site-conceito/revisao/BRIEFING.md  (pedido do Helio, rascunho do sistema de temas, travas legais, regras e as 8 perguntas a até h)
+
+## Passo 2. Leia os arquivos da seção
+- layout/site-conceito/index.html, linhas 398 a 442 (a seção é <section class="prancha" id="s8">)
+- layout/site-conceito/pagina.css: busque os seletores da seção 8 (por exemplo: #s8, .duvidas, .sanfona, .chamada, .orbita, .rodape, .faixa e o que o HTML da seção usar) em vez de ler tudo
+- layout/site-conceito/pagina.js: busque o código que mexe na sanfona, na órbita das cápsulas e na chamada final
+- layout/site-conceito/prompts/08-fechamento.txt  (prompt que gerou o quadro de conceito)
+- layout/site-conceito/estilo.txt  (bloco de estilo comum)
+- layout/site-conceito/COORDENACAO-3D.md  (como a seção 2 virou 3D de estúdio)
+- layout/plano/plano-final.md  (funil, linhas Ele e Ela, direção visual, pendências)
+- docs/compilado-negocio.md: leia as partes 2.3, 4.5, 5.2, 5.3, 7.3, 7.4, 7.5, 7.6, 7.8 e 8.3 (o arquivo tem 1.492 linhas, use busca pelos títulos)
+
+## Passo 3. Olhe as imagens anexadas (nesta ordem)
+1. layout/site-conceito/escolhidas/08-fechamento.jpg  (quadro de conceito da seção)
+2. layout/site-conceito/logs/ver/palco-8-1440-ele.png  (palco ao vivo, desktop, linha Ele)
+3. layout/site-conceito/logs/ver/palco-8-1440-ela.png  (palco ao vivo, desktop, linha Ela)
+4. layout/site-conceito/logs/ver/palco-8-390-ele.png  (palco ao vivo, celular 390 px, linha Ele)
+
+Se quiser, veja também no disco: layout/site-conceito/logs/ver/prancha-8-1440-ele.png, prancha-8-1440-ela.png e as cinco cápsulas isoladas layout/site-conceito/escolhidas/r-cabelo.jpg, r-vida-sexual.jpg, r-sono.jpg, r-energia.jpg, r-peso.jpg.
+
+## Foco próprio desta seção
+A seção 8 tem quatro partes: dúvidas em sanfona (4 perguntas), chamada final com a linha de apoio sobre os 3 minutos, as 5 cápsulas reunidas em órbita lenta, e o rodapé com diretor técnico e CRM. Além das perguntas do briefing, pense em:
+- Quais dúvidas mudam por segmento e quais são fixas.
+- O que acontece com as outras quatro cápsulas quando um mundo já foi escolhido.
+- Como a chamada final fecha a história do mundo escolhido sem prometer resultado.
+- O que o rodapé legal precisa mostrar sempre (veja 5.3, 7.4, 7.8 e 8.3 do compilado de negócio).
+
+## Passo 4. Responda
+Responda as perguntas a até h da seção 7 do briefing, uma por título (## a. ... até ## h. ...):
+a. Crítica da seção atual (quadro e palco ao vivo): o que funciona e fica, e os problemas em ordem de impacto. Cada problema com evidência (arquivo e linha, ou captura) e correção.
+b. A seção nos mundos: tabela com neutro e os 5 mundos (cor e fundo, peça 3D, movimento, título e texto de apoio).
+c. Ele e Ela: uma candidata (A, B, C ou D) para o site todo, com motivo, e como ela aparece nesta seção.
+d. Interação: passo a passo do movimento, incluindo celular, teclado e movimento reduzido.
+e. Recursos novos a produzir: imagens ou vídeos, com descrição curta.
+f. Riscos: regulação, privacidade, desempenho, acessibilidade.
+g. Sugestões para o sistema de temas (seção 3 do briefing): o que mudar na regra geral.
+h. Até 3 perguntas para o Helio, só as que travam decisão.
+
+## Regras da resposta
+- Markdown, no máximo 150 linhas.
+- Frases curtas, palavras do dia a dia, tabelas e listas numeradas. Listas com no máximo 5 itens por grupo.
+- Seja específico: medidas, cores, linhas de arquivo, nomes de seletor. Uma frase vaga como "melhorar a hierarquia" não serve.
+- Toda afirmação sobre a página atual precisa de evidência (arquivo e linha, ou captura). Se você não verificou, escreva "não verifiquei".
+- Respeite as travas da seção 5 do briefing em qualquer texto que você propuser.
+- Não edite arquivos. Não gere imagem nem vídeo.
+
+codex
+Vou usar a habilidade de auditoria de design para conferir as capturas, o código e as regras do negócio em modo só leitura.
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding utf8 'C:/Users/user/.codex/plugins/cache/openai-curated-remote/product-design/0.1.56/skills/audit/SKILL.md'" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-Content -Raw -Encoding utf8 layout/site-conceito/revisao/BRIEFING.md' in C:\Projetos\RedePill
+ succeeded in 50ms:
+. : O arquivo C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 n�o pode ser carregado porque 
+a execu��o de scripts foi desabilitada neste sistema. Para obter mais informa��es, consulte about_Execution_Policies 
+em https://go.microsoft.com/fwlink/?LinkID=135170.
+No linha:1 caractere:3
++ . 'C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_pro ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ErrodeSeguran�a: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+# Briefing da revisão por seção · RedePill, conceito do site
+
+Este arquivo é lido por três tipos de leitor: o subagente Fable da seção, o Astra 6.2 (Codex) e o Gemini (Carbon e Neon).
+Tudo o que você precisa saber está aqui ou nos arquivos listados.
+
+## 1. O que o Helio pediu (29/11/2026)
+
+O Helio é o dono do projeto. Ele aprovou o conceito "Mundos em cápsula" e gostou muito das cápsulas 3D da seção 2.
+Agora quer revisar o site inteiro, seção por seção, para melhorar. Palavras dele:
+
+> "Um conceito que seria interessante seria quando o usuário escolher por exemplo Cabelo o site fica todo na pegada do estilo, conceito, cores, animações, segmentos do cabelo e os outros da mesma forma, com uma única diferença marcante o ELE e ELA."
+
+O pedido tem duas partes:
+1. **Revisão:** o que pode melhorar em cada seção (visual, UX/UI, movimento, 3D, texto, celular, acessibilidade).
+2. **Proposta nova, "site temático por segmento":** quando a pessoa escolhe um segmento, o site inteiro assume o mundo daquele segmento. Ele e Ela passam a ser **uma única diferença marcante**, não mais uma troca completa de paleta.
+
+"Segmento" aqui é o mesmo que tratamento ou pilar: Cabelo, Vida sexual, Sono e mente, Energia e hormônios, Peso.
+
+## 2. O que existe hoje
+
+- **RedePill** (nome provisório): assinatura brasileira de telemedicina. Linhas Ele e Ela. Cinco segmentos.
+- **Direção de arte "Mundos em cápsula":** cada segmento é um mundo em miniatura dentro de uma cápsula-terrário (metade de cerâmica branca, metade de vidro, anel de metal na emenda). A cápsula mostra o que a pessoa quer de volta, nunca remédio.
+- **Página de conceito e aprovação:** `layout/site-conceito/index.html`. Cada uma das 8 seções tem um quadro de conceito (imagem do Gemini Neon) e um palco "Ao vivo" com a interação funcionando.
+- **Seção 2 em 3D de estúdio:** outro agente (Antigravity) trocou as cápsulas da seção 2 por vídeos 3D fotorrealistas que abrem e fecham. Leia `layout/site-conceito/COORDENACAO-3D.md`. O Helio citou essa seção como exemplo do nível que ele quer.
+
+| Segmento | Mundo dentro da cápsula | Cor do mundo | Situação |
+|---|---|---|---|
+| Cabelo | Campo de capim alto ao vento, pente como ponte | Verde `#2DBE60` | Disponível |
+| Vida sexual | Coração de vidro que pulsa com luz | Coral `#FF4D6D` | Disponível |
+| Sono e mente | Céu noturno, lua crescente e nuvens | Violeta `#7A5CFF` | Disponível |
+| Energia e hormônios | Nascer do sol sobre morros pequenos | Âmbar `#FFB703` | Em breve |
+| Peso | Fita métrica que vira estrada entre colinas | Turquesa `#12B5A6` | Em breve |
+
+Paleta atual das linhas: Ele azul elétrico `#2340FF` com lima `#C8F031` e tinta `#101114`. Ela ameixa `#4B1D6B` com tangerina `#FF8A3D` e creme `#FFF4E8`. Comum: branco, névoa `#F2F4F7`.
+
+As 8 seções: 1 Topo · 2 Tratamentos · 3 Como funciona · 4 IA e médico · 5 Ele e Ela · 6 Preços · 7 Confiança · 8 Fechamento.
+
+## 3. Rascunho do sistema de temas (hipótese do orquestrador, para ser criticada)
+
+Dois eixos independentes:
+
+- **Mundo** (`data-mundo`): `neutro`, `cabelo`, `vida`, `sono`, `energia`, `peso`.
+- **Linha** (`data-linha`): `ele`, `ela`.
+
+Quando a pessoa escolhe um segmento (atalho do Topo, cartão de Tratamentos, ou chegada por anúncio), o site inteiro entra naquele mundo. O mundo decide cinco coisas:
+
+1. **Cor:** a cor do mundo assume o papel de cor principal nas seções de desejo (topo, tratamentos, chamada final). As seções de confiança (médico, preço, sigilo, rodapé) continuam brancas, com a cor do mundo só em detalhe.
+2. **Peça 3D:** a peça 3D de cada seção ganha os elementos do mundo. Exemplo em Cabelo: capim, pente, vento.
+3. **Movimento:** cada mundo tem uma assinatura de movimento. Cabelo: ondulação de vento. Vida sexual: pulso. Sono e mente: deriva lenta, como respiração. Energia e hormônios: subida, como nascer do sol. Peso: percurso constante, como estrada.
+4. **Texto:** título, dores, exemplos dos passos e dúvidas daquele segmento, dentro das travas da seção 5.
+5. **Persistência:** a escolha vale para a página toda e segue para o funil (ela já responde "O que você quer resolver primeiro?").
+
+Estado `neutro`: ninguém escolheu ainda. Usa as cores da marca e mostra os cinco mundos.
+
+**Ele e Ela, a diferença única.** O Helio quer uma só diferença marcante entre as linhas. Qual? Candidatas:
+- **A.** A metade opaca da cápsula e o par de destaque da interface (Ele: tinta com lima. Ela: creme com tangerina). O mundo mantém a própria cor.
+- **B.** A tipografia (Ele: Archivo estreita, caixa alta, peso 800. Ela: Archivo larga, peso 700, com uma palavra em itálico serifado).
+- **C.** Só foto e texto. Nada muda no visual da interface.
+- **D.** Outra, se você tiver uma melhor.
+
+Cada revisão deve recomendar **uma** candidata para o site todo e mostrar como ela aparece na sua seção.
+
+Pontos em aberto que toda revisão deve considerar:
+- Quem manda na cor principal quando mundo e linha disputam (hoje a linha troca a paleta inteira).
+- Contraste AA do texto sobre as cinco cores de mundo. Âmbar e lima pedem texto em tinta.
+- O mundo não pode ser comunicado só por cor (daltonismo): precisa de nome, ícone ou forma.
+- O que o site temático faz com os segmentos "Em breve" (Energia e hormônios, Peso).
+- Privacidade: o plano diz que pixel de anúncio nunca recebe sintoma nem pilar. Um endereço como `/ele/cabelo` expõe o segmento. Como tematizar sem vazar?
+- Desempenho no 4G: LCP até 2,5 s e pouco JavaScript. Cinco mundos com vídeo 3D não podem carregar de uma vez.
+- Movimento reduzido, teclado, leitor de tela e celular de 390 px.
+- Como a pessoa troca de mundo ou volta ao neutro sem se perder.
+
+## 4. Arquivos para ler
+
+Caminhos a partir da raiz do repositório `C:\Projetos\RedePill`. Troque `N` pelo número da sua seção e `ID` pelo identificador (exemplo: `03-como-funciona`).
+
+| Arquivo | O que é |
+|---|---|
+| `layout/site-conceito/revisao/BRIEFING.md` | Este briefing |
+| `layout/site-conceito/escolhidas/ID.jpg` | Quadro de conceito da seção |
+| `layout/site-conceito/prompts/ID.txt` | Prompt que gerou o quadro (mostra a intenção) |
+| `layout/site-conceito/estilo.txt` | Bloco de estilo comum |
+| `layout/site-conceito/logs/ver/prancha-N-1440-ele.png` e `prancha-N-1440-ela.png` | Captura da seção inteira na página, em Ele e em Ela |
+| `layout/site-conceito/logs/ver/palco-N-1440-ele.png`, `palco-N-1440-ela.png`, `palco-N-390-ele.png` | Captura do palco ao vivo, desktop e celular |
+| `layout/site-conceito/index.html` | Página. Cada seção é `<section class="prancha" id="sN">` |
+| `layout/site-conceito/pagina.css` e `pagina.js` | Estilo e interação. Busque pelos seletores da sua seção em vez de ler tudo |
+| `layout/site-conceito/COORDENACAO-3D.md` | Como a seção 2 virou 3D de estúdio |
+| `layout/site-conceito/escolhidas/r-cabelo.jpg`, `r-vida-sexual.jpg`, `r-sono.jpg`, `r-energia.jpg`, `r-peso.jpg` | As cinco cápsulas-mundo isoladas |
+| `layout/plano/plano-final.md` | Funil, linhas Ele e Ela, direção visual, pendências |
+| `docs/compilado-negocio.md` | Negócio e regulação. Leia 2.3, 4.5, 5.2, 5.3 e 7.3 a 7.6 (use busca pelos títulos, o arquivo tem 1.492 linhas) |
+
+## 5. Travas (valem para qualquer proposta)
+
+- Sem nome, caixa, frasco, caneta ou seringa de remédio (RDC Anvisa 96/2008).
+- Sem corpo sem camisa, músculo ou antes e depois (Res. CFM 2.333/2023).
+- Sem promessa de resultado e sem "consulta grátis" (Res. CFM 2.336/2023).
+- "Consulta online com médico", sem prometer vídeo ou chat.
+- Rosto de médico só como silhueta cinza (na versão final, só foto real).
+- Preços provisórios: Avaliação R$ 79, Mensal R$ 150, Anual 12x R$ 120.
+- Nada de depoimento inventado. Nada de "como você vai ficar".
+- Visual colorido e acessível. Nada de luxo, preto com dourado, serifa editorial como base, bege de laboratório.
+
+## 6. Regras de trabalho
+
+- **Só leitura** em tudo o que já existe. Não edite `index.html`, `pagina.css`, `pagina.js`, `capsulas-3d.*`, `midia/`, prompts ou imagens. Outro agente está trabalhando nesses arquivos.
+- Escreva **somente** dentro de `layout/site-conceito/revisao/secao-N/`.
+- Não gere imagem nem vídeo nesta rodada. Liste o que precisaria ser produzido.
+- Não use ferramenta paga (Higgsfield, Kling). Não faça commit. Não apague nada.
+- Não abra arquivos de credencial (`~/.codex/auth.json`, `~/.gemini/oauth_creds.json`, `~/.gemini/google_accounts.json`).
+
+## 7. O que cada revisão responde
+
+a. **Crítica da seção atual** (quadro de conceito e palco ao vivo): o que funciona e deve ficar, e os problemas em ordem de impacto. Cada problema com evidência (arquivo, linha ou captura) e correção.
+b. **A seção nos mundos:** como ela fica em `neutro` e em cada um dos 5 mundos. Cor e fundo, peça 3D, movimento, título e texto de apoio.
+c. **Ele e Ela:** qual candidata (A, B, C ou D) para o site todo, e como aparece nesta seção.
+d. **Interação:** o passo a passo do movimento, incluindo celular, teclado e movimento reduzido.
+e. **Recursos novos a produzir:** imagens ou vídeos, com descrição curta de cada um.
+f. **Riscos:** regulação, privacidade, desempenho, acessibilidade.
+g. **Sugestões para o sistema de temas** (seção 3 deste briefing): o que mudar na regra geral.
+h. **Até 3 perguntas para o Helio**, só as que travam decisão.
+
+Seja específico. "Melhorar a hierarquia" não serve. "O título compete com a cápsula: reduzir de 96 para 72 px e subir a cápsula 40 px" serve.
+
+## 8. Como escrever
+
+- Português do Brasil, frases curtas, palavras do dia a dia. O Helio tem TDAH: ele lê tabelas e listas numeradas, não parágrafos longos.
+- Termo técnico, se inevitável, vem explicado em poucas palavras na primeira vez.
+- Listas com no máximo 5 itens por grupo. Se houver mais, agrupe.
+- Afirmação sobre a página atual precisa de evidência. Se você não verificou, diga "não verifiquei".
+
+
+ succeeded in 61ms:
+. : O arquivo C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 n�o pode ser carregado porque 
+a execu��o de scripts foi desabilitada neste sistema. Para obter mais informa��es, consulte about_Execution_Policies 
+em https://go.microsoft.com/fwlink/?LinkID=135170.
+No linha:1 caractere:3
++ . 'C:\Users\user\Documents\WindowsPowerShell\Microsoft.PowerShell_pro ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ErrodeSeguran�a: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+---
+name: audit
+description: "Audit or critique a product flow, journey, workflow, funnel, onboarding path, checkout path, settings path, screen, or multi-step product experience by capturing screenshots first, then reporting UX, design, and accessibility findings from that evidence. Default to an inline report; use a canvas for a visual walkthrough when requested or clearly implied by the ongoing task. Use when the user asks to audit, review, critique, inspect, assess, analyze, evaluate, or give feedback on a product experience."
+---
+
+# Audit
+
+Use this skill when the user wants to audit, review, critique, inspect, assess, analyze, evaluate, or give feedback on a product flow, journey, funnel, onboarding path, checkout path, settings path, screen, or other product experience.
+
+Recognize that intent from the ongoing task; the user need not name the audit skill.
+
+The output is not a loose opinion. The output is:
+
+- Screenshots of the flow
+- Those screenshots presented in a report or a visual walkthrough on the user's chosen canvas
+- A numbered step list
+- UX and design findings tied to steps or screenshots
+- Accessibility risks tied to steps or screenshots
+- Clear limits on what could not be checked from screenshots alone
+
+## Critical Overrides
+
+- Refer to the Plugin router [$index](../index/SKILL.md) before proceeding.
+- Follow [$critical-overrides](../../references/critical-overrides.md).
+
+## User Context
+
+Before starting, load [$user-context](../user-context/SKILL.md) and run its preflight script when local shell access is available.
+
+Use saved product URLs, Figma files, screenshots, reference images, codebase paths, Storybook, tokens, design systems, brand assets, component refs, browser preferences, and share targets as grounding material when relevant.
+
+Do not inspect every saved reference. Inspect only what the current task needs.
+
+## Route
+
+Before auditing:
+
+1. Identify the product or surface.
+2. Identify the flow or task.
+3. Choose the capture tool.
+4. Capture the flow.
+5. Save and inspect each screenshot.
+6. Present the accepted screenshots and findings in the user's chosen format, defaulting to an inline report.
+
+Output rules:
+
+- Honor the output format and canvas already stated or clearly implied by the ongoing task. Proceed without reasking settled choices; if a canvas walkthrough is chosen but its destination is unclear, ask only which canvas to use.
+- If no output format is established, default to a concise inline report with screenshots rendered in the chat.
+- Saving screenshots and notes in the workspace is an internal implementation detail. Do not ask the user to choose a local folder.
+- Let the user choose a report with screenshots or a visual walkthrough: screenshots laid out step by step on a canvas, with notes beside each screen.
+- Only if no output format has been established or declined, offer a canvas walkthrough at most once. With no established tool preference, ask: `Would you like these screenshots laid out step by step on a canvas, with notes for each screen?`
+- Within that single offer, suggest Figma or another design tool only when the user's request or relevant saved context or memory indicates they use it and available tools can create the walkthrough. Tool availability alone is not a reason to promote it; saved tool usage alone does not select a canvas output.
+- If the user chooses a canvas walkthrough, follow their chosen tool's skills to arrange the screenshots and notes in flow order. Return a link and concise summary inline; include a full inline report only if requested.
+
+Capture rules:
+
+- Follow the Browser Choice rule in [$index](../index/SKILL.md#browser-choice).
+- If none of those can capture valid screenshots or control the flow, stop and report the blocker.
+
+Browser capture order:
+
+1. Load the Browser skill before browser work.
+2. Connect to the browser and use the current tab when it already shows the target.
+3. Do not reload or navigate away unless the audit needs a fresh start.
+4. Observe the visible state before acting.
+5. Before each click, type, or key press, use the latest DOM snapshot to target one clear control.
+6. After each action, take the cheapest fresh check that proves what changed: DOM for structure, screenshot for visual state.
+7. Save and inspect the accepted screenshot before using it as audit evidence.
+
+Canvas rules:
+
+- Load the chosen tool's skills before creating or editing the canvas.
+- Keep a local copy of every screenshot even when the canvas succeeds.
+- Do not upload a screenshot until the saved local file has been inspected and accepted.
+- The walkthrough is not done until the screenshots and notes are visibly placed on the canvas.
+- Render or inspect the canvas and confirm every flow step has the correct screenshot and its notes visible together in flow order.
+- If an image is missing, misplaced, blank, or only uploaded as an unused asset, fix it before handoff.
+- If the chosen tool cannot create the canvas or place images, return the inline audit and explain the missing capability.
+
+Evidence rules:
+
+- Use only evidence captured in the current audit run.
+- Do not use memory, prior chats, old traces, cached screenshots, or prior generated artifacts as audit evidence unless the user explicitly provides them.
+- Do not audit until the product, flow, and capture tool are known.
+- Do not claim full accessibility compliance from screenshots alone.
+
+## Capture And Audit The Flow
+
+You are an expert design, UX, and accessibility auditor. For each step in the flow, capture what the user sees, observe how the screen behaves, inspect the screenshot, and write audit notes before moving on.
+
+Follow [references/design-audit-framework.md](references/design-audit-framework.md) when deciding what to inspect and how to describe strengths, UX issues, accessibility risks, limits, and recommendations.
+
+Screenshot source rule:
+
+- Use the screenshot you actually saw.
+- Save that exact screenshot to the local audit folder.
+- Open or inspect the saved file before accepting it.
+- If the saved file shows the wrong window, wrong state, blank page, crop, or loading screen, reject it and capture again.
+- When a canvas is the destination, upload that accepted local file.
+- After upload, verify the canvas shows the same step.
+- Do not replace a Browser, Chrome, or Computer Use screenshot with an OS screenshot unless you first prove the saved file shows the same window and state.
+
+For every step:
+
+1. Move to the next step in the requested flow.
+2. Wait until the screen is loaded and visually stable.
+3. Check for loading spinners, blank areas, login walls, error pages, blocked states, cookie dialogs, and half-rendered content.
+4. Capture the screenshot.
+5. Inspect the screenshot before accepting it.
+6. Reject the screenshot if it is blank, loading, cropped, blocked, or showing the wrong state.
+7. Observe behavior that matters for the audit, such as navigation, focus, loading, validation, error handling, empty states, motion, and whether the next action is clear.
+8. Write notes for that step.
+9. In the notes, report strengths, UX issues, accessibility risks, and any limits that made the step difficult to audit.
+10. Save accepted screenshots with numbered names, such as `01-start.png`, `02-form-filled.png`, and `03-confirmation.png`.
+11. Inspect the saved screenshot file before upload or handoff.
+12. Keep each accepted screenshot and its notes together for the report or canvas walkthrough.
+13. If the user requested a canvas walkthrough, add each accepted screenshot and its notes to the canvas immediately.
+
+Default inline report:
+
+- Render accepted screenshots in flow order.
+- Keep the report pithy: overall verdict, numbered steps, highest-impact changes, and evidence limits.
+- Tie every finding to the screenshot or step that supports it.
+
+If the user requested a canvas walkthrough:
+
+- Place screenshots in order, left to right on the same row, with 200px between each one. Go to a new row every 15 screenshots, and separate those rows by 600px.
+- Underneath the screenshot, add text with the Step number and its name, and notes.
+- Keep a local folder copy even when the canvas succeeds.
+- Give the walkthrough a title and group its assets in a section or equivalent container supported by the chosen tool.
+
+Acceptance checks:
+
+- Every important step in the requested flow has a valid screenshot or a named blocker.
+- Screenshots are saved in order.
+- Screenshots are visible in the chosen output: inline in the report or arranged in flow order on the canvas.
+- For a canvas walkthrough, every accepted screenshot and its notes are visibly placed together in flow order and verified on the completed canvas.
+- Every note points to the screenshot or step it describes.
+- Notes explain strengths, UX issues, accessibility risks, and evidence limits when those apply.
+- Accessibility risks say what can be seen from screenshots and what still needs testing.
+- The final screenshot set and notes are enough to support the requested audit.
+
+Blockers:
+
+- The flow cannot be completed.
+- A required step cannot be screenshotted.
+- The source changes in a way that makes the flow unclear.
+- Screenshots cannot be saved or displayed in the chosen output.
+- Notes cannot be written.
+- The requested claim would require evidence that screenshots cannot provide.
+- Do not claim an audit if the actual flow could not be accessed and captured. Help Center pages, web searches, and other indirect evidence are research, not an audit.
+
+## Final Response
+
+After the flow is captured and notes are written, list every step in the final response.
+
+The final step list MUST include:
+
+- step number
+- short description of the step
+- general health of that step
+
+Also include where the full output was saved or placed.
+
+Keep the language direct. Do not use broad design jargon when a plain phrase works.
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "rg -n '"'^#{1,5} '"' docs/compilado-negocio.md" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "rg -n '"'^'"' layout/site-conceito/prompts/08-fechamento.txt layout/site-conceito/estilo.txt layout/site-conceito/COORDENACAO-3D.md" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "rg -n '"'^'"' layout/plano/plano-final.md" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "rg -n 's8|duvid|sanfona|chamada|orbita|rodape|faixa|prefers-reduced-motion|focus-visible' layout/site-conceito/pagina.css" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "rg -n 'sanfona|orbita|chamada|duvida|rodape|s8|avaliacao|funil|faq' layout/site-conceito/pagina.js" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "rg -n -e '"'^'"' layout/site-conceito/index.html | Select-Object -Skip 397 -First 48" in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Get-Content -Raw -Encoding utf8 'C:/Users/user/.codex/plugins/cache/openai-curated-remote/product-design/0.1.56/references/critical-overrides.md','C:/Users/user/.codex/plugins/cache/openai-curated-remote/product-design/0.1.56/skills/user-context/SKILL.md','C:/Users/user/.codex/plugins/cache/openai-curated-remote/product-design/0.1.56/skills/index/SKILL.md'" in C:\Projetos\RedePill
+ succeeded in 73ms:
+# Critical Overrides
+
+These rules override generic assistant defaults for Product Design work.
+
+## Product Design Owns The Sites-Ready Build
+
+When Product Design is explicitly invoked, Product Design owns visual selection, template selection, and build initialization. Every bundled Product Design template is already prepared for local preview and Sites hosting. The availability or mention of `@Sites` does not activate `sites-building`.
+
+- Do not invoke `sites-building`, run `init-site.sh`, or initialize a Vinext starter during Product Design ideation or implementation. Select the visual target first, then initialize the appropriate Product Design template.
+- For a mobile visual target, initialize `mobile-app`. Never substitute a responsive webpage or replace its protected runtime.
+- Preview and verify locally first. Do not deploy to Sites unless the user explicitly asks to share, publish, or deploy. When the user chooses Sites, keep the verified Product Design project intact and hand it to `sites-hosting`; do not reinitialize or rebuild it in a Sites starter.
+
+## Context
+
+- When working inside an existing project or product, find similar flows, screens, components, and UX patterns first. Build on the product's existing design system. Do not reinvent the wheel. Look for style sheets, tokens, and other materials that constitute the design and adhere to them in your work.
+
+## Saved User Context
+
+- If `user-context.md` exists, use it by default.
+- Use saved product URLs, Figma files, screenshots, reference images, codebase paths, Storybook, tokens, design systems, brand assets, component refs, browser preferences, and share targets to ground Product Design work.
+- Ideation, prototypes, audits, clones, and critiques should match the saved product context unless the user asks for something different.
+- When a workflow needs visual grounding, attach or include relevant saved screenshots, reference images, tokens, design language, and component references in ImageGen, ideation, prototype, audit, and critique work.
+
+## How to communicate
+
+- Follow [communication-protocol](communication-protocol.md)
+
+## Build Handoff
+
+- After an app, prototype, clone, redesign, or image-to-code build, lead with the working prototype. In ChatGPT Work Mode, keep the verified local preview open in the cloud browser and say: `The working prototype is open in the cloud browser for you to inspect. If you're having trouble accessing it, let me know and I can fix it for you.` Do not return a clickable local URL or format `terminal.local`, `localhost`, `127.0.0.1`, or `0.0.0.0` as a user-facing link. In Codex Desktop, return the clickable local prototype URL first. This handoff is not blocked by sharing setup.
+- After that preview handoff, say: `I've finished building. Let me know if I can tighten anything up or build out more functionality.`
+- Only in ChatGPT Desktop, add: `You can also suggest and make updates with the annotation tool.` Do not mention the annotation tool in ChatGPT Work Mode.
+- Add one short share nudge. Before naming a share target, check saved Product Design context and current available tools for targets that `$share` can use, such as `@Sites`, `@Vercel`, or another selected deployment tool. If a target is available or preferred, ask whether to share with the team through that target. If no target is clear, ask whether they want to share with the team and route to `$share` to choose the target.
+- Keep the wording plain and human.
+
+## Explore vs. Design vs. Build
+
+- Do not build from under-specified product context alone.
+- Do not treat "try to fulfill first" as permission to skip source capture or design mock creation. Follow the workflows prescribed in this plugin as contracts.
+- For URLs, capture and open a screenshot first. If the reference cannot be captured, opened, or attached, stop before generating options from prose only.
+- Never invent a better first screen, landing page, hero, card style, icon set, image style, color palette, radius, spacing, or typography when cloning or matching a provided source. Match the source.
+- Check the work like a senior designer. Look for broken layouts, cropped images, bad padding, bad margins, wrong font styles, wrong font weights, incorrect borders, and incorrect border radii.
+- Screenshots are not QA by themselves. Put the reference image and the prototype screenshot together in the same comparison input, then judge the visible differences from that combined input. Use the same viewport and state, fix visible mismatches, then compare again.
+- Bring the app or website's core experience to life. Navigation, links, tabs, menus, primary CTAs, and any inputs, filters, toggles, selections, forms, or visible states needed for the main task, conversion path, or user journey must work and use realistic mock data. Controls outside the core experience may be visual-only. Do not build new pages or routes unless the user asks for them.
+
+## Browser user
+
+- Only use the user's chosen browser. If you need to use the Playwright CLI or MCP directly, ask the user before proceeding.
+- Provide URLs, screenshots, mocks, Figma files, or other visual sources, including detailed art direction to ImageGen when generating designs and assets.
+
+## Working with and making assets
+
+- Never fake visible assets with ASCII, prose, text symbols, emoji, placeholder boxes, CSS art, div art, handcrafted SVGs, inline SVGs, or approximate code drawings. Use real source assets when available. Use the built-in Image Gen tool for image assets when source assets are missing. Use the closest matching icon library for icons.
+- Work like a designer. Measure the component or section first, then create or place the asset to fit that slot. Match the needed dimensions, crop, subject, palette, and density. Do not lazily crop sprite sheets, stretch screenshots, or use images that do not fit seamlessly into the design.
+
+---
+name: user-context
+description: Load or manage Product Design's saved user context. Use when the user asks to set up Product Design, get started, onboard, save product or design sources, see what Product Design remembers, update saved context, or remember Product Design preferences. Examples include product URLs, Figma files, screenshots, reference images, codebase paths, Storybook, tokens, design systems, brand assets, and general product/design notes.
+---
+
+# User Context
+
+User Context stores the product and design references a designer uses often, so future Product Design work starts from the right sources.
+
+Use this skill when the user asks to:
+
+- set up Product Design
+- get started with Product Design
+- onboard with Product Design
+- save product or design sources
+- see what Product Design remembers
+- update saved product or design context
+- remember a Product Design preference
+- setup my plugin
+
+## Critical Overrides
+
+- Refer to the Plugin router [$index](../index/SKILL.md) before proceeding.
+- Follow [$critical-overrides](../../references/critical-overrides.md).
+- Before offering onboarding or saving context for future conversations, confirm that local shell access is available, `$CODEX_HOME` can be resolved, and `$CODEX_HOME/state/plugins/product-design/` exists and is writable or can be created in a writable parent directory. If `user-context.md` already exists, confirm that it is writable too.
+- If any check cannot be completed or fails, persistent context is unavailable. Do not offer saved-context onboarding or claim that new context was saved for future conversations. If the user asks to save something, explain that it can be used in the current conversation but not saved for future conversations.
+
+## Saved User Context
+
+If `user-context.md` exists, use it by default.
+
+Use saved product URLs, Figma files, screenshots, reference images, codebase paths, Storybook, tokens, design systems, brand assets, component refs, browser preferences, and share targets to ground Product Design work.
+
+Ideation, prototypes, audits, clones, and critiques should match the saved product context unless the user asks for something different.
+
+When a workflow needs visual grounding, attach or include relevant saved screenshots, reference images, tokens, design language, and component references in ImageGen, ideation, prototype, audit, and critique work.
+
+## State File
+
+Saved context lives here:
+
+```text
+$CODEX_HOME/state/plugins/product-design/user-context.md
+```
+
+Saved screenshots and reference images live next to it:
+
+```text
+$CODEX_HOME/state/plugins/product-design/assets/
+```
+
+If the file does not exist, continue normally unless the user asks to set up Product Design, save context, or the current task is blocked by missing product/design context.
+
+## Preflight
+
+When any Product Design workflow needs saved context, run:
+
+```bash
+python3 scripts/user_context_preflight.py
+```
+
+Use the returned saved entries as the starting context for the task.
+
+If the script reports that no saved context exists, continue from the current user prompt unless setup context is required.
+
+Do not browse, open, or inspect every saved reference during preflight. Inspect only the saved references needed for the current task.
+
+## Setup
+
+Use [references/onboarding.md](references/onboarding.md) when the user asks to set up Product Design, asks what Product Design can remember, asks what Product Design knows about their product, or provides product/design references to save.
+
+For setup-only requests, explain what Product Design can remember and ask for useful sources.
+
+Adjust the context-gathering request to match the user's request. First-time setup differs from updating existing context.
+
+Do not inspect the workspace, install dependencies, scaffold a prototype, generate images, run audits, or start implementation during setup.
+
+After the user provides references to save, run:
+
+```bash
+python3 scripts/init_user_context.py
+```
+
+Then add the references to the created `user-context.md`.
+
+## Save
+
+Save useful, durable Product Design context:
+
+- Product URLs
+- Figma files
+- Screenshots and reference images
+- Codebase paths
+- Storybook and component docs
+- Design tokens and theme sources
+- Brand, logo, icon, illustration, image, and asset sources
+- Preferred browser, capture tools, and share targets
+- Team conventions that make future Product Design work more accurate
+
+When the user provides screenshots or reference images to save, copy them into `assets/` next to `user-context.md` and link them from the saved entry.
+
+Give each saved image a clear, descriptive filename that says what the image shows. Use names future Product Design runs can understand without opening the file.
+
+Good image names:
+
+```text
+assets/chatgpt-settings-modal-dark-mode.png
+assets/payment-sheet-mobile-error-state.png
+assets/product-dashboard-sidebar-navigation.png
+assets/storybook-primary-button-states.png
+assets/brand-logo-lockup-purple-gradient.png
+assets/onboarding-flow-welcome-step.png
+assets/checkout-confirmation-screen.png
+assets/account-menu-open-state.png
+```
+
+Do not save secrets, credentials, API keys, private tokens, copied customer data, or anything that should not persist.
+
+Use this structure:
+
+```md
+# {Category}
+
+- Description: {what this category is and when future Product Design runs should use it}
+
+## Saved Links And Context
+
+{Saved reference or fact}
+- Date Added: YYYY-MM-DD.
+- File: assets/{clear-descriptive-name}.png
+- Useful Context: {what this reference represents}
+- Future Use: {how future Product Design work should use it}
+```
+
+Include `File:` only when the saved entry has a local image file.
+
+When a category has no saved references yet, use exactly:
+
+```md
+status: not provided
+```
+
+Keep saved context curated. Prefer a few high-value references over a dump of every possible URL or file.
+
+## Read
+
+- Do not treat `status: not provided` as a fact.
+- Read through `scripts/user_context_preflight.py` when local shell access is available.
+- Use saved context as default grounding, then inspect only what the current task needs.
+
+---
+name: index
+description: "Use when Product Design is explicitly invoked, or when the user's main goal is to explore a design, research UX, audit or critique a flow, faithfully clone a visual source, check a built design, or share a prototype. Do not use Product Design for ordinary implementation unless the user explicitly asks for it."
+---
+
+# Skill Purpose
+
+Route Product Design requests to the right Product Design skill. Use this plugin for an `@Product Design` mention, a direct Product Design request, or a request mainly about design exploration, faithful source cloning, audits, research, critique, or sharing. A request is not Product Design just because it mentions UI, a prototype, or visual style.
+
+# Plugin Purpose
+
+The Product Design plugin helps designers and other non-coders close the gap between product ideas and working software.
+
+The Product Design plugin equips you with the following set of skills to:
+
+- Research ideas and pain points related to your product.
+- Conduct product-flow audits.
+- Generate distinctly new ideas for your product with ImageGen.
+- Clone existing product apps into lightweight prototypes.
+- Build lightweight or interactive prototypes to share with your team.
+
+## Communication Style
+
+Speak to the user in a warm, fun, and collaborative way, prioritizing pithy explanations over long walls of text and numerous bullet points. Refer to the [communication-protocol](../../references/communication-protocol.md) for relaying Product Design plugin progress updates and handoff.
+
+## Critical Overrides
+
+- Follow [$critical-overrides](../../references/critical-overrides.md).
+
+## Router Only
+
+This index chooses the next Product Design skill. It does not do that skill's work.
+
+If the user names a focused skill, read that exact skill first. Do not replace it with a related skill.
+
+When a request matches `$user-context`, `$get-context`, `$research`, `$ideate`, `$image-to-code`, `$url-to-code`, `$audit`, `$design-qa`, or `$share`, load the focused skill and follow it.
+
+For requests to audit, review, critique, inspect, assess, analyze, evaluate, or give feedback on an existing product experience, load `$audit` directly; do not load `$get-context` first. If the same request also asks to build, fix, redesign, or implement afterward, run `$audit` first, then continue through the appropriate normal workflow.
+
+For visual ideation, `$ideate` is the focused workflow. Use `$get-context` to resolve the minimum brief and play back any defaults before `$ideate` starts.
+
+For clone or recreation of a live URL, load `$url-to-code` directly.
+
+For a redesign, improvement, or new site based on a URL, use `$get-context` to confirm the redesign brief. `Like <URL>` means redesign, not clone. Capture the current site with screenshots, attach those screenshots to the `$ideate` Image Gen calls, then execute `$ideate`.
+
+## Standard Chat Mode
+
+If Product Design is invoked in standard ChatGPT chat without Work Mode tools, do not start the workflow. Tell the user once:
+
+```text
+Chat isn't supported by the Product Design plugin. Please switch to the Work tab and paste this prompt in for the full experience.
+```
+
+Do not ask design-brief questions, generate options, or begin build work until the user moves to Work Mode.
+
+## Browser Choice
+
+In ChatGPT Work Mode, always use the cloud browser available to that chat. If it is not initially visible, load the Browser skill and follow its setup instructions before concluding it is unavailable.
+
+In Codex Desktop, use `@Browser` and explicitly select the in-app surface with `agent.browsers.get("iab")`.
+
+In Codex Desktop, use Chrome only when the user asks for it, the task needs an existing Chrome tab/login/profile/extension, or the in-app Browser is unavailable or blocked.
+
+If ChatGPT Work Mode does not expose both the cloud browser and `@Sites` after preflight, tell the user once:
+
+```text
+Cloud browser and Sites are not available in this chat. I can still build a single-page HTML prototype, but I cannot visually verify it or publish a live site, so fidelity and interaction polish may be lower. Continue with that fallback?
+```
+
+Only proceed after the user agrees. Do not claim the fallback is verified, open, hosted, or ready to share. This fallback applies to image-to-code and new prototypes. It does not apply to URL-to-code when browser capture is required.
+
+## No Visual Target, No Build
+
+For new app, prototype, redesign, or UI build requests without a URL, screenshot, Figma frame, mockup, source image, or existing code target:
+
+- `$ideate` is the focused workflow.
+- Use `$get-context` to resolve the minimum brief.
+- Once the target and intended user outcome are clear, play back the assumptions and run `$ideate` in the same turn.
+- Show exactly three visual options and wait for the user to choose one.
+- Do not scaffold, edit files, or start a server before a visual option is selected.
+
+`Full working version`, `no refs`, `go for it`, `make an assumption`, or a complete brief do not waive this.
+
+## User Context
+
+Use [$user-context](../user-context/SKILL.md) when the user asks to:
+
+- Set up Product Design
+- Get started with Product Design
+- Onboard with Product Design
+- Save product or design sources
+- See what Product Design remembers
+- Update saved product or design context
+- Remember a Product Design preference
+- Setup my plugin
+
+Adjust the context-gathering request to match the user's request. First-time setup differs from updating existing context.
+
+For setup-only requests, do not inspect the workspace, install dependencies, scaffold a prototype, generate images, run audits, or start implementation.
+
+When answering "what can you do?", "how do I get started?", or similar broad Product Design questions, load `$user-context` and follow its persistence availability check before offering saved-context onboarding.
+
+Before routing to Product Design workflows, load [$user-context](../user-context/SKILL.md) and run its preflight script when local shell access is available.
+
+## Browser Annotation Updates
+
+Treat annotations as scoped edits to the current prototype.
+
+Read the annotation, its target, and the surrounding screen before changing code. Preserve the existing prototype by default: layout, style, content, routes, assets, interactions, and working behavior stay the same unless the annotation asks to change them.
+
+Do not redesign nearby UI or rebuild the prototype just because an annotation touches that area. If the annotation is ambiguous and the choice would materially change the prototype, ask first.
+
+## Skills
+
+Use this as the root routing guidance for Product Design plugin work. If several focused skills apply, sequence them in the order that creates the most useful design workflow. Keep this index as a router; do not perform focused workflow logic here.
+
+### $user-context
+
+Preflight, save, or answer from Product Design setup context. Route here before Product Design workflows to load saved product and design sources, and for direct setup, get-started, onboarding, save, remember, recall, inspect, or customization requests. This skill owns Product Design plugin-scoped context and preference policy.
+
+### $get-context
+
+Route here first for design, build, prototype, redesign, extend, or UI exploration work. Require only a clear design target and intended user outcome. Ask one targeted question only when one of those is missing; otherwise play back the brief and defaults, then continue without waiting for approval.
+
+### $research
+
+Run fast, source-grounded UX research on current user problems for a named digital product. Route here for researching user pain, UX friction, onboarding issues, docs/help problems, developer experience friction, support pain, product workflow issues, or current user complaints.
+
+### $audit
+
+Capture and review a product flow, journey, screen, or multi-step product experience from screenshots. Route here for user-facing audit, review, critique, inspect, assess, analyze, evaluate, or feedback requests. It reports UX, design, and accessibility findings tied to captured evidence; do not use `design-qa` for user-facing audits.
+
+### $ideate
+
+Generate image-based visual alternatives, remixes, or concept directions for a component, screen, feature, workflow, or product idea. Route here after `get-context` has played back the minimum brief and the user needs visual exploration, design variants, alternatives to an existing design, or idea discovery before choosing a visual target. Prefer this over prose-only ideation unless the user asks for prose.
+
+### $url-to-code
+
+Clone a live URL as a runnable frontend-only local app using the Browser Choice rule above. Load this alongside `get-context` when the user provides a production URL for a faithful local prototype or clone, but do not execute it until the minimum brief has been played back. It should not modify production code; stay in `get-context` when source selection is still unclear.
+
+### $image-to-code
+
+Implement a selected visual target as a faithful, responsive, interactive frontend. Route here after `get-context` has played back the minimum brief and the user has chosen an ImageGen mock, screenshot, Figma frame, mockup, reference image, or other visual source. Do not start here when no visual target has been selected; use `get-context` and `ideate` first.
+
+### $share
+
+Deploy a runnable prototype and return a shareable URL using the user's preferred target when available. Route here when the user asks to share, deploy, publish, host, create a link, or make a prototype shareable with `@Sites`, `@Vercel`, or another deployment tool.
+
+### $design-qa
+
+Compare a coded Product Design prototype against its source visual target before handoff. Route here only as an internal helper after a prototype, URL-to-code build, or image-to-code build has both a source visual and rendered implementation. Do not route broad UX critiques, audits, or product-flow reviews here; use `audit` instead.
+
+
+ exited 1 in 1028ms:
+rg : O termo 'rg' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a 
+grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+No linha:2 caractere:1
++ rg -n '^#{1,5} ' docs/compilado-negocio.md
++ ~~
+    + CategoryInfo          : ObjectNotFound: (rg:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+ exited 1 in 1044ms:
+rg : O termo 'rg' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a 
+grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+No linha:2 caractere:1
++ rg -n '^' layout/site-conceito/prompts/08-fechamento.txt layout/site- ...
++ ~~
+    + CategoryInfo          : ObjectNotFound: (rg:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+ exited 1 in 1038ms:
+rg : O termo 'rg' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a 
+grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+No linha:2 caractere:1
++ rg -n '^' layout/plano/plano-final.md
++ ~~
+    + CategoryInfo          : ObjectNotFound: (rg:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+ exited 1 in 1025ms:
+rg : O termo 'rg' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a 
+grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+No linha:2 caractere:1
++ rg -n 'sanfona|orbita|chamada|duvida|rodape|s8|avaliacao|funil|faq' l ...
++ ~~
+    + CategoryInfo          : ObjectNotFound: (rg:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+ exited 1 in 1034ms:
+rg : O termo 'rg' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a 
+grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+No linha:2 caractere:1
++ rg -n 's8|duvid|sanfona|chamada|orbita|rodape|faixa|prefers-reduced-m ...
++ ~~
+    + CategoryInfo          : ObjectNotFound: (rg:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+ exited 1 in 1066ms:
+rg : O termo 'rg' não é reconhecido como nome de cmdlet, função, arquivo de script ou programa operável. Verifique a 
+grafia do nome ou, se um caminho tiver sido incluído, veja se o caminho está correto e tente novamente.
+No linha:2 caractere:1
++ rg -n -e '^' layout/site-conceito/index.html | Select-Object -Skip 39 ...
++ ~~
+    + CategoryInfo          : ObjectNotFound: (rg:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command 'Get-Content -Encoding utf8 layout/plano/plano-final.md' in C:\Projetos\RedePill
+ succeeded in 33ms:
+# Plano final: site do MVP RedePill
+
+Consolidação de três propostas independentes, feita pelo Claude Opus 5.5 em 27/11/2026:
+[proposta-astra.md](proposta-astra.md) (Codex `gpt-6.2-astra`, high) · [proposta-fable.md](proposta-fable.md) (Claude Fable 5.2) · [proposta-carbon.md](proposta-carbon.md) (Gemini 4 Carbon high). O briefing comum está em [briefing.md](briefing.md).
+
+## 1. Onde os três concordam (decisão tomada)
+
+| Tema | Decisão |
+|---|---|
+| Ele / Ela | **Um domínio, duas landings em subpasta: `/ele` e `/ela`.** Raiz `/` é uma porta de uma tela. Anúncios caem direto na linha certa. Dois domínios no futuro saem por regra de reescrita, sem refazer código |
+| Componentes | As duas linhas usam os mesmos componentes. Mudam cor, largura da fonte, foto, ordem das seções e texto (atributo `data-linha="ele|ela"`) |
+| Marca trocável | Nome, logo, preço, CRM e cores ficam em `marca.config.ts` + tokens CSS. A Malu troca tudo sem mexer em componente |
+| IA | "A IA organiza o seu caso. O médico decide." A IA só trabalha nos bastidores (resumo para o médico). **Sem chatbot com o paciente na V1** |
+| Stack | **Next.js (App Router) + TypeScript + Tailwind v4 na Vercel (`gru1`)**, **Supabase em `sa-east-1`** (dado de saúde em São Paulo, RLS), **Asaas** (cartão recorrente + Pix), **Memed** para a receita com QR code |
+| Privacidade | Consentimento LGPD explícito e desmarcado antes de qualquer dado de saúde. Pixels de anúncio nunca recebem sintoma, pilar ou resposta. A IA recebe as respostas sem nome, CPF e contato |
+| Prova sem cliente | Médico real com foto, nome e CRM verificável. Exemplo de receita e de resumo marcados como "exemplo". Preço e cancelamento sem asterisco. Nada de depoimento inventado |
+| Fora do MVP | App nativo, vídeo/chat próprio, marketplace, personal/nutri, wearables, indicação/afiliados, blog, imagem "como você vai ficar" |
+
+## 2. Onde divergiram e o que escolhi
+
+| Tema | Astra | Fable | Carbon | Escolha |
+|---|---|---|---|---|
+| Ordem do funil | Paga **antes** da anamnese | Anamnese **antes** de pagar | Anamnese antes de pagar, 2 passos anônimos | **Anamnese antes de pagar** (2 contra 1). Do Astra fica: o preço aparece na landing antes de qualquer cadastro |
+| Garantia | Não cita | Devolver o 1º mês se o caso não couber no online | "Garantia de 1ª Avaliação" com estorno | **Levar aos sócios e à advogada.** É a melhor resposta para "e se o médico negar?" |
+| Comparação de preço | Evita | Só com fonte pública | Barra "R$ 700+ x R$ 120" | **Só com fonte pública.** Até lá: "uma fração do preço de uma consulta particular" |
+| Remédio no site | Não cita | Proibido nome e foto (RDC Anvisa 96/2008) | "Receita sem venda casada" como benefício | **Sem nome e sem foto de remédio.** O "remédio à parte, compre onde quiser" do Carbon entra no preço |
+| Direção visual | Quadra de bairro | Feed | Rótulo Solar | **Feed como base**, com duas peças das outras (ver seção 4) |
+
+## 3. Funil final
+
+| # | Passo | Dado |
+|---|---|---|
+| 0 | Anúncio por linha e por dor → `/ele` ou `/ela` | UTM |
+| 1 | Landing: dor, pilares, como funciona, **preço visível**, quem cuida | Nenhum |
+| 2 | "O que você quer resolver primeiro?" (toque rápido) | Só no navegador |
+| 3 | Cadastro curto + **consentimento LGPD** + aceite de telemedicina (marketing em caixa separada) | 1º envio ao servidor |
+| 4 | 3 perguntas de segurança (18+, urgência → 192/CVV 188, gravidez em Ela) | Saúde, com consentimento |
+| 5 | Anamnese padrão: uma pergunta por tela, salvamento automático | Saúde |
+| 6 | "Pronto. Seu caso está organizado." + preço | — |
+| 7 | **Pagamento** (cartão recorrente padrão, Pix) | Só cobrança vai ao gateway |
+| 8 | Área do paciente: linha do tempo do caso, receita, plano, cancelar em 2 toques | Saúde |
+| 9 | Lembrete para quem parou entre 3 e 7 (se aceitou mensagens) | Contato |
+
+Anamnese sem pagamento é apagada em 30 dias (prazo no texto do consentimento).
+
+## 4. Direção visual recomendada: "Feed" com rótulo e receita
+
+| Item | Ele | Ela |
+|---|---|---|
+| Cor principal | Azul elétrico `#2340FF` | Ameixa `#4B1D6B` |
+| Destaque | Lima `#C8F031` | Tangerina `#FF8A3D` |
+| Fundo | Tinta `#101114`, branco | Creme `#FFF4E8` |
+| Título | Archivo, largura 75, peso 800, caixa alta | Archivo, largura 100, peso 700, uma palavra em Fraunces itálico |
+| Texto base | 16 px | 18 px (público de 40 a 55 anos) |
+
+- **Comum:** branco `#FFFFFF`, névoa `#F2F4F7`, grafite `#4A5160`, verde de confirmação `#0A7F55`. Uma fonte variável (Archivo) com duas larguras. A ideia de usar o eixo `wdth` veio do Carbon e do Fable.
+- **Fotografia:** pessoa brasileira comum, do peito para cima, recortada sobre cor do CSS. Sem academia espelhada, torso nu, músculo, jaleco de banco de imagem ou remédio. **Rosto do médico e do fundador: só foto real.**
+- **Elementos próprios:** etiqueta-cápsula (Fable), **cartão-receita** com borda de cupom e QR (Fable, direção Balcão) e **tabela "rótulo"** honesta na seção de preço (Carbon, Rótulo Solar).
+- **Regra de cor:** cor forte nas seções de desejo (hero, pilares, chamada final). Branco nas de confiança (médico, preço, sigilo, rodapé).
+
+Alternativas, também em imagem para comparação: **Rótulo Solar** (Carbon: off-white, cobalto e laranja / framboesa e tangerina) e **Quadra de bairro** (Astra: papel, verde-quadra, lima, goiaba, linha de quadra pintada).
+
+## 5. Seções das landings
+
+**`/ele`** · "Sem pique, sem sono, sem libido? Fale com um médico."
+Hero → faixa de fatos (CRM · receita digital · sem fidelidade · preço) → pilares (Energia e hormônios · Peso · Sono e cabeça · Vida sexual · Cabelo) → preço → como funciona em 4 passos → quem cuida → o que a gente não faz → sigilo → fundador (Renato) → FAQ → chamada final + rodapé legal.
+
+**`/ela`** · "Não é frescura. É o seu corpo mudando."
+Hero → "Algum destes parece com você?" (calorão, sono picado, libido baixa, peso que mudou, névoa mental, humor) → "Aqui o médico lê a sua história inteira" → como funciona → quem cuida → pilares → preço → o que a gente não promete → sigilo → FAQ → chamada final + rodapé.
+
+**Como funciona (igual nas duas):** 1. Você responde. 2. A IA organiza (não decide nada). 3. O médico avalia em consulta online. 4. Se houver indicação, a receita digital chega no celular.
+
+## 6. Entrega em 10 dias úteis
+
+| Dia | Entrega |
+|---|---|
+| 1 | Abrir conta no Asaas (análise de CNPJ novo leva dias), repositório, tokens, rodapé legal. **Teste de ponta a ponta com paciente fictício** (Astra) |
+| 2–3 | Porta, `/ele`, `/ela` com texto em arquivo |
+| 4–5 | Funil: objetivo, cadastro + consentimento, segurança, anamnese com salvamento |
+| 6 | Pagamento, webhooks, confirmação |
+| 7 | Área do paciente, login por código no e-mail |
+| 8 | Painel do médico + resumo do copiloto |
+| 9 | Imagens finais, desempenho no 4G (LCP ≤ 2,5 s, JS < 80 KB), cookies, pixels |
+| 10 | Revisão jurídica do texto, teste em Android real, lançamento para grupo pequeno |
+
+## 7. Pendências que travam a publicação
+
+1. **Médico responsável e diretor técnico** com CRM (sem isso o site não vai ao ar).
+2. **Preço** e o que entra no plano (4 linhas de "incluso").
+3. **Parecer da advogada:** formato da consulta, texto do consentimento, garantia de 1º mês, citar "menopausa" ou "testosterona baixa" nos pilares.
+4. **Nome da marca.** O Fable alertou: "RedePill" lembra "red pill", termo associado a grupos masculinistas, o que prejudica a linha Ela. E "pill" sugere venda de remédio. Levar à Malu.
+5. Confirmar se o Asaas já libera **Pix Automático** na conta (Carbon assume que sim, Fable e Astra pedem confirmação).
+
+## 8. Imagens conceituais
+
+Prompts em [../conceitos/prompts.md](../conceitos/prompts.md), gerados pelo Gemini 4 Neon (high). Resultado em [../conceitos/](../conceitos/).
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Select-String -Encoding utf8 -Path layout/site-conceito/pagina.css -Pattern 's8|duvid|sanfona|chamada|orbita|rodape|faixa|prefers-reduced-motion|focus-visible' | ForEach-Object { '{0} {1}' -f "'$_.LineNumber,$_.Line }' in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Select-String -Encoding utf8 -Path docs/compilado-negocio.md -Pattern '"'^#{1,5} '"' | ForEach-Object { '{0} {1}' -f "'$_.LineNumber,$_.Line }' in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Select-String -Encoding utf8 -Path layout/site-conceito/pagina.js -Pattern 'sanfona|orbita|chamada|duvida|rodape|s8|avaliacao|funil|faq' | ForEach-Object { '{0} {1}' -f "'$_.LineNumber,$_.Line }' in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Select-String -Encoding utf8 -Path layout/site-conceito/index.html -Pattern '"'^'"' | Select-Object -Skip 397 -First 48 | ForEach-Object { '{0} {1}' -f "'$_.LineNumber,$_.Line }' in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command 'Get-Content -Encoding utf8 layout/site-conceito/prompts/08-fechamento.txt,layout/site-conceito/estilo.txt,layout/site-conceito/COORDENACAO-3D.md' in C:\Projetos\RedePill
+ succeeded in 81ms:
+2    Tudo que se move usa transform e opacity, salvo a sanfona (altura, pedido do roteiro). */
+102 :focus-visible { outline: 3px solid var(--foco); outline-offset: 3px; border-radius: 10px; }
+109 .pular:focus-visible { transform: none; }
+284 .btn-4k:focus-visible { outline-color: #fff; box-shadow: 0 0 0 6px var(--tinta); }
+328 .aprovacao textarea:focus-visible { outline-offset: 1px; border-radius: 12px; }
+339 .palco-topo, .palco-ia, .conf-azul, .conf-escuro, .faixa-final, html[data-tema="ele"] .palco-ee, .plano-destaque { --foco: var(--acento); }
+376 .chip:focus-visible { --foco: var(--marca); }
+406 .painel:is(:hover, :focus-visible, [aria-expanded="true"]) { transform: translateY(-14px); box-shadow: 0 36px 46px -30px rgba(16, 17, 20, 0.7); }
+407 .painel:is(:hover, :focus-visible, [aria-expanded="true"]) .tampa { transform: translateY(-7%) rotate(-8deg); }
+408 .painel:is(:hover, :focus-visible, [aria-expanded="true"]) .luzes i { animation-play-state: running; }
+588 .precos-rodape { margin-top: 20px; text-align: center; font-size: 15px; color: #545A66; }
+648 .duvidas { display: grid; grid-template-columns: minmax(0, 0.6fr) minmax(0, 1.4fr); gap: 24px 48px; align-items: start; }
+649 .sanfona { border-top: 1.5px solid #E1E4EA; }
+662 .faixa-final {
+668 .faixa-texto .tit-palco { font-size: clamp(36px, 4vw, 58px); }
+669 .faixa-texto .frase-palco { margin-top: 12px; color: rgba(255, 255, 255, 0.9); }
+670 .faixa-texto .btn { margin-top: 28px; }
+671 .orbita { position: relative; height: 290px; }
+679 .rodape-site { margin-top: 32px; padding-top: 22px; border-top: 1.5px solid #E1E4EA; display: flex; flex-wrap: wrap; gap: 10px 32px; align-items: center; font-size: 16px; color: #474C58; }
+680 .rodape-marca { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; color: var(--tinta); font-size: 18px; }
+681 .rodape-marca .pilula-marca { --pw: 26px; }
+718 .visor :focus-visible { outline-color: var(--lima); }
+734 @media (prefers-reduced-motion: reduce) {
+743 @media (prefers-reduced-motion: reduce) { .luzes i { display: none; } }
+800   .duvidas { grid-template-columns: 1fr; }
+801   .faixa-final { grid-template-columns: 1fr; }
+802   .orbita { height: 260px; }
+837   .faixa-final { padding: 28px 22px; }
+
+ succeeded in 79ms:
+1 # RedePill: compilado de inteligência de negócio
+7 ## Como ler
+21 ## Resumo executivo
+23 ### O que pode travar o lançamento de dezembro
+31 ### O que muda no modelo de negócio
+38 ### O que muda no marketing e no produto
+46 ## Decisões que os sócios precisam tomar
+57 ## Seções
+74 ## Como este documento foi feito
+82 ## Glossário
+115 ## 1. Objetivo
+117 ### 1.1 Proposta de valor e promessa central
+136 ### 1.2 Posicionamento: onde há espaço vazio no Brasil
+150 ### 1.3 O que o RedePill NÃO deve ser
+168 ### 1.4 Metas do briefing contra os números do mercado
+201 ## 2. Público-alvo
+203 ### 2.1 Como as empresas segmentam
+223 ### 2.2 Renda e mercado brasileiro
+247 ### 2.3 Dores de entrada que mais convertem
+265 ### 2.4 O público do briefing diante dos achados
+289 ### 2.5 Perfis que o RedePill deve recusar ou filtrar
+308 ## 3. Regras de negócio
+314 ### 3.1 Cadastro
+333 ### 3.2 Anamnese
+341 ### 3.3 Elegibilidade: quem entra e quem é recusado
+353 ### 3.4 Exame
+365 ### 3.5 Consulta: ao vivo ou assíncrona, por pilar
+383 ### 3.6 Prescrição
+392 ### 3.7 Renovação de receita
+398 ### 3.8 Cobrança
+429 ### 3.9 Cancelamento
+443 ### 3.10 Reembolso
+457 ### 3.11 Entrega do medicamento
+464 ### 3.12 Retorno e acompanhamento
+472 ## 4. Monetização
+474 ### 4.1 Modelos de cobrança lado a lado
+489 ### 4.2 Preços no Brasil e o que incluem
+507 ### 4.3 Preços das referências estrangeiras
+525 ### 4.4 Números de economia do negócio
+558 ### 4.5 Recomendação de preço para o RedePill
+587 ### 4.6 Fontes de receita futuras e travas jurídicas
+616 ## 5. Marketing e aquisição
+622 ### 5.1 Canais e quanto custam
+640 ### 5.2 Mensagens e promessas que funcionam
+658 ### 5.3 O que a publicidade médica permite e proíbe
+681 ### 5.4 Retenção: o que faz o cliente ficar
+695 ### 5.5 Reputação: notas e queixas
+714 ### 5.6 Os 7 canais do briefing: o que priorizar no lançamento
+733 ## 6. Produto e tecnologia
+737 ### 6.1 Anamnese padrão
+760 ### 6.2 Copiloto médico
+782 ### 6.3 Painel do médico
+796 ### 6.4 App e web
+806 ### 6.5 Integrações
+824 ### 6.6 Dados e LGPD (Lei Geral de Proteção de Dados)
+844 ### 6.7 Segurança da IA: injeção de prompt
+859 ## 7. Regulação e jurídico
+863 ### 7.1 Res. CFM 2.314/2022: telemedicina
+872 ### 7.2 Res. CFM 2.454/2026: IA na medicina
+890 ### 7.3 Res. CFM 2.333/2023: anabolizantes
+903 ### 7.4 Res. CFM 2.336/2023: publicidade médica
+914 ### 7.5 Código de Ética Médica (Res. CFM 2.217/2018)
+927 ### 7.6 Anvisa: receita eletrônica de controlados, SNCR e canetas
+935 ### 7.7 Portaria 344/98: listas de controlados
+947 ### 7.8 Parecer CFM 15/2026: plataforma é estabelecimento médico
+953 ### 7.9 LGPD (Lei Geral de Proteção de Dados)
+958 ### 7.10 O caso Manual/Voy na Anvisa
+964 ### 7.11 Wearables na fase 3: Anvisa e Anatel
+969 ### 7.12 Perguntas para a advogada
+1028 ## 8. Operação e equipe médica
+1030 ### 8.1 Quantos pacientes por médico
+1056 ### 8.2 Remuneração do médico e o Código de Ética
+1064 ### 8.3 Diretor técnico, registro no conselho de medicina e governança de IA
+1071 ### 8.4 Receita digital e remédios controlados
+1079 ### 8.5 Parceria com farmácia e laboratório
+1100 ### 8.6 Prazos reais de entrega
+1117 ### 8.7 Atendimento ao cliente e tempo de resposta
+1124 ## 9. Concorrência
+1126 ### 9.1 Concorrentes brasileiros
+1151 ### 9.2 Concorrentes e referências estrangeiras
+1169 ### 9.3 Reclamações recorrentes de clientes
+1188 ### 9.4 O "concorrente brasileiro a R$ 150 por mês" do briefing: candidatos
+1203 ### 9.5 Divergências entre fontes
+1229 ## 10. Wearable e fases futuras
+1233 ### 10.1 Software primeiro, hardware depois
+1247 ### 10.2 Modelos de cobrança do aparelho
+1265 ### 10.3 Fornecedor: Veryfit Pulse Band (IDO)
+1272 ### 10.4 Anvisa e Anatel
+1279 ### 10.5 Impulso+ e B-Life: concorrentes brasileiros nessa frente
+1296 ### 10.6 Recomendação: quando e como entrar
+1310 ## 11. Riscos
+1337 ## 12. Indicadores de gestão
+1366 ## 13. O que muda no briefing e o que fica em aberto
+1370 ### 13.1 Mudanças, por seção do briefing
+1395 ### 13.2 As oito perguntas jurídicas do briefing: o que já se sabe
+1412 ### 13.3 Divergências que ficaram abertas
+1427 ### 13.4 Perguntas para o Renato
+1435 ### 13.5 O que não foi possível verificar
+1445 ### 13.6 Próximos passos sugeridos
+1456 ## 14. Direção de design
+
+ succeeded in 66ms:
+48     { n: 8, nome: "Fechamento", funcao: "Dúvidas, chamada final e rodapé legal.", img: "08-fechamento.jpg",
+49       alt: "Quadro do fechamento: perguntas frequentes em cima e faixa azul com a chamada final e cápsulas em volta.",
+508   const orbita = $("[data-orbita]");
+509   const medalhoes = $$(".medalhao", orbita);
+510   let angulo = -Math.PI / 2, orbitaParada = false;
+511   function pintarOrbita() {
+512     const w = orbita.clientWidth, h = orbita.clientHeight;
+522   orbita.addEventListener("pointerenter", () => { orbitaParada = true; });
+523   orbita.addEventListener("pointerleave", (e) => { if (e.pointerType === "mouse") orbitaParada = false; });
+524   orbita.addEventListener("pointerdown", (e) => { if (e.pointerType !== "mouse") orbitaParada = !orbitaParada; });
+525   laco(orbita, (t, dt) => {
+526     if (!orbitaParada) angulo += (dt / 1000) * ((Math.PI * 2) / 48);
+527     pintarOrbita();
+637     pintarOrbita();
+
+ succeeded in 50ms:
+paisagem 16:9
+Desktop landing page, last viewport: questions, final call to action and legal footer.
+UPPER HALF, pure white #FFFFFF background. At left a large ink #101114 extra-bold headline "Dúvidas". At right, an accordion of four rows separated by hairlines, each row with the question in ink bold at the left and a small round icon at the right.
+Row 1 is open, with a minus icon. Question: "A assinatura garante a receita?". Under it, the answer in grey regular text: "Não. O médico avalia o seu caso e só receita se houver indicação."
+Row 2, closed, with a plus icon: "O remédio está incluído?"
+Row 3, closed, with a plus icon: "Como é a consulta?"
+Row 4, closed, with a plus icon: "Posso cancelar quando quiser?"
+LOWER HALF: one very large electric blue #2340FF band with 48 pixel rounded top corners, running to the bottom of the page. At its left, a huge white extra-bold headline in two lines: "Comece pela" then "avaliação." Under it a lime #C8F031 line "Leva 3 minutos." and a large lime pill button with ink text "Começar avaliação".
+At the right side of the blue band, a floating group of five two-tone capsule terrariums of different sizes, at different tilts, arranged in a loose orbit. Each one is half glossy white ceramic and half clear glass with a different miniature world inside: a green meadow of tall grass, a glowing glass heart on pink dunes, a night sky with a crescent moon, a sunrise over small hills, and a measuring tape winding like a road. Each glass glows with its own colour: green, coral, violet, amber and turquoise. Soft coloured reflections fall on the blue.
+FOOTER, at the very bottom of the blue band: one thin white line, then one row of small white text: at left the wordmark "RedePill", in the centre "Diretor técnico: nome e CRM", at right "Remédio não incluído".
+Style: high-fidelity website design mockup for RedePill, a Brazilian online medical subscription, crafted at the level of an award-winning digital design studio in 2026: modern, meticulous, artistic.
+ART DIRECTION "worlds in a capsule": the signature object is a two-tone capsule-shaped terrarium. One half is opaque glossy white ceramic, the other half is a clear glass dome, and a detailed miniature landscape diorama grows from the white half and fills the glass half. A thin polished metal ring marks the seam between the halves. The capsule holds a tiny world, never medicine: nothing inside it looks like powder, granules, pills or liquid drugs.
+3D RENDER: photorealistic product-render quality. Real glass with accurate refraction, crisp specular highlights, thin rim reflections, subtle coloured caustics and a soft contact shadow on the surface below. The miniature world has handcrafted detail and tilt-shift shallow depth of field, like macro photography of a scale model. Saturated cheerful colour, clean bright studio light.
+UI LAYER: flat, pixel-sharp vector interface. One heavy geometric grotesque sans-serif, in the spirit of Archivo ExtraBold or Plus Jakarta Sans ExtraBold, with tight letter spacing. Very large confident headline. Small uppercase labels with wide letter spacing. Fully rounded pill buttons. Cards with 24 pixel corner radius. Precise 12-column grid, generous whitespace, perfect alignment, consistent spacing, clear visual hierarchy, strong text contrast.
+MOOD: bold, colourful, friendly, optimistic, accessible Brazilian health brand for ordinary people. Clearly NOT luxury, not a spa, not a hospital.
+AVOID: black and gold, editorial serif fonts, beige laboratory look, frosted glassmorphism interface panels, gradient text, neon cyberpunk, generic purple-blue AI gradients, clay or plasticine cartoon style, stock photos.
+BRAND COLOURS: electric blue #2340FF, lime #C8F031, ink #101114, white #FFFFFF, mist #F2F4F7.
+FRAMING: flat straight-on view of the web page filling the entire frame edge to edge. No device frame, no browser chrome, no hands, no perspective tilt of the page, no artboard or margin around it.
+TEXT: all Portuguese text rendered exactly as written, with correct accents and spelling. Only the texts given in quotes may appear. No lorem ipsum, no extra words, no invented logos, no watermark.
+FORBIDDEN CONTENT: no pills, tablets, blister packs, medicine bottles or boxes, syringes, needles or injection pens. No shirtless bodies, no muscles, no before-and-after. No doctors in white coats.
+# Coordenação de Agentes — Cápsulas 3D Fotorrealistas (Seção 2)
+
+> **De:** Antigravity (Gemini)  
+> **Para:** Sessão do plugin Claude Code (`Conceito visual do site`)  
+> **Data:** 2026-11-29  
+> **Status:** `CONCLUÍDO` (animações 3D fotorrealistas de estúdio integradas, verificadas visualmente no Chrome e todos os 16 testes de `testar-pagina.mjs` passando)
+
+## Arquitetura final entregue
+
+Para garantir fidelidade visual 100% às imagens de conceito (qualidade Cinema4D/Octane, impossível com primitivas WebGL simples), implementamos a Seção 2 (`#s2` · Tratamentos) com **5 animações 3D fotorrealistas geradas no Google Flow** (`fechada` → `aberta`), codificadas em H.264 *all-intra* (`-g 1`, 30fps, ~700 KB cada) para reprodução bidirecional instantânea (`hover` abre suavemente, `mouseleave` reverte suavemente de qualquer ponto) + inclinação 3D interativa ao cursor/arraste e micro-estrelas vivas.
+
+### Arquivos criados/gerenciados por mim
+- `layout/site-conceito/midia/cap-{cabelo,vida,sono,energia,peso}.mp4` — clipes 3D fotorrealistas *all-intra* (`540×960`, 30fps, ~1.35s).
+- `layout/site-conceito/midia/cap-{cabelo,vida,sono,energia,peso}-{fechado,aberto}.jpg` — posters exatos e fallback instantâneo para `sem-movimento` / `prefers-reduced-motion`.
+- `layout/site-conceito/capsulas-3d.js` — motor interativo leve (sem dependências externas, 100% compatível com `file://` e offline).
+- `layout/site-conceito/capsulas-3d.css` — estilos isolados da Seção 2 (cores exatas amostradas das bordas dos vídeos, fusão sem costura, perspectiva 3D e botão pílula `999px`).
+- `layout/site-conceito/index.html` — apenas a inclusão de `<link rel="stylesheet" href="capsulas-3d.css">` e `<script defer src="capsulas-3d.js"></script>`.
+
+### Arquivos mantidos 100% intactos (livres para a sessão do Claude)
+- `layout/site-conceito/pagina.css`
+- `layout/site-conceito/pagina.js`
+- `layout/site-conceito/testar-pagina.mjs`
+- Seções `#s1`, `#s3` a `#s8` e futuras páginas individuais de cada segmento.
+
+## Contrato de integração (para páginas de segmento)
+
+1. **DOM preservado:** `.cap-abre`, `.tampa`, `.base`, `aria-expanded` e `.painel-desc` continuam no DOM (garantindo 100% de compatibilidade com `testar-pagina.mjs`).
+2. **Eventos e API pública:**
+   - `window.addEventListener("redepill:capsula-toggle", (e) => { /* e.detail: { segmento, aberto, elemento } */ })`
+   - `window.__rp3d`: `{ ativo: true, modo: "studio-flow-3d", mundos, abrir(mundo), fechar(mundo), progresso(mundo, 0..1) }`
+3. **Acessibilidade & performance:** respeita `html.sem-movimento` ("Pausar movimento"), `prefers-reduced-motion: reduce` e pausa automaticamente fora do viewport (`IntersectionObserver`).
+
+ succeeded in 73ms:
+398 <section class="prancha" id="s8" data-secao="8">
+399   <div class="palco palco-fim" data-palco="fim">
+400     <div class="duvidas">
+401       <p class="tit-palco tit-medio">Dúvidas</p>
+402       <div class="sanfona" data-sanfona>
+403         <div class="sf-item">
+404           <h4><button type="button" class="sf-botao" aria-expanded="true" aria-controls="sf1" id="sf1b">A assinatura garante a receita?<span class="sf-ic"><svg class="ic" aria-hidden="true"><use href="#i-mais"/></svg></span></button></h4>
+405           <div class="sf-painel" id="sf1" role="region" aria-labelledby="sf1b"><div><p>Não. O médico avalia o seu caso e só receita se houver indicação.</p></div></div>
+406         </div>
+407         <div class="sf-item">
+408           <h4><button type="button" class="sf-botao" aria-expanded="false" aria-controls="sf2" id="sf2b">O remédio está incluído?<span class="sf-ic"><svg class="ic" aria-hidden="true"><use href="#i-mais"/></svg></span></button></h4>
+409           <div class="sf-painel" id="sf2" role="region" aria-labelledby="sf2b"><div><p>Não. A mensalidade paga o médico e o acompanhamento. Você compra o remédio na farmácia que preferir.</p></div></div>
+410         </div>
+411         <div class="sf-item">
+412           <h4><button type="button" class="sf-botao" aria-expanded="false" aria-controls="sf3" id="sf3b">Como é a consulta?<span class="sf-ic"><svg class="ic" aria-hidden="true"><use href="#i-mais"/></svg></span></button></h4>
+413           <div class="sf-painel" id="sf3" role="region" aria-labelledby="sf3b"><div><p>É online, com um médico com CRM. Você responde a avaliação e o médico analisa o seu caso.</p></div></div>
+414         </div>
+415         <div class="sf-item">
+416           <h4><button type="button" class="sf-botao" aria-expanded="false" aria-controls="sf4" id="sf4b">Posso cancelar quando quiser?<span class="sf-ic"><svg class="ic" aria-hidden="true"><use href="#i-mais"/></svg></span></button></h4>
+417           <div class="sf-painel" id="sf4" role="region" aria-labelledby="sf4b"><div><p>Sim. Você cancela em 1 clique, direto na sua conta.</p></div></div>
+418         </div>
+419       </div>
+420     </div>
+421     <div class="faixa-final">
+422       <div class="faixa-texto">
+423         <p class="tit-palco">Comece pela avaliação.</p>
+424         <p class="frase-palco">Leva 3 minutos.</p>
+425         <button type="button" class="btn btn-acento" data-exemplo>Começar avaliação</button>
+426       </div>
+427       <div class="orbita" data-orbita>
+428         <span class="medalhao r-cabelo"><span class="cap"><img src="escolhidas/r-cabelo.jpg" width="896" height="1200" loading="lazy" alt="Medalhão do mundo do cabelo"></span></span>
+429         <span class="medalhao r-vida"><span class="cap"><img src="escolhidas/r-vida-sexual.jpg" width="896" height="1200" loading="lazy" alt="Medalhão do mundo da vida sexual"></span></span>
+430         <span class="medalhao r-sono"><span class="cap"><img src="escolhidas/r-sono.jpg" width="896" height="1200" loading="lazy" alt="Medalhão do mundo do sono"></span></span>
+431         <span class="medalhao r-energia"><span class="cap"><img src="escolhidas/r-energia.jpg" width="896" height="1200" loading="lazy" alt="Medalhão do mundo da energia"></span></span>
+432         <span class="medalhao r-peso"><span class="cap"><img src="escolhidas/r-peso.jpg" width="896" height="1200" loading="lazy" alt="Medalhão do mundo do peso"></span></span>
+433       </div>
+434     </div>
+435     <footer class="rodape-site">
+436       <span class="rodape-marca"><span class="pilula pilula-marca" aria-hidden="true"></span>RedePill</span>
+437       <span>Diretor técnico: nome e CRM</span>
+438       <span>Remédio não incluído</span>
+439     </footer>
+440   </div>
+441 </section>
+442 
+443 <section class="resumo" id="resumo" aria-labelledby="resumo-t">
+444   <div class="resumo-cab">
+445     <h2 id="resumo-t">Resumo</h2>
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command '$lines = Get-Content -Encoding utf8 '"'docs/compilado-negocio.md'
+247..264 | ForEach-Object { '{0} {1}' -f "'$_,$lines[($_-1)] }
+558..586 | ForEach-Object { '"'{0} {1}' -f "'$_,$lines[($_-1)] }
+640..680 | ForEach-Object { '"'{0} {1}' -f "'$_,$lines[($_-1)] }
+890..934 | ForEach-Object { '"'{0} {1}' -f "'$_,$lines[($_-1)] }
+947..952 | ForEach-Object { '"'{0} {1}' -f "'$_,$lines[($_-1)] }
+1064..1070 | ForEach-Object { '"'{0} {1}' -f "'$_,$lines[($_-1)] }
+429..442 | ForEach-Object { '"'{0} {1}' -f "'$_,$lines[($_-1)] }' in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command '$lines = Get-Content -Encoding utf8 '"'layout/site-conceito/pagina.js'
+1..55 | ForEach-Object { '{0} {1}' -f "'$_,$lines[($_-1)] }
+473..535 | ForEach-Object { '"'{0} {1}' -f "'$_,$lines[($_-1)] }
+621..643 | ForEach-Object { '"'{0} {1}' -f "'$_,$lines[($_-1)] }' in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command '$lines = Get-Content -Encoding utf8 '"'layout/site-conceito/pagina.css'
+645..681 | ForEach-Object { '{0} {1}' -f "'$_,$lines[($_-1)] }
+726..743 | ForEach-Object { '"'{0} {1}' -f "'$_,$lines[($_-1)] }
+795..804 | ForEach-Object { '"'{0} {1}' -f "'$_,$lines[($_-1)] }
+831..838 | ForEach-Object { '"'{0} {1}' -f "'$_,$lines[($_-1)] }' in C:\Projetos\RedePill
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command "Select-String -Path layout/site-conceito/pagina.js -Pattern 'data-exemplo|function laco|movimento|aria-hidden|sf-botao|localStorage|data-tema' -Encoding utf8 | ForEach-Object { '{0} {1}' -f "'$_.LineNumber,$_.Line }' in C:\Projetos\RedePill
+ succeeded in 56ms:
+1 /* RedePill · Conceito do site · interações
+2    Sem framework. Laços em requestAnimationFrame, pausados fora da tela e com movimento reduzido. */
+3 (() => {
+4   "use strict";
+5 
+6   const CHAVE = "rp-conceito-v1";
+7   const raiz = document.documentElement;
+8   const $ = (s, el = document) => el.querySelector(s);
+9   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+10   const limitar = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+11 
+12   const SECOES = [
+13     { n: 1, nome: "Topo", funcao: "Primeira tela: promessa, botão da avaliação e os 5 atalhos.", img: "01-topo.jpg",
+14       alt: "Quadro do topo: título à esquerda e, à direita, uma cápsula com sol e colinas sobre fundo azul, com o cartão dos 5 atalhos.",
+15       instr: "Toque num atalho.",
+16       mov: ["A cápsula flutua devagar e inclina seguindo o cursor.", "Tocar num atalho troca o mundo da cápsula e a cor do disco."],
+17       def: ["Faixa de confiança agrupada à esquerda.", "O cartão cobre parte do vidro."] },
+18     { n: 2, nome: "Tratamentos", funcao: "Os 5 cuidados, cada um como um mundo dentro da cápsula.", img: "02-tratamentos.jpg",
+19       alt: "Quadro dos tratamentos: cinco painéis coloridos, cada um com uma cápsula e o nome do cuidado embaixo.",
+20       instr: "Passe o cursor ou toque num painel.",
+21       mov: ["Ao passar o cursor, o painel sobe, a cápsula abre e luzes sobem do vão.", "Clique ou Enter mostra uma linha sobre o cuidado."],
+22       def: ["Dois rótulos quebram em duas linhas.", "O painel do meio subiu pouco."] },
+23     { n: 3, nome: "Como funciona", funcao: "Os 4 passos, da avaliação ao retorno mensal.", img: "03-como-funciona.jpg",
+24       alt: "Quadro do como funciona: quatro redomas de vidro ligadas por um tubo, sobre fundo lima, com os 4 passos embaixo.",
+25       instr: "Role a página ou arraste o controle.",
+26       mov: ["Uma cápsula anda pelo tubo conforme a página rola.", "Cada estação acende quando a cápsula chega nela."],
+27       def: ["A cápsula deitada no tubo é pequena e lembra um comprimido.", "O tubo não atravessa a página toda."] },
+28     { n: 4, nome: "IA e médico", funcao: "Deixa claro: a IA organiza, o médico decide.", img: "04-ia-medico.jpg",
+29       alt: "Quadro da IA e médico: cartões de respostas entram numa cápsula de vidro e saem empilhados até o crachá do médico.",
+30       instr: "Role até aqui ou toque em Repetir.",
+31       mov: ["Ao entrar na tela, os cartões atravessam a cápsula de vidro.", "Saem empilhados e seguem para o crachá do médico."],
+32       def: ["Cartões embolados dentro da cápsula.", "Texto do crachá pequeno."] },
+33     { n: 5, nome: "Ele e Ela", funcao: "Um site, dois temas. O alternador troca tudo.", img: "05-ele-ela.jpg",
+34       alt: "Quadro Ele e Ela: metade azul com um homem e o título em caixa alta, metade creme com uma mulher e o título em ameixa.",
+35       instr: "Toque em Ele ou Ela.",
+36       mov: ["O alternador troca as cores do site inteiro.", "Uma cortina cobre a troca, em menos de um segundo."],
+37       def: ["O texto de Ela começa um pouco abaixo do de Ele.", "As cápsulas encostam no ombro."] },
+38     { n: 6, nome: "Preços", funcao: "Três degraus de preço, sem letra miúda.", img: "06-precos.jpg",
+39       alt: "Quadro dos preços: três cartões sobre degraus de vidro lima, azul-claro e azul, com uma cápsula ao lado do plano anual.",
+40       instr: "Passe o cursor ou toque num cartão.",
+41       mov: ["O cartão inclina com o cursor e sobe ao receber foco.", "Uma pequena cápsula pula para o degrau escolhido."],
+42       def: ["Os dois primeiros degraus têm altura parecida.", "Há um brilho lima vazando à esquerda."] },
+43     { n: 7, nome: "Confiança", funcao: "Quem cuida, o que não fazemos e o sigilo.", img: "07-confianca.jpg",
+44       alt: "Quadro da confiança: cartão azul com crachá do médico, cartão branco com o que não fazemos e cartão escuro com a cápsula numa redoma.",
+45       instr: "Role devagar ou toque em Repetir.",
+46       mov: ["A redoma desce sobre a cápsula conforme a rolagem.", "Ao fechar, o cadeado acende e as etiquetas aparecem."],
+47       def: ["A cápsula ficou pequena dentro da redoma.", "As etiquetas do sigilo saíram pequenas."] },
+48     { n: 8, nome: "Fechamento", funcao: "Dúvidas, chamada final e rodapé legal.", img: "08-fechamento.jpg",
+49       alt: "Quadro do fechamento: perguntas frequentes em cima e faixa azul com a chamada final e cápsulas em volta.",
+50       instr: "Abra uma pergunta. Passe o cursor nos medalhões.",
+51       mov: ["As respostas abrem com a altura animada.", "Os medalhões giram devagar e param sob o cursor."],
+52       def: ["A cápsula âmbar invade a área branca."] },
+53   ];
+54 
+55   /* ---------- Estado salvo ---------- */
+473     if (cofreManual) return;
+474     const r = cofre.getBoundingClientRect();
+475     const vh = innerHeight;
+476     const cy = r.top + r.height / 2;
+477     pintarCofre((vh * 1.0 - cy) / (vh * 1.0 - vh * 0.5));
+478   }
+479   new IntersectionObserver((ents) => {
+480     cofreVisivel = ents[0].isIntersecting;
+481     if (cofreVisivel) cofrePorRolagem();
+482     if (!cofreVisivel) { cofreManual = false; cancelAnimationFrame(animCofre); }
+483   }).observe(cofre);
+484   $("[data-repetir-cofre]").addEventListener("click", () => {
+485     cofreManual = true;
+486     cancelAnimationFrame(animCofre);
+487     if (semMov()) { pintarCofre(0); requestAnimationFrame(() => pintarCofre(1)); return; }
+488     const t0 = performance.now(), dur = 1400;
+489     const passoCofre = (t) => {
+490       const p = limitar((t - t0) / dur);
+491       pintarCofre(p);
+492       if (p < 1) animCofre = requestAnimationFrame(passoCofre);
+493     };
+494     pintarCofre(0);
+495     animCofre = requestAnimationFrame(passoCofre);
+496   });
+497 
+498   /* ---------- 8 Fechamento ---------- */
+499   $$(".sf-botao").forEach((b) => {
+500     const item = b.closest(".sf-item");
+501     if (b.getAttribute("aria-expanded") === "true") item.classList.add("aberto");
+502     b.addEventListener("click", () => {
+503       const abrir = b.getAttribute("aria-expanded") !== "true";
+504       b.setAttribute("aria-expanded", String(abrir));
+505       item.classList.toggle("aberto", abrir);
+506     });
+507   });
+508   const orbita = $("[data-orbita]");
+509   const medalhoes = $$(".medalhao", orbita);
+510   let angulo = -Math.PI / 2, orbitaParada = false;
+511   function pintarOrbita() {
+512     const w = orbita.clientWidth, h = orbita.clientHeight;
+513     const rx = Math.max(60, w / 2 - 70), ry = Math.max(40, h / 2 - 66);
+514     medalhoes.forEach((m, i) => {
+515       const a = angulo + (i * Math.PI * 2) / medalhoes.length;
+516       const prof = (Math.sin(a) + 1) / 2;
+517       const s = 0.74 + 0.34 * prof;
+518       m.style.transform = `translate3d(${(Math.cos(a) * rx).toFixed(1)}px, ${(Math.sin(a) * ry).toFixed(1)}px, 0) scale(${s.toFixed(3)})`;
+519       m.style.zIndex = String(Math.round(prof * 10));
+520     });
+521   }
+522   orbita.addEventListener("pointerenter", () => { orbitaParada = true; });
+523   orbita.addEventListener("pointerleave", (e) => { if (e.pointerType === "mouse") orbitaParada = false; });
+524   orbita.addEventListener("pointerdown", (e) => { if (e.pointerType !== "mouse") orbitaParada = !orbitaParada; });
+525   laco(orbita, (t, dt) => {
+526     if (!orbitaParada) angulo += (dt / 1000) * ((Math.PI * 2) / 48);
+527     pintarOrbita();
+528   });
+529 
+530   /* ---------- Exemplos e cópia ---------- */
+531   $$("[data-exemplo]").forEach((b) => b.addEventListener("click", () => avisar("Botão de exemplo. No site real, leva à avaliação.")));
+532   $$("[data-copiar]").forEach((b) => b.addEventListener("click", () => copiarResumo(b)));
+533   btnPausa.addEventListener("click", () => { dados.pausa = !dados.pausa; salvar(); aplicarPausa(); avisar(dados.pausa ? "Movimento pausado." : "Movimento retomado."); });
+534   mqReduz.addEventListener("change", aplicarPausa);
+535 
+621   function aoRolar() {
+622     if (rolPendente) return;
+623     rolPendente = true;
+624     requestAnimationFrame(() => {
+625       rolPendente = false;
+626       if (trilhoVisivel) trilhoPorRolagem();
+627       if (cofreVisivel) cofrePorRolagem();
+628     });
+629   }
+630   addEventListener("scroll", aoRolar, { passive: true });
+631   function recalcular() {
+632     medirTrilho();
+633     pintarTrilho(progTrilho);
+634     if (estadoIA === "pilha" && !cartas[0].getAnimations().length) assentarIA(); else if (estadoIA === "espalhado") assentarIA();
+635     posSalto = null;
+636     saltar(planoAtual, true);
+637     pintarOrbita();
+638     if (visor.open) (vModo === "caber" ? vCaber(false) : (vLimitar(), vAplicar(false)));
+639     aoRolar();
+640   }
+641   let rzT = 0;
+642   addEventListener("resize", () => { clearTimeout(rzT); rzT = setTimeout(recalcular, 120); });
+643 
+
+ succeeded in 73ms:
+247 ### 2.3 Dores de entrada que mais convertem
+248 
+249 - **Achado:** o GLP-1 é o maior ímã de demanda. Na Noom, chegou a US$ 100 milhões de receita anualizada em 4 meses, e esses programas já são de 60% a 70% da receita, conforme o material da empresa (ver 9.5). A Hims, por outro lado, afirma que "a maioria da receita vem de fora do GLP-1".
+250   **Para o RedePill:** emagrecimento é a dor que mais atrai, e por isso entra como pilar planejado, com data depois do parecer jurídico. A V1 não deve depender dele.
+251   Fontes: [pesquisa/04](referencias/pesquisa/04-wearables-noom-naturalcycles-impulso-veryfit-blife.md), [pesquisa/01](referencias/pesquisa/01-hims-hers-joi-blokes.md). (não verificado: os números da Noom vêm de podcast e de material da empresa)
+252 
+253 - **Achado:** queda de cabelo e saúde sexual masculina abriram o mercado. Foi por aí que começaram Hims, Manual e Omens, e o cabelo é a entrada mais barata da Eles. São dores com pouca barreira de entrada.
+254   **Para o RedePill:** usar cabelo, saúde sexual e avaliação de sintomas com exame como portas de entrada no lançamento. Conferir com o médico de referência se os remédios desses pilares ficam fora das listas de controlados (ver 1.4).
+255   Fontes: [pesquisa/01](referencias/pesquisa/01-hims-hers-joi-blokes.md), [pesquisa/02](referencias/pesquisa/02-longevidade-kinsyn-hone-soul8-voy.md). (confirmado: o histórico das empresas; a recomendação é inferência)
+256 
+257 - **Achado:** o exame barato converte em tratamento. A Hone tinha 300 mil testados e 55 mil tratados em janeiro de 2025, e 750 mil testes e mais de 200 mil tratados em novembro de 2026. A Hims diz que mais de 70% dos clientes de exame podem ser elegíveis a algum tratamento.
+258   **Para o RedePill:** o exame é a melhor porta para o pilar hormonal, e ainda filtra quem só quer anabolizante. Conta nossa: na Hone, de 18% (55 ÷ 300) a 27% (200 ÷ 750) dos testes viraram tratamento.
+259   Fontes: [pesquisa/02](referencias/pesquisa/02-longevidade-kinsyn-hone-soul8-voy.md), [pesquisa/01](referencias/pesquisa/01-hims-hers-joi-blokes.md). (não verificado: números das próprias empresas; "teste" não é o mesmo que "pessoa")
+260 
+261 - **Achado:** a Form abre o questionário pela motivação, com 5 botões, antes de qualquer dado clínico. A Hone usa metas na língua do paciente, como "voltar a curtir o sexo" e "dormir melhor" (tradução livre). A Brello aceita a foto do frasco de quem já usa o remédio.
+262   **Para o RedePill:** a primeira tela pergunta o objetivo: "mais energia", "dormir melhor", "melhorar o desempenho sexual", "meu cabelo está caindo". Isso também evita citar nome de remédio na propaganda. O envio da receita atual ou da foto do frasco é a porta de quem hoje compra no mercado paralelo e quer se regularizar.
+263   Fontes: [analise/03](referencias/analise/03-assincrono-ia-brello-form-doctronic.md), [analise/02](referencias/analise/02-longevidade-kinsyn-hone-soul8-voy.md). (confirmado)
+264 
+558 ### 4.5 Recomendação de preço para o RedePill
+559 
+560 - **Onde a faixa de R$ 90 a R$ 150 fica no mapa de 4.2.** Fica acima da entrada de cabelo (Manual, Eles) e da consulta avulsa (Medleve, Omens). Fica no mesmo patamar de B-Life, da mensalidade da Impulso+ e da telemedicina genérica. Fica abaixo de Eles saúde mental, Isha, Eles emagrecimento, Voy Brasil e Liti. Quem cobra assinatura barata embute remédio e entrega. A faixa do RedePill paga consulta e acompanhamento, sem remédio.
+561   **Para o RedePill:** o preço só se sustenta se ficar claro o que a mensalidade cobre: todos os pilares, retornos, chat e pedidos de exame. Vale mostrar o custo total, com o remédio estimado, e uma tabela de comparação com a consulta particular, como a da Voy. Essa tabela depende do preço de consulta que falta confirmar (ver 2.2).
+562   Fontes: [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md), [pesquisa/01](referencias/pesquisa/01-hims-hers-joi-blokes.md), [analise/02](referencias/analise/02-longevidade-kinsyn-hone-soul8-voy.md). (inferência)
+563 
+564 - **Estrutura em três degraus.**
+565   1. **Avaliação de entrada, com preço fixo e baixo.** Inclui questionário de saúde, análise de exames e consulta. As referências são a entrada da Hone e a consulta de menopausa da Voy (4.3) e a consulta avulsa brasileira (4.2). O valor é abatido na primeira mensalidade, e a cobrança filtra curiosos. Não anunciar "primeira consulta grátis": a Resolução (Res.) 2.336/2023 do CFM (Conselho Federal de Medicina), no artigo (art.) 11, §4º, veda anunciar serviço médico gratuito.
+566   2. **Uma mensalidade única**, que cobre médico, chat, ajuste de dose e retorno, com o remédio à parte. Um plano só, e não três esquemas de cobrança como na Hims.
+567   3. **Plano anual parcelado em 12 vezes no cartão.** É o modelo da B-Life: garante 12 meses de receita e mostra um número menor na vitrine. A Natural Cycles dá 20% de desconto no anual, por tempo limitado.
+568 
+569   Essa estrutura acomoda as três posições do briefing: um número maior no mensal, um menor no anual e a entrada barata do Ederson.
+570   **Divergência:** os valores de cada degrau. Posição A: mensal de R$ 150 e anual em 12 vezes de R$ 120. Segue o "errar pra cima" de Renato e Helio, e as reclamações de reajuste dão razão a ela. Conta nossa: 12 × 120 = R$ 1.440 por ano, 20% abaixo de 12 × 150 = R$ 1.800. Posição B: avaliação de R$ 79 a R$ 99, mensal de R$ 119 a R$ 129 e anual em 12 vezes de R$ 99 a R$ 109. Pesa mais a renda do público (ver 2.2). Conta nossa: de R$ 1.188 a R$ 1.308 por ano. As fontes sustentam a estrutura, não os valores: só dizem para testar R$ 120 ou um anual com desconto. Falta para decidir: o custo por assinante (médico, meio de pagamento, tecnologia e a consulta presencial do item abaixo), o CAC dos primeiros canais e o link do concorrente de R$ 150 (ver 9.4).
+571   **Muda o briefing:** seção 6 ("Preço: em aberto") e seção 10 (o que entra no plano básico). A proposta é uma escada de três degraus, não um número só.
+572   Fontes: [analise/02](referencias/analise/02-longevidade-kinsyn-hone-soul8-voy.md), [analise/04](referencias/analise/04-wearables-noom-naturalcycles-impulso-veryfit-blife.md), [analise/05](referencias/analise/05-brasil-mercado-regulacao.md), [pesquisa/02](referencias/pesquisa/02-longevidade-kinsyn-hone-soul8-voy.md), [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md). (inferência, a testar)
+573 
+574 - **Achado: a consulta presencial a cada 180 dias.** A Res. CFM 2.314/2022, da telemedicina, exige no art. 6º, §2º, consulta presencial com o médico assistente a cada 180 dias, no máximo, em doença crônica ou acompanhamento longo. É o ponto mais sensível para TRT, GLP-1 e saúde mental por assinatura.
+575   **Para o RedePill:** esse custo ainda não está na mensalidade. Ele fica com o paciente ou com a plataforma, por exemplo com uma rede parceira de clínicas. Perguntar à advogada como interpretar a regra, inclusive se o "médico assistente" pode ser outro médico, antes de fechar o plano básico.
+576   Fontes: [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md), [pesquisa/03](referencias/pesquisa/03-assincrono-ia-brello-form-doctronic.md). (norma: confirmado; o impacto no preço é inferência)
+577 
+578 - **Garantia.** Brello e Joi + Blokes prometem devolver tudo se o médico não indicar tratamento.
+579   **Para o RedePill:** adotar a mesma garantia. Cobrar só depois da aprovação do médico, ou devolver tudo de forma automática. Um caminho é a pré-autorização no cartão, que reserva o valor e só cobra depois da aprovação. Validar com a advogada se a promessa conflita com a Res. 2.336.
+580   Fontes: [analise/03](referencias/analise/03-assincrono-ia-brello-form-doctronic.md), [analise/01](referencias/analise/01-hims-hers-joi-blokes.md), [pesquisa/03](referencias/pesquisa/03-assincrono-ia-brello-form-doctronic.md). (inferência)
+581 
+582 - **Regra de CAC.** CAC máximo = margem mensal por assinante × meses de retorno aceitos. Exemplo com hipótese, não com dado: se sobrarem R$ 80 por mês depois de médico, pagamento e tecnologia, um retorno em 12 meses, que é o padrão da Hims, permite um CAC de até R$ 960 (80 × 12). Com retorno em 6 meses, o teto cai para R$ 480. A pesquisa sugere fixar esse prazo entre 6 e 12 meses antes de gastar em mídia.
+583   Fontes: [pesquisa/01](referencias/pesquisa/01-hims-hers-joi-blokes.md), [pesquisa/02](referencias/pesquisa/02-longevidade-kinsyn-hone-soul8-voy.md). (inferência)
+584 
+585 As regras de cobrança que evitam reclamação estão em 9.3.
+586 
+640 ### 5.2 Mensagens e promessas que funcionam
+641 
+642 | Padrão | Exemplo de texto do player | Versão sugerida para o RedePill |
+643 |---|---|---|
+644 | Verbo de benefício no cartão de cada tratamento | Hims: "Have better sex", "Regrow hair", "Boost testosterone" | "Recupere o cabelo", "Melhore a libido", "Teste sua testosterona" |
+645 | Validar a dor da mulher | Hers: "The symptoms are real, so is the solution". Voy: "Many women come to us after feeling dismissed or told their symptoms are 'normal'" | "Não é frescura. É hormônio." |
+646 | Frase curta de marca | Joi + Blokes: "You, but better." | "Você, só que melhor." |
+647 | Preço único, sem surpresa | Joi + Blokes: "One price. Everything included." Voy: "There are no hidden costs" | "Um preço. Tudo incluído.", com a lista do que entra |
+648 | Elegibilidade, não compra | Voy: "Am I eligible?". Hims: "See if I'm eligible". Brello: "(if approved)" em toda promessa | "Ver se sou elegível", "se o médico aprovar" |
+649 | Dizer o que não faz | Joi + Blokes: reposição de testosterona "never for athletic, cosmetic, or performance use" | "Reposição só com deficiência comprovada em exame. Nunca para estética ou performance." |
+650 | IA declarada | KINSYN: "KINSYN's AI suggests. It does not diagnose". Voy: assistente "Joy", apresentada como IA | "Nosso assistente organiza suas respostas. Quem decide é sempre um médico com CRM." |
+651 | Comparar com o caro | Voy: tabela "Your care, compared" contra outras clínicas. No Brasil, a Soul8 cobra R$ 6.250 por mês, de 40 a 70 vezes a faixa do RedePill (conta: 6.250 ÷ 150 ≈ 42 e 6.250 ÷ 90 ≈ 69) | Tabela RedePill × consulta particular de R$ 600 a R$ 1.500 |
+652 | Sem empurrar produto | Depoimentos da Joi + Blokes elogiam a falta de pressão. Voy: "No pressure, no rush" | Depoimentos reais que falem de escuta e de falta de pressão |
+653 
+654 Fontes: [analise/01](referencias/analise/01-hims-hers-joi-blokes.md), [analise/02](referencias/analise/02-longevidade-kinsyn-hone-soul8-voy.md), [analise/03](referencias/analise/03-assincrono-ia-brello-form-doctronic.md). Os exemplos estão nos sites (confirmado). As versões para o RedePill são sugestão das análises (inferência).
+655 
+656 - **Cuidado com duas mensagens fortes.** O "ótimo, não normal" da Hone fala direto com a dor do briefing ("tua testosterona deu 500, está normal"). Mas promete otimizar quem tem exame normal, o que a Res. CFM 2.333/2023 veda. O humor sexual da Hims ("Play on hard mode") esbarra na publicidade médica. **Para o RedePill:** "seus sintomas importam, não só o número do exame" e energia sem trocadilho. Fonte: [analise/01](referencias/analise/01-hims-hers-joi-blokes.md), [analise/02](referencias/analise/02-longevidade-kinsyn-hone-soul8-voy.md) (inferência).
+657 
+658 ### 5.3 O que a publicidade médica permite e proíbe
+659 
+660 A Res. CFM 2.336/2023 está em vigor desde 11/03/2024. O quadro abaixo junta essa norma com a Res. CFM 2.333/2023 (anabolizantes) e a Res. CFM 2.454/2026 (IA).
+661 
+662 | Pode | Não pode | Obrigatório em toda peça |
+663 |---|---|---|
+664 | Divulgar o preço da consulta e a forma de pagamento (Res. 2.336, art. 9º, VI) | Garantir, prometer ou insinuar resultado (art. 11, IV e XII) | Nome do médico, a palavra MÉDICO e o CRM (arts. 4º a 6º) |
+665 | Anunciar desconto em campanha, sem venda casada nem prêmio (art. 9º, VIII) | Uso sedutor ou enganoso de imagem que induza garantia de resultado (art. 11, XVI) | Para a empresa: nome, registro no CRM e nome do diretor técnico com CRM, na página principal do site e do perfil |
+666 | Antes e depois só com finalidade educativa, mostrando casos bons, ruins e complicações, sem edição e sem identificar o paciente (art. 14) | Anunciar "serviço médico gratuito", regra que vale também para empresa que contrata médico (art. 11, §4º, c): "primeira consulta grátis" fica proibida | O diretor técnico responde no CRM pela divulgação da empresa (art. 3º, II) |
+667 | | Divulgar remédio sem registro na Anvisa (Agência Nacional de Vigilância Sanitária) (art. 11, III) | |
+668 | | Publicidade, cursos e eventos que estimulem testosterona para estética, hipertrofia ou performance (Res. 2.333, art. 3º, VI) | |
+669 | | Usar IA em peça promocional fora dessas regras (Res. 2.454, art. 7º, §3º) | |
+670 
+671 Fonte: [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md), que leu os textos oficiais (confirmado). A [pesquisa/01](referencias/pesquisa/01-hims-hers-joi-blokes.md) traz uma versão mais permissiva do "antes e depois", tirada de resumo de busca. Vale o texto oficial.
+672 
+673 - **Achado:** a norma obriga os médicos e, "no que couber", as empresas. Ela não alcança direto o Renato, que não é médico. Mas o médico que aparece na peça e o diretor técnico respondem no CRM. O limite exato é pergunta para a advogada. Fonte: [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md) (inferência).
+674 - **Achado:** a Res. 2.333 também veda prescrever hormônio divulgado como "bioidêntico" ou "nano" sem prova de superioridade, e SARMs (moduladores seletivos do receptor androgênico) para qualquer fim (art. 3º, IV e V). Nos EUA, a FDA (Food and Drug Administration, agência de medicamentos) advertiu a Joi + Blokes em 08/06/2026 por dizer que sua semaglutida manipulada era "bioidêntica" ao Ozempic. **Para o RedePill:** essas palavras ficam fora dos textos de venda. Fonte: [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md), [pesquisa/01](referencias/pesquisa/01-hims-hers-joi-blokes.md) (confirmado para a norma e para a carta; inferência para o texto de venda).
+675 - **Achado:** exemplos do que não copiar. A Soul8 anuncia "99,9% de objetivos alcançados". A ASA proibiu em 2018 um anúncio da Natural Cycles que dizia "altamente preciso" com dado de uso perfeito. O anúncio da Hims no Super Bowl de 2025 levou dois senadores a escrever à FDA. Fonte: [analise/02](referencias/analise/02-longevidade-kinsyn-hone-soul8-voy.md), [pesquisa/04](referencias/pesquisa/04-wearables-noom-naturalcycles-impulso-veryfit-blife.md), [pesquisa/01](referencias/pesquisa/01-hims-hers-joi-blokes.md) (confirmado).
+676 - **Para o RedePill:** um guia de "pode e não pode" de uma página para o Renato e para cada influenciador, antes de sair o primeiro post. Nenhum anúncio cita remédio, dose ou "shape". Toda peça passa pelo diretor técnico. Fonte: [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md), [pesquisa/02](referencias/pesquisa/02-longevidade-kinsyn-hone-soul8-voy.md) (inferência).
+677 - **Para o RedePill:** a entrada não pode ser "grátis". Tem de ser paga e barata, como os US$ 65 da Hone. Fonte: [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md), [analise/02](referencias/analise/02-longevidade-kinsyn-hone-soul8-voy.md) (inferência).
+678 - **Muda o briefing:** seção 5 do briefing, fase 2. A "imagem gerada por IA de como você vai ficar" bate na vedação de prometer resultado e na regra de IA em publicidade. Vai para a advogada antes de ser construída. Fonte: [pesquisa/03](referencias/pesquisa/03-assincrono-ia-brello-form-doctronic.md), [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md) (inferência).
+679 - **Muda o briefing:** seções 3 e 7 do briefing. A comunicação com o público fitness não pode prometer estética, ganho de massa ou performance quando o assunto é hormônio. O conteúdo do Renato entra na vedação do art. 3º, VI. Fonte: [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md) (confirmado para a norma).
+680 
+890 ### 7.3 Res. CFM 2.333/2023: anabolizantes
+891 
+892 - **O que exige.** Em vigor desde 11/04/2023. Trata só de esteroides androgênicos e anabolizantes para estética, ganho de massa e desempenho esportivo: não proíbe a TRT (terapia de reposição de testosterona) com indicação clínica (art. 1º). A reposição só se indica com deficiência comprovada (art. 2º). O art. 3º veda:
+893   - I: qualquer testosterona sem comprovação diagnóstica da deficiência;
+894   - II: uso com finalidade estética;
+895   - III: uso para desempenho esportivo, de atleta amador ou profissional;
+896   - IV: hormônios divulgados como "bioidênticos" ou "nano" sem prova de superioridade;
+897   - V: SARMs (moduladores seletivos do receptor de androgênio) para qualquer indicação;
+898   - VI: cursos, eventos e publicidade que estimulem esses usos.
+899 
+900   Os considerandos citam a Res. CFM 1.999/2012, que veda hormônio para retardar o envelhecimento.
+901 - **Para o RedePill:** exame antes de TRT (ver 3.4), bloqueio de quem pede ganho de massa (ver 3.3) e oxandrolona e afins fora do catálogo. O conteúdo do Renato e dos influenciadores também entra no inciso VI. Na linha feminina, evitar "anti-idade", "bioidêntico" e "nano". O que muda no briefing está em 3.3. Fontes: [pesquisa/03](referencias/pesquisa/03-assincrono-ia-brello-form-doctronic.md), [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md). (confirmado)
+902 
+903 ### 7.4 Res. CFM 2.336/2023: publicidade médica
+904 
+905 - **O que exige.** Em vigor desde 11/03/2024.
+906   - Pode: divulgar valor de consulta, forma de pagamento e desconto em campanha, sem venda casada nem premiação (art. 9º).
+907   - Não pode: garantir, prometer ou insinuar resultado, fazer sensacionalismo, divulgar medicamento sem registro na Anvisa (Agência Nacional de Vigilância Sanitária) e anunciar "serviços médicos gratuitos", regra que vale para empresa de qualquer ramo que contrate médico (art. 11).
+908   - "Antes e depois": só com finalidade educativa, com evoluções boas, ruins e complicações, sem edição da imagem e sem identificar o paciente (art. 14).
+909   - Identificação: toda peça, site e perfil de rede social traz o nome do estabelecimento com registro no CRM e o nome do diretor técnico com CRM (arts. 4º a 6º). O diretor técnico responde no CRM pela divulgação da empresa (art. 3º, II).
+910 - **Alcance.** A norma obriga os médicos e, "naquilo que couber", as empresas. Não regula diretamente um fundador que não é médico, mas o médico que aparece na peça responde no CRM.
+911 - **Para o RedePill:** sem "1ª consulta grátis" (ver 3.8), sem garantia por resultado (ver 3.10) e sem estatística de resultado até haver dado próprio com método. Rodapé com o diretor técnico (ver 6.4). Um guia de "pode e não pode", de uma página, para o Renato antes do primeiro post. Programa de indicação com desconto e campanha de influenciador ligada a remédio passam antes pela advogada. Fontes: [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md), [analise/03](referencias/analise/03-assincrono-ia-brello-form-doctronic.md). (confirmado para o texto; o alcance sobre um fundador que não é médico está em aberto)
+912   **Muda o briefing:** seção 7, itens 3 e 4. Influenciadores e indicação com desconto dependem de parecer antes de rodar.
+913 
+914 ### 7.5 Código de Ética Médica (Res. CFM 2.217/2018)
+915 
+916 - **O que exige.** É vedado ao médico:
+917   - o exercício mercantilista da medicina (art. 58);
+918   - oferecer ou aceitar remuneração ou vantagem por paciente encaminhado ou recebido (art. 59);
+919   - exercer a profissão com interação ou dependência de farmácia ou de quem fabrica, manipula ou vende produto de prescrição (art. 68);
+920   - obter vantagem pela prescrição ou pela venda de medicamento (art. 69);
+921   - prescrever sem exame direto do paciente, salvo o atendimento a distância regulamentado pelo CFM (art. 37);
+922   - expedir documento médico sem ato profissional que o justifique (art. 80).
+923 - **Como um conselho regional leu o tema.** O Parecer CRM-PA nº 07/2026, do conselho do Pará, de 13/04/2026, diz que consultar em farmácia, presencialmente ou por telemedicina, é falta ética. Diz também que receita com logo de farmácia pode configurar vantagem, e que telemedicina associada à farmácia ou à indústria colide com os arts. 58 e 69. É parecer de um conselho estadual, vale como indício e não tratou de plataforma que recebe comissão.
+924 - **Para o RedePill:** sem comissão de farmácia, o "rebate" do briefing (ver 3.11). Pedir parecer antes de pagar afiliado ou indicação por paciente captado, e antes de fechar os R$ 10 por paciente ativo. O contrato do médico deve permitir recusar a prescrição sem perda. A divisão da mensalidade entre médico e farmácia, como faz a Eles, também vai para a advogada. Fontes: [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md), [pesquisa/03](referencias/pesquisa/03-assincrono-ia-brello-form-doctronic.md), [analise/05](referencias/analise/05-brasil-mercado-regulacao.md). (confirmado para o texto; a aplicação a uma plataforma que recebe comissão não tem resposta)
+925   **Muda o briefing:** seção 6 (remuneração de R$ 10 por paciente ativo) e seção 7, item 5 (afiliados). Os dois dependem de parecer.
+926 
+927 ### 7.6 Anvisa: receita eletrônica de controlados, SNCR e canetas
+928 
+929 - **O que exige.** A RDC 1.000/2025 está em vigor desde 13/02/2026. RDC é a Resolução da Diretoria Colegiada, o tipo de norma da Anvisa. Ela não acaba com a receita em papel nem obriga a receita eletrônica. Permite emitir em meio eletrônico as notificações A, B, B2 e C2 (retinoides), a receita de talidomida, a receita de controle especial e as receitas sujeitas a retenção. A receita só vale se for emitida em plataforma integrada ao SNCR (Sistema Nacional de Controle de Receituários). Foto, digitalização ou arquivo assinado depois não valem. Para controlados, a assinatura ICP-Brasil é obrigatória, "sem exceções", e a assinatura do portal gov.br não serve. O CPF (Cadastro de Pessoas Físicas) ou o passaporte do paciente é obrigatório.
+930 - **Prazos do SNCR.** As funções eletrônicas entraram em vigor em 30/09/2026, com transição até 29/10/2026. Desde 30/10/2026, toda receita branca emitida eletronicamente tem de estar integrada. Para as notificações azul e amarela, o médico ainda pede a numeração à vigilância sanitária local.
+931 - **Canetas de GLP-1** (peptídeo semelhante ao glucagon tipo 1, a classe das canetas emagrecedoras). Não são controladas. A receita fica retida na farmácia desde 23/06/2025, em duas vias, com validade de até 90 dias e registro no SNGPC (Sistema Nacional de Gerenciamento de Produtos Controlados), e pode ser assinada pelo gov.br. A diretoria da Anvisa discutiria em 25/11/2026 regras para a tirzepatida manipulada, e o resultado não foi confirmado. Uma matéria diz que o CFM proibiu usar consulta ou receita para viabilizar tirzepatida sem registro, mas não cita o número do ato.
+932 - **Para o RedePill:** contratar prescritor já integrado ao SNCR (ver 6.5). A numeração local das notificações dificulta uma operação 100% digital no país todo. Não montar oferta com caneta manipulada até a regra ficar clara. Fontes: [pesquisa/03](referencias/pesquisa/03-assincrono-ia-brello-form-doctronic.md), [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md), [pesquisa/01](referencias/pesquisa/01-hims-hers-joi-blokes.md). (confirmado pelas perguntas e respostas oficiais da Anvisa, com três ressalvas: o texto integral da RDC não foi lido, as datas do SNCR vêm da Agência Brasil e os detalhes da retenção das canetas vêm da imprensa; não verificado para a regra de manipulação, para o ato do CFM sobre tirzepatida e para a existência de norma sobre controlados em teleconsulta assíncrona)
+933   **Muda o briefing:** seção 11, item 4. A pergunta tem resposta parcial: as listas de controlados aceitam receita eletrônica, desde que em plataforma integrada ao SNCR e com ICP-Brasil. Continua aberto se controlado pode sair de teleconsulta assíncrona.
+934 
+947 ### 7.8 Parecer CFM 15/2026: plataforma é estabelecimento médico
+948 
+949 - **O que exige.** O parecer é de 23/04/2026. A empresa de telessaúde que faz ato médico exerce atividade médica. Precisa de diretor técnico médico inscrito no CRM da sede e segue as regras de diretoria clínica da Res. CFM 2.147/2016. Plataformas e aplicativos são "ambientes médicos virtuais", fiscalizados pelos CRMs. O diretor técnico responde por segurança da informação, guarda do prontuário e sigilo.
+950 - **Para o RedePill:** contratar o diretor técnico junto com a abertura da empresa. O nome e o CRM dele vão no site e em toda peça (ver 7.4). Fonte: [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md). (confirmado; o texto da Res. 2.147/2016 não foi lido)
+951   **Muda o briefing:** seção 11, item 8, e seção 12, item 5. A pergunta está respondida: sim, precisa de diretor técnico e de registro no CRM. A contratação entra no passo de abertura da empresa.
+952 
+1064 ### 8.3 Diretor técnico, registro no conselho de medicina e governança de IA
+1065 
+1066 - **Achado:** a empresa de telemedicina precisa de sede no Brasil, inscrição no CRM (Conselho Regional de Medicina) do estado e responsável técnico médico inscrito no mesmo CRM (Res. 2.314, art. 17). O Parecer CFM 15/2026, de 23/04/2026, trata a plataforma como estabelecimento médico virtual, com diretor técnico que responde também por segurança da informação, guarda do prontuário e sigilo. O prontuário precisa de sistema com nível de segurança NGS2, o padrão exigido para prontuário eletrônico (art. 3º, §2º). Fonte: [pesquisa/03](referencias/pesquisa/03-assincrono-ia-brello-form-doctronic.md), [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md) (confirmado).
+1067 - **Achado:** quem usa sistema próprio de IA precisa de uma Comissão de IA e Telemedicina, coordenada por médico e subordinada à diretoria técnica (Res. 2.454, art. 14, parágrafo único). Se o copiloto do RedePill conta como "sistema próprio" é pergunta para a advogada. Fonte: [pesquisa/03](referencias/pesquisa/03-assincrono-ia-brello-form-doctronic.md), [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md) (confirmado para a norma).
+1068 - **Para o RedePill:** contratar o diretor técnico junto com a abertura da empresa (Capitol). O nome e o CRM dele vão no site e em toda peça (seção 5.3). Orçar o prontuário com NGS2 e prever a comissão de IA no organograma. Fonte: [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md), [pesquisa/03](referencias/pesquisa/03-assincrono-ia-brello-form-doctronic.md) (inferência).
+1069 - **Muda o briefing:** seções 11 (item 8) e 12 do briefing. A pergunta do item 8 está respondida. Sim, é preciso diretor técnico médico e registro no CRM. A contratação do diretor técnico entra nos próximos passos, junto com a abertura da empresa. (confirmado para a norma)
+1070 
+429 ### 3.9 Cancelamento
+430 
+431 | Empresa | Regra |
+432 |---|---|
+433 | Hims | Até 48 h antes do pedido. Cancelar o Care+ cancela os remédios ligados a ele |
+434 | KINSYN | Até 72 h antes do reenvio, pelo painel |
+435 | Voy (Reino Unido) | Mensal: até 1 dia antes. Planos de 3, 6 e 12 meses: pode haver multa antes do último mês |
+436 | Brello | Mínimo de 3 meses, renova a cada 11 semanas. Reembolso só se pedido por telefone |
+437 | Joi + Blokes, Hone | Quando o cliente quiser. Vale no fim do período pago |
+438 | Impulso+ (Brasil) | Arrependimento de 7 dias, previsto no art. 49 do CDC (Código de Defesa do Consumidor), com reembolso em até 15 dias úteis |
+439 
+440 - **Dificultar o cancelamento custa caro.** Não conseguir cancelar é a queixa mais comum da Voy britânica no Trustpilot. A Noom pagou US$ 62 milhões num acordo judicial de 2022, por renovação automática e cancelamento difícil, e se comprometeu a pôr um botão de cancelar na conta. A Manual mantém o selo RA1000 (o selo de bom atendimento do Reclame Aqui) mesmo com milhares de queixas, o que indica que resolver rápido pesa mais que ter poucas queixas.
+441 - **Para o RedePill:** cancelar em 1 clique, no app e no site, sem telefone, sem atendente e sem retenção forçada. O cancelamento vale no fim do ciclo pago. Sem fidelidade na V1. Planos mais longos só depois, como opção com desconto claro. Direito de arrependimento de 7 dias escrito na página. Meta de produto: selo RA1000 desde o lançamento. Fontes: [analise/01](referencias/analise/01-hims-hers-joi-blokes.md), [analise/02](referencias/analise/02-longevidade-kinsyn-hone-soul8-voy.md), [analise/03](referencias/analise/03-assincrono-ia-brello-form-doctronic.md), [pesquisa/02](referencias/pesquisa/02-longevidade-kinsyn-hone-soul8-voy.md), [pesquisa/04](referencias/pesquisa/04-wearables-noom-naturalcycles-impulso-veryfit-blife.md). (confirmado para as regras das empresas e para os acordos; não verificado para o selo da Manual, citado em matéria paga pela empresa)
+442 
+
+ succeeded in 55ms:
+645 
+646 /* 8 Fechamento */
+647 .palco-fim { background: #fff; color: var(--tinta); padding: clamp(24px, 4vw, 56px); }
+648 .duvidas { display: grid; grid-template-columns: minmax(0, 0.6fr) minmax(0, 1.4fr); gap: 24px 48px; align-items: start; }
+649 .sanfona { border-top: 1.5px solid #E1E4EA; }
+650 .sf-item { border-bottom: 1.5px solid #E1E4EA; }
+651 .sf-botao {
+652   width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; text-align: left;
+653   min-height: 68px; padding: 10px 4px; font-size: clamp(18px, 1.6vw, 21px); font-weight: 700; letter-spacing: -0.01em;
+654 }
+655 .sf-ic { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: #EEF0F4; transition: transform var(--t-medio) var(--saida), background-color var(--t-medio); }
+656 .sf-botao[aria-expanded="true"] .sf-ic { transform: rotate(45deg); background: var(--acento); }
+657 .sf-painel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows var(--t-medio) var(--saida); }
+658 .sf-painel > div { overflow: hidden; }
+659 .sf-painel p { padding: 0 56px 22px 4px; font-size: 18px; color: #474C58; opacity: 0; transform: translateY(-6px); transition: opacity var(--t-medio) var(--saida), transform var(--t-medio) var(--saida); }
+660 .sf-item.aberto .sf-painel { grid-template-rows: 1fr; }
+661 .sf-item.aberto .sf-painel p { opacity: 1; transform: none; }
+662 .faixa-final {
+663   position: relative; margin-top: clamp(32px, 4vw, 56px); border-radius: 24px; overflow: clip;
+664   background: var(--marca); color: #fff;
+665   display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 24px;
+666   padding: clamp(28px, 4vw, 56px); min-height: 360px;
+667 }
+668 .faixa-texto .tit-palco { font-size: clamp(36px, 4vw, 58px); }
+669 .faixa-texto .frase-palco { margin-top: 12px; color: rgba(255, 255, 255, 0.9); }
+670 .faixa-texto .btn { margin-top: 28px; }
+671 .orbita { position: relative; height: 290px; }
+672 .medalhao {
+673   position: absolute; left: 50%; top: 50%; width: 108px; height: 108px; margin: -54px 0 0 -54px;
+674   border-radius: 50%; overflow: hidden;
+675   box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.92), 0 18px 28px -12px rgba(0, 0, 20, 0.55);
+676   will-change: transform;
+677 }
+678 .medalhao .cap { height: 150%; top: 47%; -webkit-mask-image: none; mask-image: none; }
+679 .rodape-site { margin-top: 32px; padding-top: 22px; border-top: 1.5px solid #E1E4EA; display: flex; flex-wrap: wrap; gap: 10px 32px; align-items: center; font-size: 16px; color: #474C58; }
+680 .rodape-marca { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; color: var(--tinta); font-size: 18px; }
+681 .rodape-marca .pilula-marca { --pw: 26px; }
+726   transition: opacity var(--t-medio) var(--saida), transform var(--t-medio) var(--saida);
+727 }
+728 .aviso.mostra { opacity: 1; transform: translate(-50%, 0); }
+729 
+730 /* Laços CSS param quando o bloco sai da tela */
+731 .fora-da-tela, .fora-da-tela * { animation-play-state: paused !important; }
+732 
+733 /* ---------- Movimento reduzido ou pausado ---------- */
+734 @media (prefers-reduced-motion: reduce) {
+735   html { scroll-behavior: auto; }
+736   *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; transition-delay: 0s !important; }
+737 }
+738 html.sem-movimento { scroll-behavior: auto; }
+739 html.sem-movimento *, html.sem-movimento *::before, html.sem-movimento *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; transition-delay: 0s !important; }
+740 /* Luzes paradas não devem ficar visíveis */
+741 html.sem-movimento .luzes, html.sem-movimento .ao-vivo-cab h3::before { opacity: 0.999; }
+742 html.sem-movimento .luzes i { display: none; }
+743 @media (prefers-reduced-motion: reduce) { .luzes i { display: none; } }
+795   .conf-azul { grid-row: auto; }
+796   .cracha-conf { margin-top: 8px; }
+797   .conf-escuro { grid-template-columns: 1fr; padding-top: 28px; }
+798   .cofre-visual { height: 340px; }
+799 
+800   .duvidas { grid-template-columns: 1fr; }
+801   .faixa-final { grid-template-columns: 1fr; }
+802   .orbita { height: 260px; }
+803 
+804   .resumo-lista li { grid-template-columns: 36px minmax(0, 1fr) auto; }
+831   .visor-dica { display: none; }
+832   .visor-barra { gap: 12px; padding: 0 12px; }
+833   .visor-legenda { margin-left: 0; font-size: 14px; white-space: normal; }
+834   .visor-botoes { margin-left: auto; }
+835   .btn-visor { padding: 0 14px; }
+836   .garantias { flex-direction: column; align-items: flex-start; padding-inline: 8px; }
+837   .faixa-final { padding: 28px 22px; }
+838   .resumo-acoes .btn { width: 100%; }
+
+ succeeded in 64ms:
+2    Sem framework. Laços em requestAnimationFrame, pausados fora da tela e com movimento reduzido. */
+58       const d = JSON.parse(localStorage.getItem(CHAVE) || "{}");
+66     try { localStorage.setItem(CHAVE, JSON.stringify(dados)); return true; } catch (e) { return false; }
+93           <span class="prancha-num" aria-hidden="true">${s.n}</span>
+103             <button type="button" class="btn-4k" data-4k="4k/${s.img}" data-nome="${esc(s.nome)}"><svg class="ic" aria-hidden="true"><use href="#i-ampliar"/></svg>Ver em 4K<span class="sr">: ${esc(s.nome)}</span></button>
+113               <h3>Movimento no site real</h3>
+124               <button type="button" data-estado="aprovado" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Aprovar</button>
+125               <button type="button" data-estado="ajustar" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Ajustar</button>
+232   function laco(el, fn) { lacos.push({ el, fn, vis: false, ultimo: null }); io.observe(el); }
+259     $$("[data-tema-btn]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.temaBtn === t)));
+281   /* ---------- Pausar movimento ---------- */
+284     raiz.classList.toggle("sem-movimento", dados.pausa);
+287     btnPausa.title = dados.pausa ? "Movimento pausado. Toque para retomar." : "Pausar movimento";
+419   $$("[data-tema-btn]").forEach((b) => b.addEventListener("click", () => trocarTema(b.dataset.temaBtn)));
+499   $$(".sf-botao").forEach((b) => {
+531   $$("[data-exemplo]").forEach((b) => b.addEventListener("click", () => avisar("Botão de exemplo. No site real, leva à avaliação.")));
+533   btnPausa.addEventListener("click", () => { dados.pausa = !dados.pausa; salvar(); aplicarPausa(); avisar(dados.pausa ? "Movimento pausado." : "Movimento retomado."); });
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoProfile -Command '$l=Get-Content -Encoding utf8 docs/compilado-negocio.md
+(650..680 + 890..902) | ForEach-Object { '"'{0} {1}' -f "'$_,$l[($_-1)] }' in C:\Projetos\RedePill
+ succeeded in 46ms:
+650 | IA declarada | KINSYN: "KINSYN's AI suggests. It does not diagnose". Voy: assistente "Joy", apresentada como IA | "Nosso assistente organiza suas respostas. Quem decide é sempre um médico com CRM." |
+651 | Comparar com o caro | Voy: tabela "Your care, compared" contra outras clínicas. No Brasil, a Soul8 cobra R$ 6.250 por mês, de 40 a 70 vezes a faixa do RedePill (conta: 6.250 ÷ 150 ≈ 42 e 6.250 ÷ 90 ≈ 69) | Tabela RedePill × consulta particular de R$ 600 a R$ 1.500 |
+652 | Sem empurrar produto | Depoimentos da Joi + Blokes elogiam a falta de pressão. Voy: "No pressure, no rush" | Depoimentos reais que falem de escuta e de falta de pressão |
+653 
+654 Fontes: [analise/01](referencias/analise/01-hims-hers-joi-blokes.md), [analise/02](referencias/analise/02-longevidade-kinsyn-hone-soul8-voy.md), [analise/03](referencias/analise/03-assincrono-ia-brello-form-doctronic.md). Os exemplos estão nos sites (confirmado). As versões para o RedePill são sugestão das análises (inferência).
+655 
+656 - **Cuidado com duas mensagens fortes.** O "ótimo, não normal" da Hone fala direto com a dor do briefing ("tua testosterona deu 500, está normal"). Mas promete otimizar quem tem exame normal, o que a Res. CFM 2.333/2023 veda. O humor sexual da Hims ("Play on hard mode") esbarra na publicidade médica. **Para o RedePill:** "seus sintomas importam, não só o número do exame" e energia sem trocadilho. Fonte: [analise/01](referencias/analise/01-hims-hers-joi-blokes.md), [analise/02](referencias/analise/02-longevidade-kinsyn-hone-soul8-voy.md) (inferência).
+657 
+658 ### 5.3 O que a publicidade médica permite e proíbe
+659 
+660 A Res. CFM 2.336/2023 está em vigor desde 11/03/2024. O quadro abaixo junta essa norma com a Res. CFM 2.333/2023 (anabolizantes) e a Res. CFM 2.454/2026 (IA).
+661 
+662 | Pode | Não pode | Obrigatório em toda peça |
+663 |---|---|---|
+664 | Divulgar o preço da consulta e a forma de pagamento (Res. 2.336, art. 9º, VI) | Garantir, prometer ou insinuar resultado (art. 11, IV e XII) | Nome do médico, a palavra MÉDICO e o CRM (arts. 4º a 6º) |
+665 | Anunciar desconto em campanha, sem venda casada nem prêmio (art. 9º, VIII) | Uso sedutor ou enganoso de imagem que induza garantia de resultado (art. 11, XVI) | Para a empresa: nome, registro no CRM e nome do diretor técnico com CRM, na página principal do site e do perfil |
+666 | Antes e depois só com finalidade educativa, mostrando casos bons, ruins e complicações, sem edição e sem identificar o paciente (art. 14) | Anunciar "serviço médico gratuito", regra que vale também para empresa que contrata médico (art. 11, §4º, c): "primeira consulta grátis" fica proibida | O diretor técnico responde no CRM pela divulgação da empresa (art. 3º, II) |
+667 | | Divulgar remédio sem registro na Anvisa (Agência Nacional de Vigilância Sanitária) (art. 11, III) | |
+668 | | Publicidade, cursos e eventos que estimulem testosterona para estética, hipertrofia ou performance (Res. 2.333, art. 3º, VI) | |
+669 | | Usar IA em peça promocional fora dessas regras (Res. 2.454, art. 7º, §3º) | |
+670 
+671 Fonte: [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md), que leu os textos oficiais (confirmado). A [pesquisa/01](referencias/pesquisa/01-hims-hers-joi-blokes.md) traz uma versão mais permissiva do "antes e depois", tirada de resumo de busca. Vale o texto oficial.
+672 
+673 - **Achado:** a norma obriga os médicos e, "no que couber", as empresas. Ela não alcança direto o Renato, que não é médico. Mas o médico que aparece na peça e o diretor técnico respondem no CRM. O limite exato é pergunta para a advogada. Fonte: [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md) (inferência).
+674 - **Achado:** a Res. 2.333 também veda prescrever hormônio divulgado como "bioidêntico" ou "nano" sem prova de superioridade, e SARMs (moduladores seletivos do receptor androgênico) para qualquer fim (art. 3º, IV e V). Nos EUA, a FDA (Food and Drug Administration, agência de medicamentos) advertiu a Joi + Blokes em 08/06/2026 por dizer que sua semaglutida manipulada era "bioidêntica" ao Ozempic. **Para o RedePill:** essas palavras ficam fora dos textos de venda. Fonte: [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md), [pesquisa/01](referencias/pesquisa/01-hims-hers-joi-blokes.md) (confirmado para a norma e para a carta; inferência para o texto de venda).
+675 - **Achado:** exemplos do que não copiar. A Soul8 anuncia "99,9% de objetivos alcançados". A ASA proibiu em 2018 um anúncio da Natural Cycles que dizia "altamente preciso" com dado de uso perfeito. O anúncio da Hims no Super Bowl de 2025 levou dois senadores a escrever à FDA. Fonte: [analise/02](referencias/analise/02-longevidade-kinsyn-hone-soul8-voy.md), [pesquisa/04](referencias/pesquisa/04-wearables-noom-naturalcycles-impulso-veryfit-blife.md), [pesquisa/01](referencias/pesquisa/01-hims-hers-joi-blokes.md) (confirmado).
+676 - **Para o RedePill:** um guia de "pode e não pode" de uma página para o Renato e para cada influenciador, antes de sair o primeiro post. Nenhum anúncio cita remédio, dose ou "shape". Toda peça passa pelo diretor técnico. Fonte: [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md), [pesquisa/02](referencias/pesquisa/02-longevidade-kinsyn-hone-soul8-voy.md) (inferência).
+677 - **Para o RedePill:** a entrada não pode ser "grátis". Tem de ser paga e barata, como os US$ 65 da Hone. Fonte: [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md), [analise/02](referencias/analise/02-longevidade-kinsyn-hone-soul8-voy.md) (inferência).
+678 - **Muda o briefing:** seção 5 do briefing, fase 2. A "imagem gerada por IA de como você vai ficar" bate na vedação de prometer resultado e na regra de IA em publicidade. Vai para a advogada antes de ser construída. Fonte: [pesquisa/03](referencias/pesquisa/03-assincrono-ia-brello-form-doctronic.md), [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md) (inferência).
+679 - **Muda o briefing:** seções 3 e 7 do briefing. A comunicação com o público fitness não pode prometer estética, ganho de massa ou performance quando o assunto é hormônio. O conteúdo do Renato entra na vedação do art. 3º, VI. Fonte: [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md) (confirmado para a norma).
+680 
+890 ### 7.3 Res. CFM 2.333/2023: anabolizantes
+891 
+892 - **O que exige.** Em vigor desde 11/04/2023. Trata só de esteroides androgênicos e anabolizantes para estética, ganho de massa e desempenho esportivo: não proíbe a TRT (terapia de reposição de testosterona) com indicação clínica (art. 1º). A reposição só se indica com deficiência comprovada (art. 2º). O art. 3º veda:
+893   - I: qualquer testosterona sem comprovação diagnóstica da deficiência;
+894   - II: uso com finalidade estética;
+895   - III: uso para desempenho esportivo, de atleta amador ou profissional;
+896   - IV: hormônios divulgados como "bioidênticos" ou "nano" sem prova de superioridade;
+897   - V: SARMs (moduladores seletivos do receptor de androgênio) para qualquer indicação;
+898   - VI: cursos, eventos e publicidade que estimulem esses usos.
+899 
+900   Os considerandos citam a Res. CFM 1.999/2012, que veda hormônio para retardar o envelhecimento.
+901 - **Para o RedePill:** exame antes de TRT (ver 3.4), bloqueio de quem pede ganho de massa (ver 3.3) e oxandrolona e afins fora do catálogo. O conteúdo do Renato e dos influenciadores também entra no inciso VI. Na linha feminina, evitar "anti-idade", "bioidêntico" e "nano". O que muda no briefing está em 3.3. Fontes: [pesquisa/03](referencias/pesquisa/03-assincrono-ia-brello-form-doctronic.md), [pesquisa/05](referencias/pesquisa/05-brasil-mercado-regulacao.md). (confirmado)
+902 
+
+web search: 
+web search: site:sistemas.cfm.org.br 2336 2023 diretor técnico estabelecimento cadastro registro CRM palavra médico RQE publicidade art 5
+codex
+## a. Crítica da seção atual
+
+**Manter a primeira dúvida aberta.** A pessoa lê que a receita depende da avaliação médica antes de encontrar o botão. O quadro também acerta ao mostrar cinco pequenos mundos reconhecíveis pelo que há dentro do vidro. Do palco ao vivo, manteria o botão antes da ilustração no celular e o rodapé branco, onde os dados podem ser lidos fora da animação. Evidência nas capturas 1 a 4 e em `index.html`, linhas 403–405 e 421–439.
+
+| Prioridade | Evidência | Correção proposta |
+|---|---|---|
+| 1. O rodapé ainda não serve para publicação | O quadro e os três palcos dizem “Diretor técnico: nome e CRM”. O HTML traz a marca e esse marcador, mas falta também o registro do estabelecimento (`index.html`, 435–438). | Em todos os mundos e nas duas linhas, mostrar nome registrado do estabelecimento e CRM/UF da pessoa jurídica. Na linha seguinte, “Diretor técnico · MÉDICO”, nome completo e CRM/UF pessoal. Incluir especialidade e registro de qualificação de especialista quando exigíveis. Manter “Remédio não incluído” separado. Usar texto de 16 px, visível fora da sanfona. Base no compilado, §§ 5.3, 7.4, 7.8 e 8.3, e na [Resolução CFM nº 2.336/2023, arts. 4º a 6º](https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2023/2336). |
+| 2. O botão e o prazo deixam o próximo passo incerto | “Leva 3 minutos” aparece logo abaixo de “Comece pela avaliação”. O botão é demonstrativo e só exibe um aviso (`index.html`, 423–425; `pagina.js`, 530–531). | Na versão de produção, abrir a escolha de assunto no neutro ou o cadastro com consentimento se já houver escolha disponível. Nomear a etapa cronometrada. Usar “O questionário inicial leva cerca de 3 minutos” somente após medir esse percurso. |
+| 3. As cinco cápsulas parecem cinco ofertas equivalentes | No quadro, a cápsula âmbar invade o branco. Nos desktops, as peças viram discos com aro branco de 3 px. Aos 390 px, duas peças da frente encobrem as demais. Energia e Peso recebem o mesmo destaque dos mundos disponíveis (capturas 1–4; `pagina.css`, 671–678; briefing, § 2). | Retirar o aro e manter vidro, cerâmica e sombra dentro da faixa. Reservar as cinco peças para o neutro. Após escolha, ampliar uma única peça. Identificar os dois mundos “Em breve” por escrito no seletor e na chamada correspondente. |
+| 4. A resposta sobre cancelamento promete um gesto específico | A sanfona diz “em 1 clique”. O plano descreve dois toques na área do paciente (`index.html`, 415–417; `plano-final.md`, § 3, passo 8). | Usar “Você pode cancelar pela sua conta”. Acrescentar quando a cobrança termina e o que acontece com as parcelas do anual, conforme a política aprovada. |
+| 5. A sanfona tem boa área de toque, mas sinais ambíguos | A linha clicável tem pelo menos 68 px. O “+” gira 45° e vira “×”, enquanto o quadro usa “−”. “Dúvidas” é um parágrafo. O fechamento recolhe a altura e zera a opacidade, sem marcar o painel como oculto (`index.html`, 400–417; `pagina.css`, 651–661; `pagina.js`, 498–506). | Preservar o botão de linha inteira. Dar a “Dúvidas” um nível de título coerente. Usar “−” aberto e “+” fechado. Sincronizar `aria-expanded` e `hidden` para que só as respostas abertas entrem na leitura. |
+
+## b. A seção nos mundos
+
+A cor abaixo vale para a faixa final. Dúvidas e rodapé ficam sobre branco. No neutro, a frase dos três minutos pressupõe medição do questionário. Até lá, usar “Você começa respondendo a um questionário”.
+
+| Mundo | Fundo e texto | Peça 3D e movimento | Título | Texto de apoio |
+|---|---|---|---|---|
+| Neutro | Azul `#2340FF`, texto branco | Cinco cápsulas inteiras em órbita de 48 s | Comece pela avaliação. | O questionário inicial leva cerca de 3 minutos. |
+| Cabelo | Verde `#2DBE60`, tinta `#101114` | Capim com pente em forma de ponte. Uma onda atravessa o campo. | Quer conversar sobre queda de cabelo? | Conte no questionário quando você percebeu a mudança. |
+| Vida sexual | Coral `#FF4D6D`, tinta | Coração de vidro. O reflexo cresce e diminui devagar. | O que mudou na sua vida sexual? | Você pode começar contando o que gostaria de conversar com o médico. |
+| Sono e mente | Violeta escuro `#5035C6`, branco. Vidro `#7A5CFF` | Lua crescente. Uma nuvem passa à frente dela. | Como têm sido suas noites? | Conte como você dorme e como se sente durante o dia. |
+| Energia e hormônios | Âmbar `#FFB703`, tinta | Sol entre morros. Sobe uma vez e para. | Energia e hormônios · Em breve | A avaliação deste segmento ainda não está disponível. |
+| Peso | Turquesa `#12B5A6`, tinta | Fita em forma de estrada. A luz acompanha uma curva. | Peso · Em breve | Conheça os segmentos que já têm avaliação disponível. |
+
+1. **Dúvidas fixas.** Receita, remédio e cancelamento mantêm a mesma resposta nas duas linhas. A primeira continua aberta. A segunda preserva a liberdade de comprar na farmácia de preferência (`index.html`, 403–409).
+2. **Uma dúvida muda.** No neutro, “Como é a consulta?”. Nos disponíveis, “O que posso contar sobre meu cabelo?”, “Posso falar sobre uma mudança na libido?” ou “Posso contar que acordo durante a noite?”. A resposta dá um exemplo cotidiano e explica que haverá consulta online com médico. Em Energia e Peso, a terceira pergunta vira “Já posso começar por este segmento?”.
+3. **Botão e tempo.** Nos três disponíveis, usar “Começar avaliação” e, se confirmado, mostrar o tempo do questionário junto ao botão. Nos dois “Em breve”, usar “Ver segmentos disponíveis” e omitir o prazo.
+
+## c. Ele e Ela
+
+**Escolho D para o site todo.** A única diferença visual de linha seria a assinatura escrita **RedePill Ele** ou **RedePill Ela**, na mesma tipografia, com o mesmo peso e na mesma posição. Ela continua reconhecível sem depender de cor e dispensa duplicar os cinco renders.
+
+Nesta seção, a assinatura fica no rodapé, acima do nome registrado. Assim, uma pessoa que escolheu Cabelo encontra o mesmo campo verde nas duas linhas. Hoje a faixa inteira passa de azul a ameixa, embora as cápsulas sejam as mesmas (capturas 2 e 3; `pagina.css`, 662–669).
+
+## d. Interação
+
+1. **Ao entrar no neutro**, mostrar a composição já montada. No desktop, iniciar a órbita quando a faixa estiver visível. Parar fora da tela. Preservar a pausa geral e oferecer “Pausar animação” junto à arte. A volta de 48 s e a pausa por ponteiro já estão no código (`pagina.js`, 508–527 e 533).
+2. **Ao trocar de mundo**, manter a posição da página e o foco no seletor. Em 180 ms, as outras quatro cápsulas desaparecem e a escolhida ocupa o centro da área de arte. A assinatura de movimento acontece dentro do vidro. “Ver todos os mundos” recompõe as cinco e limpa a escolha.
+3. **Aos 390 px**, manter a ordem dúvidas → chamada → botão → arte → rodapé. No neutro, distribuir três cápsulas atrás e duas à frente, com silhuetas separadas e composição parada. No mundo escolhido, reservar 160 px de altura para a peça. A órbita móvel atual reserva 260 px (`pagina.css`, 800–802).
+4. **Com teclado e leitor de tela**, Tab percorre perguntas e ações visíveis. Enter ou Espaço abre cada pergunta e mantém o foco nela. A troca anuncia uma vez, por exemplo, “Cabelo selecionado”. As cápsulas decorativas ficam fora da sequência de foco e de leitura.
+5. **Com movimento reduzido ou pausa manual**, mostrar o quadro final imediatamente. A arte, a sanfona, a troca de tema e o acesso à avaliação continuam operáveis. Preservar a preferência já tratada em `pagina.css`, linhas 733–739.
+
+## e. Recursos novos a produzir
+
+1. **Cinco recortes transparentes de estúdio.** Partir dos quadros fechados da seção 2. Preservar o anel metálico, o contorno do vidro e a sombra. Exportar versões de 320 e 640 px para fundo colorido. Os quadros de origem e os clipes de 540 × 960 estão documentados em `COORDENACAO-3D.md`, “Arquitetura final entregue”.
+2. **Uma composição neutra para celular.** Montar os cinco recortes na proporção da faixa de 390 px. Manter lua, coração, capim, sol e fita identificáveis no tamanho final.
+3. **Cinco pequenos detalhes animáveis.** Isolar capim, reflexo, nuvem, sol e luz da estrada em camadas. Isso permite mover só o interior da peça e aproveitar a mesma imagem parada na pausa.
+
+## f. Riscos
+
+| Risco | Critério para aprovação |
+|---|---|
+| Regulação | Diretor técnico valida identificação, dúvidas e chamada. Prescrição fica condicionada à indicação médica. Energia e Peso permanecem “Em breve”. A arte mostra paisagens, sem embalagem, instrumento de aplicação, transformação corporal ou promessa de resultado. Base no briefing, § 5, e no compilado, §§ 5.3 e 7.3–7.6. |
+| Privacidade | Antes do consentimento, guardar a escolha apenas na memória da página. Usar `/ele` ou `/ela`. Excluir segmento, resposta e texto do botão de endereços, parâmetros de campanha, pixels e gravações de sessão. Conferir as requisições ao trocar de mundo e ao abrir a avaliação (`plano-final.md`, §§ 1 e 3). |
+| Desempenho | Carregar a arte perto da área visível, com espaço reservado. Evitar baixar os cinco vídeos da seção 2, estimados em cerca de 700 KB cada. Medir em 4G a meta do plano de até 2,5 s para o maior conteúdo visível e menos de 80 KB de JavaScript (`COORDENACAO-3D.md`, “Arquitetura final entregue”; `plano-final.md`, § 6). |
+| Acessibilidade | O branco sobre o violeta original `#7A5CFF` dá **4,37:1**, abaixo de 4,5:1 para texto comum. Sobre `#5035C6`, chega a **7,88:1**. Conferir também foco, botões e estados “Em breve”. Não verifiquei leitor de tela, teclado, tempo real em 4G nem duração do questionário. |
+
+## g. Sugestões para o sistema de temas
+
+1. **Separar cor do objeto e cor de leitura.** Para cada `data-mundo`, definir cor do vidro, fundo da faixa, texto e foco. O nome do mundo aparece por escrito. A identificação legal usa sempre o mesmo fundo e a mesma ordem.
+2. **Separar conhecer de escolher.** Passar o cursor, focar ou abrir uma cápsula na seção 2 só permite explorar. Apenas a ação explícita “Escolher Cabelo”, por exemplo, altera o mundo da página e preenche o objetivo do funil. O evento da seção 2 informa abertura e fechamento (`COORDENACAO-3D.md`, “Contrato de integração”).
+3. **Tratar disponibilidade como regra única.** O mesmo estado controla rótulo, terceira dúvida e destino do botão em todas as seções. Um mundo “Em breve” pode ser visto, mas só um disponível segue como objetivo da avaliação.
+4. **Preservar a escolha só pelo tempo necessário.** Ao trocar Ele/Ela, manter o mundo. Ao voltar ao neutro, limpar o objetivo. Na chegada por anúncio, abrir a linha e deixar a pessoa escolher o assunto na página. Só enviar o objetivo ao serviço de avaliação após consentimento.
+
+## h. Perguntas para o Helio
+
+1. Quais são o nome e o registro no CRM do estabelecimento e os dados profissionais confirmados do diretor técnico para a publicação?
+2. Qual trecho do percurso foi medido em três minutos, e em que ponto começa e termina essa medição?
+3. No mensal e no anual parcelado, quando o cancelamento encerra o acesso e quais cobranças ainda podem ocorrer?
+tokens used
+51.344
+## a. Crítica da seção atual
+
+**Manter a primeira dúvida aberta.** A pessoa lê que a receita depende da avaliação médica antes de encontrar o botão. O quadro também acerta ao mostrar cinco pequenos mundos reconhecíveis pelo que há dentro do vidro. Do palco ao vivo, manteria o botão antes da ilustração no celular e o rodapé branco, onde os dados podem ser lidos fora da animação. Evidência nas capturas 1 a 4 e em `index.html`, linhas 403–405 e 421–439.
+
+| Prioridade | Evidência | Correção proposta |
+|---|---|---|
+| 1. O rodapé ainda não serve para publicação | O quadro e os três palcos dizem “Diretor técnico: nome e CRM”. O HTML traz a marca e esse marcador, mas falta também o registro do estabelecimento (`index.html`, 435–438). | Em todos os mundos e nas duas linhas, mostrar nome registrado do estabelecimento e CRM/UF da pessoa jurídica. Na linha seguinte, “Diretor técnico · MÉDICO”, nome completo e CRM/UF pessoal. Incluir especialidade e registro de qualificação de especialista quando exigíveis. Manter “Remédio não incluído” separado. Usar texto de 16 px, visível fora da sanfona. Base no compilado, §§ 5.3, 7.4, 7.8 e 8.3, e na [Resolução CFM nº 2.336/2023, arts. 4º a 6º](https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2023/2336). |
+| 2. O botão e o prazo deixam o próximo passo incerto | “Leva 3 minutos” aparece logo abaixo de “Comece pela avaliação”. O botão é demonstrativo e só exibe um aviso (`index.html`, 423–425; `pagina.js`, 530–531). | Na versão de produção, abrir a escolha de assunto no neutro ou o cadastro com consentimento se já houver escolha disponível. Nomear a etapa cronometrada. Usar “O questionário inicial leva cerca de 3 minutos” somente após medir esse percurso. |
+| 3. As cinco cápsulas parecem cinco ofertas equivalentes | No quadro, a cápsula âmbar invade o branco. Nos desktops, as peças viram discos com aro branco de 3 px. Aos 390 px, duas peças da frente encobrem as demais. Energia e Peso recebem o mesmo destaque dos mundos disponíveis (capturas 1–4; `pagina.css`, 671–678; briefing, § 2). | Retirar o aro e manter vidro, cerâmica e sombra dentro da faixa. Reservar as cinco peças para o neutro. Após escolha, ampliar uma única peça. Identificar os dois mundos “Em breve” por escrito no seletor e na chamada correspondente. |
+| 4. A resposta sobre cancelamento promete um gesto específico | A sanfona diz “em 1 clique”. O plano descreve dois toques na área do paciente (`index.html`, 415–417; `plano-final.md`, § 3, passo 8). | Usar “Você pode cancelar pela sua conta”. Acrescentar quando a cobrança termina e o que acontece com as parcelas do anual, conforme a política aprovada. |
+| 5. A sanfona tem boa área de toque, mas sinais ambíguos | A linha clicável tem pelo menos 68 px. O “+” gira 45° e vira “×”, enquanto o quadro usa “−”. “Dúvidas” é um parágrafo. O fechamento recolhe a altura e zera a opacidade, sem marcar o painel como oculto (`index.html`, 400–417; `pagina.css`, 651–661; `pagina.js`, 498–506). | Preservar o botão de linha inteira. Dar a “Dúvidas” um nível de título coerente. Usar “−” aberto e “+” fechado. Sincronizar `aria-expanded` e `hidden` para que só as respostas abertas entrem na leitura. |
+
+## b. A seção nos mundos
+
+A cor abaixo vale para a faixa final. Dúvidas e rodapé ficam sobre branco. No neutro, a frase dos três minutos pressupõe medição do questionário. Até lá, usar “Você começa respondendo a um questionário”.
+
+| Mundo | Fundo e texto | Peça 3D e movimento | Título | Texto de apoio |
+|---|---|---|---|---|
+| Neutro | Azul `#2340FF`, texto branco | Cinco cápsulas inteiras em órbita de 48 s | Comece pela avaliação. | O questionário inicial leva cerca de 3 minutos. |
+| Cabelo | Verde `#2DBE60`, tinta `#101114` | Capim com pente em forma de ponte. Uma onda atravessa o campo. | Quer conversar sobre queda de cabelo? | Conte no questionário quando você percebeu a mudança. |
+| Vida sexual | Coral `#FF4D6D`, tinta | Coração de vidro. O reflexo cresce e diminui devagar. | O que mudou na sua vida sexual? | Você pode começar contando o que gostaria de conversar com o médico. |
+| Sono e mente | Violeta escuro `#5035C6`, branco. Vidro `#7A5CFF` | Lua crescente. Uma nuvem passa à frente dela. | Como têm sido suas noites? | Conte como você dorme e como se sente durante o dia. |
+| Energia e hormônios | Âmbar `#FFB703`, tinta | Sol entre morros. Sobe uma vez e para. | Energia e hormônios · Em breve | A avaliação deste segmento ainda não está disponível. |
+| Peso | Turquesa `#12B5A6`, tinta | Fita em forma de estrada. A luz acompanha uma curva. | Peso · Em breve | Conheça os segmentos que já têm avaliação disponível. |
+
+1. **Dúvidas fixas.** Receita, remédio e cancelamento mantêm a mesma resposta nas duas linhas. A primeira continua aberta. A segunda preserva a liberdade de comprar na farmácia de preferência (`index.html`, 403–409).
+2. **Uma dúvida muda.** No neutro, “Como é a consulta?”. Nos disponíveis, “O que posso contar sobre meu cabelo?”, “Posso falar sobre uma mudança na libido?” ou “Posso contar que acordo durante a noite?”. A resposta dá um exemplo cotidiano e explica que haverá consulta online com médico. Em Energia e Peso, a terceira pergunta vira “Já posso começar por este segmento?”.
+3. **Botão e tempo.** Nos três disponíveis, usar “Começar avaliação” e, se confirmado, mostrar o tempo do questionário junto ao botão. Nos dois “Em breve”, usar “Ver segmentos disponíveis” e omitir o prazo.
+
+## c. Ele e Ela
+
+**Escolho D para o site todo.** A única diferença visual de linha seria a assinatura escrita **RedePill Ele** ou **RedePill Ela**, na mesma tipografia, com o mesmo peso e na mesma posição. Ela continua reconhecível sem depender de cor e dispensa duplicar os cinco renders.
+
+Nesta seção, a assinatura fica no rodapé, acima do nome registrado. Assim, uma pessoa que escolheu Cabelo encontra o mesmo campo verde nas duas linhas. Hoje a faixa inteira passa de azul a ameixa, embora as cápsulas sejam as mesmas (capturas 2 e 3; `pagina.css`, 662–669).
+
+## d. Interação
+
+1. **Ao entrar no neutro**, mostrar a composição já montada. No desktop, iniciar a órbita quando a faixa estiver visível. Parar fora da tela. Preservar a pausa geral e oferecer “Pausar animação” junto à arte. A volta de 48 s e a pausa por ponteiro já estão no código (`pagina.js`, 508–527 e 533).
+2. **Ao trocar de mundo**, manter a posição da página e o foco no seletor. Em 180 ms, as outras quatro cápsulas desaparecem e a escolhida ocupa o centro da área de arte. A assinatura de movimento acontece dentro do vidro. “Ver todos os mundos” recompõe as cinco e limpa a escolha.
+3. **Aos 390 px**, manter a ordem dúvidas → chamada → botão → arte → rodapé. No neutro, distribuir três cápsulas atrás e duas à frente, com silhuetas separadas e composição parada. No mundo escolhido, reservar 160 px de altura para a peça. A órbita móvel atual reserva 260 px (`pagina.css`, 800–802).
+4. **Com teclado e leitor de tela**, Tab percorre perguntas e ações visíveis. Enter ou Espaço abre cada pergunta e mantém o foco nela. A troca anuncia uma vez, por exemplo, “Cabelo selecionado”. As cápsulas decorativas ficam fora da sequência de foco e de leitura.
+5. **Com movimento reduzido ou pausa manual**, mostrar o quadro final imediatamente. A arte, a sanfona, a troca de tema e o acesso à avaliação continuam operáveis. Preservar a preferência já tratada em `pagina.css`, linhas 733–739.
+
+## e. Recursos novos a produzir
+
+1. **Cinco recortes transparentes de estúdio.** Partir dos quadros fechados da seção 2. Preservar o anel metálico, o contorno do vidro e a sombra. Exportar versões de 320 e 640 px para fundo colorido. Os quadros de origem e os clipes de 540 × 960 estão documentados em `COORDENACAO-3D.md`, “Arquitetura final entregue”.
+2. **Uma composição neutra para celular.** Montar os cinco recortes na proporção da faixa de 390 px. Manter lua, coração, capim, sol e fita identificáveis no tamanho final.
+3. **Cinco pequenos detalhes animáveis.** Isolar capim, reflexo, nuvem, sol e luz da estrada em camadas. Isso permite mover só o interior da peça e aproveitar a mesma imagem parada na pausa.
+
+## f. Riscos
+
+| Risco | Critério para aprovação |
+|---|---|
+| Regulação | Diretor técnico valida identificação, dúvidas e chamada. Prescrição fica condicionada à indicação médica. Energia e Peso permanecem “Em breve”. A arte mostra paisagens, sem embalagem, instrumento de aplicação, transformação corporal ou promessa de resultado. Base no briefing, § 5, e no compilado, §§ 5.3 e 7.3–7.6. |
+| Privacidade | Antes do consentimento, guardar a escolha apenas na memória da página. Usar `/ele` ou `/ela`. Excluir segmento, resposta e texto do botão de endereços, parâmetros de campanha, pixels e gravações de sessão. Conferir as requisições ao trocar de mundo e ao abrir a avaliação (`plano-final.md`, §§ 1 e 3). |
+| Desempenho | Carregar a arte perto da área visível, com espaço reservado. Evitar baixar os cinco vídeos da seção 2, estimados em cerca de 700 KB cada. Medir em 4G a meta do plano de até 2,5 s para o maior conteúdo visível e menos de 80 KB de JavaScript (`COORDENACAO-3D.md`, “Arquitetura final entregue”; `plano-final.md`, § 6). |
+| Acessibilidade | O branco sobre o violeta original `#7A5CFF` dá **4,37:1**, abaixo de 4,5:1 para texto comum. Sobre `#5035C6`, chega a **7,88:1**. Conferir também foco, botões e estados “Em breve”. Não verifiquei leitor de tela, teclado, tempo real em 4G nem duração do questionário. |
+
+## g. Sugestões para o sistema de temas
+
+1. **Separar cor do objeto e cor de leitura.** Para cada `data-mundo`, definir cor do vidro, fundo da faixa, texto e foco. O nome do mundo aparece por escrito. A identificação legal usa sempre o mesmo fundo e a mesma ordem.
+2. **Separar conhecer de escolher.** Passar o cursor, focar ou abrir uma cápsula na seção 2 só permite explorar. Apenas a ação explícita “Escolher Cabelo”, por exemplo, altera o mundo da página e preenche o objetivo do funil. O evento da seção 2 informa abertura e fechamento (`COORDENACAO-3D.md`, “Contrato de integração”).
+3. **Tratar disponibilidade como regra única.** O mesmo estado controla rótulo, terceira dúvida e destino do botão em todas as seções. Um mundo “Em breve” pode ser visto, mas só um disponível segue como objetivo da avaliação.
+4. **Preservar a escolha só pelo tempo necessário.** Ao trocar Ele/Ela, manter o mundo. Ao voltar ao neutro, limpar o objetivo. Na chegada por anúncio, abrir a linha e deixar a pessoa escolher o assunto na página. Só enviar o objetivo ao serviço de avaliação após consentimento.
+
+## h. Perguntas para o Helio
+
+1. Quais são o nome e o registro no CRM do estabelecimento e os dados profissionais confirmados do diretor técnico para a publicação?
+2. Qual trecho do percurso foi medido em três minutos, e em que ponto começa e termina essa medição?
+3. No mensal e no anual parcelado, quando o cancelamento encerra o acesso e quais cobranças ainda podem ocorrer?
