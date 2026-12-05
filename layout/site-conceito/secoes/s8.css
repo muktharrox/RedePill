@@ -74,6 +74,8 @@
   transform: translate(-50%, -115%) scale(calc(1 / var(--s)));
   transform-origin: 50% 100%;
 }
+/* Com mundo escolhido, o selo "Em breve" fica só na pílula da faixa (um selo por palco) */
+html:not([data-mundo="neutro"]) #s8 .s8-cap .selo-breve { display: none; }
 /* Leque do neutro (como no quadro): vida na frente, cabelo e sono ao lado, energia e peso atrás */
 #s8 .s8-cap[data-m="vida"]    { --z: 3; --dy: -6px; }
 #s8 .s8-cap[data-m="cabelo"]  { --z: 2; --dx: -20cqw; --dy: -42px; --s: 0.84; }
@@ -83,9 +85,22 @@
 /* "Um pouco apagadas": menos cor e menos luz, sem transparência (a cerâmica continua branca, não azulada) */
 #s8 .s8-cap[data-m="energia"] img, #s8 .s8-cap[data-m="peso"] img { filter: saturate(0.6) brightness(0.9); }
 
+/* Cápsula viva (só a escolhida): o quadro 9:16 do laço, com a cápsula do vídeo na altura do recorte e o pé no chão.
+   --vh: altura do quadro em alturas de cápsula; --vb: quanto do quadro fica abaixo do pé; --vx: ajuste lateral.
+   Medidas na cápsula de cada laço (720×1280). O recorte fica escondido enquanto a viva aparece. */
+#s8 .s8-viva { display: none; left: 50%; bottom: calc(-100% * var(--vb)); height: calc(100% * var(--vh)); aspect-ratio: 9 / 16; transform: translateX(calc(-50% + var(--vx))); transform-origin: 50% 100%; pointer-events: none; }
+#s8 .s8-viva img { height: 100%; width: 100%; }
+#s8 .s8-cap[data-m="cabelo"]  .s8-viva { --vh: 1.8879; --vb: 0.4336; --vx: 0.07%; }
+#s8 .s8-cap[data-m="vida"]    .s8-viva { --vh: 2.0881; --vb: 0.5383; --vx: 0.14%; }
+#s8 .s8-cap[data-m="sono"]    .s8-viva { --vh: 2.0813; --vb: 0.5268; --vx: 0.07%; }
+#s8 .s8-cap[data-m="energia"] .s8-viva { --vh: 2.0881; --vb: 0.5416; --vx: 0.14%; }
+#s8 .s8-cap[data-m="peso"]    .s8-viva { --vh: 2.0447; --vb: 0.4888; --vx: 0.21%; }
+#s8 .s8-cap.s8-vivo .s8-viva { display: block; }
+#s8 .s8-cap.s8-vivo > img { visibility: hidden; }
+
 /* Brilho claro atrás da cápsula escolhida */
 #s8 .s8-brilho {
-  position: absolute; left: 50%; top: 50%; width: min(440px, 100cqw); aspect-ratio: 1; z-index: 0;
+  position: absolute; left: 50%; top: 50%; width: min(540px, 100cqw); aspect-ratio: 1; z-index: 0;
   transform: translate(-50%, -50%) scale(0.9); opacity: 0; pointer-events: none;
   background: radial-gradient(closest-side, rgba(255, 255, 255, 0.34), rgba(255, 255, 255, 0.12) 55%, rgba(255, 255, 255, 0));
   transition: opacity 180ms var(--saida), transform 180ms var(--saida);
@@ -97,19 +112,31 @@ html[data-mundo="sono"] #s8 .s8-brilho {
 /* Com mundo escolhido: uma cápsula grande, no meio; as outras somem */
 html[data-mundo="cabelo"] #s8 .s8-cap,
 html[data-mundo="vida"] #s8 .s8-cap,
-html[data-mundo="sono"] #s8 .s8-cap {
+html[data-mundo="sono"] #s8 .s8-cap,
+html[data-mundo="energia"] #s8 .s8-cap,
+html[data-mundo="peso"] #s8 .s8-cap {
   opacity: 0; visibility: hidden; --s: 0.6;
   transition: transform 180ms var(--saida), opacity 180ms var(--saida), visibility 0s linear 180ms;
 }
 html[data-mundo="cabelo"] #s8 .s8-cap[data-m="cabelo"],
 html[data-mundo="vida"] #s8 .s8-cap[data-m="vida"],
-html[data-mundo="sono"] #s8 .s8-cap[data-m="sono"] {
-  opacity: 1; visibility: visible; --z: 4; --dx: 0px; --dy: -50px; --s: 0.76;
+html[data-mundo="sono"] #s8 .s8-cap[data-m="sono"],
+html[data-mundo="energia"] #s8 .s8-cap[data-m="energia"],
+html[data-mundo="peso"] #s8 .s8-cap[data-m="peso"] {
+  opacity: 1; visibility: visible; --z: 4; --dx: 0px; --dy: -22px; --s: 0.97; /* passe final: maior, como na imagem B aprovada */
   transition: transform 180ms var(--saida), opacity 180ms var(--saida), visibility 0s linear 0s;
 }
 html[data-mundo="cabelo"] #s8 .s8-brilho,
 html[data-mundo="vida"] #s8 .s8-brilho,
-html[data-mundo="sono"] #s8 .s8-brilho { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+html[data-mundo="sono"] #s8 .s8-brilho,
+html[data-mundo="energia"] #s8 .s8-brilho,
+html[data-mundo="peso"] #s8 .s8-brilho { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+/* Cápsula escolhida com cor plena: a de "Em breve" deixa de ser apagada */
+html:not([data-mundo="neutro"]) #s8 .s8-cap img { filter: none; }
+
+/* Preço: com mundo "Em breve", a linha de preço vira um aviso (vale para qualquer mundo marcado indisponível) */
+html:not([data-disponivel="nao"]) #s8 .s8-preco .s8-preco-breve { display: none; }
+html[data-disponivel="nao"] #s8 .s8-preco > span:not(.s8-preco-breve) { display: none; }
 
 /* ---------- Faixa 3 · Rodapé legal ---------- */
 #s8 .s8-rodape {
@@ -156,11 +183,15 @@ html.sem-movimento #s8 .s8-ic::after { transition: none !important; }
   #s8 .s8-cap[data-m="cabelo"], #s8 .s8-cap[data-m="sono"] { --dy: -22px; }
   #s8 .s8-cap[data-m="energia"], #s8 .s8-cap[data-m="peso"] { --dy: -44px; }
   #s8 .s8-cap .selo-breve { transform: translate(-50%, calc(-115% - 34px)) scale(calc(1 / var(--s))); }
+  /* Cápsula escolhida (sozinha, na frente): o selo encosta nela, sem o recuo do leque */
+  html:not([data-mundo="neutro"]) #s8 .s8-cap .selo-breve { transform: translate(-50%, -115%) scale(calc(1 / var(--s))); }
   #s8 .s8-cap[data-m="energia"] { --dx: -34cqw; }
   #s8 .s8-cap[data-m="peso"] { --dx: 34cqw; }
   html[data-mundo="cabelo"] #s8 .s8-cap[data-m="cabelo"],
   html[data-mundo="vida"] #s8 .s8-cap[data-m="vida"],
-  html[data-mundo="sono"] #s8 .s8-cap[data-m="sono"] { --dy: -18px; --s: 0.8; }
+  html[data-mundo="sono"] #s8 .s8-cap[data-m="sono"],
+  html[data-mundo="energia"] #s8 .s8-cap[data-m="energia"],
+  html[data-mundo="peso"] #s8 .s8-cap[data-m="peso"] { --dy: -18px; --s: 0.8; }
   #s8 .s8-brilho { width: 260px; }
   #s8 .s8-rodape { grid-template-columns: 1fr; padding: 28px 20px 32px; gap: 18px; }
   #s8 .s8-col + .s8-col { border-left: 0; padding-left: 0; border-top: 1px solid #DADDE3; padding-top: 18px; }

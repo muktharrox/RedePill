@@ -1,0 +1,9 @@
+1024x1024
+layout/site-conceito/revisao/secao-4/avaliacao-A.png
+Style: one single isolated 3D object render used as a website asset, photorealistic studio product-render quality, matching exactly the white ID badge with the metal clip on the right of the attached reference image (same thick glossy white material, same rounded corners, same metal clip), at the level of an award-winning digital design studio in 2026.
+OBJECT: ONE thick glossy white rounded-rectangle ID badge, landscape, about 1.55 to 1 in proportion, with a small polished metal clip with a slot standing on top centre. On the left part of the face, one rounded light grey square containing a plain flat grey head-and-shoulders silhouette (no face, no features). The rest of the face is BLANK white: no text, no lines, no band, no logo, no seal, no stamp.
+LOOK: soft white studio key light from the top left, gentle cool rim light along the edges, glossy sheen, the badge thickness visible as a bevelled edge at the bottom.
+VIEW: seen straight-on from the front, the face parallel to the camera, so text can be placed on the blank area later.
+COMPOSITION: centred, fully visible including the clip, the badge about 76 percent of the image width, empty margins on all sides, nothing cropped.
+BACKGROUND: fully transparent background (PNG with alpha channel). If transparency is impossible, use a perfectly flat solid colour of exact hex 101114 in the whole frame. A soft natural drop shadow is allowed.
+FORBIDDEN: no text, no letters, no numbers, no logos, no watermark, no seal, no lanyard, no other objects.

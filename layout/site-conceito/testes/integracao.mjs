@@ -9,25 +9,29 @@ const RGB = {
   cabelo: { mundo: "rgb(45, 190, 96)", clara: "rgb(155, 232, 180)" },
   vida: { mundo: "rgb(255, 77, 109)", clara: "rgb(255, 179, 192)" },
   sono: { mundo: "rgb(80, 53, 198)", clara: "rgb(196, 181, 255)" },
+  energia: { mundo: "rgb(255, 183, 3)", clara: "rgb(255, 231, 163)" },
+  peso: { mundo: "rgb(18, 181, 166)", clara: "rgb(168, 233, 226)" },
 };
-const CODIGO = { neutro: "m0", cabelo: "m1", vida: "m2", sono: "m3" };
-const Q7 = { neutro: "0", cabelo: "1", vida: "2", sono: "3" };
+const CODIGO = { neutro: "m0", cabelo: "m1", vida: "m2", sono: "m3", energia: "m4", peso: "m5" };
+const Q7 = { neutro: "0", cabelo: "1", vida: "2", sono: "3", energia: "4", peso: "5" };
 export const PROIBIDOS = ["Cancele em 1 clique", "1 clique", "Leva 3 minutos", "3 minutos", "todo mês", "Fale com um médico", "Sem pique", "É o seu corpo mudando"];
 
-// Um sinal do mundo em cada seção (a 5 não muda; a 6 e a 7 só trocam a cápsula)
+// Um sinal do mundo em cada seção (a 5 não muda; a 6 e a 7 só trocam a cápsula; nos "Em breve" a 6 ganha o aviso)
 const SINAIS = `(() => {
   const cs = (s, p = 'backgroundColor') => { const e = document.querySelector(s); return e ? getComputedStyle(e)[p] : null; };
   // Texto do palco sem as peças que dizem o mundo ou a linha por desenho: pílula, "escolhida" da porta e a linha
   // "Você escolheu" da 6. Sem caixa: a caixa alta dos títulos depende de Ele/Ela, não do mundo.
   const txt = (s) => { const e = document.querySelector(s); if (!e) return ''; let t = e.innerText;
-    e.querySelectorAll('.pilula-mundo, .s5-escolhida, .s6-neutro, .s6-escolha').forEach((x) => { if (x.innerText) t = t.replace(x.innerText, ''); });
+    e.querySelectorAll('.pilula-mundo, .s5-escolhida, .s6-neutro, .s6-escolha, .s6-breve, [data-cta="avaliar"]').forEach((x) => { if (x.innerText) t = t.replace(x.innerText, ''); });
     return t.replace(/\\s+/g, ' ').trim().toLowerCase(); };
   return {
     mundo: document.documentElement.dataset.mundo,
+    disp: document.documentElement.dataset.disponivel,
+    ctas: [...new Set([...document.querySelectorAll('[data-cta="avaliar"]')].filter((b) => !b.closest('#s5')).map((b) => b.textContent.replace(/\\s+/g, ' ').trim()))].sort().join(' | '),
     s1: { fundo: cs('#s1 .palco'), marcado: document.querySelector('#s1 [data-s1-atalho][aria-pressed="true"]')?.dataset.s1Atalho || '' },
     s2: { marcado: document.querySelector('#s2 .painel[aria-pressed="true"]')?.dataset.mundoId || '' },
     s3: { fundo: cs('#s3 .palco') },
-    s4: { rotulo: (document.querySelector('#s4 [data-s4-mundo]')?.textContent || '').trim(), fundo: cs('#s4 .palco') },
+    s4: { rotulo: (document.querySelector('#s4 [data-s4-mundo]:not([hidden]) [data-s4-mundo-nome]')?.textContent || '').trim(), fundo: cs('#s4 .palco') },
     s5: { fundo: cs('#s5 .palco'), texto: txt('#s5 .palco') },
     s6: { cap: document.querySelector('#s6 [data-s6-capsula]')?.getAttribute('src') || '', fundo: cs('#s6 .palco'), texto: txt('#s6 .palco') },
     s7: { q: getComputedStyle(document.querySelector('#s7 .s7-cap')).getPropertyValue('--s7-q').trim(), fundo: cs('#s7 .palco'), titulo: txt('#s7 .s7-titulo') },
@@ -39,6 +43,9 @@ function confere(m, s, base) {
   const f = [];
   const c = RGB[m];
   if (s.mundo !== m) f.push(`data-mundo ${s.mundo}`);
+  const breve = m === "energia" || m === "peso"; // só no teste: a ficha diz disponivel === false para estes dois
+  if (s.disp !== (breve ? "nao" : "sim")) f.push(`data-disponivel ${s.disp}`);
+  if (breve ? s.ctas !== "Ver cuidados disponíveis" : s.ctas !== base.ctas) f.push(`botões "${s.ctas}"`);
   if (s.s1.fundo !== c.mundo) f.push(`s1 fundo ${s.s1.fundo}`);
   if (s.s1.marcado !== (m === "neutro" ? "" : m)) f.push(`s1 atalho ${s.s1.marcado || "nenhum"}`);
   if (s.s2.marcado !== (m === "neutro" ? "" : m)) f.push(`s2 painel ${s.s2.marcado || "nenhum"}`);
@@ -109,22 +116,31 @@ export default async function integracao(t) {
     await js(`document.querySelector('.troca-item[data-troca="neutro"]').click()`);
   }, "#s8 .pilula-mundo");
 
-  /* 2. "Em breve" não muda nada em lugar nenhum */
+  /* 2. "Em breve" (Energia e Peso) tematiza como os outros: as 7 seções mudam, a 5 não; data-disponivel="nao" e
+        os botões data-cta="avaliar" dizem "Ver cuidados disponíveis"; de volta a um mundo aberto, voltam ao normal */
+  const fichaBreve = await js(`Object.values(RP.MUNDOS).filter((m) => m.disponivel === false).map((m) => m.id).sort().join()`);
+  ok("int 2. a ficha marca Energia e Peso como Em breve", fichaBreve === "energia,peso", fichaBreve);
+  await t.mostrar('#s1 [data-s1-atalho="energia"]');
+  await escolherPor("atalho do Topo", "energia", async () => {
+    const c = await js(`(() => { const r = document.querySelector('#s1 [data-s1-atalho="energia"]').getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; })()`);
+    await t.clique(c.x, c.y);
+  }, '#s1 [data-s1-atalho="energia"]');
+  await t.mostrar('#s2 .painel[data-mundo-id="peso"]');
+  await escolherPor("painel de Tratamentos", "peso", async () => {
+    const c = await js(`(() => { const r = document.querySelector('#s2 .painel[data-mundo-id="peso"]').getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; })()`);
+    await t.clique(c.x, c.y);
+  }, '#s2 .painel[data-mundo-id="peso"]');
+  for (const [nome, sel, mundo] of [["pílula do cabeçalho", ".cab-mundo", "energia"], ["pílula da seção 8", "#s8 .pilula-mundo", "peso"]]) {
+    if (sel !== ".cab-mundo") await t.mostrar(sel);
+    await escolherPor(nome, mundo, async () => {
+      await js(`document.querySelector(${JSON.stringify(sel)}).click()`); await espera(250);
+      await js(`document.querySelector('.troca-item[data-troca="${mundo}"]').click()`);
+    }, sel);
+  }
   await js(`RP.escolherMundo('cabelo', 'teste')`); await espera(700);
-  const antesBreve = JSON.stringify(await sinais());
-  await t.mostrar('#s2 .painel[data-breve="energia"]');
-  await js(`document.querySelector('#s2 .painel[data-breve="energia"]').click()`); await espera(300);
-  await js(`document.querySelector('#s2 .painel[data-breve="peso"]').click()`); await espera(300);
-  await js(`document.querySelector('.cab-mundo').click()`); await espera(250);
-  await js(`document.querySelector('.troca-item[data-troca-breve="energia"]').click(); document.querySelector('.troca-item[data-troca-breve="peso"]').click()`); await espera(200);
-  await js(`RP.fecharTroca(false)`);
-  const recusa = await js(`[RP.escolherMundo('energia'), RP.escolherMundo('peso')]`);
-  await js(`document.querySelector('#s1 .s1-breve a, #s1 .s1-breve').click()`); await espera(900);
-  const depoisBreve = await sinais();
-  const noS2 = await js(`(() => { const r = document.getElementById('s2').getBoundingClientRect(); return r.top < innerHeight && r.bottom > 0; })()`);
-  ok("int 2. Em breve (painéis, lista e linha do Topo) não muda nada em lugar nenhum", JSON.stringify(depoisBreve) === antesBreve && recusa.every((x) => x === false),
-    `mundo ${depoisBreve.mundo}; sinais iguais: ${JSON.stringify(depoisBreve) === antesBreve}; RP recusa: ${recusa}`);
-  ok("int 2b. a linha Em breve do Topo leva até a seção 2", noS2, `seção 2 na tela: ${noS2}`);
+  const volta = await sinais();
+  ok("int 2b. de Peso para Cabelo: data-disponivel volta a sim e os botões voltam ao texto original", confere("cabelo", volta, base).length === 0 && !/Ver cuidados/.test(volta.ctas),
+    `${confere("cabelo", volta, base).join("; ") || "ok"}; botões "${volta.ctas}"`);
   const precos = await js(`(() => { const a = document.querySelector('#s1 .s1-precos'); return a.tagName + ' ' + a.getAttribute('href'); })()`);
   ok("int 2c. Ver preços do Topo leva até a seção 6", precos === "A #s6", precos);
 
@@ -187,12 +203,12 @@ export default async function integracao(t) {
   /* 7. 390 px sem rolagem horizontal na página inteira */
   await t.tela(390, 844); await t.recarregar(); await t.percorrer();
   const largos = [];
-  for (const m of ["cabelo", "vida", "sono", "neutro"]) {
+  for (const m of ["cabelo", "vida", "sono", "energia", "peso", "neutro"]) {
     await js(`RP.escolherMundo('${m}', 'teste')`); await espera(500);
     const l = await t.larguraOk();
     if (!l.ok) largos.push(`${m}: ${l.txt}`);
   }
-  ok("int 7. 390 px sem rolagem horizontal na página inteira, nos 4 estados", largos.length === 0, largos.join("; ") || "ok nos 4");
+  ok("int 7. 390 px sem rolagem horizontal na página inteira, nos 6 estados", largos.length === 0, largos.join("; ") || "ok nos 6");
   await t.tela(1440, 900);
 
   /* 8. Textos proibidos (contrato, item 6) fora do HTML final */

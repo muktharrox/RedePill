@@ -1,16 +1,19 @@
 <!-- SEÇÃO 1 · TOPO · dono: agente da seção 1. Montado por montar.py. -->
 <section class="prancha" id="s1" data-secao="1"
   data-funcao="Primeira tela. Abre neutra, em azul. Escolher um cuidado pinta o site inteiro."
-  data-instrucao="Toque em Cabelo, Vida sexual ou Sono e mente. Toque de novo para voltar ao azul.">
+  data-instrucao="Toque em um dos 5 cuidados. Toque de novo para voltar ao azul.">
 
   <div class="prancha-notas">
     <div class="nota-bloco" data-notas="mudou">
       <h3>O que mudou</h3>
       <ul>
         <li>Abre neutra, em azul, sem nenhum atalho marcado.</li>
-        <li>Só 3 atalhos. Energia e Peso viraram a linha "Em breve".</li>
+        <li>5 atalhos. Energia e hormônios e Peso levam o selo "Em breve" e também pintam o site.</li>
+        <li>Em Energia e Peso, o selo "Em breve" fica só na pílula da barra (no site corrido, na do cabeçalho) e o botão vira "Ver cuidados disponíveis".</li>
         <li>Escolher um atalho troca a cor, o título e a cápsula do site inteiro.</li>
         <li>A cápsula do mundo ficou grande, inclinada e sem disco.</li>
+        <li>No computador, com movimento ligado, a cápsula do mundo ganha vida: um laço de 4 s do Google Flow (capim balança, coração pulsa, nuvens e lua, sol sobe, luz na estrada). Só o laço do mundo escolhido é pedido, depois da escolha. A imagem parada é o primeiro quadro do laço, então a troca não aparece.</li>
+        <li>Uma máscara recortada do próprio laço mostra só a cápsula e a sombra: o fundo do vídeo (um pouco diferente da cor do mundo) não aparece.</li>
         <li>Saiu a promessa de frequência mensal (trava do contrato). Título novo: "Cuidado médico online para o que mudou em você".</li>
         <li>Voltaram "Ver preços" e "Entrar". O preço da avaliação fica ao lado do botão.</li>
         <li>Em Vida sexual, o título é uma pergunta neutra. O nome fica só na pílula.</li>
@@ -22,7 +25,8 @@
         <li>Celular de verdade. Só testei a tela de 390 px no navegador.</li>
         <li>Leitor de tela de verdade.</li>
         <li>Se a avaliação de R$ 79 inclui retorno. Por isso a frequência mensal saiu.</li>
-        <li>As 3 cápsulas grandes são imagens novas, feitas pelo Neon. Falta o seu olhar.</li>
+        <li>O laço em Safari e em celular de verdade (no celular ele nem é pedido: fica a imagem parada).</li>
+        <li>Os textos de Energia e de Peso ainda vão ao médico e à advogada.</li>
       </ul>
     </div>
   </div>
@@ -41,7 +45,7 @@
       </div>
     </div>
 
-    <p class="s1-rotulo">Consulta online com médico</p>
+    <p class="s1-rotulo"><span>Consulta online com médico</span></p>
     <h4 class="s1-titulo tit tit-caixa" data-s1-titulo>Cuidado médico online para o que mudou em você</h4>
     <p class="s1-apoio" data-s1-apoio>Avaliação online e receita digital quando o médico indicar.</p>
 
@@ -52,9 +56,11 @@
         <div class="s1-cartao s1-c3"><img src="midia/cap-sono-fechado.jpg" width="540" height="960" alt="" decoding="async"></div>
       </div>
       <div class="s1-grande" data-s1-grande>
-        <div class="s1-cap" data-s1-cap="cabelo"><img src="midia/s1-m1-capsula.jpg" width="896" height="1200" alt="" loading="lazy" decoding="async"><span class="s1-gesto"></span></div>
-        <div class="s1-cap" data-s1-cap="vida"><img src="midia/s1-m2-capsula.jpg" width="896" height="1200" alt="" loading="lazy" decoding="async"><span class="s1-gesto"></span></div>
-        <div class="s1-cap" data-s1-cap="sono"><img src="midia/s1-m3-capsula.jpg" width="896" height="1200" alt="" loading="lazy" decoding="async"><span class="s1-gesto"></span></div>
+        <div class="s1-cap" data-s1-cap="cabelo"><span class="viva" data-viva="m1"><img src="midia/flow/laco-m1.jpg" width="720" height="1280" alt="" loading="lazy" decoding="async"></span><span class="s1-gesto"></span></div>
+        <div class="s1-cap" data-s1-cap="vida"><span class="viva" data-viva="m2"><img src="midia/flow/laco-m2.jpg" width="720" height="1280" alt="" loading="lazy" decoding="async"></span><span class="s1-gesto"></span></div>
+        <div class="s1-cap" data-s1-cap="sono"><span class="viva" data-viva="m3"><img src="midia/flow/laco-m3.jpg" width="720" height="1280" alt="" loading="lazy" decoding="async"></span><span class="s1-gesto"></span></div>
+        <div class="s1-cap" data-s1-cap="energia"><span class="viva" data-viva="m4"><img src="midia/flow/laco-m4.jpg" width="720" height="1280" alt="" loading="lazy" decoding="async"></span><span class="s1-gesto"></span></div>
+        <div class="s1-cap" data-s1-cap="peso"><span class="viva" data-viva="m5"><img src="midia/flow/laco-m5.jpg" width="720" height="1280" alt="" loading="lazy" decoding="async"></span><span class="s1-gesto"></span></div>
       </div>
     </div>
 
@@ -63,11 +69,12 @@
       <button type="button" class="s1-atalho" data-s1-atalho="cabelo" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-m1"/></svg>Cabelo</button>
       <button type="button" class="s1-atalho" data-s1-atalho="vida" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-m2"/></svg>Vida sexual</button>
       <button type="button" class="s1-atalho" data-s1-atalho="sono" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-m3"/></svg>Sono e mente</button>
+      <button type="button" class="s1-atalho" data-s1-atalho="energia" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-m4"/></svg>Energia e hormônios<span class="s1-atalho-breve"><span class="sr">, </span><span class="s1-ab-txt">Em breve</span></span></button>
+      <button type="button" class="s1-atalho" data-s1-atalho="peso" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-m5"/></svg>Peso<span class="s1-atalho-breve"><span class="sr">, </span><span class="s1-ab-txt">Em breve</span></span></button>
     </div>
-    <p class="s1-breve"><a class="s1-breve-link" href="#s2">Em breve: Energia e hormônios · Peso</a></p>
 
     <div class="s1-acoes">
-      <button type="button" class="btn btn-mundo s1-comecar" data-exemplo>Começar avaliação</button>
+      <button type="button" class="btn btn-mundo s1-comecar" data-cta="avaliar" data-exemplo>Começar avaliação</button>
       <a class="s1-precos" href="#s6">Ver preços · Avaliação R$ 79</a>
     </div>
     <p class="s1-crise" data-s1-crise hidden>Em crise? Ligue 188 (CVV) ou 192.</p>

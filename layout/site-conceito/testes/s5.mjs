@@ -1,5 +1,5 @@
 // Testes da seção 5 · Ele e Ela (a porta do site). Dono: agente da seção 5.
-// Grupos do contrato (item 8): 1 carga, 2 interação, 3 mundos, 4 linha e marca, 5 pausa.
+// Grupos do contrato (item 8): 1 carga, 2 interação, 3 mundos, 4 Ele e Ela, 5 pausa.
 // Mais: a porta não muda de cor com o mundo; cada cartão mantém a sua letra nas duas linhas.
 export default async function s5(t) {
   const { js, espera, ok } = t;
@@ -116,37 +116,32 @@ export default async function s5(t) {
   ok("s5. RP.escolherMundo (cabelo, vida, sono, neutro): a porta não muda de cor, sempre névoa com texto tinta",
     difs.length === 0 && b0.palco === "rgb(242, 244, 247)" && b0.cor === "rgb(16, 17, 20)", `mudou em: ${difs.join(", ") || "nenhum"}; palco ${b0.palco}`);
 
-  // ---------- 4. Linha e marca ----------
+  // ---------- 4. Ele e Ela (Letra, decidido em 29/11/2026) ----------
   const res = {};
-  for (const marca of ["letra", "tinta"]) for (const linha of ["ele", "ela"]) {
-    await t.estado({ linha, marca });
-    res[`${marca}-${linha}`] = await js(`__s5()`);
+  for (const linha of ["ele", "ela"]) {
+    await t.estado({ linha });
+    res[linha] = await js(`__s5()`);
   }
-  const letraOk = ["letra-ele", "letra-ela"].every((k) => {
+  const letraOk = ["ele", "ela"].every((k) => {
     const r = res[k];
     return r.ele.larg === "75%" && r.ele.peso === "800" && r.ele.caixa === "uppercase" && r.ela.larg === "105%" && r.ela.peso === "700" && r.ela.caixa === "none";
   });
-  ok("s5. modo letra: cada cartão mantém a sua letra nas duas linhas (Ele 75/800 caixa alta, Ela 105/700)", letraOk,
-    ["letra-ele", "letra-ela"].map((k) => `${k}: ${res[k].ele.larg}/${res[k].ele.peso}/${res[k].ele.caixa} · ${res[k].ela.larg}/${res[k].ela.peso}/${res[k].ela.caixa}`).join(" ; "));
-  const lt = res["letra-ele"];
-  ok("s5. modo letra: os dois cartões têm a mesma cor (fundo, botão e título)",
-    lt.ele.fundo === lt.ela.fundo && lt.ele.bFundo === lt.ela.bFundo && lt.ele.tCor === lt.ela.tCor && lt.ele.bCor === lt.ela.bCor, `${lt.ele.fundo}/${lt.ele.bFundo} vs ${lt.ela.fundo}/${lt.ela.bFundo}`);
-  const tintaOk = ["tinta-ele", "tinta-ela"].every((k) => {
-    const r = res[k];
-    return r.ele.larg === "100%" && r.ela.larg === "100%" && r.ele.peso === "800" && r.ela.peso === "800" && r.ele.caixa === "none" && r.ela.caixa === "none" &&
-      r.ele.fundo === "rgb(242, 244, 247)" && r.ele.bFundo === "rgb(16, 17, 20)" && r.ele.bCor === "rgb(200, 240, 49)" &&
-      r.ela.fundo === "rgb(255, 244, 232)" && r.ela.bFundo === "rgb(75, 29, 107)" && /rgb\(255, 138, 61\)/.test(r.ela.sombra);
+  ok("s5. cada cartão mantém a sua letra nas duas linhas (Ele 75/800 caixa alta, Ela 105/700)", letraOk,
+    ["ele", "ela"].map((k) => `${k}: ${res[k].ele.larg}/${res[k].ele.peso}/${res[k].ele.caixa} · ${res[k].ela.larg}/${res[k].ela.peso}/${res[k].ela.caixa}`).join(" ; "));
+  const iguaisOk = ["ele", "ela"].every((k) => {
+    const lt = res[k];
+    return lt.ele.fundo === lt.ela.fundo && lt.ele.bFundo === lt.ela.bFundo && lt.ele.tCor === lt.ela.tCor && lt.ele.bCor === lt.ela.bCor;
   });
-  ok("s5. modo tinta: Ele névoa, botão tinta e lima; Ela creme, botão ameixa e contorno tangerina; títulos na mesma letra (100/800)", tintaOk,
-    `ele ${res["tinta-ele"].ele.fundo} ${res["tinta-ele"].ele.bFundo} ${res["tinta-ele"].ele.bCor}; ela ${res["tinta-ele"].ela.fundo} ${res["tinta-ele"].ela.bFundo}`);
+  ok("s5. os dois cartões têm a mesma cor (fundo, botão e título) nas duas linhas", iguaisOk,
+    `${res.ele.ele.fundo}/${res.ele.ele.bFundo} vs ${res.ele.ela.fundo}/${res.ele.ela.bFundo}`);
   const contr = Object.entries(res).flatMap(([k, r]) => ["ele", "ela"].map((l) => ({ k: `${k}/${l}`, tit: r[l].cTit, btn: r[l].cBtn, apoio: r[l].cApoio })));
   const fracos = contr.filter((c) => c.tit < 4.5 || c.btn < 4.5 || c.apoio < 4.5);
-  ok("s5. contraste do título, do apoio e do botão de 4,5 ou mais nas duas linhas e nos dois modos", fracos.length === 0,
+  ok("s5. contraste do título, do apoio e do botão de 4,5 ou mais nas duas linhas", fracos.length === 0,
     fracos.length ? JSON.stringify(fracos) : `menor: ${Math.min(...contr.flatMap((c) => [c.tit, c.btn, c.apoio])).toFixed(2)}`);
-  // Tinta com mundo: continua sem cor de mundo
-  await t.estado({ mundo: "sono", marca: "tinta" });
+  // Com mundo: continua sem cor de mundo
+  await t.estado({ mundo: "sono" });
   const tm = await js(`__s5()`);
-  ok("s5. modo tinta com mundo Sono: a porta continua névoa e os cartões não mudam", JSON.stringify(tm) === JSON.stringify(res["tinta-ela"]) || JSON.stringify(tm) === JSON.stringify(res["tinta-ele"]), tm.palco);
+  ok("s5. com mundo Sono (linha Ela): a porta continua névoa e os cartões não mudam", JSON.stringify(tm) === JSON.stringify(res.ela), tm.palco);
 
   // ---------- 5. Pausar movimento ----------
   await t.reiniciar(); await js(PREP);
@@ -166,8 +161,7 @@ export default async function s5(t) {
   await t.reiniciar();
   await t.capturar(5, { largura: 1440, linha: "ele", mundo: "neutro" });
   await t.capturar(5, { largura: 1440, linha: "ela", mundo: "sono" });
-  await t.capturar(5, { largura: 1440, linha: "ele", mundo: "neutro", marca: "tinta" });
-  await t.capturar(5, { largura: 390, linha: "ele", mundo: "neutro", marca: "letra" });
-  await t.capturar(5, { largura: 390, linha: "ela", mundo: "neutro", marca: "tinta" });
+  await t.capturar(5, { largura: 390, linha: "ele", mundo: "neutro" });
+  await t.capturar(5, { largura: 390, linha: "ela", mundo: "neutro" });
   await t.tela(1440, 900);
 }

@@ -30,6 +30,12 @@ Ele e Ela: a diferença é só a letra dos títulos (`.tit`, `.tit-caixa`), deci
 - Botão com `data-linha-btn="ele"` ou `"ela"`: troca a linha. Com `data-exemplo`: mostra o aviso de botão de exemplo.
 - Ícones: `<svg class="ic"><use href="#i-m1"/></svg>` (m0 todos, m1 cabelo, m2 vida, m3 sono, m4 energia, m5 peso).
 - Tokens e classes: `--mundo*`, `--linha-*`, `.tit`, `.tit-caixa`, `.papel-*`, `.btn .btn-mundo`, `.btn .btn-linha`, `.selo-breve`.
+
+## Mundos "Em breve" (Energia e hormônios, Peso). Regra em `revisao/MUNDOS-ENERGIA-PESO.md`
+- `data-cta="avaliar"` no botão principal: com mundo "Em breve", a moldura troca o texto para "Ver cuidados disponíveis" e o clique abre a lista de troca (sem aviso de exemplo, sem seguir link). Ícone fica; para escolher o texto trocado, use `<span data-cta-texto>`.
+- `RP.disponivel()`: `true` no neutro e nos mundos abertos, `false` nos "Em breve". Nunca teste `energia` ou `peso` pelo nome.
+- `html[data-disponivel="sim" | "nao"]`: use no CSS para mostrar o `.selo-breve` e o aviso da seção.
+- `RP.atualizarCta(raiz)`: chame depois de desenhar botões novos (botões inseridos no DOM já são ajustados sozinhos; chamar de novo não faz mal).
 - O bloco `LEGADO` de `pagina.css` (`--marca`, `--acento`, `.btn-acento`, `.cracha`...) vai sumir. Se precisar de algo dele, copie para o seu `sN.css`.
 
 ## Testes e capturas

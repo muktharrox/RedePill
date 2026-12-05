@@ -191,3 +191,9 @@ Tire capturas da sua seção em `logs/ver/` (`palco-N-1440-<linha>-<mundo>.png` 
 - Não abra arquivos de credencial em `~/.codex` ou `~/.gemini`.
 - Texto da página em português do Brasil, frases curtas, sem jargão.
 - Ao terminar, diga o que foi feito, o que ficou diferente da proposta e o que não foi verificado. Se um teste falha, diga que falha.
+
+## Nota da fundação (29/11/2026): os 5 mundos tematizam
+- `RP.escolherMundo` aceita `energia` (código `m4`) e `peso` (`m5`), com tokens em `pagina.css`. Regra e textos em [MUNDOS-ENERGIA-PESO.md](MUNDOS-ENERGIA-PESO.md), que vale sobre este contrato nesses dois mundos.
+- Os dois ficam "Em breve" (`RP.MUNDOS[id].disponivel === false`): o `<html>` ganha `data-disponivel="nao"` e `RP.disponivel()` devolve `false`.
+- Botão principal com `data-cta="avaliar"`: a moldura troca o texto para "Ver cuidados disponíveis" e abre a lista de troca; `RP.atualizarCta(raiz)` para conteúdo desenhado depois.
+- A lista de troca mostra os 5 mundos (os dois últimos com selo) e "Ver todos"; a pílula mostra o selo pequeno. Testes da fundação: `node testar-pagina.mjs --base` (porta 9359).

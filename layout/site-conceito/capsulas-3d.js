@@ -4,17 +4,22 @@
  *
  * Revisto em 29/11/2026 (Claude). Contrato em COORDENACAO-3D.md:
  * - Na carga, só imagens (.tampa fechada e .base aberta, já no HTML). Nenhum vídeo.
- * - Vídeo só nos 3 cuidados disponíveis (data-mundo-id), só no computador (cursor fino, 901 px ou mais),
- *   com movimento ligado e sem economia de dados, quando a seção chega perto da tela.
+ * - Vídeo nos 5 painéis (data-mundo-id), só no computador (cursor fino, 901 px ou mais),
+ *   com movimento ligado e sem economia de dados. Cada vídeo só é pedido quando o SEU painel recebe
+ *   o cursor, o foco ou a escolha (e a seção está perto da tela). Até ficar pronto, ficam as imagens.
+ * - Vídeos 720×1280, 24 qps, quadro-chave a cada 2 quadros (voltar continua suave). 29/11/2026.
  * - Aberta = espiar (cursor ou foco de teclado visível) ou escolhida (aria-pressed="true", posto por secoes/s2.js).
- *   "Em breve" (data-breve) nunca abre.
+ *   Os "Em breve" abrem e se escolhem como os outros (atualizado em 29/11/2026).
  * - Sem arraste. Inclinação leve ao cursor.
  */
 (() => {
   "use strict";
 
-  // Arquivos com código neutro (m1 cabelo, m2 vida, m3 sono): o endereço não diz o cuidado
-  const VIDEOS = { cabelo: "midia/s2-m1-abre.mp4", vida: "midia/s2-m2-abre.mp4", sono: "midia/s2-m3-abre.mp4" };
+  // Arquivos com código neutro (m1 cabelo ... m5 peso): o endereço não diz o cuidado
+  const VIDEOS = {
+    cabelo: "midia/s2-m1-abre.mp4", vida: "midia/s2-m2-abre.mp4", sono: "midia/s2-m3-abre.mp4",
+    energia: "midia/s2-m4-abre.mp4", peso: "midia/s2-m5-abre.mp4",
+  };
   const T_ABRE = 1.1;   // segundos para abrir
   const T_FECHA = 0.8;  // segundos para fechar
 
@@ -39,7 +44,7 @@
     let ultimoT = 0;
 
     for (const painel of palco.querySelectorAll(".painel[data-painel]")) {
-      const key = painel.dataset.mundoId || painel.dataset.breve;
+      const key = painel.dataset.mundoId;
       const cap = painel.querySelector(".cap");
       if (!key || !cap) continue;
       painel.dataset.mundo3d = key;
@@ -47,10 +52,9 @@
         key, painel, cap, video: null, pronto: false, duracao: 1.35,
         progresso: 0, alvo: 0, hovered: false, focused: false, forcado: false, ultimoTempo: -1,
         escolhido: painel.getAttribute("aria-pressed") === "true",
-        disponivel: Boolean(painel.dataset.mundoId),
       };
+      st.quer = st.escolhido; // o vídeo deste painel já pode ser pedido
       itens.push(st);
-      if (!st.disponivel) continue;
 
       new MutationObserver(() => {
         const e = painel.getAttribute("aria-pressed") === "true";
@@ -93,6 +97,8 @@
 
     function atualizar(st) {
       st.alvo = st.hovered || st.focused || st.escolhido || st.forcado ? 1 : 0;
+      if (st.alvo) st.quer = true;
+      if (st.quer && !st.video) carregarVideos();
       if (!st.pronto || semMov()) {
         st.progresso = st.alvo;
         marcarAberta(st, st.alvo === 1);
@@ -102,13 +108,24 @@
       }
     }
 
+    const tempoDe = (st, p) => {
+      const suave = p <= 0 ? 0 : p >= 1 ? 1 : p < 0.5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2;
+      return suave * Math.max(0.05, st.duracao - 0.04);
+    };
     function aplicarFrame(st, p, forcar = false) {
       if (!st.pronto) return;
-      const suave = p <= 0 ? 0 : p >= 1 ? 1 : p < 0.5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2;
-      const t = suave * Math.max(0.05, st.duracao - 0.04);
+      const t = tempoDe(st, p);
       if (!forcar && Math.abs(t - st.ultimoTempo) < 0.01) return;
       if (st.video.seeking && !forcar) return;
       try { st.video.currentTime = t; st.ultimoTempo = t; } catch (e) {}
+    }
+    // Vídeo que não deixa buscar o quadro (servidor sem Range, por exemplo): volta às imagens, que abrem e fecham certo
+    function largarVideo(st) {
+      if (st.video) st.video.remove();
+      st.video = null; st.pronto = false;
+      st.painel.classList.remove("tem-video");
+      st.progresso = st.alvo;
+      marcarAberta(st, st.alvo === 1);
     }
 
     function passo(agora) {
@@ -128,6 +145,9 @@
         } else if (st.progresso !== st.alvo) {
           st.progresso = st.alvo;
           aplicarFrame(st, st.progresso, true);
+        } else if (!st.video.seeking && Math.abs(st.ultimoTempo - tempoDe(st, st.alvo)) > 0.01) {
+          // O último quadro pode ter sido pulado enquanto o vídeo ainda buscava o anterior: garante o quadro final
+          aplicarFrame(st, st.alvo, true);
         }
         marcarAberta(st, st.progresso >= 0.5);
       }
@@ -138,11 +158,11 @@
       if (!rafId && emTela && !semMov()) { ultimoT = 0; rafId = requestAnimationFrame(passo); }
     }
 
-    // Vídeo: criado só quando pode e quando a seção está perto
+    // Vídeo: criado só quando pode, com a seção perto, e só para o painel que já recebeu cursor, foco ou escolha
     function carregarVideos() {
       if (!perto || !podeVideo()) return;
       for (const st of itens) {
-        if (!st.disponivel || st.video || !VIDEOS[st.key]) continue;
+        if (st.video || !st.quer || !VIDEOS[st.key]) continue;
         const v = document.createElement("video");
         v.className = "cap-3d-video";
         v.muted = true;
@@ -163,14 +183,30 @@
             st.pronto = true;
             st.progresso = st.alvo;
             aplicarFrame(st, st.progresso, true);
-            v.addEventListener("seeked", () => st.painel.classList.add("tem-video"), { once: true });
+            // Só cobre as imagens se a busca de quadro funciona; senão a cápsula ficaria presa fechada
+            v.addEventListener("seeked", () => {
+              if (st.video !== v) return;
+              if (Math.abs(v.currentTime - st.ultimoTempo) > 0.08) { largarVideo(st); return; }
+              st.painel.classList.add("tem-video");
+            }, { once: true });
           }
         };
         v.addEventListener("loadeddata", pronto);
-        v.addEventListener("error", () => { st.video = null; st.pronto = false; v.remove(); });
-        v.src = VIDEOS[st.key];
+        v.addEventListener("seeked", () => {
+          // Busca recusada depois de pronto: larga o vídeo e mostra as imagens
+          if (st.video === v && st.pronto && Math.abs(v.currentTime - st.ultimoTempo) > 0.08 && !v.seeking) largarVideo(st);
+        });
+        v.addEventListener("error", () => { if (st.video === v) largarVideo(st); else v.remove(); });
         st.cap.append(v);
         pedidos++;
+        // Carrega o arquivo inteiro na memória (blob) quando dá: assim a busca de quadro funciona mesmo em servidor
+        // sem pedidos parciais (Range). Em file:// o fetch falha e o vídeo usa o endereço direto, que já busca certo.
+        const src = VIDEOS[st.key];
+        let usar = Promise.resolve(src);
+        if (/^https?:$/.test(location.protocol) && window.fetch && window.URL && URL.createObjectURL) {
+          usar = fetch(src).then((r) => (r.ok ? r.blob() : Promise.reject(r.status))).then((b) => URL.createObjectURL(b)).catch(() => src);
+        }
+        usar.then((u) => { if (st.video === v) v.src = u; });
       }
     }
 
@@ -206,11 +242,11 @@
     raiz.classList.add("tem-3d");
 
     // API pública (COORDENACAO-3D.md)
-    const achar = (m) => itens.find((x) => x.key === m && x.disponivel);
+    const achar = (m) => itens.find((x) => x.key === m);
     window.__rp3d = {
       ativo: true,
       modo: "s2-imagem-e-video",
-      mundos: itens.filter((s) => s.disponivel).map((s) => s.key),
+      mundos: itens.map((s) => s.key),
       abrir(m) { const s = achar(m); if (s) { s.forcado = true; atualizar(s); } },
       fechar(m) { const s = achar(m); if (s) { s.forcado = false; atualizar(s); } },
       progresso(m, p) {

@@ -1,22 +1,22 @@
 <!-- SEÇÃO 3 · COMO FUNCIONA · dono: agente da seção 3. Montado por montar.py. -->
 <section class="prancha" id="s3" data-secao="3"
   data-funcao="Os 4 passos, da resposta à receita, se o médico indicar. Fundo na cor clara do mundo."
-  data-instrucao="Role a página: a cápsula anda em pé pelo trilho. No celular, a luz desce pela coluna.">
+  data-instrucao="Role a página: a cápsula desliza pelo trilho e entra em cada redoma. No celular, a luz acende em cada redoma.">
 
   <!-- Notas da prancha. A moldura (pagina.js) move este bloco para o pé da prancha. -->
   <div class="prancha-notas">
     <div class="nota-bloco" data-notas="mudou">
       <h3>O que mudou</h3>
       <ul>
+        <li>Redomas de vidro de estúdio no lugar das desenhadas em código. Uma só arte serve aos seis fundos: o vidro deixa passar a cor do mundo.</li>
+        <li>A cápsula desliza pelo trilho, sem pulo, e entra em cada redoma. Fica atrás do vidro, ao lado do objeto.</li>
+        <li>Saiu o contorno preto. A estação alcançada ganha só um brilho na cor do mundo, e o número ganha um círculo.</li>
         <li>Passos do plano: Você responde, A IA organiza, Consulta online com médico, Receita se houver indicação.</li>
-        <li>A cápsula anda em pé num trilho aberto. Saiu o tubo de vidro.</li>
         <li>O trecho até a receita é tracejado, com "Se houver indicação".</li>
-        <li>Saiu o controle deslizante. O texto fica sempre aceso.</li>
-        <li>Saíram a promessa de duração e a de frequência mensal (travas do contrato). Entrou "Começar avaliação".</li>
-        <li>Fundo na cor clara do mundo, com texto e linhas em tinta.</li>
-        <li>Quatro objetos 3D novos (Neon) sob redomas de vidro desenhadas em código.</li>
-        <li>O crachá leva a marca "Exemplo", como pede a trava do contrato.</li>
-        <li>No celular a cápsula fica parada no topo e só a luz desce.</li>
+        <li>Na linha Ela o texto dos passos fica alinhado à esquerda; na Ele, centralizado.</li>
+        <li>O crachá não tem nome; a folha leva a marca "Exemplo".</li>
+        <li>No celular, uma redoma por linha. A cápsula fica parada na primeira e a luz acende em cada redoma com a rolagem.</li>
+        <li>Energia e Peso seguem a regra do "Em breve": um selo na pílula e o botão "Ver cuidados disponíveis".</li>
       </ul>
     </div>
     <div class="nota-bloco" data-notas="nao-verificado">
@@ -24,9 +24,10 @@
       <ul>
         <li>Celular de verdade e leitor de tela de verdade.</li>
         <li>Firefox e Safari. Testei só no Chrome.</li>
-        <li>O momento do pagamento. Fica fora até a sua resposta.</li>
         <li>Os textos do passo 1 por mundo e o do passo 2 (IA) ainda não passaram pelo diretor técnico nem pela advogada.</li>
-        <li>As cápsulas são recortes das imagens da seção 2, não imagens novas.</li>
+        <li>O momento do pagamento. Fica fora até a sua resposta.</li>
+        <li>As cápsulas de 0 a 4 são recortes das imagens da seção 2. A de Peso é nova (Neon).</li>
+        <li>A arte tem 1536 px de largura: em telas de alta densidade ela é ampliada pelo navegador.</li>
       </ul>
     </div>
   </div>
@@ -38,21 +39,45 @@
         <h4 class="s3-titulo tit tit-caixa">Como funciona</h4>
       </div>
       <p class="s3-aviso">A assinatura não garante receita. Quem decide é o médico.</p>
-      <!-- Cápsula do mundo parada no topo (só no celular) -->
-      <div class="s3-cap-topo" aria-hidden="true">
-        <img class="s3-cap s3-cap-m0" src="midia/s3-m0-capsula.webp" width="142" height="240" alt="" loading="lazy" decoding="async">
-        <img class="s3-cap s3-cap-m1" src="midia/s3-m1-capsula.webp" width="116" height="240" alt="" loading="lazy" decoding="async">
-        <img class="s3-cap s3-cap-m2" src="midia/s3-m2-capsula.webp" width="128" height="240" alt="" loading="lazy" decoding="async">
-        <img class="s3-cap s3-cap-m3" src="midia/s3-m3-capsula.webp" width="106" height="240" alt="" loading="lazy" decoding="async">
-      </div>
     </div>
 
-    <div class="s3-trajeto" data-s3-trajeto>
+    <div class="s3-trajeto" data-s3-trajeto data-s3-estacao="1">
+      <!-- Computador: a fileira de redomas (arte de estúdio com fundo transparente) em duas camadas.
+           Atrás: bases, objetos e sombras. Na frente: o vidro. A cápsula passa entre as duas. -->
+      <div class="s3-cena" data-s3-cena aria-hidden="true">
+        <span class="s3-trilho"></span>
+        <span class="s3-trilho s3-trilho-se"></span>
+        <img class="s3-arte" src="midia/s3-arte.webp" width="1536" height="384" alt="" loading="lazy" decoding="async">
+        <span class="s3-luz s3-acesa" data-s3-luz="1"></span>
+        <span class="s3-luz" data-s3-luz="2"></span>
+        <span class="s3-luz" data-s3-luz="3"></span>
+        <span class="s3-luz" data-s3-luz="4"></span>
+        <div class="s3-viajante" data-s3-viajante>
+          <img class="s3-cap s3-cap-m0" src="midia/s3-m0-capsula.webp" width="142" height="240" alt="" loading="lazy" decoding="async">
+          <img class="s3-cap s3-cap-m1" src="midia/s3-m1-capsula.webp" width="116" height="240" alt="" loading="lazy" decoding="async">
+          <img class="s3-cap s3-cap-m2" src="midia/s3-m2-capsula.webp" width="128" height="240" alt="" loading="lazy" decoding="async">
+          <img class="s3-cap s3-cap-m3" src="midia/s3-m3-capsula.webp" width="106" height="240" alt="" loading="lazy" decoding="async">
+          <img class="s3-cap s3-cap-m4" src="midia/s3-m4-capsula.webp" width="103" height="240" alt="" loading="lazy" decoding="async">
+          <img class="s3-cap s3-cap-m5" src="midia/s3-m5-capsula.webp" width="99" height="240" alt="" loading="lazy" decoding="async">
+        </div>
+        <img class="s3-arte s3-arte-vidro" src="midia/s3-arte-vidro.webp" width="1536" height="384" alt="" loading="lazy" decoding="async">
+        <span class="s3-etiqueta">Se houver indicação</span>
+      </div>
+
       <ol class="s3-passos">
-        <li class="s3-passo" data-s3-passo="1">
+        <li class="s3-passo s3-alcancou s3-aqui" data-s3-passo="1">
           <div class="s3-estacao" aria-hidden="true">
-            <span class="s3-redoma"><img class="s3-obj" src="midia/s3-obj1.webp" width="137" height="300" alt="" loading="lazy" decoding="async"><span class="s3-vidro"></span></span>
-            <span class="s3-base"></span>
+            <img class="s3-arte" src="midia/s3-arte.webp" width="1536" height="384" alt="" loading="lazy" decoding="async">
+            <span class="s3-luz"></span>
+            <div class="s3-fixa">
+              <img class="s3-cap s3-cap-m0" src="midia/s3-m0-capsula.webp" width="142" height="240" alt="" loading="lazy" decoding="async">
+              <img class="s3-cap s3-cap-m1" src="midia/s3-m1-capsula.webp" width="116" height="240" alt="" loading="lazy" decoding="async">
+              <img class="s3-cap s3-cap-m2" src="midia/s3-m2-capsula.webp" width="128" height="240" alt="" loading="lazy" decoding="async">
+              <img class="s3-cap s3-cap-m3" src="midia/s3-m3-capsula.webp" width="106" height="240" alt="" loading="lazy" decoding="async">
+              <img class="s3-cap s3-cap-m4" src="midia/s3-m4-capsula.webp" width="103" height="240" alt="" loading="lazy" decoding="async">
+              <img class="s3-cap s3-cap-m5" src="midia/s3-m5-capsula.webp" width="99" height="240" alt="" loading="lazy" decoding="async">
+            </div>
+            <img class="s3-arte s3-arte-vidro" src="midia/s3-arte-vidro.webp" width="1536" height="384" alt="" loading="lazy" decoding="async">
           </div>
           <div class="s3-txt">
             <span class="s3-num tit" aria-hidden="true">1</span>
@@ -62,13 +87,16 @@
               <span class="s3-leg s3-leg-m1">Você conta o que mudou no seu cabelo.</span>
               <span class="s3-leg s3-leg-m2">Você conta o que quer conversar com o médico, no seu ritmo.</span>
               <span class="s3-leg s3-leg-m3">Você conta como andam o seu sono e a sua cabeça.</span>
+              <span class="s3-leg s3-leg-m4">Você conta como andam sua energia e seu dia a dia.</span>
+              <span class="s3-leg s3-leg-m5">Você conta o que mudou no seu peso e na sua rotina.</span>
             </p>
           </div>
         </li>
-        <li class="s3-passo s3-menor" data-s3-passo="2">
+        <li class="s3-passo" data-s3-passo="2">
           <div class="s3-estacao" aria-hidden="true">
-            <span class="s3-redoma"><img class="s3-obj" src="midia/s3-obj2.webp" width="349" height="220" alt="" loading="lazy" decoding="async"><span class="s3-vidro"></span></span>
-            <span class="s3-base"></span>
+            <img class="s3-arte" src="midia/s3-arte.webp" width="1536" height="384" alt="" loading="lazy" decoding="async">
+            <span class="s3-luz"></span>
+            <img class="s3-arte s3-arte-vidro" src="midia/s3-arte-vidro.webp" width="1536" height="384" alt="" loading="lazy" decoding="async">
           </div>
           <div class="s3-txt">
             <span class="s3-num tit" aria-hidden="true">2</span>
@@ -76,12 +104,13 @@
             <p class="s3-legenda">Organiza suas respostas para o médico. Não decide nada. Você pode recusar.</p>
           </div>
         </li>
-        <li class="s3-passo s3-maior" data-s3-passo="3">
-          <span class="s3-etiqueta" aria-hidden="true">Se houver indicação</span>
+        <li class="s3-passo" data-s3-passo="3">
           <div class="s3-estacao" aria-hidden="true">
-            <span class="s3-redoma"><img class="s3-obj" src="midia/s3-obj3.webp" width="227" height="300" alt="" loading="lazy" decoding="async"><span class="s3-vidro"></span></span>
-            <span class="s3-base"></span>
+            <img class="s3-arte" src="midia/s3-arte.webp" width="1536" height="384" alt="" loading="lazy" decoding="async">
+            <span class="s3-luz"></span>
+            <img class="s3-arte s3-arte-vidro" src="midia/s3-arte-vidro.webp" width="1536" height="384" alt="" loading="lazy" decoding="async">
           </div>
+          <span class="s3-etiqueta s3-etiqueta-cel" aria-hidden="true">Se houver indicação</span>
           <div class="s3-txt">
             <span class="s3-num tit" aria-hidden="true">3</span>
             <h5 class="s3-passo-t tit tit-caixa">Consulta online com médico</h5>
@@ -90,8 +119,9 @@
         </li>
         <li class="s3-passo" data-s3-passo="4">
           <div class="s3-estacao" aria-hidden="true">
-            <span class="s3-redoma"><img class="s3-obj" src="midia/s3-obj4.webp" width="179" height="300" alt="" loading="lazy" decoding="async"><span class="s3-vidro"></span></span>
-            <span class="s3-base"></span>
+            <img class="s3-arte" src="midia/s3-arte.webp" width="1536" height="384" alt="" loading="lazy" decoding="async">
+            <span class="s3-luz"></span>
+            <img class="s3-arte s3-arte-vidro" src="midia/s3-arte-vidro.webp" width="1536" height="384" alt="" loading="lazy" decoding="async">
           </div>
           <div class="s3-txt">
             <span class="s3-num tit" aria-hidden="true">4</span>
@@ -100,22 +130,10 @@
           </div>
         </li>
       </ol>
-
-      <!-- Cápsula que anda em pé pelo trilho (só no computador) -->
-      <div class="s3-via" aria-hidden="true">
-        <div class="s3-viajante" data-s3-viajante>
-          <div class="s3-gesto" data-s3-gesto>
-            <img class="s3-cap s3-cap-m0" src="midia/s3-m0-capsula.webp" width="142" height="240" alt="" loading="lazy" decoding="async">
-            <img class="s3-cap s3-cap-m1" src="midia/s3-m1-capsula.webp" width="116" height="240" alt="" loading="lazy" decoding="async">
-            <img class="s3-cap s3-cap-m2" src="midia/s3-m2-capsula.webp" width="128" height="240" alt="" loading="lazy" decoding="async">
-            <img class="s3-cap s3-cap-m3" src="midia/s3-m3-capsula.webp" width="106" height="240" alt="" loading="lazy" decoding="async">
-          </div>
-        </div>
-      </div>
     </div>
 
     <div class="s3-acoes">
-      <button type="button" class="btn btn-linha s3-comecar" data-exemplo>Começar avaliação</button>
+      <button type="button" class="btn btn-linha s3-comecar" data-cta="avaliar" data-exemplo>Começar avaliação</button>
     </div>
   </div>
 </section>

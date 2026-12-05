@@ -4,6 +4,7 @@ Uso (de qualquer pasta):
     python montar.py          gera index.html (página de aprovação), site.html e porta.html
     python montar.py --so N   gera teste-sN.html com a moldura e só a seção N
     python montar.py --site   gera só site.html e porta.html
+    python montar.py --base   gera teste-base.html: a seção 5 e cascas das outras, para testar só a fundação
 
 index.html: a página de aprovação (pranchas, imagens A e B, notas, aprovar, resumo).
 site.html: a versão corrida, como o site de verdade. Só os palcos, de borda a borda, na ordem
@@ -51,18 +52,34 @@ def secao_html(n: int) -> str:
     return ler(arq).rstrip("\n")
 
 
-def montar(so: int | None) -> pathlib.Path:
+def secao_casca(n: int) -> str:
+    """Seção de mentira para a página da base: título .tit e um botão principal data-cta.
+    Assim os testes da fundação não dependem das seções que estão sendo editadas."""
+    if n % 2:
+        botao = (f'<button type="button" class="btn btn-mundo" data-cta="avaliar" data-exemplo id="cta-casca-{n}">'
+                 f'Começar avaliação <svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg></button>')
+    else:
+        botao = (f'<a class="btn btn-mundo" href="#s5" data-cta="avaliar" data-exemplo id="cta-casca-{n}">'
+                 f'<svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span data-cta-texto>Quero começar</span></a>')
+    return (f'<section class="prancha" id="s{n}" data-secao="{n}" data-funcao="Casca da seção {n} (teste da base).">\n'
+            f'  <div class="palco papel-desejo" style="padding:48px 24px">\n'
+            f'    <h3 class="tit tit-caixa">Casca da seção {n}</h3>\n    {botao}\n  </div>\n</section>')
+
+
+def montar(so: int | None, casca: bool = False) -> pathlib.Path:
+    """casca=True: teste-base.html, com a seção 5 de verdade e cascas no lugar das outras."""
     html = ler(BASE)
     numeros = [so] if so else list(range(1, 9))
 
     for n in range(1, 9):
-        html = trocar(html, f"<!-- SECAO:{n} -->", secao_html(n) if n in numeros else "", BASE.name)
+        conteudo = secao_html(n) if n in numeros else (secao_casca(n) if casca else "")
+        html = trocar(html, f"<!-- SECAO:{n} -->", conteudo, BASE.name)
 
     estilos = "\n".join(f'<link rel="stylesheet" href="secoes/s{n}.css">' for n in numeros)
     scripts = "\n".join(f'<script src="secoes/s{n}.js"></script>' for n in numeros)
     html = trocar(html, "<!-- ESTILOS-SECOES -->", estilos, BASE.name)
     html = trocar(html, "<!-- SCRIPTS-SECOES -->", scripts, BASE.name)
-    return gravar("index.html" if not so else f"teste-s{so}.html", html)
+    return gravar("teste-base.html" if casca else "index.html" if not so else f"teste-s{so}.html", html)
 
 
 def so_palco(n: int) -> str:
@@ -91,7 +108,7 @@ CAB_SITE = """<header class="cabecalho site-cab">
     <button type="button" data-linha-btn="ele" aria-pressed="true">Ele</button>
     <button type="button" data-linha-btn="ela" aria-pressed="false">Ela</button>
   </div>
-  <button type="button" class="btn btn-linha site-comecar" data-exemplo>Começar avaliação</button>
+  <button type="button" class="btn btn-linha site-comecar" data-cta="avaliar" data-exemplo>Começar avaliação</button>
 </header>"""
 
 CAB_PORTA = """<header class="cabecalho site-cab site-cab-porta">
@@ -139,8 +156,11 @@ def main() -> None:
     p = argparse.ArgumentParser(description="Monta as páginas do conceito RedePill.")
     p.add_argument("--so", type=int, choices=range(1, 9), metavar="N", help="gera teste-sN.html só com a seção N")
     p.add_argument("--site", action="store_true", help="gera só site.html e porta.html")
+    p.add_argument("--base", action="store_true", help="gera teste-base.html: seção 5 e cascas das outras (testes da fundação)")
     a = p.parse_args()
-    if a.so:
+    if a.base:
+        saidas = [montar(5, casca=True)]
+    elif a.so:
         saidas = [montar(a.so)]
     elif a.site:
         saidas = montar_site()

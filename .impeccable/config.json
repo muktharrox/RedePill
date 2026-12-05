@@ -59,6 +59,15 @@
         ],
         "createdAt": "2026-11-29T18:04:06.593Z",
         "reason": "Falso positivo de idioma: a regra procura 'X. No Y.' em ingles e casa com a preposicao portuguesa 'No' (No celular, No site real, No computador) nas notas das pranchas."
+      },
+      {
+        "rule": "clipped-overflow-container",
+        "value": "*",
+        "files": [
+          "layout/site-conceito/{index,site,porta}.html"
+        ],
+        "createdAt": "2026-11-29T20:46:54.458Z",
+        "reason": "Por desenho: o body usa overflow-x clip contra rolagem horizontal; os palcos 1 e 8 e a faixa final cortam de proposito a capsula e o laco de video decorativos nas bordas arredondadas. A lista de troca de mundo (.troca) e anexada ao body com position fixed, entao nada interativo fica cortado. Conferido em 29/11."
       }
     ]
   }

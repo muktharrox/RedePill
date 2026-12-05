@@ -1,0 +1,9 @@
+1536x1024
+layout/site-conceito/revisao/secao-4/avaliacao-A.png
+Style: one single isolated 3D object render used as a website asset, photorealistic studio product-render quality, matching exactly the glass capsule in the centre of the attached reference image (same shape, same crystal look, same polished metal ring), at the level of an award-winning digital design studio in 2026.
+OBJECT: one large horizontal capsule made entirely of crystal-clear thick studio glass, like a glass tunnel lying on its side, with rounded hemispherical ends. One polished chrome steel ring wraps around the glass exactly at the middle of its length. The glass is completely EMPTY and transparent: no cards, no objects, no liquid, no glow, nothing inside.
+LOOK: strong crisp white specular highlights and long softbox reflections along the top and the bottom of the glass, bright rim light on both rounded ends, visible refraction of the thick glass walls, a bright metallic highlight on the ring. Cool neutral white studio light only. No coloured light.
+VIEW: seen from slightly above and slightly in three-quarter, like the reference, so the ring reads as a narrow ellipse and the far wall of the glass is visible through the near wall. The long axis stays horizontal.
+COMPOSITION: perfectly centred, fully visible, the capsule about 82 percent of the image width, empty margins on all sides, nothing cropped.
+BACKGROUND: pure solid black, exact hex 000000, completely flat and uniform in the whole frame, all four corners black. No floor, no reflection on a floor, no shadow, no gradient, no vignette.
+FORBIDDEN: no text, no letters, no numbers, no logos, no watermark, no pills, no tablets, no medicine, nothing inside the glass, no second ring.

@@ -1,0 +1,9 @@
+1536x1024
+layout/site-conceito/revisao/secao-4/avaliacao-A.png
+Style: one single isolated 3D object render used as a website asset, photorealistic studio product-render quality, matching exactly the thick glossy white cards of the attached reference image (same material, same thickness, same rounded corners, same soft studio light), at the level of an award-winning digital design studio in 2026.
+OBJECT: ONE single thick white rounded-rectangle card, like a thick glossy plastic tile, about 3 to 2 in proportion, with generously rounded corners and soft bevelled edges. Its front face is completely BLANK, plain glossy white, no text, no bars, no tag, no icon, nothing printed.
+LOOK: soft white studio key light from the top left, a gentle cool rim light along the edges, a subtle glossy sheen on the face, the thickness visible as a slightly darker bevelled edge along the bottom and right side.
+VIEW: seen almost straight-on from the front, the face nearly parallel to the camera, only very slightly from above so the bottom edge thickness shows. The face must be a clean flat area so text can be placed on it later.
+COMPOSITION: centred, fully visible, the card about 70 percent of the image width, empty margins on all sides, nothing cropped.
+BACKGROUND: fully transparent background (PNG with alpha channel). If transparency is impossible, use a perfectly flat solid colour of exact hex 101114 in the whole frame. A soft natural drop shadow under the card is allowed.
+FORBIDDEN: no text, no letters, no numbers, no logos, no watermark, no other objects.

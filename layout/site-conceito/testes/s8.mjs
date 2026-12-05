@@ -1,5 +1,6 @@
 // Testes da seção 8 · Fechamento. Dono: agente da seção 8.
-// Cobre os 5 grupos do contrato (item 8), mais a sanfona por teclado e dúvidas/rodapé idênticos nos 4 estados de mundo.
+// Cobre os 5 grupos do contrato (item 8), mais a sanfona por teclado e dúvidas/rodapé idênticos nos 6 estados de mundo.
+// Energia e Peso (revisao/MUNDOS-ENERGIA-PESO.md, item 5): cor, título, cápsula única, selo, botão trocado e de volta, contraste, palavras proibidas.
 export default async function s8(t) {
   const { js, espera, ok } = t;
 
@@ -77,54 +78,103 @@ export default async function s8(t) {
     cabelo: { tit: "Cabelo: comece pela avaliação.", apoio: "Conte no questionário há quanto tempo você notou a mudança.", fundo: "rgb(45, 190, 96)", caps: 1, btn: "rgb(16, 17, 20)" },
     vida: { tit: "Comece pela avaliação, com sigilo.", apoio: "Responda no seu tempo, antes da consulta online com médico.", fundo: "rgb(255, 77, 109)", caps: 1, btn: "rgb(16, 17, 20)" },
     sono: { tit: "Sono e mente: comece pela avaliação.", apoio: "Conte como estão suas noites e seus dias.", fundo: "rgb(80, 53, 198)", caps: 1, btn: "rgb(255, 255, 255)" },
+    energia: { tit: "Energia e hormônios chega em breve.", apoio: "Hoje a avaliação está aberta para Cabelo, Vida sexual e Sono e mente.", fundo: "rgb(255, 183, 3)", caps: 1, btn: "rgb(16, 17, 20)" },
+    peso: { tit: "Peso chega em breve.", apoio: "Hoje a avaliação está aberta para Cabelo, Vida sexual e Sono e mente.", fundo: "rgb(18, 181, 166)", caps: 1, btn: "rgb(16, 17, 20)" },
   };
+  const BREVE = ["energia", "peso"];
+  const PROIBIDAS = ["testosterona", "reposição", "trt", "menopausa", "performance", "anti-idade", "ganho de massa", "libido", "disposição de jovem",
+    "quilos", "meta", "prazo", "emagrecer", "secar", "caneta", "injeção"];
+  const proibidasNaSecao = () => js(`(() => { const s = document.querySelector('#s8');
+    const txt = (s.innerText + ' ' + [...s.querySelectorAll('[aria-label],[alt],[title]')].map((e) => [e.getAttribute('aria-label'), e.getAttribute('alt'), e.getAttribute('title')].join(' ')).join(' ')).toLowerCase();
+    const palavras = new Set(txt.match(/[\\p{L}-]+/gu) || []);
+    return ${JSON.stringify(PROIBIDAS)}.filter((p) => p.includes(' ') ? txt.includes(p) : palavras.has(p)); })()`);
   const fixo = () => js(`(() => { const d = document.querySelector('#s8 .s8-duvidas'), r = document.querySelector('#s8 .s8-rodape');
     return JSON.stringify([d.innerText, r.innerText, getComputedStyle(d).backgroundColor, getComputedStyle(r).backgroundColor, Math.round(d.getBoundingClientRect().height), Math.round(r.getBoundingClientRect().height)]); })()`);
   await t.mostrar("#s8 .s8-faixa");
   const fixos = {};
-  for (const m of ["cabelo", "vida", "sono", "neutro"]) {
+  for (const m of ["cabelo", "vida", "sono", "energia", "peso", "neutro"]) {
     const antes = await js(`({ y: Math.round(document.querySelector('#s8 .s8-faixa').getBoundingClientRect().top), foco: document.activeElement === document.body })`);
     await t.estado({ mundo: m }); await espera(300);
     const r = await js(`(() => { const s8 = window.__s8, b = document.querySelector('#s8 .s8-btn'), cap = document.querySelector('#s8 .s8-cap[data-m="${m}"]');
       return { tit: document.querySelector('#s8 .s8-tit').textContent, apoio: document.querySelector('#s8 .s8-apoio').textContent,
         fundo: s8.cs('#s8 .s8-faixa').backgroundColor, btn: getComputedStyle(b).backgroundColor, btnMundo: b.classList.contains('btn-mundo'),
         caps: s8.visiveis(), alt: cap ? Math.round(cap.getBoundingClientRect().height) : 0, y: Math.round(document.querySelector('#s8 .s8-faixa').getBoundingClientRect().top),
-        pilula: document.querySelector('#s8 .pilula-mundo').textContent, brilho: Number(s8.cs('#s8 .s8-brilho').opacity) }; })()`);
+        pilula: document.querySelector('#s8 .pilula-mundo').textContent, brilho: Number(s8.cs('#s8 .s8-brilho').opacity),
+        selos: [...document.querySelectorAll('#s8 .selo-breve')].filter((e) => e.getBoundingClientRect().width > 0 && getComputedStyle(e).visibility === 'visible').map((e) => e.closest('.pilula-mundo') ? 'pilula' : 'outro'),
+        filtro: cap ? getComputedStyle(cap.querySelector('img')).filter : '' }; })()`);
     const e = ESPERADO[m];
     const capsOk = r.caps.length === e.caps && (m === "neutro" || r.caps[0] === m);
-    const altOk = m === "neutro" || (r.alt >= 270 && r.alt <= 340);
+    const altOk = m === "neutro" || (r.alt >= 340 && r.alt <= 420) /* passe final 29/11: cápsula escolhida maior, como na imagem B */;
+    // Na página inteira, a ancoragem de rolagem do navegador pode arredondar 1 px (mesma tolerância de testes/integracao.mjs)
     ok(`s8. mundo ${m}: faixa ${e.fundo}, título e apoio próprios, botão ${m === "neutro" ? "lima" : ".btn-mundo"}, ${e.caps === 5 ? "leque de 5" : "uma cápsula grande com brilho"}`,
-      r.tit === e.tit && r.apoio === e.apoio && r.fundo === e.fundo && r.btn === e.btn && r.btnMundo === (m !== "neutro") && capsOk && altOk && (m === "neutro" ? r.brilho === 0 : r.brilho > 0.9) && r.y === antes.y,
+      r.tit === e.tit && r.apoio === e.apoio && r.fundo === e.fundo && r.btn === e.btn && r.btnMundo === (m !== "neutro") && capsOk && altOk && (m === "neutro" ? r.brilho === 0 : r.brilho > 0.9) && Math.abs(r.y - antes.y) <= 1,
       `"${r.tit}" · fundo ${r.fundo} · botão ${r.btn} · cápsulas ${r.caps.join(",")} (${r.alt}px) · brilho ${r.brilho} · faixa na tela ${antes.y}→${r.y}`);
+    if (BREVE.includes(m)) {
+      ok(`s8. ${m}: aceito por RP.escolherMundo, cápsula única do mundo em cor plena e um só selo "Em breve" (o da pílula)`,
+        r.caps.join() === m && r.selos.join() === "pilula" && r.filtro === "none" && (await js(`document.documentElement.dataset.mundo`)) === m,
+        `cápsulas ${r.caps.join(",")} · selos ${r.selos.join(",") || "nenhum"} · filtro ${r.filtro}`);
+      const p = await proibidasNaSecao();
+      ok(`s8. ${m}: nenhuma palavra proibida do item 4 na seção`, p.length === 0, p.join(", ") || "nenhuma");
+    }
     if (m === "vida") ok("s8. Vida sexual não aparece no título grande, só na pílula", !/vida sexual/i.test(r.tit) && /Vida sexual/i.test(r.pilula), `pílula: ${r.pilula}`);
     fixos[m] = await fixo();
   }
   const iguais = Object.values(fixos).every((v) => v === fixos.neutro);
-  ok("s8. dúvidas e rodapé idênticos nos 4 estados de mundo (texto, fundo e altura)", iguais, iguais ? "iguais" : Object.entries(fixos).map(([k, v]) => k + ":" + v.length).join(" "));
+  ok("s8. dúvidas e rodapé idênticos nos 6 estados de mundo (texto, fundo e altura)", iguais, iguais ? "iguais" : Object.entries(fixos).map(([k, v]) => k + ":" + v.length).join(" "));
+
+  // Botão principal com mundo "Em breve": diz "Ver cuidados disponíveis", abre a troca (não a avaliação) e volta ao normal
+  const botaoEstado = () => js(`(() => { const b = document.querySelector('#s8 .s8-btn'), p = document.querySelector('#s8 .s8-preco'), t = document.getElementById('troca-mundo');
+    return { txt: b.textContent.trim(), cta: b.dataset.cta, disp: document.documentElement.dataset.disponivel, preco: p.innerText.replace(/\\s+/g, ' ').trim(),
+      troca: !!t && !t.hidden, exp: b.getAttribute('aria-expanded') }; })()`);
+  for (const m of BREVE) {
+    await t.estado({ mundo: m }); await espera(200);
+    const b1 = await botaoEstado();
+    await t.cliqueEm("#s8 .s8-btn"); await espera(250);
+    const b2 = await botaoEstado();
+    await t.tecla("Escape"); await espera(150);
+    ok(`s8. ${m}: botão diz "Ver cuidados disponíveis", abre a lista de troca e o preço vira "Ainda sem avaliação aberta."`,
+      b1.cta === "avaliar" && b1.disp === "nao" && b1.txt === "Ver cuidados disponíveis" && b1.preco === "Ainda sem avaliação aberta." && b2.troca && b2.exp === "true",
+      `"${b1.txt}" · disponível ${b1.disp} · preço "${b1.preco}" · troca aberta ${b2.troca}`);
+  }
+  await t.estado({ mundo: "cabelo" }); await espera(200);
+  const b3 = await botaoEstado();
+  ok("s8. de volta a um mundo disponível, o botão e o preço voltam ao normal",
+    b3.txt === "Começar avaliação" && b3.disp === "sim" && /Avaliação R\$ 79/.test(b3.preco) && !/Ainda sem/.test(b3.preco),
+    `"${b3.txt}" · preço "${b3.preco}"`);
 
   // Gesto do mundo: toca uma vez e para
   await t.mostrar("#s8 .s8-arte");
+  await t.estado({ mundo: "neutro" }); await espera(250);
   await t.estado({ mundo: "cabelo" });
-  const g1 = await js(`document.querySelector('#s8 .s8-cap[data-m="cabelo"] img').getAnimations().length`);
+  // O gesto vai na cápsula viva (o recorte fica escondido com mundo escolhido)
+  const g1 = await js(`(() => { const c = document.querySelector('#s8 .s8-cap[data-m="cabelo"]'); return (c.querySelector('.s8-viva') || c.querySelector('img')).getAnimations().length; })()`);
   await espera(2000);
   const g2 = await js(`window.__s8.animacoes()`);
   ok("s8. com mundo, o gesto toca uma vez e para (sem laço)", g1 === 1 && g2 === 0, `durante: ${g1} animação; depois: ${g2}`);
+  for (const m of BREVE) {
+    await t.estado({ mundo: "neutro" }); await espera(250);
+    await t.estado({ mundo: m });
+    const d = await js(`document.querySelector('#s8').getAnimations({ subtree: true }).length`);
+    await espera(2000);
+    const e = await js(`window.__s8.animacoes()`);
+    ok(`s8. ${m}: o gesto do mundo toca uma vez no computador e para`, d >= 1 && e === 0, `durante: ${d}; depois: ${e}`);
+  }
   await t.estado({ mundo: "neutro" });
 
-  // ---------- 4. Linha e marca: nada quebra, contraste legível ----------
+  // ---------- 4. Ele e Ela: nada quebra, contraste legível ----------
   const falhas = [];
-  for (const marca of ["letra", "tinta"]) for (const linha of ["ele", "ela"]) for (const m of ["neutro", "cabelo", "vida", "sono"]) {
-    await t.estado({ linha, marca, mundo: m });
+  for (const linha of ["ele", "ela"]) for (const m of ["neutro", "cabelo", "vida", "sono", "energia", "peso"]) {
+    await t.estado({ linha, mundo: m });
     const c = await js(`(() => { const s8 = window.__s8, f = s8.cs('#s8 .s8-faixa').backgroundColor, b = document.querySelector('#s8 .s8-btn'), e = document.querySelector('#s8 .etiqueta-linha');
       return { tit: s8.contraste(s8.cs('#s8 .s8-tit').color, f), apoio: s8.contraste(s8.cs('#s8 .s8-apoio').color, f), preco: s8.contraste(s8.cs('#s8 .s8-preco').color, f),
         btn: s8.contraste(getComputedStyle(b).color, getComputedStyle(b).backgroundColor), etq: s8.contraste(getComputedStyle(e).color, getComputedStyle(e).backgroundColor),
         etqTxt: e.textContent, larg: document.documentElement.scrollWidth <= innerWidth }; })()`);
     const min = Math.min(c.tit, c.apoio, c.preco, c.btn, c.etq);
     const etqOk = c.etqTxt === (linha === "ela" ? "RedePill · Ela" : "RedePill · Ele");
-    if (min < 4.5 || !etqOk || !c.larg) falhas.push(`${marca}/${linha}/${m}: mín ${min} ${etqOk ? "" : "etiqueta " + c.etqTxt} ${c.larg ? "" : "rolagem"}`);
+    if (min < 4.5 || !etqOk || !c.larg) falhas.push(`${linha}/${m}: mín ${min} ${etqOk ? "" : "etiqueta " + c.etqTxt} ${c.larg ? "" : "rolagem"}`);
   }
-  ok("s8. linha e marca (16 combinações): etiqueta certa, contraste ≥ 4,5 em título, apoio, preço, botão e etiqueta", falhas.length === 0, falhas.slice(0, 3).join(" ; ") || "todas");
-  await t.estado({ linha: "ele", marca: "letra", mundo: "neutro" });
+  ok("s8. Ele e Ela (12 combinações, com âmbar e turquesa): etiqueta certa, contraste ≥ 4,5 em título, apoio, preço, botão e etiqueta", falhas.length === 0, falhas.slice(0, 3).join(" ; ") || "todas");
+  await t.estado({ linha: "ele", mundo: "neutro" });
 
   // ---------- 5. Pausar movimento ----------
   await t.reiniciar(); await ajuda();
@@ -149,9 +199,11 @@ export default async function s8(t) {
     return { ordem, crescente: ordem.every((v, i) => i === 0 || v > ordem[i - 1]), largura: Math.round(b.width), texto: Math.round(tx.width), alvo: Math.round(b.height), anim: window.__s8.animacoes() }; })()`);
   ok("s8. celular: dúvidas → etiqueta → título → apoio → botão (largura total) → preço → arte → rodapé",
     cel.crescente && Math.abs(cel.largura - cel.texto) <= 1 && cel.alvo >= 44, `tops ${cel.ordem.join(",")}; botão ${cel.largura} de ${cel.texto}px, ${cel.alvo}px de alto`);
+  await t.estado({ mundo: "peso" }); await espera(200);
+  const cel3 = await js(`window.__s8.animacoes()`);
   await t.estado({ mundo: "vida" }); await espera(200);
   const cel2 = await js(`({ n: window.__s8.animacoes(), alt: Math.round(document.querySelector('#s8 .s8-cap[data-m="vida"]').getBoundingClientRect().height) })`);
-  ok("s8. celular: sem entrada nem gesto; cápsula do mundo com cerca de 160 px", cel.anim === 0 && cel2.n === 0 && cel2.alt >= 140 && cel2.alt <= 180, `animações ${cel.anim}/${cel2.n}, cápsula ${cel2.alt}px`);
+  ok("s8. celular: sem entrada nem gesto; cápsula do mundo com cerca de 160 px", cel.anim === 0 && cel2.n === 0 && cel3 === 0 && cel2.alt >= 140 && cel2.alt <= 180, `animações ${cel.anim}/${cel3}/${cel2.n}, cápsula ${cel2.alt}px`);
   await t.estado({ mundo: "neutro" });
 
   // ---------- Capturas (logs/ver/palco-8-...) ----------
@@ -161,9 +213,41 @@ export default async function s8(t) {
     await t.capturar(8, { largura, linha: "ela", mundo: "sono" });
     await t.capturar(8, { largura, linha: "ele", mundo: "cabelo" });
     await t.capturar(8, { largura, linha: "ela", mundo: "vida" });
+    await t.capturar(8, { largura, linha: "ele", mundo: "energia" });
+    await t.capturar(8, { largura, linha: "ela", mundo: "peso" });
   }
-  await t.capturar(8, { largura: 1440, linha: "ela", mundo: "neutro", marca: "tinta" });
-  await t.capturar(8, { largura: 390, linha: "ela", mundo: "sono", marca: "tinta" });
-  await t.estado({ linha: "ele", mundo: "neutro", marca: "letra" });
+  await t.estado({ linha: "ele", mundo: "neutro" });
+  await t.tela(1440, 900);
+
+  // ---------- Cápsula viva (29/11/2026): com mundo, a cápsula grande é o laço do Flow do Topo ----------
+  await t.tela(1440, 900); await t.recarregar(); await espera(900);
+  const vivaS8 = () => js(`(() => { const v = RP.vivas().find((x) => x.secao === 8); const vids = document.querySelectorAll('#s8 video');
+    const viva = document.querySelector('#s8 .s8-vivo .s8-viva'); const im = viva && viva.querySelector('img');
+    return { ...v, videos: vids.length, poster: im ? im.getAttribute('src') : null, posterOk: !!im && im.complete && im.naturalWidth === 720,
+      vivaVis: !!viva && viva.getBoundingClientRect().height > 300,
+      recortes: [...document.querySelectorAll('#s8 .s8-cap > img')].filter((i) => getComputedStyle(i).visibility === 'visible' && getComputedStyle(i.parentElement).visibility === 'visible').length }; })()`);
+  await t.mostrar("#s8 .s8-arte");
+  const v0 = await vivaS8();
+  ok("s8. neutro: leque com os 5 recortes e nenhum vídeo", v0.videos === 0 && !v0.src && v0.recortes === 5, `vídeos ${v0.videos}; recortes visíveis ${v0.recortes}`);
+  const lacos8 = [];
+  for (const m of ["cabelo", "vida", "sono", "energia", "peso"]) {
+    await t.estado({ mundo: m }); await espera(1500);
+    const v = await vivaS8();
+    const cod = await js(`RP.MUNDOS["${m}"].codigo`);
+    const bom = v.videos === 1 && v.src === `midia/flow/laco-${cod}.mp4` && v.tocando && v.poster === `midia/flow/laco-${cod}.jpg` && v.posterOk && v.vivaVis && v.recortes === 0;
+    lacos8.push(`${m}: ${bom ? cod : "ERRO " + JSON.stringify(v)}`);
+  }
+  ok("s8. computador com movimento: a cápsula escolhida é o laço do mundo (um vídeo só, tocando, sobre o pôster)", lacos8.every((l) => !l.includes("ERRO")), lacos8.join("; "));
+  await t.estado({ pausa: true }); await espera(400);
+  const vp = await vivaS8();
+  ok("s8. movimento pausado: só o pôster, nenhum vídeo", vp.videos === 0 && !vp.src && vp.posterOk && vp.vivaVis, `vídeos ${vp.videos}; pôster ${vp.poster}`);
+  await t.estado({ pausa: false, mundo: "neutro" }); await espera(400);
+  await t.tela(390, 844); await t.recarregar(); await espera(900);
+  await t.estado({ mundo: "sono" });
+  await t.mostrar("#s8 .s8-arte"); await espera(1200);
+  const vc = await vivaS8();
+  const mp4c = await js(`RP.vivas().reduce((n, v) => n + v.pedidos.length, 0) + performance.getEntriesByType('resource').filter((r) => /\\.mp4/.test(r.name)).length`);
+  ok("s8. celular: só o pôster do laço, nenhum vídeo pedido", vc.videos === 0 && mp4c === 0 && vc.posterOk && vc.poster === "midia/flow/laco-m3.jpg", `vídeos ${vc.videos}; mp4 pedidos ${mp4c}; pôster ${vc.poster}`);
+  await t.estado({ mundo: "neutro" });
   await t.tela(1440, 900);
 }

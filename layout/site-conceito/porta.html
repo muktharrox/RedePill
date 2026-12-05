@@ -1,6 +1,6 @@
 <!doctype html>
 <!-- GERADO por montar.py a partir de base/ e secoes/. Não edite à mão. -->
-<html lang="pt-BR" data-linha="ele" data-mundo="neutro" data-marca="letra" class="vista-site vista-porta">
+<html lang="pt-BR" data-linha="ele" data-mundo="neutro" class="vista-site vista-porta">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,14 +13,13 @@
 <link rel="stylesheet" href="secoes/s5.css">
 <link rel="stylesheet" href="capsulas-3d.css">
 <script>
-  // Mesmo estado da página de aprovação: linha, diferença Ele/Ela e pausa em localStorage; mundo só na aba.
+  // Mesmo estado da página de aprovação: linha e pausa em localStorage; mundo só na aba.
   // A porta (porta.html) deixa a linha escolhida em sessionStorage ("rp-linha"). Nada vai no endereço.
   try {
     var h = document.documentElement;
     var d = JSON.parse(localStorage.getItem("rp-conceito-v1") || "{}");
     var l = sessionStorage.getItem("rp-linha") || d.linha || d.tema;
     if (l === "ela") h.dataset.linha = "ela";
-    if (d.marca === "tinta") h.dataset.marca = "tinta";
     if (d.pausa) h.classList.add("sem-movimento");
     var m = { m1: "cabelo", m2: "vida", m3: "sono" }[sessionStorage.getItem("rp-sel")];
     if (m) h.dataset.mundo = m;
@@ -119,20 +118,23 @@
 <details class="conceito" data-conceito open>
   <summary class="conceito-sum"><span class="conceito-sum-t">Conceito</span><span class="sr"> · ferramentas de avaliação</span></summary>
   <div class="conceito-corpo">
-    <div class="conceito-grupo" role="group" aria-labelledby="conceito-marca-t">
-      <span class="conceito-rot" id="conceito-marca-t">Diferença Ele e Ela</span>
-      <div class="alternador conceito-alt">
-        <button type="button" data-marca-btn="letra" aria-pressed="true">Letra</button>
-        <button type="button" data-marca-btn="tinta" aria-pressed="false">Tinta e papel</button>
-      </div>
-    </div>
     <button type="button" class="conceito-btn" data-pausar aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-pausa"/></svg>Pausar movimento</button>
+    <a class="conceito-btn" href="site.html">Ver o site</a>
     <a class="conceito-btn" href="index.html">Voltar à página de aprovação</a>
+    <button type="button" class="conceito-fechar" data-conceito-fechar><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>Fechar</button>
   </div>
 </details>
 <script>
-  // No celular a barra do conceito começa recolhida, para não cobrir o site
-  try { if (matchMedia("(max-width: 760px)").matches) document.querySelector("[data-conceito]").open = false; } catch (e) {}
+  // No celular a barra do conceito começa recolhida (só uma etiqueta no canto), para não cobrir o site.
+  // Aberta, ela tem um botão Fechar que recolhe e devolve o foco à etiqueta.
+  try {
+    var cc = document.querySelector("[data-conceito]");
+    if (matchMedia("(max-width: 760px)").matches) cc.open = false;
+    cc.querySelector("[data-conceito-fechar]").addEventListener("click", function () {
+      cc.open = false;
+      cc.querySelector("summary").focus();
+    });
+  } catch (e) {}
 </script>
 
 <p class="aviso" data-aviso role="status" aria-live="polite"></p>

@@ -50,3 +50,10 @@ Aplicação da proposta `revisao/secao-2/PROPOSTA.md`. O texto acima, do Antigra
 - Saíram: o arraste que inclinava 15° e podia cancelar o clique, as micro-estrelas e o brilho que seguia o cursor. Ficou a inclinação leve ao cursor (6° e 4°).
 - Foco por clique de mouse não deixa mais a cápsula presa aberta (só foco de teclado visível abre).
 - Todo o CSS de `capsulas-3d.css` começa por `#s2`. A cor de cada painel saiu daqui e foi para `secoes/s2.css`.
+
+**Energia e Peso escolhíveis (29/11/2026, tarde)**
+- Os 5 painéis são `data-mundo-id` e se escolhem do mesmo jeito; `data-breve`, o aviso e `aria-expanded` saíram. "Em breve" vem de `RP.MUNDOS[id].disponivel` (classe `.s2-breve` posta por `secoes/s2.js`), nunca do nome.
+- Vídeos novos, mesma receita: `midia/s2-m4-abre.mp4` (energia) e `s2-m5-abre.mp4` (peso), de `cap-energia.mp4` e `cap-peso.mp4`. Os 5 juntos: 1,43 MB, só no computador, perto da tela, com movimento ligado. `__rp3d.mundos` agora lista os 5.
+- Imagem aberta: `cap-energia-aberto.jpg` e `cap-peso-aberto.jpg`. Fechada: `s2-m4-fechada.jpg` e `cap-peso-fechado.jpg`. O botão do quadro usa `data-cta="avaliar"` (a fundação troca o texto).
+- Passe final (29/11/2026, noite): Peso ganhou a abertura nova do Flow, com estrada lisa e sem fita métrica (`midia/s2-m5-abre.mp4`, de `RedePill-Mundos-Vivos\scene-06.mp4` sem os 20 primeiros quadros parados; imagens `s2-m5-fechada.jpg` e `s2-m5-aberta.jpg`). O painel de Peso passou para `#14B4A7`, a cor medida no vídeo novo.
+- Qualidade alta: as 5 aberturas foram refeitas dos originais em 720×1280, 24 qps (72 quadros; Peso 52), H.264 CRF 20, preset slow, quadro-chave a cada 2 quadros (voltar continua suave), sem áudio, faststart: 1,37 / 1,24 / 1,27 / 1,14 / 0,85 MB (antes 432×768, 33 quadros, 0,27 a 0,31 MB, com blocos e faixas). As imagens fechada e aberta (`s2-mN-fechada.jpg` e `s2-mN-aberta.jpg`, 720×1280, qualidade 90) são o primeiro e o último quadro do mesmo original. Cada vídeo só é pedido quando o seu painel recebe cursor, foco ou escolha (antes os 5 vinham juntos perto da seção). Energia: a imagem "apoiada no chão" saiu porque não casava com o vídeo.

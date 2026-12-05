@@ -1,7 +1,7 @@
 /* RedePill · Cápsulas da seção 2 (vídeos 3D do Antigravity, motor em capsulas-3d.js)
    Revisto em 29/11/2026 (Claude): contrato atualizado em COORDENACAO-3D.md.
    - A cápsula mostra duas imagens paradas: .tampa (fechada) e .base (aberta). Sem JavaScript, elas bastam.
-   - O vídeo (.cap-3d-video) só existe nos 3 cuidados disponíveis, no computador, com movimento ligado.
+   - O vídeo (.cap-3d-video) existe nos 5 painéis (os "Em breve" também), no computador, com movimento ligado.
      Quando o primeiro quadro está pronto, o painel ganha .tem-video e o vídeo cobre as imagens.
    - Aberta = espiar (cursor ou foco de teclado) ou escolhida (aria-pressed="true"). Classe .aberta-3d no painel.
    - Sem arraste e sem enfeites. A inclinação leve do cursor fica (--rx, --ry na .cap). */

@@ -122,7 +122,9 @@ html:not([data-mundo]) #s7 [data-s7-mundo="neutro"],
 html[data-mundo="neutro"] #s7 [data-s7-mundo="neutro"],
 html[data-mundo="cabelo"] #s7 [data-s7-mundo="cabelo"],
 html[data-mundo="vida"] #s7 [data-s7-mundo="vida"],
-html[data-mundo="sono"] #s7 [data-s7-mundo="sono"] { display: block; }
+html[data-mundo="sono"] #s7 [data-s7-mundo="sono"],
+html[data-mundo="energia"] #s7 [data-s7-mundo="energia"],
+html[data-mundo="peso"] #s7 [data-s7-mundo="peso"] { display: block; }
 #s7 .s7-naos li[data-s7-mundo] { display: none; }
 html[data-mundo="sono"] #s7 .s7-naos li[data-s7-mundo="sono"] { display: flex; }
 
@@ -229,7 +231,7 @@ html[data-mundo="sono"] #s7 .s7-naos li[data-s7-mundo="sono"] { display: flex; }
 }
 #s7 .s7-cadeado .ic { width: 58%; height: 58%; stroke-width: 2.4; }
 
-/* Cápsula em pé: um quadro de uma prancha única com 4 quadros (neutro, cabelo, vida, sono).
+/* Cápsula em pé: um quadro de uma prancha única com 6 quadros (neutro, cabelo, vida, sono, energia, peso).
    O pedido de rede é o mesmo em qualquer mundo. */
 #s7 .s7-cap {
   --s7-q: 0;
@@ -241,10 +243,12 @@ html[data-mundo="sono"] #s7 .s7-naos li[data-s7-mundo="sono"] { display: flex; }
 html[data-mundo="cabelo"] #s7 .s7-cap { --s7-q: 1; }
 html[data-mundo="vida"] #s7 .s7-cap { --s7-q: 2; }
 html[data-mundo="sono"] #s7 .s7-cap { --s7-q: 3; }
+html[data-mundo="energia"] #s7 .s7-cap { --s7-q: 4; }
+html[data-mundo="peso"] #s7 .s7-cap { --s7-q: 5; }
 #s7 .s7-cap img {
   position: absolute; left: 0; top: 0;
-  width: 400%; max-width: none; height: 100%;
-  transform: translateX(calc(var(--s7-q) * -25%));
+  width: 600%; max-width: none; height: 100%;
+  transform: translateX(calc(var(--s7-q) * -100% / 6));
 }
 
 /* Vidro: render em fundo preto, somado à superfície com screen. Encaixe: desce 48 px em 550 ms, uma vez. */
@@ -281,6 +285,20 @@ html[data-mundo="sono"] #s7 .s7-cap { --s7-q: 3; }
   #s7 .s7-silhueta::before { width: 34px; height: 36px; margin-left: -17px; top: 20px; }
   #s7 .s7-silhueta::after { width: 74px; height: 58px; margin-left: -37px; bottom: -20px; }
   #s7 .s7-exemplo { justify-self: center; }
+}
+/* Computador: a redoma ocupa de 70% a 80% da altura do cartão do sigilo. A coluna da peça tem 192 px
+   (176 px até 1359 px) e a cena passa um pouco dela: entra na margem direita do cartão e, embaixo,
+   a base avança sob o fim do texto (o vidro fica dentro da coluna). A folga acima do puxador continua 64 px. */
+@media (min-width: 1181px) {
+  #s7 .s7-sigilo { grid-template-columns: minmax(0, 1fr) 192px; }
+  /* Integração: medida na página montada, a redoma dava 66% do cartão; agora ~71% (peça mais larga, folga 60 px,
+     que ainda deixa a redoma dentro do cartão quando está 48 px acima) */
+  /* Passe final: 74% (o pedido é de 70% a 76% em 1440) */
+  #s7 .s7-peca { --s7-folga: 40px; justify-self: stretch; width: calc(100% + 98px); margin: 0 -44px 0 -54px; }  /* folga 40 + respiro do cartão: a redoma 48 px acima ainda fica dentro */
+  #s7 .s7-acesso summary { padding: 0 16px 0 12px; gap: 8px; }
+}
+@media (min-width: 1181px) and (max-width: 1359px) {
+  #s7 .s7-sigilo { grid-template-columns: minmax(0, 1fr) 176px; }
 }
 @media (max-width: 1180px) {
   #s7 .s7-grade { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }

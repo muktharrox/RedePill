@@ -48,12 +48,81 @@ export default async function base(t) {
   const cores = await js(`(() => { const o = {}; for (const m of ['vida', 'sono', 'neutro']) { RP.escolherMundo(m); o[m] = ${TOKEN("--mundo")} + ' ' + ${TOKEN("--mundo-sobre")}; } return o; })()`);
   ok("base 3b. tokens de vida, sono e neutro", cores.vida === "#FF4D6D #101114" && cores.sono === "#5035C6 #FFFFFF" && cores.neutro === "#2340FF #FFFFFF", JSON.stringify(cores));
 
-  /* 4. Energia e peso são recusados */
+  /* 4. Energia e peso são aceitos e tematizam; ficam "Em breve" (revisao/MUNDOS-ENERGIA-PESO.md) */
   await js(`RP.escolherMundo('sono')`);
-  const r4 = await js(`(() => { let disparou = false; const f = () => { disparou = true; }; addEventListener('redepill:mundo', f); const a = RP.escolherMundo('energia'), b = RP.escolherMundo('peso'), c = RP.escolherMundo('qualquer'); removeEventListener('redepill:mundo', f); return { a, b, c, disparou, mundo: document.documentElement.dataset.mundo }; })()`);
-  ok("base 4. energia e peso são recusados", r4.a === false && r4.b === false && r4.c === false && !r4.disparou && r4.mundo === "sono", JSON.stringify(r4));
+  const r4 = await js(`(() => { const ev = []; const f = (e) => ev.push(e.detail.mundo); addEventListener('redepill:mundo', f);
+    const a = RP.escolherMundo('energia'); const ma = document.documentElement.dataset.mundo, ssa = sessionStorage.getItem('rp-sel');
+    const b = RP.escolherMundo('peso'); const mb = document.documentElement.dataset.mundo, ssb = sessionStorage.getItem('rp-sel');
+    const c = RP.escolherMundo('qualquer'); removeEventListener('redepill:mundo', f);
+    return { a, b, c, ev, ma, mb, ssa, ssb, mundo: document.documentElement.dataset.mundo,
+      fichas: ['energia', 'peso'].map((id) => { const m = RP.MUNDOS[id]; return [m.codigo, m.nome, m.nomeCurto, m.icone, m.disponivel].join('|'); }) }; })()`);
+  await espera(300);
+  const anuncio4 = await js(`document.querySelector('[data-anuncio]').textContent`);
+  ok("base 4. energia e peso são aceitos (m4, m5), com ficha \"Em breve\" e anúncio; outro id é recusado",
+    r4.a === true && r4.b === true && r4.c === false && r4.ma === "energia" && r4.mb === "peso" && r4.ssa === "m4" && r4.ssb === "m5" &&
+    r4.ev.join() === "energia,peso" && r4.mundo === "peso" &&
+    r4.fichas[0] === "m4|Energia e hormônios|Energia|i-m4|false" && r4.fichas[1] === "m5|Peso|Peso|i-m5|false" &&
+    anuncio4 === "Página atualizada para Peso. Este cuidado abre em breve.",
+    `${JSON.stringify(r4)}; anúncio "${anuncio4}"`);
+
+  /* 4b. data-disponivel e RP.disponivel() nos 6 estados */
+  const r4b = await js(`(() => { const o = {}; for (const m of ['neutro', 'cabelo', 'vida', 'sono', 'energia', 'peso']) { RP.escolherMundo(m); o[m] = document.documentElement.dataset.disponivel + '/' + RP.disponivel(); } return o; })()`);
+  ok("base 4b. data-disponivel e RP.disponivel(): sim nos 3 abertos e no neutro, nao em energia e peso",
+    ["neutro", "cabelo", "vida", "sono"].every((m) => r4b[m] === "sim/true") && r4b.energia === "nao/false" && r4b.peso === "nao/false", JSON.stringify(r4b));
+
+  /* 4c. Tokens de energia e peso, e contraste de --mundo-sobre sobre --mundo nos 5 mundos */
+  const r4c = await js(`(() => { const nomes = ['--mundo', '--mundo-sobre', '--mundo-clara', '--mundo-escura', '--mundo-luz', '--mundo-botao', '--mundo-botao-texto'];
+    const tok = (n) => getComputedStyle(document.documentElement).getPropertyValue(n).trim().toUpperCase();
+    const lum = (h) => { const v = [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16) / 255).map((c) => c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4); return 0.2126 * v[0] + 0.7152 * v[1] + 0.0722 * v[2]; };
+    const razao = (a, b) => { const x = lum(a), y = lum(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); };
+    const o = { tokens: {}, contraste: {} };
+    for (const m of ['cabelo', 'vida', 'sono', 'energia', 'peso']) { RP.escolherMundo(m); const v = nomes.map(tok);
+      o.tokens[m] = v.join(' '); o.contraste[m] = Math.round(razao(v[0], v[1]) * 100) / 100; o.contraste[m + '-botao'] = Math.round(razao(v[5], v[6]) * 100) / 100; }
+    RP.escolherMundo('neutro'); return o; })()`);
+  ok("base 4c. tokens de energia e peso conforme a ficha",
+    r4c.tokens.energia === "#FFB703 #101114 #FFE7A3 #8A5A00 #FFB703 #101114 #FFFFFF" && r4c.tokens.peso === "#12B5A6 #101114 #A8E9E2 #0B766C #12B5A6 #101114 #FFFFFF",
+    `energia ${r4c.tokens.energia}; peso ${r4c.tokens.peso}`);
+  ok("base 4d. contraste de --mundo-sobre sobre --mundo (e do botão) de 4,5 ou mais nos 5 mundos",
+    Object.values(r4c.contraste).every((v) => v >= 4.5), JSON.stringify(r4c.contraste));
+
+  /* 4e. Botão principal (data-cta="avaliar"): troca o texto com mundo "Em breve", abre a troca e volta ao normal */
+  const ctaTxt = `[...document.querySelectorAll('[data-cta="avaliar"]')].map((b) => b.textContent.replace(/\\s+/g, ' ').trim())`;
+  // Dois botões de teste no palco da seção 5: um com texto solto e ícone, outro (link) com <span data-cta-texto>
+  await js(`(() => { const p = document.querySelector('#s5 .palco');
+    p.insertAdjacentHTML('beforeend', '<button type="button" class="btn btn-mundo" id="cta-teste-1" data-cta="avaliar" data-exemplo>Começar avaliação <svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg></button>' +
+      '<a class="btn btn-mundo" id="cta-teste-2" href="#s5" data-cta="avaliar" data-exemplo><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span data-cta-texto>Quero começar</span></a>'); })()`);
+  const c0 = await js(`(() => { RP.escolherMundo('cabelo'); return ${ctaTxt}; })()`);
+  const c1 = await js(`(() => { RP.escolherMundo('energia'); return { txt: ${ctaTxt}, icones: [...document.querySelectorAll('#cta-teste-1, #cta-teste-2')].map((b) => b.querySelectorAll('svg').length) }; })()`);
+  // Botão criado depois do mundo escolhido: ajustado sozinho (observador) e por RP.atualizarCta
+  await js(`(() => { const b = document.createElement('button'); b.type = 'button'; b.className = 'btn btn-mundo'; b.id = 'cta-novo'; b.dataset.cta = 'avaliar'; b.textContent = 'Fazer avaliação'; document.querySelector('#s5 .palco').append(b); })()`);
+  await espera(100);
+  const cNovo = await js(`(() => { const b = document.getElementById('cta-novo'); const a = b.textContent; RP.atualizarCta(b.parentNode); return a + ' / ' + b.textContent; })()`);
+  // Clique no botão de exemplo: abre a troca ancorada nele e não mostra o aviso de exemplo
+  await js(`document.querySelector('[data-aviso]').textContent = ''`);
+  await t.cliqueEm(`#cta-teste-1`); await espera(400);
+  const c2 = await js(`({ aberta: !document.getElementById('troca-mundo').hidden, exp: document.getElementById('cta-teste-1').getAttribute('aria-expanded'), aviso: document.querySelector('[data-aviso]').textContent, hash: location.hash, foco: document.activeElement.dataset.troca || '' })`);
+  await t.tecla("Escape"); await espera(200);
+  const c2b = await js(`({ aberta: !document.getElementById('troca-mundo').hidden, foco: document.activeElement.id })`);
+  // Link com data-cta: não navega
+  await t.cliqueEm(`#cta-teste-2`); await espera(400);
+  const c3 = await js(`({ aberta: !document.getElementById('troca-mundo').hidden, hash: location.hash })`);
+  await t.tecla("Escape"); await espera(200);
+  await js(`document.getElementById('cta-novo').remove()`);
+  const c4 = await js(`(() => { RP.escolherMundo('vida'); return { txt: ${ctaTxt}, orig: document.querySelectorAll('[data-cta-original]').length, popup: document.querySelectorAll('[data-cta="avaliar"][aria-haspopup]').length }; })()`);
+  await t.cliqueEm(`#cta-teste-1`); await espera(300);
+  const c5 = await js(`({ aberta: !document.getElementById('troca-mundo').hidden, aviso: document.querySelector('[data-aviso]').textContent })`);
+  await js(`['cta-teste-1', 'cta-teste-2'].forEach((id) => document.getElementById(id).remove()); RP.escolherMundo('neutro')`);
+  const todosBreve = c1.txt.every((x) => x === "Ver cuidados disponíveis");
+  ok("base 4e. data-cta: com mundo \"Em breve\" diz \"Ver cuidados disponíveis\", mantém o ícone e abre a troca; volta ao texto original",
+    c0.length >= 2 && !c0.includes("Ver cuidados disponíveis") && todosBreve && c1.icones.every((n) => n === 1) &&
+    cNovo === "Ver cuidados disponíveis / Ver cuidados disponíveis" &&
+    c2.aberta && c2.exp === "true" && c2.aviso === "" && c2.foco !== "" && !c2b.aberta && c2b.foco === "cta-teste-1" &&
+    c3.aberta && c3.hash === "" &&
+    JSON.stringify(c4.txt) === JSON.stringify(c0) && c4.orig === 0 && c4.popup === 0 && !c5.aberta && c5.aviso !== "",
+    `antes ${JSON.stringify(c0.slice(0, 2))}; Em breve ${JSON.stringify(c1.txt.slice(0, 2))}, ícones ${c1.icones.join(",")}; novo "${cNovo}"; clique ${JSON.stringify(c2)}; Esc ${JSON.stringify(c2b)}; link ${JSON.stringify(c3)}; de volta ${JSON.stringify(c4)}; clique com Vida ${JSON.stringify(c5)}`);
 
   /* 5. Trocar a linha preserva o mundo */
+  await js(`RP.escolherMundo('sono')`);
   const r5 = await js(`(() => { const ev = []; addEventListener('redepill:linha', (e) => ev.push(e.detail), { once: true }); RP.escolherLinha('ela'); return { ...${ESTADO}, ev, cab: document.querySelector('.cabecalho [data-linha-btn="ela"]').getAttribute('aria-pressed') }; })()`);
   await espera(600);
   await t.cliqueEm(`.cabecalho [data-linha-btn="ele"]`); await espera(600);
@@ -81,12 +150,20 @@ export default async function base(t) {
   const r7 = await js(`({ ...${ESTADO}, ss: sessionStorage.getItem('rp-sel'), pilula: ${CAB}.textContent.replace(/\\s+/g, ' ').trim(), titulo: document.title, url: location.href })`);
   ok("base 7. mundo e linha sobrevivem a recarregar; código neutro", r7.mundo === "sono" && r7.linha === "ela" && r7.ss === "m3" && r7.pilula.includes("Sono") && !/sono|cabelo|vida/i.test(r7.titulo + r7.url.split("/").pop()),
     `mundo ${r7.mundo}, linha ${r7.linha}, sessionStorage ${r7.ss}, pílula "${r7.pilula}", título "${r7.titulo}"`);
+  await js(`RP.escolherMundo('peso')`);
+  await t.recarregar();
+  const r7b = await js(`({ ...${ESTADO}, disp: document.documentElement.dataset.disponivel, ss: sessionStorage.getItem('rp-sel'), pilula: ${CAB}.textContent.replace(/\\s+/g, ' ').trim(), selo: !!${CAB}.querySelector('.selo-breve'), cta: [...document.querySelectorAll('[data-cta="avaliar"]')].map((b) => b.textContent.trim()) })`);
+  ok("base 7b. mundo \"Em breve\" sobrevive a recarregar: data-disponivel, pílula com selo e botão principal",
+    r7b.mundo === "peso" && r7b.disp === "nao" && r7b.ss === "m5" && r7b.selo && r7b.pilula.includes("Peso") && r7b.pilula.includes("Em breve") && r7b.pilula.includes("Trocar") &&
+    r7b.cta.length > 0 && r7b.cta.every((x) => x === "Ver cuidados disponíveis"),
+    JSON.stringify(r7b));
   await js(`RP.escolherMundo('neutro'); RP.escolherLinha('ele')`); await espera(600);
 
   /* 8. Lista de troca abre e fecha por teclado */
   await js(`window.scrollTo({ top: 0, behavior: "instant" }); ${CAB}.focus()`);
   await t.tecla("Enter"); await espera(300);
-  const a1 = await js(`({ aberta: !document.getElementById('troca-mundo')?.hidden, exp: ${CAB}.getAttribute('aria-expanded'), foco: document.activeElement.dataset.troca || document.activeElement.className, itens: document.querySelectorAll('.troca-item').length, breve: document.querySelectorAll('.troca-item[aria-disabled="true"]').length })`);
+  const a1 = await js(`({ aberta: !document.getElementById('troca-mundo')?.hidden, exp: ${CAB}.getAttribute('aria-expanded'), foco: document.activeElement.dataset.troca || document.activeElement.className, itens: document.querySelectorAll('.troca-item').length, breve: document.querySelectorAll('.troca-item .selo-breve').length, desab: document.querySelectorAll('.troca-item[aria-disabled]').length,
+    ordem: [...document.querySelectorAll('.troca-item')].map((b) => b.dataset.troca + (b.querySelector('.selo-breve') ? '*' : '')).join(',') })`);
   await foto("base-troca-aberta-1440.png", { x: 0, y: 0, width: 1440, height: 560, vp: true });
   await t.tecla("ArrowDown"); await espera(100);
   const a2 = await js(`document.activeElement.dataset.troca || document.activeElement.dataset.trocaBreve || ''`);
@@ -98,13 +175,21 @@ export default async function base(t) {
   await t.tecla("Enter"); await espera(300);
   const a4 = await js(`({ mundo: document.documentElement.dataset.mundo, aberta: !document.getElementById('troca-mundo').hidden, foco: document.activeElement === ${CAB} })`);
   await t.tecla("Enter"); await espera(250);
-  await js(`document.querySelector('.troca-item[data-troca-breve="energia"]').click()`); await espera(200);
-  const a5 = await js(`({ mundo: document.documentElement.dataset.mundo, aberta: !document.getElementById('troca-mundo').hidden })`);
+  // Teclado até Peso (5.º item) e Enter: escolhe o mundo "Em breve"
+  await t.tecla("Home"); await espera(80);
+  for (let k = 0; k < 4; k++) { await t.tecla("ArrowDown"); await espera(60); }
+  const a5foco = await js(`document.activeElement.dataset.troca || ''`);
+  await t.tecla("Enter"); await espera(300);
+  const a5 = await js(`({ mundo: document.documentElement.dataset.mundo, disp: document.documentElement.dataset.disponivel, aberta: !document.getElementById('troca-mundo').hidden, foco: document.activeElement === ${CAB} })`);
+  await t.tecla("Enter"); await espera(250);
+  const a6 = await js(`({ foco: document.activeElement.dataset.troca, pressed: document.querySelector('.troca-item[data-troca="peso"]').getAttribute('aria-pressed') })`);
   await t.tecla("Escape"); await espera(200);
-  ok("base 8. lista de troca por teclado: abre, setas, Esc devolve o foco, Enter escolhe",
-    a1.aberta && a1.exp === "true" && a1.foco === "neutro" && a1.itens === 6 && a1.breve === 2 && a2 === "cabelo" &&
-    !a3.aberta && a3.foco && a3.exp === "false" && a4.mundo === "vida" && !a4.aberta && a4.foco && a5.mundo === "vida" && a5.aberta,
-    `abre: ${JSON.stringify(a1)}; seta para baixo: ${a2}; Esc: ${JSON.stringify(a3)}; Enter em Vida: ${JSON.stringify(a4)}; clique em Em breve: ${JSON.stringify(a5)}`);
+  ok("base 8. lista de troca por teclado: 5 mundos na ordem (2 com Em breve) e Ver todos; setas, Esc devolve o foco, Enter escolhe, inclusive Peso",
+    a1.aberta && a1.exp === "true" && a1.foco === "neutro" && a1.itens === 6 && a1.breve === 2 && a1.desab === 0 &&
+    a1.ordem === "cabelo,vida,sono,energia*,peso*,neutro" && a2 === "cabelo" &&
+    !a3.aberta && a3.foco && a3.exp === "false" && a4.mundo === "vida" && !a4.aberta && a4.foco &&
+    a5foco === "peso" && a5.mundo === "peso" && a5.disp === "nao" && !a5.aberta && a5.foco && a6.foco === "peso" && a6.pressed === "true",
+    `abre: ${JSON.stringify(a1)}; seta para baixo: ${a2}; Esc: ${JSON.stringify(a3)}; Enter em Vida: ${JSON.stringify(a4)}; foco ${a5foco}, Enter em Peso: ${JSON.stringify(a5)}; reabre: ${JSON.stringify(a6)}`);
   await js(`RP.escolherMundo('neutro')`);
 
   /* 9. Aprovação, nota, contador, localStorage após recarregar e resumo */
@@ -178,6 +263,15 @@ export default async function base(t) {
   await js(`${CAB}.click()`); await espera(300);
   await foto("base-troca-aberta-390.png");
   await t.tecla("Escape");
+  const pil390 = {};
+  for (const m of ["energia", "peso"]) {
+    await js(`RP.escolherMundo('${m}')`); await espera(300);
+    pil390[m] = await js(`(() => { const p = ${CAB}; const r = p.getBoundingClientRect(); const vis = (s) => { const e = p.querySelector(s); if (!e) return false; const b = e.getBoundingClientRect(); return b.width > 0 && b.left >= r.left - 1 && b.right <= r.right + 1; };
+      return { l: Math.round(r.left), r: Math.round(r.right), ic: vis('.ic'), nome: (vis('.pm-curto') || vis('.pm-longo')) && p.querySelector('.pm-nome').scrollWidth <= p.querySelector('.pm-nome').clientWidth + 1, selo: vis('.selo-breve'), trocar: vis('.pm-trocar'), cortado: p.scrollWidth > p.clientWidth + 1, tela: innerWidth }; })()`);
+    await foto(`base-cabecalho-390-${m}.png`, { x: 0, y: 0, width: 390, height: 200, vp: true });
+  }
+  ok("base 12e. em 390 a pílula com mundo \"Em breve\" mostra símbolo, nome, selo e Trocar, sem cortar",
+    Object.values(pil390).every((p) => p.ic && p.nome && p.selo && p.trocar && !p.cortado && p.l >= 0 && p.r <= p.tela), JSON.stringify(pil390));
   await js(`RP.escolherMundo('neutro')`);
   const alvos = await js(`[...document.querySelectorAll('button, a, input, summary, textarea')].filter(e => e.getClientRects().length && !e.closest('dialog') && !e.classList.contains('pular')).filter(e => { const r = e.getBoundingClientRect(); return r.height < 44 || r.width < 44; }).map(e => (e.className || e.tagName) + ' ' + Math.round(e.getBoundingClientRect().width) + 'x' + Math.round(e.getBoundingClientRect().height)).slice(0, 8)`);
   ok("base 12c. alvos de toque com 44 px ou mais em 390", alvos.length === 0, alvos.length ? alvos.join("; ") : "todos com 44 px ou mais");

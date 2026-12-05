@@ -1,75 +1,56 @@
 /* Seção 3 · Como funciona · dono: agente da seção 3.
-   Computador: a cápsula do mundo anda em pé pelo trilho, da estação 1 à 4, conforme a rolagem
-   (cerca de 650 px de rolagem, com pausa em cada estação). Na chegada, a redoma sobe e ganha contorno,
-   e a cápsula faz o gesto do mundo uma vez.
-   Celular: a cápsula fica parada no topo; a luz do mundo desce pelo trilho.
-   Com RP.semMov(): tudo parado na estação 1. Sem JavaScript: a cápsula fica na estação 1 (posição do CSS). */
+   Computador: a cápsula do mundo desliza pelo trilho, em linha reta, da redoma 1 à 4, conforme a rolagem
+   (cerca de 650 px de rolagem). Em cada trecho ela acelera e freia suave, entra na redoma e para ao lado
+   do objeto, atrás do vidro. Sem salto, sem quique, sem mudar de tamanho: só o deslocamento horizontal.
+   Na chegada, a luz do mundo acende dentro da redoma e fica; o número do passo ganha um círculo.
+   Celular: a cápsula fica parada dentro da redoma 1; a luz acende em cada redoma com a rolagem.
+   Com RP.semMov(): tudo parado na redoma 1. Sem JavaScript: a cápsula fica na redoma 1 (posição do CSS). */
 RP.secao(3, (raiz) => {
   "use strict";
   const limitar = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
   const trajeto = raiz.querySelector("[data-s3-trajeto]");
+  const cena = raiz.querySelector("[data-s3-cena]");
   const passos = [...raiz.querySelectorAll(".s3-passo")];
-  const viajante = raiz.querySelector("[data-s3-viajante]");
-  const gesto = raiz.querySelector("[data-s3-gesto]");
-  if (!trajeto || passos.length !== 4 || !viajante || !gesto) return;
+  const luzes = [...raiz.querySelectorAll("[data-s3-luz]")];
+  if (!trajeto || !cena || passos.length !== 4 || luzes.length !== 4) return;
 
+  // Paradas da cápsula, em fração da largura da cena (centro da redoma + 5,4 %). Ver s3.css.
+  const PARADAS = [0.179, 0.429, 0.679, 0.929];
+  const CURSO = 650;            // px de rolagem para ir da redoma 1 à 4
   const celular = matchMedia("(max-width: 767px)");
-  const CURSO = 650;          // px de rolagem para ir da estação 1 à 4
-  let paradas = [0, 0, 0, 0]; // deslocamento da cápsula em cada estação (px)
-  let visivel = false, pendente = false, atual = -1;
+  let visivel = false, pendente = false;
 
-  function medir() {
-    const bases = passos.map((li) => li.querySelector(".s3-base").getBoundingClientRect());
-    paradas = bases.map((b) => b.right - bases[0].right);
-  }
-
+  // Suave na saída e na chegada (acelera e freia), sem passar do ponto
   const suave = (e) => e * e * (3 - 2 * e);
 
-  // Computador: posição de 0 a 3, com pausa em cada estação
+  // Computador: posição de 0 a 3. Em cada trecho, 15 % parado no começo e no fim.
   function posComputador() {
     const r = trajeto.getBoundingClientRect();
-    const p = limitar((innerHeight * 0.72 - r.top) / CURSO);
-    const t = p * 3;
+    const t = limitar((innerHeight * 0.72 - r.top) / CURSO) * 3;
     const k = Math.min(2, Math.floor(t));
     return k + suave(limitar((t - k - 0.15) / 0.7));
   }
-  // Celular: a luz acompanha uma linha a 62% da altura da tela
+  // Celular: uma linha a 62 % da altura da tela desce pela coluna de redomas
   function posCelular() {
-    const b = passos.map((li) => li.querySelector(".s3-base").getBoundingClientRect());
+    const b = passos.map((li) => li.querySelector(".s3-estacao").getBoundingClientRect());
     const y0 = b[0].top + b[0].height / 2, y3 = b[3].top + b[3].height / 2;
-    const p = limitar((innerHeight * 0.62 - y0) / Math.max(1, y3 - y0));
-    return p * 3;
+    return limitar((innerHeight * 0.62 - y0) / Math.max(1, y3 - y0)) * 3;
   }
-
-  function fazerGesto() {
-    gesto.classList.remove("s3-faz");
-    void gesto.offsetWidth;
-    gesto.classList.add("s3-faz");
-  }
-  gesto.addEventListener("animationend", () => gesto.classList.remove("s3-faz"));
 
   function pintar() {
     const parado = RP.semMov();
     const cel = celular.matches;
     const s = parado ? 0 : (cel ? posCelular() : posComputador());
-    if (cel) {
-      passos.forEach((li, k) => li.style.setProperty("--s3-f", parado ? "0" : limitar(s - k).toFixed(3)));
-      viajante.style.setProperty("--s3-dx", "0px");
-    } else {
-      const k = Math.min(2, Math.floor(s));
-      const dx = paradas[k] + (paradas[k + 1] - paradas[k]) * (s - k);
-      viajante.style.setProperty("--s3-dx", `${dx.toFixed(1)}px`);
-    }
+    const k = Math.min(2, Math.floor(s));
+    const p = cel ? PARADAS[0] : PARADAS[k] + (PARADAS[k + 1] - PARADAS[k]) * (s - k);
+    cena.style.setProperty("--s3-p", p.toFixed(4));
     const aqui = Math.min(3, Math.floor(s + 0.02));
-    passos.forEach((li, k) => {
-      li.classList.toggle("s3-alcancou", k <= aqui);
-      li.classList.toggle("s3-aqui", k === aqui);
+    passos.forEach((li, i) => {
+      li.classList.toggle("s3-alcancou", i <= aqui);
+      li.classList.toggle("s3-aqui", i === aqui);
     });
-    if (aqui !== atual) {
-      if (atual !== -1 && !parado && !cel) fazerGesto();
-      atual = aqui;
-      trajeto.dataset.s3Estacao = String(aqui + 1);
-    }
+    luzes.forEach((l, i) => l.classList.toggle("s3-acesa", i <= aqui));
+    trajeto.dataset.s3Estacao = String(aqui + 1);
   }
 
   function pedir() {
@@ -87,9 +68,8 @@ RP.secao(3, (raiz) => {
     else removeEventListener("scroll", pedir);
   }, { rootMargin: "120px 0px" }).observe(trajeto);
 
-  addEventListener("redepill:movimento", () => { gesto.classList.remove("s3-faz"); pintar(); });
-  celular.addEventListener("change", () => { medir(); pintar(); });
-  RP.aoMedir(() => { medir(); pintar(); });
-  medir();
+  addEventListener("redepill:movimento", pintar);
+  celular.addEventListener("change", pintar);
+  RP.aoMedir(pintar);
   pintar();
 });

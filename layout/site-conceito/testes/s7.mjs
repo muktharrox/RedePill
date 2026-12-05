@@ -82,22 +82,26 @@ export default async function s7(t) {
     cabelo: "O médico investiga a causa da queda antes de indicar tratamento.",
     vida: "Antes de indicar um tratamento, o médico pergunta sobre sua saúde e os remédios que você usa.",
     sono: "O médico avalia o seu sono e a sua rotina antes de indicar tratamento.",
+    energia: "Hormônio só com exame que comprove a falta. Nunca para estética.",
+    peso: "Sem meta de quilos nem prazo. O médico avalia histórico e exames antes de indicar.",
   };
-  const QUADRO = { neutro: 0, cabelo: 1, vida: 2, sono: 3 };
+  const QUADRO = { neutro: 0, cabelo: 1, vida: 2, sono: 3, energia: 4, peso: 5 };
   let base = null;
   const fontes = new Set();
-  for (const mundo of ["neutro", "cabelo", "vida", "sono"]) {
+  for (const mundo of ["neutro", "cabelo", "vida", "sono", "energia", "peso"]) {
     await t.estado({ mundo });
     await prep();
     const r = await js(`(() => {
+      const aceito = (document.documentElement.dataset.mundo || 'neutro') === ${JSON.stringify(mundo)};
       const vis = [...document.querySelectorAll('#s7 [data-s7-mundo]')].filter(e => __s7.visivel(e)).map(e => e.textContent.trim());
       const img = document.querySelector('#s7 .s7-cap img');
-      const q = Math.round(-new DOMMatrixReadOnly(getComputedStyle(img).transform).m41 / (img.getBoundingClientRect().width / 4));
+      const q = Math.round(-new DOMMatrixReadOnly(getComputedStyle(img).transform).m41 / (img.getBoundingClientRect().width / 6));
       const cores = ['.s7-palco', '.s7-medico', '.s7-limites', '.s7-sigilo'].map(s => __s7.cs('#s7 ' + s, 'backgroundColor')).join(',');
       const txt = document.querySelector('#s7 .palco').innerText;
-      const nomes = ['Cabelo', 'Vida sexual', 'Sono e mente', 'Energia'].filter(n => txt.includes(n));
+      const nomes = ['Cabelo', 'Vida sexual', 'Sono e mente', 'Energia', 'Peso'].filter(n => txt.includes(n));
       const peca = document.querySelector('#s7 [data-s7-peca]').dataset.s7Estado;
-      return { vis, q, cores, nomes, peca, src: img.currentSrc.split('/').pop() };
+      const selos = [...document.querySelectorAll('#s7 .palco .selo-breve, #s7 .palco [data-cta]')].length;
+      return { aceito, vis, q, cores, nomes, peca, selos, src: img.currentSrc.split('/').pop() };
     })()`);
     if (!base) base = r.cores;
     fontes.add(r.src);
@@ -106,19 +110,44 @@ export default async function s7(t) {
     ok(`s7. ${mundo}: a cápsula mostra o quadro do mundo`, r.q === QUADRO[mundo], `quadro ${r.q}`);
     ok(`s7. ${mundo}: a seção não muda de cor e não escreve o nome do assunto`, r.cores === base && r.nomes.length === 0, `${r.cores}${r.nomes.length ? "; nomes: " + r.nomes.join(", ") : ""}`);
     ok(`s7. ${mundo}: a redoma segue fechada`, r.peca === "fechada", r.peca);
+    ok(`s7. ${mundo}: mundo aceito e sem selo "Em breve" nem botão de avaliação na seção`, r.aceito && r.selos === 0, `aceito ${r.aceito}, ${r.selos} selos/botões`);
   }
+
+  // Mundos "Em breve": a redoma inteira cabe também com a cápsula deles, em 1440 e 390
+  for (const [largura, alto] of [[1440, 900], [390, 844]]) {
+    await t.tela(largura, alto);
+    for (const mundo of ["energia", "peso"]) {
+      await t.estado({ mundo });
+      await t.mostrar("#s7 .s7-sigilo"); await espera(largura > 900 ? 900 : 300);
+      await prep();
+      const c = await js(`__s7.dentro('#s7 .s7-redoma', '#s7 .s7-sigilo', ${largura > 900 ? 8 : 0})`);
+      const cap = await js(`__s7.dentro('#s7 .s7-cap', '#s7 .s7-redoma', 0)`);
+      ok(`s7. ${largura}, ${mundo}: a redoma inteira cabe no cartão e a cápsula fica sob ela`, c.ok && cap.ok, c.txt + "; cápsula: " + cap.txt);
+    }
+  }
+  await t.tela(1440, 900);
+
+  // Palavras proibidas dos dois mundos (item 4). Única exceção: a frase de Peso, que nega meta, quilos e prazo.
+  const proibidas = await js(`(() => {
+    const exc = ${JSON.stringify(FRASE.peso)};
+    const html = document.querySelector('#s7').outerHTML.split(exc).join(' ');
+    const txt = new DOMParser().parseFromString(html, 'text/html').body.textContent;
+    const lista = ['testosterona', 'reposição', 'TRT', 'menopausa', 'performance', 'anti-idade', 'ganho de massa', 'libido', 'disposição de jovem',
+                   'quilos', 'meta', 'prazo', 'emagrecer', 'secar', 'caneta', 'injeção'];
+    const achou = lista.filter(p => new RegExp('(^|[^\\\\p{L}])' + p + '($|[^\\\\p{L}])', p === 'TRT' ? 'u' : 'iu').test(txt));
+    return achou;
+  })()`);
+  ok("s7. nenhuma palavra proibida de Energia ou Peso (fora a frase de Peso)", proibidas.length === 0, proibidas.join(", ") || "nenhuma");
   const fonte = [...fontes][0] || "";
   ok("s7. a cápsula usa uma prancha única: o arquivo pedido é o mesmo em qualquer mundo", fontes.size === 1 && !/m[1-5]|cabelo|vida|sono/.test(fonte), [...fontes].join(", "));
 
-  // ---------- 4. Linha e marca: superfície escura, cadeado e contraste ----------
+  // ---------- 4. Ele e Ela: superfície escura, cadeado e contraste ----------
   const ESP = {
-    "ele-letra": ["rgb(16, 17, 20)", "rgb(255, 255, 255)", "rgb(242, 244, 247)"],
-    "ela-letra": ["rgb(16, 17, 20)", "rgb(255, 255, 255)", "rgb(242, 244, 247)"],
-    "ele-tinta": ["rgb(16, 17, 20)", "rgb(200, 240, 49)", "rgb(242, 244, 247)"],
-    "ela-tinta": ["rgb(75, 29, 107)", "rgb(255, 138, 61)", "rgb(255, 244, 232)"],
+    ele: ["rgb(16, 17, 20)", "rgb(255, 255, 255)", "rgb(242, 244, 247)"],
+    ela: ["rgb(16, 17, 20)", "rgb(255, 255, 255)", "rgb(242, 244, 247)"],
   };
-  for (const linha of ["ele", "ela"]) for (const marca of ["letra", "tinta"]) {
-    await t.estado({ linha, marca, mundo: linha === "ele" ? "cabelo" : "vida" });
+  for (const linha of ["ele", "ela"]) {
+    await t.estado({ linha, mundo: linha === "ele" ? "cabelo" : "vida" });
     await prep();
     const r = await js(`(() => {
       const sig = __s7.cs('#s7 .s7-sigilo', 'backgroundColor');
@@ -135,12 +164,12 @@ export default async function s7(t) {
       const tit = getComputedStyle(document.querySelector('#s7 .s7-titulo'));
       return { sig, cad, med, cadC: Math.round(__s7.contraste(cad, cadF) * 10) / 10, pares, fonte: tit.fontWeight + '/' + tit.fontStretch };
     })()`);
-    const [eSig, eCad, eMed] = ESP[`${linha}-${marca}`];
-    ok(`s7. ${linha}/${marca}: sigilo, cadeado e cartão do médico nas cores da linha`, r.sig === eSig && r.cad === eCad && r.med === eMed, `sigilo ${r.sig}, cadeado ${r.cad}, médico ${r.med}, título ${r.fonte}`);
+    const [eSig, eCad, eMed] = ESP[linha];
+    ok(`s7. ${linha}: sigilo, cadeado e cartão do médico nas cores da linha`, r.sig === eSig && r.cad === eCad && r.med === eMed, `sigilo ${r.sig}, cadeado ${r.cad}, médico ${r.med}, título ${r.fonte}`);
     const fracos = r.pares.filter(([, c]) => c < 4.5);
-    ok(`s7. ${linha}/${marca}: texto com contraste de 4,5 ou mais e cadeado com 3 ou mais`, !fracos.length && r.cadC >= 3, `${r.pares.map(([n, c]) => n + " " + c).join(", ")}; cadeado ${r.cadC}`);
+    ok(`s7. ${linha}: texto com contraste de 4,5 ou mais e cadeado com 3 ou mais`, !fracos.length && r.cadC >= 3, `${r.pares.map(([n, c]) => n + " " + c).join(", ")}; cadeado ${r.cadC}`);
   }
-  await t.estado({ linha: "ele", marca: "letra", mundo: "neutro" });
+  await t.estado({ linha: "ele", mundo: "neutro" });
 
   // ---------- 5. Pausar movimento: a peça nasce fechada e nada se move ----------
   await t.estado({ pausa: true });
@@ -180,11 +209,11 @@ export default async function s7(t) {
   // ---------- Capturas para olhar (logs/ver/palco-7-...) ----------
   await t.tela(1440, 900);
   await t.recarregar();
-  for (const [largura, linha, mundo, marca] of [
-    [1440, "ele", "neutro", "letra"], [1440, "ele", "cabelo", "letra"], [1440, "ele", "cabelo", "tinta"],
-    [1440, "ela", "vida", "letra"], [1440, "ela", "vida", "tinta"], [1440, "ele", "sono", "letra"],
-    [390, "ele", "neutro", "letra"], [390, "ele", "cabelo", "tinta"], [390, "ela", "vida", "tinta"], [390, "ela", "sono", "letra"],
-  ]) await t.capturar(7, { largura, linha, mundo, marca });
-  await t.estado({ linha: "ele", mundo: "neutro", marca: "letra" });
+  for (const [largura, linha, mundo] of [
+    [1440, "ele", "neutro"], [1440, "ele", "cabelo"], [1440, "ela", "vida"], [1440, "ele", "sono"],
+    [390, "ele", "neutro"], [390, "ele", "cabelo"], [390, "ela", "vida"], [390, "ela", "sono"],
+    [1440, "ele", "energia"], [1440, "ela", "peso"], [390, "ele", "energia"], [390, "ela", "peso"],
+  ]) await t.capturar(7, { largura, linha, mundo });
+  await t.estado({ linha: "ele", mundo: "neutro" });
   await t.tela(1440, 900);
 }

@@ -1,13 +1,18 @@
 /* Seção 3 · Como funciona · dono: agente da seção 3.
    Papel de explicação: fundo --mundo-clara, texto e linhas em tinta #101114.
-   Quatro estações (objeto 3D sob redoma de vidro desenhada em CSS), trilho aberto em tinta,
-   cápsula do mundo em pé. Todo seletor começa por #s3. */
+   Fileira de 4 redomas de estúdio (midia/s3-arte*.webp, 1536 × 384, fundo transparente: o vidro deixa
+   passar a cor do mundo). A arte vem em duas camadas: atrás (bases, objetos, sombras) e na frente (o vidro).
+   A cápsula do mundo passa entre as duas, então fica atrás do vidro quando entra numa redoma.
+   Geometria da arte, em fração da largura (L) e da altura (A):
+     centro das redomas: 12,5 / 37,5 / 62,5 / 87,5 % de L; parada da cápsula: centro + 5,4 % de L;
+     pé da cápsula e trilho: 77,6 % de A; fundo das bases: 95,6 % de A.
+   Todo seletor começa por #s3. */
 
 #s3 .s3-palco {
   --s3-tinta: #101114;
-  --s3-trilho-y: 203px;          /* altura do trilho dentro da estação (meio da base) */
-  --s3-est: 228px;               /* altura da área das estações */
   --s3-luz-cor: var(--mundo-luz);
+  --s3-pe: 77.6%;              /* linha do pé da cápsula e do trilho */
+  --s3-cap-a: 46.5%;           /* altura da imagem da cápsula (93 % dela é a cápsula; o resto é cortado) */
   padding: clamp(28px, 4vw, 56px) clamp(20px, 4vw, 56px) clamp(32px, 4vw, 56px);
   color: var(--s3-tinta);
   font-size: 18px;
@@ -20,6 +25,7 @@ html[data-mundo="neutro"] #s3 .s3-palco { --s3-luz-cor: var(--mundo); }
   gap: 20px 40px;
 }
 #s3 .s3-topo-esq { display: grid; justify-items: start; gap: 18px; min-width: 0; }
+/* Selo "Em breve": a fundação o escreve dentro da .pilula-mundo quando o mundo ainda não abriu. */
 #s3 .s3-titulo {
   font-size: clamp(44px, 7vw, 104px); line-height: 0.9; letter-spacing: -0.025em;
   text-wrap: balance;
@@ -28,150 +34,105 @@ html[data-mundo="neutro"] #s3 .s3-palco { --s3-luz-cor: var(--mundo); }
   max-width: 34ch; margin-top: 8px; padding: 16px 26px; border-radius: 22px;
   background: #FFFFFF; color: var(--s3-tinta);
   font-size: 19px; line-height: 1.35; font-weight: 500; text-align: center;
-  box-shadow: 0 0 0 1.5px rgba(16, 17, 20, 0.12), 0 14px 28px -20px rgba(16, 17, 20, 0.45);
+  box-shadow: 0 14px 28px -20px rgba(16, 17, 20, 0.45);
 }
-#s3 .s3-cap-topo { display: none; }
 
-/* ---------- Trajeto: lista de 4 passos ---------- */
-#s3 .s3-trajeto { position: relative; margin-top: clamp(8px, 1.6vw, 20px); }
-#s3 .s3-passos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; }
-#s3 .s3-passo {
-  --w: 140px;
-  position: relative; display: grid; grid-template-rows: var(--s3-est) auto; justify-items: center;
-  padding-inline: 10px; text-align: center;
-}
-#s3 .s3-menor { --w: 120px; }
-#s3 .s3-maior { --w: 156px; }
+/* ---------- Cena (computador) ---------- */
+#s3 .s3-trajeto { position: relative; margin-top: clamp(12px, 2vw, 28px); }
+#s3 .s3-cena { position: relative; aspect-ratio: 1536 / 384; container-type: inline-size; }
+#s3 .s3-cena > *, #s3 .s3-estacao > * { position: absolute; }
+#s3 .s3-arte { left: 0; top: 0; width: 100%; height: 100%; max-width: none; z-index: 2; user-select: none; }
+#s3 .s3-arte-vidro { z-index: 4; }
 
-/* Trilho aberto: cada passo desenha o trecho até o próximo. 3 px em tinta. */
-#s3 .s3-passo:not(:last-child)::after {
-  content: ""; position: absolute; z-index: 0;
-  left: 50%; width: 100%; top: calc(var(--s3-trilho-y) - 1.5px); height: 3px;
+/* Trilho: linha fina em tinta, atrás das bases (a arte tapa o trecho sob cada base). 3 → 4 tracejado. */
+#s3 .s3-trilho {
+  z-index: 0; left: 12.5%; width: 50%; top: calc(var(--s3-pe) - 1px); height: 2px;
   background: var(--s3-tinta);
 }
-/* Trecho 3 → 4: tracejado (traço 8, vão 6) = condição */
-#s3 .s3-passo[data-s3-passo="3"]::after {
-  background: repeating-linear-gradient(90deg, var(--s3-tinta) 0 8px, transparent 8px 14px);
+#s3 .s3-trilho-se {
+  left: 62.5%; width: 25%;
+  background: repeating-linear-gradient(90deg, var(--s3-tinta) 0 7px, transparent 7px 13px);
 }
 #s3 .s3-etiqueta {
-  position: absolute; z-index: 3; left: 100%; top: calc(var(--s3-trilho-y) + 34px);
-  transform: translateX(-50%); width: max-content;
-  padding: 4px 12px; border-radius: 14px; background: #FFFFFF; color: var(--s3-tinta);
-  box-shadow: 0 0 0 1.5px var(--s3-tinta);
-  font-size: 16px; font-weight: 700; line-height: 1.2; text-align: center; max-width: 11em;
-}
-/* Luz do mundo: só no celular (ver abaixo) */
-#s3 .s3-passo::before { content: none; }
-
-/* ---------- Estação: redoma de vidro em CSS sobre base branca ---------- */
-#s3 .s3-estacao {
-  position: relative; z-index: 1; width: calc(var(--w) + 34px); height: var(--s3-est);
-  display: flex; flex-direction: column; align-items: center; justify-content: flex-end;
-}
-#s3 .s3-redoma {
-  position: relative; z-index: 2; display: block;
-  width: var(--w); height: calc(var(--w) * 1.18); margin-bottom: -30px;
-  transition: transform var(--t-medio) var(--saida);
-}
-#s3 .s3-obj {
-  position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%);
-  width: auto; height: auto; max-width: 74%; max-height: 72%; object-fit: contain;
-  filter: drop-shadow(0 6px 6px rgba(16, 17, 20, 0.18));
-}
-#s3 .s3-menor .s3-obj { max-width: 80%; max-height: 50%; bottom: 16px; }
-#s3 .s3-maior .s3-obj { max-width: 80%; max-height: 70%; }
-#s3 .s3-vidro {
-  position: absolute; inset: 0;
-  border-radius: calc(var(--w) / 2) calc(var(--w) / 2) calc(var(--w) / 2) calc(var(--w) / 2) / calc(var(--w) / 2) calc(var(--w) / 2) 14px 14px;
-  background:
-    radial-gradient(60% 34% at 30% 16%, rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0) 70%),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.42) 0, rgba(255, 255, 255, 0.08) 16%, rgba(255, 255, 255, 0) 46%, rgba(255, 255, 255, 0.06) 78%, rgba(255, 255, 255, 0.38) 100%);
-  box-shadow:
-    inset 0 0 0 1.5px rgba(255, 255, 255, 0.85),
-    inset 0 -10px 16px -6px rgba(255, 255, 255, 0.5),
-    inset 0 2px 0 rgba(255, 255, 255, 0.6);
-  transition: box-shadow var(--t-medio) var(--saida);
-}
-/* reflexo vertical do vidro */
-#s3 .s3-vidro::before {
-  content: ""; position: absolute; left: 13%; top: 16%; width: 9%; height: 46%;
-  border-radius: 999px; background: linear-gradient(180deg, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0));
-}
-#s3 .s3-vidro::after {
-  content: ""; position: absolute; right: 12%; top: 22%; width: 4%; height: 22%;
-  border-radius: 999px; background: rgba(255, 255, 255, 0.55);
-}
-#s3 .s3-base {
-  position: relative; z-index: 1; display: block;
-  width: calc(var(--w) + 34px); height: 50px;
-  border-radius: 50% / 17px;
-  background: linear-gradient(180deg, #FFFFFF 0%, #F4F5F8 55%, #DCDFE6 100%);
-  box-shadow: 0 16px 22px -14px rgba(16, 17, 20, 0.45), inset 0 -3px 5px rgba(16, 17, 20, 0.07);
-}
-#s3 .s3-base::before {
-  content: ""; position: absolute; left: 4%; right: 4%; top: 3px; height: 28px; border-radius: 50%;
-  background: radial-gradient(closest-side, #FFFFFF, #F3F4F7);
-  box-shadow: inset 0 -1.5px 0 rgba(16, 17, 20, 0.08);
+  z-index: 5; left: 75%; top: 95%; transform: translateX(-50%); width: max-content;
+  padding: 3px 11px; border-radius: 999px; background: #FFFFFF; color: var(--s3-tinta);
+  box-shadow: 0 0 0 1px rgba(16, 17, 20, 0.85);
+  font-size: 14px; font-weight: 700; line-height: 1.25; white-space: nowrap;
 }
 
-/* Chegada: a estação alcançada ganha contorno de 3 px em tinta; a atual sobe 4 px */
-#s3 .s3-alcancou .s3-vidro {
-  box-shadow:
-    0 0 0 3px var(--s3-tinta),
-    inset 0 0 0 1.5px rgba(255, 255, 255, 0.85),
-    inset 0 -10px 16px -6px rgba(255, 255, 255, 0.5);
+/* Brilho do mundo dentro da redoma: acende na chegada e fica. Fica atrás da arte, então só aparece
+   pelo vidro (atrás do objeto, da cápsula e da parede da frente), sem tingir bases nem objetos. */
+#s3 .s3-luz {
+  z-index: 1; top: 4%; height: 76%; opacity: 0;
+  background: radial-gradient(64% 58% at 50% 80%, var(--s3-luz-cor) 0%, color-mix(in srgb, var(--s3-luz-cor) 35%, transparent) 50%, transparent 78%);
+  transition: opacity 700ms var(--saida);
 }
-#s3 .s3-aqui .s3-redoma { transform: translateY(-4px); }
+#s3 [data-s3-luz="1"] { left: 2.1%; width: 20.8%; }
+#s3 [data-s3-luz="2"] { left: 27.5%; width: 19.9%; }
+#s3 [data-s3-luz="3"] { left: 52%; width: 21%; }
+#s3 [data-s3-luz="4"] { left: 77.1%; width: 20.8%; }
+#s3 .s3-luz.s3-acesa { opacity: 0.42; }
+html[data-mundo="neutro"] #s3 .s3-luz.s3-acesa, html[data-mundo="neutro"] #s3 .s3-passo.s3-alcancou .s3-luz { opacity: 0.26; }
 
-/* ---------- Texto do passo: sempre a 100% ---------- */
-#s3 .s3-txt { display: grid; justify-items: center; align-content: start; gap: 6px; max-width: 26ch; padding-top: 30px; }
-#s3 .s3-num { font-size: 44px; line-height: 1; letter-spacing: -0.02em; }
-#s3 .s3-passo-t { margin: 0; font-size: 24px; line-height: 1.1; letter-spacing: -0.01em; text-wrap: balance; }
-#s3 .s3-legenda { margin-top: 6px; font-size: 18px; line-height: 1.4; color: var(--s3-tinta); }
-#s3 .s3-leg { display: none; }
-#s3 .s3-leg-m0 { display: inline; }
-html[data-mundo="cabelo"] #s3 .s3-leg-m0, html[data-mundo="vida"] #s3 .s3-leg-m0, html[data-mundo="sono"] #s3 .s3-leg-m0 { display: none; }
-html[data-mundo="cabelo"] #s3 .s3-leg-m1,
-html[data-mundo="vida"] #s3 .s3-leg-m2,
-html[data-mundo="sono"] #s3 .s3-leg-m3 { display: inline; }
+/* A cápsula: âncora de largura zero no centro dela; a imagem se centra sobre a âncora.
+   --s3-p (fração da largura da cena) é posto pelo s3.js. Sem JS: parada 1. */
+#s3 .s3-viajante, #s3 .s3-fixa {
+  z-index: 3; left: 0; width: 0;
+  top: calc(var(--s3-pe) - var(--s3-cap-a) * 0.93); height: var(--s3-cap-a);
+}
+#s3 .s3-viajante { transform: translate3d(calc(var(--s3-p, 0.179) * 100cqw), 0, 0); will-change: transform; }
+#s3 .s3-fixa { left: 71.6%; }
+#s3 .s3-cap {
+  display: none; position: absolute; left: 0; bottom: 0; width: auto; height: 100%; max-width: none;
+  transform: translateX(-50%);
+  clip-path: inset(0 0 7% 0);           /* corta a sombra e o halo dos recortes */
+}
+/* sombra de contato */
+#s3 .s3-viajante::before, #s3 .s3-fixa::before {
+  content: ""; position: absolute; left: 0; bottom: 7%; width: 4.6cqw; height: 1cqw;
+  transform: translate(-50%, 50%); border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(16, 17, 20, 0.32), rgba(16, 17, 20, 0.1) 60%, rgba(16, 17, 20, 0));
+}
+#s3 .s3-fixa::before { width: 18cqw; height: 4cqw; }
 
-/* ---------- Cápsula do mundo: em pé, mostra o mundo escolhido ---------- */
-#s3 .s3-cap { display: none; width: auto; height: 100%; }
 #s3 .s3-cap-m0 { display: block; }
-html[data-mundo="cabelo"] #s3 .s3-cap-m0, html[data-mundo="vida"] #s3 .s3-cap-m0, html[data-mundo="sono"] #s3 .s3-cap-m0 { display: none; }
+html:not([data-mundo="neutro"])[data-mundo] #s3 .s3-cap-m0 { display: none; }
 html[data-mundo="cabelo"] #s3 .s3-cap-m1,
 html[data-mundo="vida"] #s3 .s3-cap-m2,
-html[data-mundo="sono"] #s3 .s3-cap-m3 { display: block; }
+html[data-mundo="sono"] #s3 .s3-cap-m3,
+html[data-mundo="energia"] #s3 .s3-cap-m4,
+html[data-mundo="peso"] #s3 .s3-cap-m5 { display: block; }
 
-/* Faixa da viagem: largura do trajeto; a cápsula para à direita da base de cada estação */
-#s3 .s3-via { position: absolute; inset: 0 0 auto 0; height: 0; z-index: 4; pointer-events: none; }
-#s3 .s3-viajante {
-  position: absolute; top: calc(var(--s3-trilho-y) - 112px + 8px);
-  left: calc(12.5% + 70px + 17px + 2px);   /* centro da coluna 1 + meia base */
-  width: 84px; height: 112px;
-  display: flex; justify-content: center;
-  transform: translate3d(var(--s3-dx, 0px), 0, 0);
-  will-change: transform;
+/* ---------- Passos: texto sempre a 100 % ---------- */
+#s3 .s3-passos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; }
+#s3 .s3-passo { position: relative; min-width: 0; }
+#s3 .s3-estacao, #s3 .s3-etiqueta-cel { display: none; }
+#s3 .s3-txt {
+  display: grid; justify-items: center; align-content: start; gap: 6px;
+  padding: 26px 12px 0; text-align: center;
 }
-#s3 .s3-gesto { height: 100%; display: flex; justify-content: center; transform-origin: 50% 100%; }
+/* Ela: alinhado à esquerda da estação (borda da base) */
+html[data-linha="ela"] #s3 .s3-txt { justify-items: start; text-align: left; padding-left: 8.4%; padding-right: 6%; }
 
-/* Sombra de contato em CSS. Os recortes m1 a m3 trazem uma sombra escura e granulada nos últimos 7% da imagem:
-   o recorte esconde essa faixa e uma elipse suave fica no lugar (integração, 29/11). */
-#s3 .s3-cap-m1, #s3 .s3-cap-m2, #s3 .s3-cap-m3 { clip-path: inset(0 0 7% 0); }
-#s3 .s3-gesto, #s3 .s3-cap-topo { position: relative; isolation: isolate; }
-#s3 .s3-gesto::after, #s3 .s3-cap-topo::after {
-  content: ""; position: absolute; z-index: -1; left: 50%; bottom: 3%; width: 62%; height: 9%;
-  transform: translateX(-50%); border-radius: 50%;
-  background: radial-gradient(closest-side, rgba(16, 17, 20, 0.34), rgba(16, 17, 20, 0.12) 60%, rgba(16, 17, 20, 0));
+#s3 .s3-num {
+  display: inline-grid; place-items: center; width: 1.42em; height: 1.42em; margin-bottom: 2px;
+  border-radius: 50%; font-size: 42px; line-height: 1; letter-spacing: -0.02em;
+  color: var(--s3-tinta); background: transparent;
+  transition: background-color var(--t-medio) var(--saida), color var(--t-medio) var(--saida);
 }
-
-/* Gesto do mundo, uma vez por chegada (a classe é posta pelo s3.js) */
-@keyframes s3-inclina { 0%, 100% { transform: rotate(0); } 40% { transform: rotate(3deg); } 75% { transform: rotate(-1deg); } }
-@keyframes s3-pulsa { 0%, 100% { transform: scale(1); } 45% { transform: scale(1.04); } }
-@keyframes s3-assenta { 0%, 100% { transform: translateY(0); } 45% { transform: translateY(-4px); } }
-html[data-mundo="cabelo"] #s3 .s3-gesto.s3-faz { animation: s3-inclina 620ms var(--saida) 1; }
-html[data-mundo="vida"] #s3 .s3-gesto.s3-faz { animation: s3-pulsa 560ms var(--saida) 1; }
-html[data-mundo="sono"] #s3 .s3-gesto.s3-faz { animation: s3-assenta 640ms var(--saida) 1; }
+html[data-linha="ela"] #s3 .s3-num { margin-left: -0.3em; }
+/* Estação alcançada: o número fica dentro de um círculo em tinta */
+#s3 .s3-alcancou .s3-num { background: var(--s3-tinta); color: var(--mundo-clara); }
+#s3 .s3-passo-t { margin: 0; font-size: 24px; line-height: 1.1; letter-spacing: -0.01em; text-wrap: balance; }
+#s3 .s3-legenda { margin-top: 6px; font-size: 18px; line-height: 1.4; color: var(--s3-tinta); max-width: 26ch; }
+#s3 .s3-leg { display: none; }
+#s3 .s3-leg-m0 { display: inline; }
+html:not([data-mundo="neutro"])[data-mundo] #s3 .s3-leg-m0 { display: none; }
+html[data-mundo="cabelo"] #s3 .s3-leg-m1,
+html[data-mundo="vida"] #s3 .s3-leg-m2,
+html[data-mundo="sono"] #s3 .s3-leg-m3,
+html[data-mundo="energia"] #s3 .s3-leg-m4,
+html[data-mundo="peso"] #s3 .s3-leg-m5 { display: inline; }
 
 /* ---------- Ação ---------- */
 #s3 .s3-acoes { display: flex; justify-content: center; margin-top: clamp(32px, 3.4vw, 48px); }
@@ -180,59 +141,52 @@ html[data-mundo="sono"] #s3 .s3-gesto.s3-faz { animation: s3-assenta 640ms var(-
 
 /* ---------- Computador estreito ---------- */
 @media (max-width: 1199px) and (min-width: 768px) {
-  #s3 .s3-palco { --s3-est: 196px; --s3-trilho-y: 171px; }
-  #s3 .s3-passo { --w: 112px; }
-  #s3 .s3-menor { --w: 96px; }
-  #s3 .s3-maior { --w: 124px; }
-  #s3 .s3-viajante { left: calc(12.5% + 56px + 17px + 2px); width: 66px; height: 88px; top: calc(var(--s3-trilho-y) - 88px + 6px); }
-  #s3 .s3-passo-t { font-size: 22px; }
+  #s3 .s3-num { font-size: 34px; }
+  #s3 .s3-passo-t { font-size: 23px; }
   #s3 .s3-legenda { font-size: 17px; }
-  #s3 .s3-etiqueta { max-width: 8.6em; width: auto; top: calc(var(--s3-trilho-y) + 32px); }
+  #s3 .s3-txt { padding-inline: 8px; }
+  #s3 .s3-etiqueta { font-size: 13px; padding: 2px 9px; }
 }
 
-/* ---------- Celular: coluna de redomas à esquerda, texto à direita, cápsula parada no topo ---------- */
+/* ---------- Celular: uma redoma por linha (recorte da mesma arte), texto à direita ---------- */
 @media (max-width: 767px) {
-  #s3 .s3-palco { font-size: 17px; --s3-col: 72px; }
-  #s3 .s3-topo { display: grid; grid-template-columns: minmax(0, 1fr) 88px; gap: 16px 12px; }
-  #s3 .s3-topo-esq { grid-column: 1; grid-row: 1; gap: 14px; }
+  #s3 .s3-palco { font-size: 17px; --s3-col: 144px; }
   #s3 .s3-titulo { font-size: clamp(40px, 12vw, 56px); }
-  #s3 .s3-cap-topo { display: flex; justify-content: center; grid-column: 2; grid-row: 1; align-self: end; width: 88px; height: 112px; }
-  #s3 .s3-aviso { grid-column: 1 / -1; max-width: none; margin-top: 0; font-size: 17px; text-align: left; padding: 14px 18px; }
+  #s3 .s3-aviso { max-width: none; margin-top: 0; font-size: 17px; text-align: left; padding: 14px 18px; }
 
-  #s3 .s3-passos { grid-template-columns: 1fr; gap: 36px; }
-  #s3 .s3-passo {
-    --w: 56px;
-    grid-template-columns: var(--s3-col) minmax(0, 1fr); grid-template-rows: auto;
-    justify-items: start; align-items: start; column-gap: 16px; padding-inline: 0; text-align: left;
+  #s3 .s3-cena { display: none; }
+  #s3 .s3-passos { grid-template-columns: 1fr; gap: 22px; }
+  #s3 .s3-passo { display: grid; grid-template-columns: var(--s3-col) minmax(0, 1fr); column-gap: 14px; align-items: start; }
+  #s3 .s3-estacao {
+    display: block; position: relative; z-index: 1; width: var(--s3-col); aspect-ratio: 1;
+    overflow: hidden; container-type: inline-size;
   }
-  #s3 .s3-menor, #s3 .s3-maior { --w: 56px; }
-  #s3 .s3-estacao { width: var(--s3-col); height: 96px; }
-  #s3 .s3-redoma { margin-bottom: -16px; }
-  #s3 .s3-base { width: var(--s3-col); height: 30px; border-radius: 50% / 11px; }
-  #s3 .s3-base::before { top: 2px; height: 17px; }
-  #s3 .s3-obj { bottom: 9px; }
-  #s3 .s3-menor .s3-obj { bottom: 10px; }
-  #s3 .s3-txt { justify-items: start; padding-top: 2px; max-width: none; gap: 2px; }
-  #s3 .s3-num { font-size: 30px; }
-  #s3 .s3-passo-t { font-size: 22px; }
+  /* cada estação mostra o seu quarto da arte */
+  #s3 .s3-estacao .s3-arte { width: 400%; }
+  #s3 .s3-passo[data-s3-passo="2"] .s3-arte { left: -100%; }
+  #s3 .s3-passo[data-s3-passo="3"] .s3-arte { left: -200%; }
+  #s3 .s3-passo[data-s3-passo="4"] .s3-arte { left: -300%; }
+  #s3 .s3-estacao .s3-luz { left: 8%; width: 84%; }
+  #s3 .s3-passo.s3-alcancou .s3-luz { opacity: 0.42; }
+
+  #s3 .s3-txt, html[data-linha="ela"] #s3 .s3-txt { justify-items: start; text-align: left; padding: 8px 0 0; gap: 2px; }
+  #s3 .s3-num, html[data-linha="ela"] #s3 .s3-num { font-size: 26px; margin-left: 0; }
+  #s3 .s3-passo-t { font-size: 23px; }
   #s3 .s3-legenda { font-size: 17px; margin-top: 4px; }
 
-  /* trilho vertical: do meio de uma base ao meio da próxima */
+  /* trilho vertical, da base de uma redoma ao topo da próxima; 3 → 4 tracejado */
   #s3 .s3-passo:not(:last-child)::after {
-    left: calc(var(--s3-col) / 2 - 1.5px); width: 3px; top: 81px; height: calc(100% + 36px);
+    content: ""; position: absolute; z-index: 0;
+    left: calc(var(--s3-col) / 2 - 1px); width: 2px;
+    top: calc(var(--s3-col) * 0.95); height: calc(100% - var(--s3-col) * 0.95 + 22px + var(--s3-col) * 0.06);
+    background: var(--s3-tinta);
   }
   #s3 .s3-passo[data-s3-passo="3"]::after {
-    background: repeating-linear-gradient(180deg, var(--s3-tinta) 0 8px, transparent 8px 14px);
+    background: repeating-linear-gradient(180deg, var(--s3-tinta) 0 7px, transparent 7px 13px);
   }
-  #s3 .s3-etiqueta { left: calc(var(--s3-col) / 2 + 14px); top: calc(100% + 18px); transform: translateY(-50%); max-width: none; padding: 2px 10px; }
-  /* luz do mundo descendo pelo trilho (o s3.js põe --s3-f de 0 a 1 em cada trecho) */
-  #s3 .s3-passo:not(:last-child)::before {
-    content: ""; position: absolute; z-index: 0;
-    left: calc(var(--s3-col) / 2 - 4px); width: 8px; top: 81px; height: calc(100% + 36px);
-    border-radius: 999px; background: var(--s3-luz-cor);
-    box-shadow: 0 0 8px 0 var(--s3-luz-cor);
-    transform-origin: 50% 0; transform: scaleY(var(--s3-f, 0));
+  #s3 .s3-etiqueta-cel {
+    display: block; position: absolute; z-index: 2; left: calc(var(--s3-col) / 2 + 10px); top: calc(100% + 11px);
+    transform: translateY(-50%); padding: 2px 10px;
   }
-  #s3 .s3-via { display: none; }
   #s3 .s3-comecar { width: 100%; min-width: 0; }
 }

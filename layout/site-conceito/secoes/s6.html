@@ -1,7 +1,7 @@
 <!-- SEÇÃO 6 · PREÇOS · dono: agente da seção 6. Montado por montar.py. -->
 <section class="prancha" id="s6" data-secao="6"
   data-funcao="O preço em duas etapas, igual para todos os cuidados."
-  data-instrucao="Troque o cuidado no cabeçalho: só a cápsula muda. Preço e textos ficam iguais.">
+  data-instrucao="Troque o cuidado no cabeçalho: só a cápsula e a cor do acrílico mudam. Preço e textos ficam iguais.">
 
   <!-- Notas da prancha. A moldura (pagina.js) move este bloco para o pé da prancha. -->
   <div class="prancha-notas">
@@ -11,9 +11,11 @@
         <li>Saíram os três planos em degraus e o Anual. Ficaram duas etapas: R$ 79 e depois R$ 150 por mês.</li>
         <li>Um botão só: "Começar minha avaliação".</li>
         <li>A cápsula do cuidado fica grande e parada, sobre uma base de acrílico na cor do cuidado.</li>
-        <li>Preço, textos e estrutura são iguais nos quatro estados e nas duas linhas.</li>
+        <li>Preço, textos e estrutura são iguais nos seis estados e nas duas linhas.</li>
+        <li>Energia e hormônios e Peso viram mundo: cápsula e base de acrílico próprias, selo "Em breve" na pílula, aviso em névoa acima das etapas e botão "Ver cuidados disponíveis".</li>
         <li>Saíram as três garantias. Ninguém as aprovou ainda.</li>
-        <li>Uma tabela só diz o que a mensalidade inclui e o que fica fora.</li>
+        <li>O lado dos preços ganhou o acrílico da cápsula: cada etapa fica num degrau na cor do cuidado (o segundo, mais alto), a mensalidade vira o cartão escuro e a regra de cobrança vira uma linha do tempo em 4 pontos.</li>
+        <li>O que a mensalidade inclui vira três objetos de estúdio sobre discos de acrílico, e o que fica fora ganha um cartão tracejado. Ao chegar, os degraus sobem e os objetos entram uma vez; com "Pausar movimento", tudo fica parado.</li>
       </ul>
     </div>
     <div class="nota-bloco" data-notas="nao-verificado">
@@ -46,53 +48,64 @@
     </div>
 
     <div class="s6-oferta">
+      <!-- Aviso dos mundos "Em breve". Só ocupa espaço quando aparece (s6.js escreve o texto). -->
+      <p class="s6-breve" data-s6-breve>Este cuidado abre em breve. Estes preços valem hoje para os cuidados abertos.</p>
+
+      <!-- As duas etapas, cada uma apoiada num degrau de acrílico na cor do mundo. O degrau 2 é mais alto: o caminho sobe. -->
       <ol class="s6-etapas" aria-label="As duas etapas do preço">
-        <li class="s6-etapa">
-          <h5 class="s6-etapa-nome"><span class="s6-num" aria-hidden="true">1</span><span class="sr">Etapa 1: </span>Primeira avaliação</h5>
-          <p class="s6-preco tit"><span class="s6-valor">R$ 79</span></p>
-          <p class="s6-desc">Questionário e consulta online com médico</p>
+        <li class="s6-etapa s6-etapa-1">
+          <div class="s6-cartao">
+            <h5 class="s6-etapa-nome"><span class="s6-num" aria-hidden="true">1</span><span class="sr">Etapa 1: </span>Primeira avaliação</h5>
+            <p class="s6-preco tit"><span class="s6-valor">R$ 79</span></p>
+            <p class="s6-desc">Questionário e consulta online com médico</p>
+          </div>
+          <span class="s6-degrau" aria-hidden="true"></span>
         </li>
-        <li class="s6-seta" aria-hidden="true"><svg class="ic"><use href="#i-seta"/></svg></li>
-        <li class="s6-etapa">
-          <h5 class="s6-etapa-nome"><span class="s6-num" aria-hidden="true">2</span><span class="sr">Etapa 2: </span>Depois, acompanhamento</h5>
-          <p class="s6-preco tit"><span class="s6-valor">R$ 150</span> <span class="s6-periodo">por mês</span></p>
-          <p class="s6-desc">Só começa se o médico indicar e você confirmar</p>
+        <li class="s6-seta" aria-hidden="true">
+          <svg viewBox="0 0 64 150" class="s6-seta-svg s6-seta-sobe" focusable="false"><path class="s6-seta-traco" pathLength="1" d="M4 128 Q 40 124 58 70"/><path class="s6-seta-ponta" pathLength="1" d="M48.4 77.2 L58 70 L61.4 81.5"/></svg>
+          <svg viewBox="0 0 24 48" class="s6-seta-svg s6-seta-desce" focusable="false"><path class="s6-seta-traco" pathLength="1" d="M12 4 L12 42"/><path class="s6-seta-ponta" pathLength="1" d="M5 34 L12 42 L19 34"/></svg>
+        </li>
+        <li class="s6-etapa s6-etapa-2">
+          <div class="s6-cartao">
+            <h5 class="s6-etapa-nome"><span class="s6-num" aria-hidden="true">2</span><span class="sr">Etapa 2: </span>Depois, acompanhamento</h5>
+            <p class="s6-preco tit"><span class="s6-valor">R$ 150</span> <span class="s6-periodo">por mês</span></p>
+            <p class="s6-desc">Só começa se o médico indicar e você confirmar</p>
+          </div>
+          <span class="s6-degrau" aria-hidden="true"></span>
         </li>
       </ol>
 
+      <!-- Regra de cobrança: linha do tempo em 4 pontos, com a frase completa logo abaixo -->
       <div class="s6-regra">
-        <p>Você paga R$ 79 depois de responder o questionário. A mensalidade só começa se o médico indicar e você confirmar.</p>
-        <p class="s6-rascunho">Regra a confirmar com os sócios</p>
+        <ol class="s6-tempo" aria-label="Quando você paga">
+          <li class="s6-marco"><span class="s6-ponto" aria-hidden="true"></span>Você responde</li>
+          <li class="s6-marco s6-marco-paga"><span class="s6-ponto" aria-hidden="true"></span>Paga R$ 79</li>
+          <li class="s6-marco"><span class="s6-ponto" aria-hidden="true"></span>Consulta online com médico</li>
+          <li class="s6-marco s6-marco-paga"><span class="s6-ponto" aria-hidden="true"></span>Mensalidade, se o médico indicar e você confirmar</li>
+        </ol>
+        <p class="s6-regra-txt">Você paga R$ 79 depois de responder o questionário. A mensalidade só começa se o médico indicar e você confirmar. <span class="s6-rascunho">Regra a confirmar com os sócios</span></p>
       </div>
 
-      <table class="s6-tabela" role="table">
-        <caption class="sr">O que a mensalidade inclui e o que fica fora</caption>
-        <thead role="rowgroup">
-          <tr role="row">
-            <th scope="col" role="columnheader" class="s6-th-inclui">A mensalidade inclui</th>
-            <th scope="col" role="columnheader" class="s6-th-fora">Fica fora</th>
-          </tr>
-        </thead>
-        <tbody role="rowgroup">
-          <tr role="row">
-            <td role="cell" class="s6-td-inclui">
-              <ul class="s6-lista">
-                <li><span class="s6-visto" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></span>Médico e retornos</li>
-                <li><span class="s6-visto" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></span>Pedidos de exame</li>
-                <li><span class="s6-visto" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></span>Receita digital, se indicada</li>
-              </ul>
-            </td>
-            <td role="cell" class="s6-td-fora">
-              <ul class="s6-lista">
-                <li><span class="s6-traco" aria-hidden="true"></span>Remédio: você compra na farmácia que escolher</li>
-              </ul>
-            </td>
-          </tr>
-        </tbody>
-      </table>
+      <!-- O que entra na mensalidade: três objetos de estúdio sobre discos de acrílico; o que fica fora, em contorno tracejado -->
+      <div class="s6-entra">
+        <div class="s6-grupo s6-grupo-inclui">
+          <h5 class="s6-grupo-tit" id="s6-inclui">A mensalidade inclui</h5>
+          <ul class="s6-itens" aria-labelledby="s6-inclui">
+            <li class="s6-item"><span class="s6-obj" aria-hidden="true"><span class="s6-obj-base"></span><img data-s6-obj src="midia/s6-obj-medico.webp" width="200" height="200" alt="" decoding="async"></span><span class="s6-item-txt">Médico e retornos</span></li>
+            <li class="s6-item"><span class="s6-obj" aria-hidden="true"><span class="s6-obj-base"></span><img data-s6-obj src="midia/s6-obj-exame.webp" width="200" height="200" alt="" decoding="async"></span><span class="s6-item-txt">Pedidos de exame</span></li>
+            <li class="s6-item"><span class="s6-obj" aria-hidden="true"><span class="s6-obj-base"></span><img data-s6-obj src="midia/s6-obj-receita.webp" width="200" height="200" alt="" decoding="async"></span><span class="s6-item-txt">Receita digital, se indicada</span></li>
+          </ul>
+        </div>
+        <div class="s6-grupo s6-grupo-fora">
+          <h5 class="s6-grupo-tit" id="s6-fora">Fica fora</h5>
+          <ul class="s6-itens" aria-labelledby="s6-fora">
+            <li class="s6-item s6-item-fora"><span class="s6-obj" aria-hidden="true"><img data-s6-obj src="midia/s6-obj-fora.webp" width="200" height="200" alt="" decoding="async"></span><span class="s6-item-txt">Remédio: você compra na farmácia que escolher</span></li>
+          </ul>
+        </div>
+      </div>
 
       <div class="s6-acao">
-        <button type="button" class="btn btn-linha s6-botao" data-exemplo>Começar minha avaliação</button>
+        <button type="button" class="btn btn-linha s6-botao" data-exemplo data-cta="avaliar"><span data-cta-texto>Começar minha avaliação</span><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg></button>
         <p class="s6-rodape">Preços provisórios.</p>
       </div>
     </div>

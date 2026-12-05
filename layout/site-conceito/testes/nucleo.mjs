@@ -99,7 +99,7 @@ export async function abrir({ arquivo, porta, perfil }) {
       await espera(400);
     },
 
-    /** Volta ao estado inicial: 1440, Ele, neutro, letra, sem pausa, aprovações zeradas. */
+    /** Volta ao estado inicial: 1440, Ele, neutro, sem pausa, aprovações zeradas. */
     async reiniciar() {
       await t.tela(1440, 900);
       if (await js("location.href") !== URL_PAG) await t.carregar();

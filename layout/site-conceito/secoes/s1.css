@@ -8,7 +8,7 @@
   --s1-cap-h: clamp(580px, 56vw, 820px);
   display: grid;
   grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
-  grid-template-rows: auto 1fr auto auto auto auto auto auto auto auto 1fr;
+  grid-template-rows: auto 1fr auto auto auto auto auto auto auto 1fr;
   grid-template-areas:
     "barra barra"
     "topo  vis"
@@ -17,7 +17,6 @@
     "apo   vis"
     "per   vis"
     "ata   vis"
-    "bre   vis"
     "aco   vis"
     "cri   vis"
     "fim   vis";
@@ -53,11 +52,13 @@ html[data-mundo="neutro"] #s1 .s1-pilula { display: none; }
 #s1 .s1-link-barra:hover { text-decoration: underline; text-underline-offset: 0.2em; }
 
 /* ---------- Texto ---------- */
-#s1 .s1-rotulo, #s1 .s1-titulo, #s1 .s1-apoio, #s1 .s1-pergunta, #s1 .s1-atalhos, #s1 .s1-breve, #s1 .s1-acoes, #s1 .s1-crise { position: relative; z-index: 1; }
+#s1 .s1-rotulo, #s1 .s1-titulo, #s1 .s1-apoio, #s1 .s1-pergunta, #s1 .s1-atalhos, #s1 .s1-acoes, #s1 .s1-crise { position: relative; z-index: 1; }
 #s1 .s1-rotulo {
   grid-area: rot;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px;
   font-size: 16px; font-weight: 700; letter-spacing: 0.26em; text-transform: uppercase; line-height: 1.3;
 }
+/* Selo "Em breve" do mundo: só na pílula da barra (um selo por palco; integração) */
 #s1 .s1-titulo {
   grid-area: tit;
   margin-top: 22px;
@@ -68,6 +69,11 @@ html[data-mundo="neutro"] #s1 .s1-pilula { display: none; }
   text-wrap: balance;
 }
 html[data-linha="ela"] #s1 .s1-titulo { font-size: clamp(42px, 4.4vw, 66px); line-height: 1.02; min-height: 3.06em; letter-spacing: -0.025em; }
+/* Título que passaria de 3 linhas (s1.js mede): corpo menor; a altura reservada continua a de 3 linhas do corpo normal */
+@media (min-width: 761px) {
+  #s1 .s1-titulo.s1-titulo-longo { font-size: clamp(38px, 3.6vw, 54px); min-height: calc(2.88 * clamp(48px, 5.2vw, 80px)); }
+  html[data-linha="ela"] #s1 .s1-titulo.s1-titulo-longo { font-size: clamp(36px, 3.6vw, 54px); min-height: calc(3.06 * clamp(42px, 4.4vw, 66px)); }
+}
 #s1 .s1-apoio {
   grid-area: apo;
   margin-top: 18px; max-width: 34ch;
@@ -86,13 +92,14 @@ html[data-linha="ela"] #s1 .s1-titulo { font-size: clamp(42px, 4.4vw, 66px); lin
 #s1 .s1-atalho:hover { background: color-mix(in srgb, var(--mundo-sobre) 12%, transparent); }
 #s1 .s1-atalho:active { transform: scale(0.98); }
 #s1 .s1-atalho[aria-pressed="true"] { background: var(--mundo-botao); color: var(--mundo-botao-texto); box-shadow: inset 0 0 0 2px var(--mundo-botao); }
-#s1 .s1-breve {
-  grid-area: bre; margin-top: 14px;
-  font-size: 16px; font-weight: 500;
-  color: color-mix(in srgb, var(--mundo-sobre) 82%, var(--mundo));
+/* Selo pequeno "Em breve" dentro do atalho: papel claro com tinta, legível sobre qualquer fundo */
+#s1 .s1-atalho-breve {
+  display: inline-flex; align-items: center; margin-left: -2px;
+  padding: 1px 8px; border-radius: 999px;
+  background: #F2F4F7; color: #101114;
+  font-size: 16px; font-weight: 700; line-height: 1.3; white-space: nowrap;
 }
-#s1 .s1-breve-link { display: inline-flex; align-items: center; min-height: 44px; color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.25em; }
-#s1 .s1-breve-link:hover { text-decoration-thickness: 2px; }
+#s1 .s1-atalho-breve[hidden] { display: none; }
 #s1 .s1-acoes { grid-area: aco; margin-top: 30px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; }
 #s1 .s1-comecar { min-height: 60px; padding: 0 32px; font-size: 19px; white-space: normal; text-align: center; }
 #s1 .s1-precos { display: inline-flex; align-items: center; text-decoration: none; min-height: 44px; font-size: 18px; font-weight: 600; color: inherit; text-align: left; }
@@ -115,13 +122,13 @@ html[data-linha="ela"] #s1 .s1-titulo { font-size: clamp(42px, 4.4vw, 66px); lin
 }
 #s1 .s1-cartao {
   position: relative; flex: none;
-  width: clamp(140px, 13.4vw, 194px); aspect-ratio: 0.5;
+  width: clamp(140px, 16vw, 250px); aspect-ratio: 0.5; /* passe final: leque maior, como na imagem A aprovada */
   border-radius: 26px; overflow: hidden;
   box-shadow: 0 34px 50px -30px rgba(16, 17, 20, 0.55);
 }
 #s1 .s1-cartao img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.42); transform-origin: 50% 56%; }
 #s1 .s1-c1 { margin-right: -22px; transform: translateY(18px) rotate(-5deg); background: #2BA960; }
-#s1 .s1-c2 { z-index: 2; transform: translateY(-14px); background: #F86961; width: clamp(156px, 15vw, 216px); }
+#s1 .s1-c2 { z-index: 2; transform: translateY(-14px); background: #F86961; width: clamp(156px, 18.4vw, 284px); }
 #s1 .s1-c3 { margin-left: -22px; transform: translateY(18px) rotate(5deg); background: #7A5DF0; }
 #s1 .s1-leque.s1-entra .s1-cartao { animation: s1-entra 420ms var(--saida) both; }
 #s1 .s1-leque.s1-entra .s1-c2 { animation-delay: 40ms; }
@@ -136,13 +143,16 @@ html[data-linha="ela"] #s1 .s1-titulo { font-size: clamp(42px, 4.4vw, 66px); lin
   translate: -50% -50%; rotate: 12deg;
   opacity: 0; visibility: hidden;
   transition: opacity var(--s1-troca) linear, visibility 0s linear var(--s1-troca);
-  -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 78%, transparent 100%);
-  mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 78%, transparent 100%);
 }
-#s1 .s1-cap img { width: 100%; height: 100%; }
+/* Quadro 9:16 do laço (pôster e vídeo). A caixa .s1-cap continua com a proporção da imagem antiga (896×1200),
+   que o Flow completou em cima e embaixo até 9:16: o quadro passa 16,37% para cima e mede 132,74% da altura.
+   Recorte pela máscara do mundo (pagina.css, .viva). */
+#s1 .s1-cap .viva { left: 0; width: 100%; top: -16.37%; height: 132.74%; }
 html[data-mundo="cabelo"] #s1 [data-s1-cap="cabelo"],
 html[data-mundo="vida"] #s1 [data-s1-cap="vida"],
-html[data-mundo="sono"] #s1 [data-s1-cap="sono"] { opacity: 1; visibility: visible; transition: opacity var(--s1-troca) linear, visibility 0s; }
+html[data-mundo="sono"] #s1 [data-s1-cap="sono"],
+html[data-mundo="energia"] #s1 [data-s1-cap="energia"],
+html[data-mundo="peso"] #s1 [data-s1-cap="peso"] { opacity: 1; visibility: visible; transition: opacity var(--s1-troca) linear, visibility 0s; }
 html:not([data-mundo="neutro"]) #s1 .s1-leque { opacity: 0; visibility: hidden; }
 html[data-mundo="neutro"] #s1 .s1-leque { transition: opacity var(--s1-troca) linear, visibility 0s; }
 
@@ -163,7 +173,7 @@ html[data-mundo="neutro"] #s1 .s1-leque { transition: opacity var(--s1-troca) li
   100% { opacity: 0; background-position: 0 0; }
 }
 /* Vida: um pulso de luz, sem piscar */
-#s1 .s1-gesto-on[data-s1-cap="vida"] img { animation: s1-pulso 500ms var(--saida-suave) 1; }
+#s1 .s1-gesto-on[data-s1-cap="vida"] .viva { animation: s1-pulso 500ms var(--saida-suave) 1; }
 #s1 [data-s1-cap="vida"] .s1-gesto {
   background: radial-gradient(circle at 50% 44%, rgba(255, 220, 200, 0.7) 0, rgba(255, 220, 200, 0) 22%);
   mix-blend-mode: screen;
@@ -178,14 +188,45 @@ html[data-mundo="neutro"] #s1 .s1-leque { transition: opacity var(--s1-troca) li
 }
 #s1 .s1-gesto-on[data-s1-cap="sono"] .s1-gesto { animation: s1-lua 500ms ease-out 1 forwards; }
 @keyframes s1-lua { from { opacity: 0; transform: scale(0.7); } to { opacity: 0.55; transform: scale(1); } }
+/* Energia: a luz sobe, como nascer do sol (o sol fica a 50% 44% da imagem) */
+#s1 [data-s1-cap="energia"] .s1-gesto {
+  background: radial-gradient(circle at 50% 44%, rgba(255, 236, 170, 0.85) 0, rgba(255, 214, 120, 0.35) 9%, rgba(255, 214, 120, 0) 20%);
+  mix-blend-mode: screen;
+}
+#s1 .s1-gesto-on[data-s1-cap="energia"] .s1-gesto { animation: s1-sol 900ms var(--saida-suave) 1 forwards; }
+@keyframes s1-sol {
+  from { opacity: 0; transform: translateY(5%); }
+  55% { opacity: 1; }
+  to { opacity: 0.45; transform: translateY(0); }
+}
+/* Peso: uma luz pequena percorre a estrada, em velocidade constante, e some no fim */
+#s1 [data-s1-cap="peso"] .s1-gesto::after {
+  content: ""; position: absolute; width: 7%; aspect-ratio: 1; translate: -50% -50%;
+  left: 53.3%; top: 44%;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 255, 240, 0.95) 0, rgba(255, 255, 240, 0.4) 35%, rgba(255, 255, 240, 0) 70%);
+  mix-blend-mode: screen;
+}
+#s1 .s1-gesto-on[data-s1-cap="peso"] .s1-gesto { animation: s1-luz-estrada 1400ms linear 1; }
+#s1 .s1-gesto-on[data-s1-cap="peso"] .s1-gesto::after { animation: s1-estrada 1400ms linear 1 forwards; }
+@keyframes s1-luz-estrada { 0%, 90% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes s1-estrada {
+  0% { left: 53.3%; top: 44%; }
+  15% { left: 51%; top: 45.5%; }
+  30% { left: 53.5%; top: 47%; }
+  50% { left: 49%; top: 49%; }
+  70% { left: 45.5%; top: 50.8%; }
+  85% { left: 48%; top: 52.6%; }
+  100% { left: 54%; top: 53%; }
+}
 
 /* Movimento pausado ou reduzido: troca imediata, sem gesto, sem entrada */
-html.sem-movimento #s1 .s1-gesto { animation: none !important; opacity: 0 !important; }
-html.sem-movimento #s1 .s1-cap img,
+html.sem-movimento #s1 .s1-gesto, html.sem-movimento #s1 .s1-gesto::after { animation: none !important; opacity: 0 !important; }
+html.sem-movimento #s1 .s1-cap .viva,
 html.sem-movimento #s1 .s1-cartao { animation: none !important; }
 @media (prefers-reduced-motion: reduce) {
-  #s1 .s1-gesto { animation: none !important; opacity: 0 !important; }
-  #s1 .s1-cap img, #s1 .s1-cartao { animation: none !important; }
+  #s1 .s1-gesto, #s1 .s1-gesto::after { animation: none !important; opacity: 0 !important; }
+  #s1 .s1-cap .viva, #s1 .s1-cartao { animation: none !important; }
 }
 
 /* Alto contraste do Windows: os fundos somem, o nome e o ícone ficam */
@@ -207,7 +248,7 @@ html.sem-movimento #s1 .s1-cartao { animation: none !important; }
     --s1-cap-h: 270px;
     grid-template-columns: minmax(0, 1fr);
     grid-template-rows: none;
-    grid-template-areas: "barra" "rot" "tit" "apo" "vis" "per" "ata" "bre" "aco" "cri";
+    grid-template-areas: "barra" "rot" "tit" "apo" "vis" "per" "ata" "aco" "cri";
     min-height: 0;
     padding: 0 16px 28px;
   }
@@ -227,10 +268,13 @@ html.sem-movimento #s1 .s1-cartao { animation: none !important; }
   #s1 .s1-c2 { transform: translateY(-6px); }
   #s1 .s1-c3 { margin-left: -10px; transform: translateY(10px) rotate(5deg); }
   #s1 .s1-pergunta { margin-top: 14px; font-size: 18px; }
-  #s1 .s1-atalhos { margin-top: 10px; gap: 8px; }
-  #s1 .s1-atalho { min-height: 46px; padding: 0 14px 0 12px; font-size: 16px; gap: 7px; }
-  #s1 .s1-atalho .ic { width: 20px; height: 20px; }
-  #s1 .s1-breve { margin-top: 10px; }
+  /* 5 atalhos em até 3 linhas, na ordem da ficha: Cabelo + Vida · Sono · Energia + Peso.
+     Para caber, o selo do atalho vira um ponto; "Em breve" continua no leitor de tela e aparece por extenso no rótulo e na pílula. */
+  #s1 .s1-atalhos { margin-top: 10px; gap: 8px 6px; }
+  #s1 .s1-atalho { min-height: 46px; padding: 0 11px 0 10px; font-size: 16px; gap: 6px; }
+  #s1 .s1-atalho .ic { width: 18px; height: 18px; }
+  #s1 .s1-atalho-breve { width: 9px; height: 9px; padding: 0; margin-left: 0; color: inherit; background: currentColor; }
+  #s1 .s1-ab-txt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   #s1 .s1-acoes { margin-top: 18px; gap: 6px 20px; }
   #s1 .s1-comecar { min-height: 54px; padding: 0 28px; font-size: 18px; }
   #s1 .s1-precos { font-size: 17px; }

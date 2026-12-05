@@ -29,13 +29,17 @@
       cores: { mundo: "#FF4D6D", sobre: "#101114", clara: "#FFB3C0", escura: "#C4223F", luz: "#FF4D6D", botao: "#101114", botaoTexto: "#FFFFFF" } },
     sono: { id: "sono", codigo: "m3", nome: "Sono e mente", nomeCurto: "Sono", icone: "i-m3", disponivel: true,
       cores: { mundo: "#5035C6", sobre: "#FFFFFF", clara: "#C4B5FF", escura: "#5B3FD6", luz: "#7A5CFF", botao: "#FFFFFF", botaoTexto: "#101114" } },
+    // Energia e Peso tematizam como os outros, mas ainda não abrem avaliação (revisao/MUNDOS-ENERGIA-PESO.md).
+    // Para abrir um deles, basta trocar disponivel para true. Nada no comportamento usa o nome do mundo.
     energia: { id: "energia", codigo: "m4", nome: "Energia e hormônios", nomeCurto: "Energia", icone: "i-m4", disponivel: false,
-      cores: { mundo: "#FBB302", sobre: "#101114", clara: "#FFE29A", escura: "#8A6100", luz: "#FBB302", botao: "#101114", botaoTexto: "#FFFFFF" } },
+      cores: { mundo: "#FFB703", sobre: "#101114", clara: "#FFE7A3", escura: "#8A5A00", luz: "#FFB703", botao: "#101114", botaoTexto: "#FFFFFF" } },
     peso: { id: "peso", codigo: "m5", nome: "Peso", nomeCurto: "Peso", icone: "i-m5", disponivel: false,
-      cores: { mundo: "#1FAAA7", sobre: "#101114", clara: "#A6E6E3", escura: "#0E6B69", luz: "#1FAAA7", botao: "#101114", botaoTexto: "#FFFFFF" } },
+      cores: { mundo: "#12B5A6", sobre: "#101114", clara: "#A8E9E2", escura: "#0B766C", luz: "#12B5A6", botao: "#101114", botaoTexto: "#FFFFFF" } },
   });
   const POR_CODIGO = Object.fromEntries(Object.values(MUNDOS).map((m) => [m.codigo, m.id]));
-  const ESCOLHIVEIS = ["neutro", "cabelo", "vida", "sono"];
+  const ESCOLHIVEIS = Object.keys(MUNDOS);                         // neutro e os 5 mundos
+  const NA_TROCA = ESCOLHIVEIS.filter((id) => id !== "neutro");    // ordem da ficha: Cabelo, Vida, Sono, Energia, Peso
+  const CTA_BREVE = "Ver cuidados disponíveis";
 
   /* ---------- Seções da página de aprovação ----------
      nome: título da prancha e do resumo. imgs: as duas imagens de avaliação (revisao/IMAGENS.md). */
@@ -128,6 +132,71 @@
     if (algum) rafId = requestAnimationFrame(passo);
   }
 
+  /* ---------- Cápsula viva: o laço do Flow do mundo escolhido (Topo e Fechamento), 29/11/2026 ----------
+     capsulaViva(nome, alvo, hospedeiro): hospedeiro(m) devolve o .viva do mundo m (com o pôster dentro) ou null.
+     - Só no computador (cursor fino, 901 px ou mais), com movimento ligado e sem economia de dados.
+     - Só depois da carga da página e só com a seção na tela: nenhum vídeo na carga, nenhum no celular.
+     - Um laço por seção: trocar de mundo tira o vídeo anterior. Pausa fora da tela e com a aba em segundo plano. */
+  const mqVivaPc = matchMedia("(min-width: 901px) and (hover: hover) and (pointer: fine)");
+  const vivas = [];
+  let vivaLiberada = document.readyState === "complete";
+  if (!vivaLiberada) addEventListener("load", () => setTimeout(() => { vivaLiberada = true; vivas.forEach((v) => v.atualizar()); }, 600), { once: true });
+  function capsulaViva(nome, alvo, hospedeiro) {
+    const st = { video: null, el: null, mundo: null, vis: false, pedidos: [] };
+    const economia = () => Boolean(navigator.connection && navigator.connection.saveData);
+    const pode = () => vivaLiberada && mqVivaPc.matches && !semMov() && !economia();
+    function tirar() {
+      if (st.el) st.el.classList.remove("viva-on");
+      if (st.video) { st.video.pause(); st.video.removeAttribute("src"); try { st.video.load(); } catch (e) {} st.video.remove(); }
+      st.video = null; st.el = null; st.mundo = null;
+    }
+    function tocar() {
+      if (!st.video) return;
+      if (st.vis && !document.hidden) { const p = st.video.play(); if (p && p.catch) p.catch(() => {}); }
+      else st.video.pause();
+    }
+    function atualizar() {
+      const m = raiz.dataset.mundo || "neutro";
+      const ficha = MUNDOS[m];
+      const el = m !== "neutro" && ficha ? hospedeiro(m) : null;
+      if (!el || !pode()) { tirar(); return; }
+      if (st.mundo !== m || st.el !== el) {
+        tirar();
+        if (!st.vis) return; // só pede o vídeo com a seção na tela
+        const v = document.createElement("video");
+        v.className = "viva-video";
+        v.muted = true; v.loop = true; v.playsInline = true; v.preload = "auto"; v.disablePictureInPicture = true;
+        v.setAttribute("muted", ""); v.setAttribute("playsinline", ""); v.setAttribute("loop", "");
+        v.setAttribute("aria-hidden", "true"); v.setAttribute("tabindex", "-1");
+        v.poster = `midia/flow/laco-${ficha.codigo}.jpg`;
+        v.addEventListener("playing", () => { if (st.video === v) el.classList.add("viva-on"); });
+        v.addEventListener("error", () => { if (st.video === v) tirar(); });
+        v.src = `midia/flow/laco-${ficha.codigo}.mp4`;
+        st.pedidos.push(v.getAttribute("src"));
+        el.append(v);
+        st.video = v; st.el = el; st.mundo = m;
+      }
+      tocar();
+    }
+    new IntersectionObserver((ents) => {
+      for (const e of ents) st.vis = e.isIntersecting;
+      if (st.vis && !st.video) atualizar(); else tocar();
+    }).observe(alvo);
+    const api = {
+      nome, atualizar,
+      estado: () => ({ secao: nome, mundo: st.mundo, src: st.video ? st.video.getAttribute("src") : null,
+        tocando: Boolean(st.video && !st.video.paused), pronta: Boolean(st.el && st.el.classList.contains("viva-on")),
+        tamanho: st.video ? `${st.video.videoWidth}x${st.video.videoHeight}` : null, pedidos: st.pedidos.slice() }),
+    };
+    vivas.push(api);
+    return api;
+  }
+  window.addEventListener("redepill:mundo", () => vivas.forEach((v) => v.atualizar()));
+  window.addEventListener("redepill:movimento", () => vivas.forEach((v) => v.atualizar()));
+  document.addEventListener("visibilitychange", () => vivas.forEach((v) => v.atualizar()));
+  mqReduz.addEventListener("change", () => vivas.forEach((v) => v.atualizar()));
+  mqVivaPc.addEventListener("change", () => vivas.forEach((v) => v.atualizar()));
+
   /* ---------- aoVer: chama fn quando o elemento entra na tela ---------- */
   function aoVer(el, fn, opcoes = {}) {
     if (!el) return () => {};
@@ -156,21 +225,80 @@
       b.innerHTML = `<svg class="ic" aria-hidden="true"><use href="#${m.icone}"/></svg>` +
         `<span class="sr">Cuidado: </span>` +
         `<span class="pm-nome"><span class="pm-longo">${esc(m.nome)}</span>${neutro ? "" : `<span class="pm-curto" aria-hidden="true">${esc(m.nomeCurto)}</span>`}</span>` +
+        (m.disponivel ? "" : `<span class="selo-breve selo-breve-p"><span class="sr">, </span>Em breve</span>`) +
         (neutro ? `<span class="sr">. Escolher um cuidado</span><span class="pm-seta" aria-hidden="true"></span>` : `<span class="pm-trocar"><span aria-hidden="true">· </span>Trocar</span>`);
     });
     if (trocaEl) $$(".troca-item[data-troca]", trocaEl).forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.troca === m.id)));
   }
+  /* ---------- Disponível ou "Em breve" ---------- */
+  const disponivel = () => (MUNDOS[raiz.dataset.mundo] || MUNDOS.neutro).disponivel !== false;
+  function aplicarDisponivel() { raiz.dataset.disponivel = disponivel() ? "sim" : "nao"; }
+
+  /* Botão principal (data-cta="avaliar"): com mundo "Em breve", diz "Ver cuidados disponíveis" e abre a troca.
+     Troca só o texto: usa <span data-cta-texto> se houver; senão, embrulha o maior texto solto do botão num. */
+  function alvoTextoCta(b) {
+    let t = b.querySelector("[data-cta-texto]");
+    if (t) return t;
+    if (!b.children.length) return b;
+    const soltos = [...b.childNodes].filter((n) => n.nodeType === 3 && n.textContent.trim());
+    if (!soltos.length) return null;
+    const maior = soltos.reduce((a, n) => (n.textContent.trim().length > a.textContent.trim().length ? n : a));
+    t = document.createElement("span");
+    t.setAttribute("data-cta-texto", "");
+    maior.replaceWith(t);
+    t.append(maior);
+    return t;
+  }
+  function atualizarCta(onde = document) {
+    if (!onde || !onde.querySelectorAll) return;
+    const ok = disponivel();
+    const lista = [...onde.querySelectorAll('[data-cta="avaliar"]')];
+    if (onde.matches && onde.matches('[data-cta="avaliar"]')) lista.unshift(onde);
+    for (const b of lista) {
+      const t = alvoTextoCta(b);
+      if (!t) continue;
+      if (!ok) {
+        if (!t.hasAttribute("data-cta-original")) t.setAttribute("data-cta-original", t.textContent);
+        if (t.textContent !== CTA_BREVE) t.textContent = CTA_BREVE;
+        b.setAttribute("aria-haspopup", "dialog");
+        b.setAttribute("data-cta-estado", "breve");
+      } else {
+        if (t.hasAttribute("data-cta-original")) { t.textContent = t.getAttribute("data-cta-original"); t.removeAttribute("data-cta-original"); }
+        if (b.getAttribute("data-cta-estado") === "breve") { b.removeAttribute("aria-haspopup"); b.removeAttribute("aria-expanded"); b.removeAttribute("aria-controls"); }
+        b.removeAttribute("data-cta-estado");
+      }
+    }
+  }
+  // Clique no botão principal com mundo "Em breve": abre a troca e não deixa o clique seguir (nem link, nem aviso de exemplo)
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest && e.target.closest('[data-cta="avaliar"]');
+    if (!b || disponivel()) return;
+    e.preventDefault();
+    e.stopPropagation();
+    abrirTroca(b);
+  }, true);
+  // Botões criados depois pelas seções também são ajustados
+  if (window.MutationObserver) new MutationObserver((muts) => {
+    for (const mu of muts) for (const n of mu.addedNodes) {
+      if (n.nodeType !== 1) continue;
+      if ((n.matches && n.matches('[data-cta="avaliar"]')) || (n.querySelector && n.querySelector('[data-cta="avaliar"]'))) atualizarCta(n);
+    }
+  }).observe(raiz, { childList: true, subtree: true });
+
   function escolherMundo(id, origem = "api") {
     if (!ESCOLHIVEIS.includes(id)) return false;
     const anterior = raiz.dataset.mundo || "neutro";
     if (id === anterior) return true;
     raiz.dataset.mundo = id;
+    aplicarDisponivel();
+    atualizarCta(document);
     try {
       if (id === "neutro") sessionStorage.removeItem(CHAVE_MUNDO);
       else sessionStorage.setItem(CHAVE_MUNDO, MUNDOS[id].codigo);
     } catch (e) {}
     pintarPilulas();
-    anunciar(id === "neutro" ? "Página atualizada para todos os cuidados." : `Página atualizada para ${MUNDOS[id].nome}.`);
+    anunciar(id === "neutro" ? "Página atualizada para todos os cuidados."
+      : `Página atualizada para ${MUNDOS[id].nome}.${MUNDOS[id].disponivel ? "" : " Este cuidado abre em breve."}`);
     emitir("redepill:mundo", { mundo: id, anterior, origem });
     medirLogo();
     return true;
@@ -204,19 +332,17 @@
     trocaEl.hidden = true;
     trocaEl.setAttribute("role", "dialog");
     trocaEl.setAttribute("aria-labelledby", "troca-t");
-    const item = (m) => m.disponivel
-      ? `<li><button type="button" class="troca-item" data-troca="${m.id}" aria-pressed="false" style="--c:${m.cores.escura}"><svg class="ic" aria-hidden="true"><use href="#${m.icone}"/></svg><span>${esc(m.nome)}</span></button></li>`
-      : `<li><button type="button" class="troca-item" data-troca-breve="${m.id}" aria-disabled="true"><svg class="ic" aria-hidden="true"><use href="#${m.icone}"/></svg><span>${esc(m.nome)}</span><span class="selo-breve">Em breve</span></button></li>`;
+    // Os 5 mundos são escolhíveis; os que ainda não abrem levam o selo "Em breve"
+    const item = (m) => `<li><button type="button" class="troca-item" data-troca="${m.id}" aria-pressed="false" style="--c:${m.cores.escura}"><svg class="ic" aria-hidden="true"><use href="#${m.icone}"/></svg><span>${esc(m.nome)}</span>${m.disponivel ? "" : `<span class="selo-breve"><span class="sr">, </span>Em breve</span>`}</button></li>`;
     trocaEl.innerHTML = `<p class="troca-t" id="troca-t">Escolha um cuidado</p>
       <ul class="troca-lista">
-        ${["cabelo", "vida", "sono", "energia", "peso"].map((id) => item(MUNDOS[id])).join("")}
+        ${NA_TROCA.map((id) => item(MUNDOS[id])).join("")}
         <li class="troca-todos"><button type="button" class="troca-item" data-troca="neutro" aria-pressed="false" style="--c:#101114"><svg class="ic" aria-hidden="true"><use href="#i-m0"/></svg><span>Ver todos os cuidados</span></button></li>
       </ul>`;
     document.body.append(trocaEl);
     trocaEl.addEventListener("click", (e) => {
       const b = e.target.closest(".troca-item");
       if (!b) return;
-      if (b.dataset.trocaBreve) { avisar(`${MUNDOS[b.dataset.trocaBreve].nome}: em breve.`); return; }
       escolherMundo(b.dataset.troca, "troca");
       fecharTroca(true);
     });
@@ -577,11 +703,15 @@
     escolherMundo,
     escolherLinha,
     MUNDOS,
+    disponivel,
+    atualizarCta,
     semMov,
     aoVer,
     abrirTroca,
     fecharTroca,
     laco,
+    capsulaViva,
+    vivas: () => vivas.map((v) => v.estado()),
     aoMedir: (fn) => { medidores.push(fn); },
     avisar,
   });
@@ -591,7 +721,9 @@
   ligarAprovacao();
   aplicarLinha(dados.linha);
   raiz.dataset.mundo = mundoSalvo();
+  aplicarDisponivel();
   pintarPilulas();
+  atualizarCta(document);
   aplicarPausa(false);
   atualizarTudo();
   medirCabecalho();
@@ -599,6 +731,7 @@
   function iniciarSecoes() {
     pronta = true;
     for (const [n, fn] of registradas) rodarSecao(n, fn);
+    atualizarCta(document);
     $$(".palco, .vitrine-mundos").forEach((el) => ioFora.observe(el));
     medirTudo();
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { medirCabecalho(); medirTudo(); });

@@ -1,0 +1,8 @@
+Imagens do estudo, 29/11/2026. Todas geradas pelo Gemini 4 Neon (high) e AMPLIADAS para 4K (nao sao 4K nativas).
+00-capa.jpg  2880x3840  ampliada de 896x1200 (Gemini 4 Neon high, LANCZOS + UnsharpMask)
+01-marcas.jpg  3840x2160  ampliada de 1376x768 (Gemini 4 Neon high, LANCZOS + UnsharpMask)
+02-longevidade.jpg  3840x2160  ampliada de 1376x768 (Gemini 4 Neon high, LANCZOS + UnsharpMask)
+03-ia-assincrono.jpg  3840x2160  ampliada de 1376x768 (Gemini 4 Neon high, LANCZOS + UnsharpMask)
+04-wearables.jpg  3840x2160  ampliada de 1376x768 (Gemini 4 Neon high, LANCZOS + UnsharpMask)
+05-brasil.jpg  3840x2160  ampliada de 1376x768 (Gemini 4 Neon high, LANCZOS + UnsharpMask)
+06-aproveitar.jpg  3840x2160  ampliada de 1376x768 (Gemini 4 Neon high, LANCZOS + UnsharpMask)  corte de 7% embaixo
