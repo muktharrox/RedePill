@@ -1,0 +1,206 @@
+{
+  "explicar": [
+    {
+      "k": "teste-de-estresse",
+      "termo": "cenário de estresse",
+      "formas": ["cenário de estresse"],
+      "nome": "Cenário de estresse (a conta refeita para o caso ruim)",
+      "o_que_e": "A conta do negócio refeita supondo que as coisas saem pior do que o previsto. Mostra quanto dinheiro é preciso ter guardado para aguentar.",
+      "exemplo": "No cenário de estresse do projeto, a marca Ela contrata a médica porta-voz e a base chega a só 250 assinantes no mês 12.",
+      "no_redepill": "Nesse cenário, o capital recomendado sobe de R$ 160 mil a R$ 220 mil para R$ 260 mil a R$ 300 mil."
+    },
+    {
+      "k": "codigo",
+      "termo": "código",
+      "formas": ["código"],
+      "nome": "Código de programação",
+      "o_que_e": "As instruções que programadores escrevem para um sistema funcionar. Testar sem código é testar a ideia sem construir sistema nenhum.",
+      "exemplo": "Se um formulário pronto e uma planilha bastam para medir o interesse das pessoas, o teste é feito sem código.",
+      "no_redepill": "No teste de 14 dias, nenhuma linha de código do produto é escrita."
+    },
+    {
+      "k": "seguro-rc",
+      "termo": "seguro de responsabilidade civil",
+      "formas": ["seguro de responsabilidade civil"],
+      "nome": "Seguro de responsabilidade civil (as fontes abreviam como Seguro RC)",
+      "o_que_e": "Seguro que paga a defesa e a indenização quando um paciente processa a empresa ou o médico por um dano no atendimento.",
+      "exemplo": "Se um paciente processar a clínica por uma reação grave a um remédio, o seguro cobre o advogado e a indenização.",
+      "no_redepill": "Contratado na Onda 0, antes do primeiro paciente pagante."
+    },
+    {
+      "k": "diario-30s",
+      "termo": "diário de sintomas",
+      "formas": ["diário de sintomas", "diário de 30 segundos", "Diário de 30 segundos"],
+      "nome": "Diário de sintomas de 30 segundos",
+      "o_que_e": "Registro rápido que o paciente faz dos próprios sintomas, num link enviado pelo WhatsApp. Leva 30 segundos e não exige baixar aplicativo.",
+      "exemplo": "Se a paciente responde toda semana a três perguntas sobre ondas de calor, sono e humor, a médica vê a evolução antes da consulta.",
+      "no_redepill": "Meta da V1: metade dos assinantes com 2 registros ou mais no mês. Na marca Ela, 65%. Abaixo de 30%, o acesso é simplificado."
+    },
+    {
+      "k": "guia-pratico-de-farmacia",
+      "termo": "guia de farmácia",
+      "formas": ["guia de farmácia"],
+      "nome": "Guia Prático de Farmácia",
+      "o_que_e": "Folha de orientação que acompanha a receita digital. Ensina o paciente e o balconista da farmácia a conferir que a receita é válida.",
+      "exemplo": "Se o balconista desconfia da receita no celular, o paciente mostra o guia com o passo a passo para conferir a receita.",
+      "no_redepill": "Vai junto com a receita na V1. Responde ao risco de a farmácia recusar a receita digital no balcão."
+    },
+    {
+      "k": "dossie-180d",
+      "termo": "dossiê",
+      "formas": ["dossiê"],
+      "nome": "Dossiê Clínico Portável (resumo do tratamento para levar a outro médico)",
+      "o_que_e": "Resumo do tratamento em PDF, com sintomas, exames e remédios em uso. O paciente leva o arquivo ao médico que o atende em pessoa.",
+      "exemplo": "Se a paciente tem consulta com o ginecologista dela, leva o dossiê e ele vê o que foi feito nos cinco meses de tratamento.",
+      "no_redepill": "Sai no mês 5. Apoia a consulta presencial que o conselho de medicina exige a cada 180 dias."
+    },
+    {
+      "k": "red-pill",
+      "termo": "red pill",
+      "formas": ["red pill"],
+      "nome": "Red pill (em inglês, pílula vermelha)",
+      "o_que_e": "Expressão da internet ligada a grupos de homens com discurso agressivo contra as mulheres. Uma marca que lembre esse universo afasta o público feminino.",
+      "exemplo": "Se uma mulher de 45 anos encontra uma clínica com nome parecido com red pill, ela liga a marca a esse discurso e desiste.",
+      "no_redepill": "O nome RedePill lembra a expressão. Por isso há duas marcas separadas, e o nome fica só na empresa. Rejeição acima de 25% nas entrevistas é o sinal de alerta."
+    },
+    {
+      "k": "estradiol-progesterona",
+      "termo": "estradiol e progesterona",
+      "formas": ["estradiol e progesterona", "estradiol", "progesterona"],
+      "nome": "Hormônios femininos usados na reposição hormonal",
+      "o_que_e": "Os dois hormônios femininos que caem na menopausa. Podem ser repostos com remédio, sob controle médico, para aliviar os sintomas.",
+      "exemplo": "Se a paciente tem ondas de calor fortes e os exames permitem, a médica pode receitar estradiol em gel e progesterona em cápsula.",
+      "no_redepill": "Só versões comuns, registradas na Anvisa. O uso na V1 depende da resposta à pergunta 4 do parecer jurídico."
+    },
+    {
+      "k": "tarjado",
+      "termo": "remédio controlado",
+      "formas": ["remédio controlado", "remédios controlados", "controle especial", "tarja preta"],
+      "nome": "Remédio de controle especial (inclui os de tarja preta)",
+      "o_que_e": "Remédio que a farmácia só vende com receita especial, que fica retida e registrada. Os de tarja preta têm a regra mais rígida.",
+      "exemplo": "Um calmante para dormir costuma ser de tarja preta. Um antidepressivo é controlado, mas tem tarja vermelha.",
+      "no_redepill": "A V1 não receita nenhum remédio controlado. A Fase 1B inclui controlados, sem tarja preta. Tarja preta fica fora do plano, sem data."
+    },
+    {
+      "k": "retaguarda",
+      "termo": "retaguarda clínica",
+      "formas": ["retaguarda clínica"],
+      "nome": "Retaguarda clínica (os bastidores do atendimento médico)",
+      "o_que_e": "A estrutura que funciona por trás da consulta e que o paciente não vê: ficha médica, sala de vídeo, programa de receitas e pagamento dos médicos.",
+      "exemplo": "Se a paciente entra na consulta por vídeo, a ficha dela e o programa de receitas já estão abertos na tela do médico.",
+      "no_redepill": "É um dos sete módulos do produto. A parte regulada é comprada pronta: prontuário, receita digital e biblioteca médica."
+    },
+    {
+      "k": "venda-casada",
+      "termo": "venda casada",
+      "formas": ["venda casada"],
+      "nome": "Venda casada (prática proibida pela lei do consumidor)",
+      "o_que_e": "Obrigar o cliente a comprar uma coisa para poder levar outra. A lei de defesa do consumidor proíbe.",
+      "exemplo": "Se a clínica só entregasse a receita a quem comprasse o remédio na farmácia indicada por ela, seria venda casada.",
+      "no_redepill": "A receita vale em qualquer farmácia. O paciente compra o remédio onde quiser, e a clínica não ganha comissão."
+    },
+    {
+      "k": "homologacao",
+      "termo": "homologado",
+      "formas": ["homologado"],
+      "nome": "Homologação (aprovação oficial depois de testes)",
+      "o_que_e": "Aprovado de forma oficial, depois de testes, por quem tem autoridade para isso. Sem essa aprovação, o sistema não pode ser usado.",
+      "exemplo": "Se o programa de receitas da clínica passa nos testes do sistema oficial do governo, ele está homologado e pode emitir receita de remédio controlado.",
+      "no_redepill": "A aprovação no sistema oficial de receitas controladas é uma das condições para abrir a Fase 1B."
+    },
+    {
+      "k": "disponibilidade",
+      "termo": "disponibilidade",
+      "formas": ["disponibilidade"],
+      "nome": "Disponibilidade do sistema (tempo no ar)",
+      "o_que_e": "A parcela do tempo em que o sistema está no ar e funcionando para pacientes e médicos.",
+      "exemplo": "Se o sistema fica no ar 99,5% do tempo, ele pode ficar fora por cerca de 3 horas e meia em um mês.",
+      "no_redepill": "Meta: no ar 99,5% do tempo ou mais. Em pane, o sistema volta em até 4 horas."
+    },
+    {
+      "k": "painel-auditoria-dt",
+      "termo": "painel de auditoria",
+      "formas": ["painel de auditoria"],
+      "nome": "Painel de auditoria do Diretor Técnico",
+      "o_que_e": "Tela em que o médico responsável revisa os atendimentos dos outros médicos, para achar erros e padrões estranhos.",
+      "exemplo": "Se um médico receita em mais de 95% das consultas, o painel dispara um alerta e os atendimentos dele são revisados.",
+      "no_redepill": "Revisão de 100% dos 50 primeiros atendimentos de cada pilar e de cada médico. Depois, de 10% ou mais."
+    },
+    {
+      "k": "apneia",
+      "termo": "apneia",
+      "formas": ["apneia"],
+      "nome": "Apneia do sono",
+      "o_que_e": "Problema em que a pessoa para de respirar por instantes, várias vezes, enquanto dorme. Ela acorda cansada mesmo depois de uma noite inteira.",
+      "exemplo": "Se um homem ronca alto e vive cansado, o cansaço pode vir da apneia, e não de falta de hormônio.",
+      "no_redepill": "É investigada no cuidado de sono da V1. Na Fase 1B, entra na trilha do homem com sintomas e testosterona entre 300 e 500."
+    },
+    {
+      "k": "patrocinio-fixo",
+      "termo": "patrocínio fixo",
+      "formas": ["patrocínio fixo"],
+      "nome": "Patrocínio de valor fixo",
+      "o_que_e": "Parceria com valor fixo por mês, combinado antes. O valor não muda conforme o número de pacientes que o parceiro traz.",
+      "exemplo": "Se a parceria vale R$ 5.000 por mês, o valor é o mesmo com 10 ou com 100 alunos atendidos.",
+      "no_redepill": "É o único formato permitido com a rede de academias Cellfit. Comissão por aluno é proibida, e nenhum dado de saúde é repassado."
+    },
+    {
+      "k": "vida-media",
+      "termo": "vida média",
+      "formas": ["vida média"],
+      "nome": "Vida média do assinante (tempo médio de permanência)",
+      "o_que_e": "Quantos meses, em média, um assinante continua pagando antes de cancelar.",
+      "exemplo": "Se 15% dos assinantes cancelam a cada mês, a vida média fica perto de 6,7 meses.",
+      "no_redepill": "Meta da V1: de 6 a 8 meses. Abaixo de 4 meses, a conta não fecha. O modelo de negócio usa 6,5 meses no cenário conservador e 7,5 no cenário base."
+    },
+    {
+      "k": "cfm-2333",
+      "termo": "estética hormonal",
+      "formas": ["estética hormonal"],
+      "nome": "Uso de hormônio para fins estéticos (proibido pela Resolução 2.333 de 2023 do Conselho Federal de Medicina)",
+      "o_que_e": "Receitar hormônio para ganhar músculo, melhorar a aparência ou o desempenho, sem doença que justifique. O conselho de medicina proíbe.",
+      "exemplo": "Se um homem com exame normal pede testosterona para crescer na academia, o médico não pode atender esse pedido.",
+      "no_redepill": "É o veto número 1 da Lista Vermelha. Nenhuma peça pode falar em \"bomba\", \"ganho de massa\" ou \"equilíbrio hormonal\"."
+    }
+  ],
+  "apelidos": [
+    { "k": "dual-lane-whatsapp", "de": "whatsapp-dual-lane", "formas": ["fila clínica", "fila administrativa"] },
+    { "k": "pop", "de": "protocolo-clinico", "formas": ["protocolos clínicos"] },
+    { "k": "prontuario", "de": "prontuario-ngs2", "formas": ["prontuário"] },
+    { "k": "vetos", "de": "lista-vermelha", "formas": ["nove vetos", "vetos automáticos"] },
+    { "k": "veto-do-dt", "de": "lista-vermelha", "formas": ["veto automático"] }
+  ],
+  "ignorar": [
+    "cuidado-longitudinal",
+    "mix-de-aquisicao",
+    "de",
+    "assinantes-ativos",
+    "minuta",
+    "vigitel",
+    "dados-sensiveis",
+    "mobile-first",
+    "sintomas-vasomotores",
+    "nitratos",
+    "medico-assistente",
+    "linha-do-tempo-exames",
+    "escada-de-planos",
+    "clube-de-desconto",
+    "rebate",
+    "avc-iam",
+    "descoberta",
+    "funil",
+    "alcance",
+    "apple-health",
+    "pj",
+    "naming",
+    "fast-track",
+    "junta-comercial",
+    "comissao-por-vida",
+    "estorno",
+    "protocolo-causa-raiz",
+    "carimbador",
+    "ponto-cego",
+    "interdicao",
+    "procon"
+  ]
+}

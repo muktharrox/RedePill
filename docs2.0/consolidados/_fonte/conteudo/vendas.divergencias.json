@@ -1,0 +1,135 @@
+[
+  {
+    "tema": "Receita líquida e margem por assinante",
+    "lado_a": "Documentos de vendas: R$ 89,70 de receita líquida por mês e margem de R$ 31,70 a R$ 45,37 (ESTRATEGIA_MONETIZACAO §1, INDICADORES_COMERCIAIS §4, Playbook §8).",
+    "lado_b": "Tabela de números de 06_MODELO_NEGOCIO: R$ 102,62 de receita líquida e margem de R$ 47,22 por mês no cenário base.",
+    "adotado": "R$ 102,62 e R$ 47,22, os valores da tabela.",
+    "o_que_fazer": "Atualizar os documentos de vendas para os valores da tabela."
+  },
+  {
+    "tema": "Ponto de equilíbrio (assinantes para empatar as contas)",
+    "lado_a": "Documentos de vendas: 500 a 880 assinantes (ESTRATEGIA_MONETIZACAO §1 e §5, INDICADORES_COMERCIAIS §4).",
+    "lado_b": "Tabela: 340 a 466 na estrutura enxuta e 614 a 845 com a médica contratada como rosto da marca Ela. O mesmo documento ainda cita 375 a 420 e 675 a 765 na seção 3.2.",
+    "adotado": "340 a 466, e 614 a 845 com a médica contratada. São os valores da tabela.",
+    "o_que_fazer": "Corrigir os documentos de vendas e a seção 3.2 do modelo de negócio para a faixa da tabela."
+  },
+  {
+    "tema": "Caixa necessário para começar",
+    "lado_a": "Documentos de vendas: R$ 120 mil a R$ 220 mil (Playbook §1, PROCESSO_COMERCIAL §1, INDICADORES_COMERCIAIS §4).",
+    "lado_b": "Tabela: R$ 160 mil a R$ 220 mil no cenário base. A nota final do mesmo documento fala em R$ 140 mil a R$ 245 mil.",
+    "adotado": "R$ 160 mil a R$ 220 mil, o valor da tabela e do Resumo Executivo.",
+    "o_que_fazer": "Aprovar em ata um único valor de caixa e corrigir os documentos de vendas."
+  },
+  {
+    "tema": "Quanto um assinante deixa de margem até cancelar (LTV)",
+    "lado_a": "ESTRATEGIA_MONETIZACAO §1: R$ 190 a R$ 360.",
+    "lado_b": "Tabela: R$ 223 no cenário conservador e R$ 325 no cenário base.",
+    "adotado": "R$ 223 e R$ 325, os valores da tabela.",
+    "o_que_fazer": "Atualizar o documento de monetização para os valores da tabela."
+  },
+  {
+    "tema": "Preço do plano Plus+ no trimestre",
+    "lado_a": "ESTRATEGIA_MONETIZACAO §3: R$ 389 pelo trimestre, em 3 parcelas de R$ 129,67.",
+    "lado_b": "Tabela e §7 do próprio documento de monetização: 3 parcelas de R$ 134,91, total de R$ 404,73, com 10% de desconto.",
+    "adotado": "3 parcelas de R$ 134,91, o valor da tabela.",
+    "o_que_fazer": "Corrigir a comparação de modelos de preço (§3) antes do teste de preço."
+  },
+  {
+    "tema": "Valor máximo da primeira consulta de menopausa",
+    "lado_a": "ESTRATEGIA_MONETIZACAO §7: o médico pode cobrar até R$ 110 por consulta para o plano Plus+ ficar em R$ 149,90.",
+    "lado_b": "Tabela: até R$ 115 por consulta, o preço fica. De R$ 116 a R$ 130, a conta é refeita. Acima de R$ 130, o Plus+ sobe.",
+    "adotado": "Até R$ 115, a regra da tabela.",
+    "o_que_fazer": "Usar o limite de R$ 115 ao avaliar as 10 cotações de médicos."
+  },
+  {
+    "tema": "Perda com quem assina, consulta e cancela no primeiro mês",
+    "lado_a": "ESTRATEGIA_MONETIZACAO §4: prejuízo de R$ 50 a R$ 60 por caso. A conta inclui R$ 80 de gasto para trazer o cliente.",
+    "lado_b": "06_MODELO_NEGOCIO §2.2: de R$ 15 de prejuízo a R$ 4 de sobra por caso. A conta não inclui o gasto para trazer o cliente.",
+    "adotado": "A tabela de números não cobre. O consolidado usa a conta de 06_MODELO_NEGOCIO e avisa que ela não inclui o gasto para trazer o cliente.",
+    "o_que_fazer": "Definir uma conta só e dizer se o gasto para trazer o cliente entra nela."
+  },
+  {
+    "tema": "Receita mensal prevista para o mês 12",
+    "lado_a": "INDICADORES_COMERCIAIS §4.1: R$ 107,6 mil com 1.200 assinantes e R$ 224 mil com 2.500.",
+    "lado_b": "06_MODELO_NEGOCIO §3.3: R$ 118,5 mil com 1.200 assinantes e R$ 246,9 mil com 2.500.",
+    "adotado": "R$ 118.500 e R$ 246.875, os valores de 06_MODELO_NEGOCIO.",
+    "o_que_fazer": "Refazer a projeção do painel de indicadores com os valores do modelo de negócio."
+  },
+  {
+    "tema": "Patrocínio mensal pago por academia",
+    "lado_a": "INDICADORES_COMERCIAIS §3: R$ 1.500 a R$ 4.000 por mês por unidade.",
+    "lado_b": "ESTRATEGIA_MONETIZACAO §5: R$ 2.000 a R$ 5.000. PROCESSO_COMERCIAL §3.2: R$ 1.500 a R$ 5.000.",
+    "adotado": "A tabela não cobre. O consolidado mostra R$ 1.500 a R$ 4.000 como hipótese, a faixa do painel de indicadores.",
+    "o_que_fazer": "Fixar uma faixa só antes de conversar com a Cellfit."
+  },
+  {
+    "tema": "Data de estreia do serviço",
+    "lado_a": "Playbook §1 e lista de pendências dos sócios: fevereiro a março de 2027.",
+    "lado_b": "Resumo Executivo: fevereiro de 2027 no cenário otimista e março a abril de 2027 no cenário base.",
+    "adotado": "A tabela não cobre. O consolidado usa o Resumo Executivo: fevereiro no otimista, março a abril no base.",
+    "o_que_fazer": "Aprovar o cronograma em ata e corrigir o Playbook e a lista de pendências."
+  },
+  {
+    "tema": "Prazo para recuperar o gasto de trazer um assinante",
+    "lado_a": "Regra dos documentos de vendas e de 06_MODELO_NEGOCIO §2.3: o gasto precisa voltar em até 3 meses.",
+    "lado_b": "Tabela: no plano Plus+, com a primeira consulta paga inteira no mês 1, o gasto volta em cerca de 3,7 meses. Pela média, seriam 2,5 meses.",
+    "adotado": "Os dois: a regra de até 3 meses e o aviso de que a conta real do Plus+ chega perto de 3,7 meses.",
+    "o_que_fazer": "Decidir se a regra de 3 meses vale pela média (2,5 meses) ou pela conta real (3,7 meses)."
+  },
+  {
+    "tema": "Teto de gasto para trazer um assinante",
+    "lado_a": "Documentos de vendas: R$ 65 a R$ 120 por assinante (ESTRATEGIA_MONETIZACAO §1, Playbook §8, INDICADORES_COMERCIAIS §4).",
+    "lado_b": "Tabela: R$ 74 no cenário conservador e R$ 108 no cenário base. O anúncio pago é pausado acima de R$ 120.",
+    "adotado": "Os dois aparecem: a faixa de R$ 65 a R$ 120 e os tetos de R$ 74 e R$ 108 por cenário, com pausa dos anúncios acima de R$ 120.",
+    "o_que_fazer": "Definir se o teto do dia a dia é R$ 108 ou R$ 120."
+  },
+  {
+    "tema": "Ponto de equilíbrio na lista de decisões dos sócios",
+    "lado_a": "Lista de pendências (04_PENDENCIAS_VALIDACAO), na decisão sobre o orçamento: 600 a 1.500 assinantes.",
+    "lado_b": "Tabela: 340 a 466 na estrutura enxuta e 614 a 845 com a médica contratada como rosto da marca Ela.",
+    "adotado": "340 a 466, e 614 a 845 com a médica contratada. São os valores da tabela.",
+    "o_que_fazer": "Corrigir o texto da decisão de orçamento antes de os sócios votarem."
+  },
+  {
+    "tema": "Custo fixo por mês",
+    "lado_a": "ESTRATEGIA_MONETIZACAO §1: R$ 18 mil a R$ 28 mil por mês.",
+    "lado_b": "Tabela e 06_MODELO_NEGOCIO §3.2: R$ 16 mil na estrutura enxuta e R$ 29 mil com a médica contratada como rosto da marca Ela.",
+    "adotado": "R$ 16 mil e R$ 29 mil, os valores da tabela.",
+    "o_que_fazer": "Atualizar o documento de monetização para os valores da tabela."
+  },
+  {
+    "tema": "Planos e preços usados na conta de receita",
+    "lado_a": "ESTRATEGIA_MONETIZACAO §1: mensal a R$ 129, trimestral a R$ 109 e anual a R$ 99 por mês. O plano anual também aparece na regra de cancelamento (§6).",
+    "lado_b": "Tabela: dois planos, Essencial a R$ 99,90 e Plus+ a R$ 149,90, pagos por mês ou por trimestre. A tabela não traz plano anual.",
+    "adotado": "Os dois planos da tabela, por mês ou por trimestre. A regra de cancelamento do consolidado ainda cita plano anual.",
+    "o_que_fazer": "Decidir se haverá plano anual e refazer a conta de receita dos documentos de vendas."
+  },
+  {
+    "tema": "Permanência exigida para liberar a etapa seguinte (Fase 1B)",
+    "lado_a": "Resumo Executivo: 75% ou mais dos assinantes ainda ativos aos 30 dias.",
+    "lado_b": "ESTRATEGIA_MONETIZACAO §5: 60% ou mais dos assinantes ainda ativos no terceiro mês.",
+    "adotado": "A tabela não cobre. O consolidado cita a permanência no terceiro mês, sem fixar o percentual.",
+    "o_que_fazer": "Escolher uma medida só e registrar em ata."
+  },
+  {
+    "tema": "Limite de atraso no atendimento a quem parou no pagamento",
+    "lado_a": "Mais de 15% dos casos da semana esperando mais de 4 horas úteis pela primeira resposta (PROCESSO_COMERCIAL, §4, acordo de prazos entre as áreas).",
+    "lado_b": "1 em cada 10 casos esperando mais de 4 horas úteis (INDICADORES_COMERCIAIS, §2, painel de indicadores). A reação é a mesma: rever os turnos.",
+    "adotado": "Os dois. O capítulo 3 usa os 15% e avisa que o alerta do painel, de 1 em cada 10, vem antes. O capítulo 6 usa 1 em cada 10.",
+    "o_que_fazer": "Escolher um limite só para mandar rever os turnos de atendimento."
+  },
+  {
+    "tema": "Fatia dos novos assinantes no plano Plus+",
+    "lado_a": "Meta de 45% a 55% dos novos pagantes no Plus+, e 65% ou mais na marca Ela (INDICADORES_COMERCIAIS, §2). A comparação de modelos de preço também supõe 55% (ESTRATEGIA_MONETIZACAO, §3).",
+    "lado_b": "A conta do cenário base supõe 60% no Plus+. Dela saem a receita líquida de R$ 102,62 e a margem de R$ 47,22 por assinante (06_MODELO_NEGOCIO, §2.1). Bater a meta de 45% a 55% não garante esses valores.",
+    "adotado": "Os dois. O consolidado mostra a meta de 45% a 55% e avisa que a conta do cenário base supõe 60%.",
+    "o_que_fazer": "Subir a meta para 60% ou refazer a conta do cenário base com a meta atual."
+  },
+  {
+    "tema": "Receita por assinante usada na projeção do mês 12",
+    "lado_a": "A projeção do mês 12 equivale a R$ 89,70 por assinante no cenário conservador (R$ 44.850 com 500) e R$ 98,75 no base (R$ 118.500 com 1.200) (06_MODELO_NEGOCIO, §3.3).",
+    "lado_b": "A tabela de números do mesmo documento dá R$ 89,98 no cenário conservador e R$ 102,62 no base (06_MODELO_NEGOCIO, §2.1).",
+    "adotado": "Os dois. O consolidado mostra a receita mensal da projeção (R$ 118.500 no base) e avisa que, dividida pelos assinantes, ela fica um pouco abaixo da tabela.",
+    "o_que_fazer": "Refazer a projeção do mês 12 com a receita por assinante da tabela."
+  }
+]

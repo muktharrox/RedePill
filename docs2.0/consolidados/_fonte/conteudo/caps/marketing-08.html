@@ -1,0 +1,75 @@
+<section class="cap" data-num="8" data-titulo="Como medir" data-pergunta="Que números o marketing acompanha, quando para tudo e como trabalha com vendas?">
+  <div class="resumo"><ul>
+    <li>O marketing não é medido por curtidas nem por quantidade de contatos. É medido por crescimento qualificado, ético e que se paga.</li>
+    <li>São sete indicadores. Cada um tem meta e uma ação obrigatória quando o limite é ultrapassado.</li>
+    <li>Quatro situações pausam ou cortam na hora: custo por assinante acima de R$ 120 por 2 semanas, espera pela consulta acima de 72 horas úteis, menos de 40% de aprovados no questionário de saúde e qualquer quebra de regra.</li>
+    <li>Marketing e vendas usam as mesmas definições de contato. Dúvida de cliente é respondida em 2 horas úteis e interesse de academia ou empresa, em 24 horas úteis.</li>
+    <li>Lembrete de pagamento abandonado nunca cita sintoma ou condição de saúde.</li>
+  </ul></div>
+
+  <h2>O que o marketing responde</h2>
+  <p class="lead">O sucesso não se mede por curtidas, contatos brutos ou receitas emitidas. O marketing responde por crescimento qualificado, ético e que se sustenta financeiramente.</p>
+  <p>Cada <span class="t" data-g="kpi">KPI</span> tem uma meta e um <span class="t" data-g="guardrail">guardrail</span>.</p>
+  <aside class="nota pendente"><b>Ainda não validado</b><p>As metas são hipóteses até o piloto medir os números reais.</p></aside>
+
+  <h2>Os sete indicadores e seus limites</h2>
+  <table class="tabela zebra compacta">
+    <thead><tr><th>Indicador</th><th>O que mede</th><th>Meta do piloto</th><th>Se o limite estourar</th></tr></thead>
+    <tbody>
+      <tr><th><span class="t" data-g="cac-blended">CAC combinado</span></th><td>Gasto com anúncios, produção e criadores de conteúdo, dividido pelo número de novos pagantes.</td><td class="num">R$ 65 a R$ 120. Pela conta do modelo de negócio, o teto é R$ 74 no cenário conservador e R$ 108 no base.</td><td>Acima de R$ 120 por 2 semanas: congelar o anúncio pago e passar o esforço para conteúdo próprio e academias.</td></tr>
+      <tr><th><span class="t" data-g="payback">Payback</span> do <span class="t" data-g="cac">CAC</span></th><td>CAC dividido pelo que sobra por assinante a cada mês: cerca de R$ 38 no cenário conservador (premissa).</td><td class="num">Até 3 meses</td><td>Acima de 3,5 meses: bloquear a etapa seguinte de anúncio pago.</td></tr>
+      <tr><th><span class="t" data-g="elegibilidade">Taxa de elegibilidade</span> por canal</th><td>Quantos dos que concluem a <span class="t" data-g="pre-triagem">pré-triagem</span> são aprovados.</td><td class="num">55% a 75%</td><td>Abaixo de 40% em qualquer anúncio ou canal: pausar na hora.</td></tr>
+      <tr><th><span class="t" data-g="retencao-m3">Retenção M3</span> por canal</th><td>Quantos seguem ativos no 3º mês, por canal de origem.</td><td class="num">60% ou mais (Ele) e 70% ou mais (Ela)</td><td>Canal abaixo de 45%: cortar, mesmo com CAC baixo.</td></tr>
+      <tr><th>Aprovação na primeira revisão</th><td>Conteúdos aprovados pelo <span class="t" data-g="diretor-tecnico">Diretor Técnico</span> na primeira vez.</td><td class="num">85% ou mais</td><td>Abaixo de 70%: reciclagem obrigatória da equipe de texto no guia do que pode e não pode.</td></tr>
+      <tr><th>Incidentes</th><td>Quebras da <span class="t" data-g="lista-vermelha">Lista Vermelha</span>, das regras de <span class="t" data-g="pixel">rastreador de anúncio</span> ou das normas médicas.</td><td class="num">Zero</td><td>1 incidente: tirar do ar em menos de 1 hora e fazer auditoria conjunta.</td></tr>
+      <tr><th>Tempo para agendar a primeira consulta</th><td>Tempo médio de agendamento da primeira consulta por vídeo.</td><td class="num">48 a 72 horas úteis</td><td>Acima de 72 horas úteis: pausar todo o anúncio pago e mostrar lista de espera na página.</td></tr>
+    </tbody>
+  </table>
+  <aside class="nota alerta"><b>Atenção ao payback</b><p>A conta da tabela dilui o custo da primeira consulta ao longo dos meses. Com a primeira consulta paga inteira no mês 1, o modelo de negócio estima cerca de 3,7 meses para o plano mais completo, com CAC de R$ 108. Isso pede capital de giro extra nos meses 1 a 3.</p></aside>
+  <p>A retenção no 3º mês é a <span class="t" data-g="north-star">North Star</span> do projeto. Ela é medida por <span class="t" data-g="cohort">coorte</span> mensal.</p>
+
+  <h2>Quando o marketing para tudo</h2>
+  <div class="cards c4">
+    <article class="card alerta"><span class="etiqueta">Custo</span><h4>CAC acima de R$ 120 por 2 semanas</h4><p>O anúncio pago é congelado.</p></article>
+    <article class="card veto"><span class="etiqueta">Fila</span><h4>Espera acima de 72 horas úteis</h4><p>O <span class="t" data-g="circuit-breaker">circuit breaker</span> pausa todo o anúncio pago e ativa a lista de espera.</p></article>
+    <article class="card alerta"><span class="etiqueta">Público</span><h4>Menos de 40% de aprovados</h4><p>O anúncio é pausado, porque está atraindo o público errado.</p></article>
+    <article class="card veto"><span class="etiqueta">Regra</span><h4>Um incidente de regra</h4><p>O conteúdo sai do ar em menos de 1 hora.</p></article>
+  </div>
+  <p class="destaque">Canal com retenção abaixo de 45% no 3º mês é cortado, mesmo que traga assinante barato.</p>
+
+  <h2>Definições comuns com vendas</h2>
+  <p class="lead">A maior parte dos clientes contrata sozinha pelo site. Vendas cuida das dúvidas administrativas no WhatsApp e das parcerias com academias e empresas.</p>
+  <table class="tabela zebra">
+    <thead><tr><th>Tipo de contato</th><th>Quem é</th><th>Quem cuida e em quanto tempo</th></tr></thead>
+    <tbody>
+      <tr><th><span class="t" data-g="lead">Lead</span> educativo</th><td>Entrou na lista de espera, baixou um guia educativo ou pediu informação por mensagem. Sem dado de saúde.</td><td>Marketing.</td></tr>
+      <tr><th><span class="t" data-g="mql">MQL</span> administrativo</th><td>Visitante com dúvida de preço, funcionamento, prazo, exames pelo plano ou cancelamento.</td><td>A <span class="t" data-g="duas-filas">fila administrativa</span> de vendas, em até 2 horas úteis. É proibido coletar ou opinar sobre sintomas e doses.</td></tr>
+      <tr><th>MQL e <span class="t" data-g="sql">SQL</span> de academias e empresas</th><td>Decisor de academia ou de recursos humanos interessado em benefício de valor fixo. Vira SQL com 500 ou mais alunos ou funcionários ativos, público de classe B ou C alta e aceite das regras éticas.</td><td>Vendas, em até 24 horas úteis.</td></tr>
+      <tr><th>Pagamento abandonado</th><td>Pessoa aprovada na pré-triagem que não concluiu o pagamento.</td><td>Vendas, em até 2 horas úteis, com lembrete genérico e sem citar sintoma. O marketing não envia lembrete em paralelo.</td></tr>
+    </tbody>
+  </table>
+  <blockquote class="fala" data-quem="Lembrete permitido"><p>"Sua avaliação na marca Ela continua disponível caso queira concluir o agendamento. Qualquer dúvida administrativa, estamos aqui."</p></blockquote>
+  <aside class="nota veto"><b>Lembrete proibido</b><p>Citar condição clínica, frente de cuidado ou sintoma. Exemplo vetado: "Finalize seu tratamento de disfunção erétil".</p></aside>
+
+  <h2>O que cada área entrega à outra</h2>
+  <p>O <span class="t" data-g="sla">SLA</span> entre marketing e vendas vale nos dois sentidos.</p>
+  <div class="duas">
+    <div><h3>Marketing entrega a vendas</h3><ul><li>Banco de respostas aprovadas para mensagens e objeções de preço, receita e exames.</li><li>Kit institucional para academias: apresentação e folha-resumo.</li><li>Calendário semanal dos picos de visitas, para a fila administrativa não estourar.</li><li>Alerta imediato se a pausa das 72 horas disparar.</li></ul></div>
+    <div><h3>Vendas devolve a marketing, toda semana</h3><ul><li>As 5 principais objeções reais da fila administrativa, sem dado de saúde.</li><li>Os motivos reais de cancelamento: preço, exame, tempo ou tratamento concluído.</li><li>A <span class="t" data-g="conversao">taxa de conversão</span> das reuniões com academias e empresas.</li></ul></div>
+  </div>
+
+  <h2>Cinco propostas levadas a produto</h2>
+  <p class="lead">O marketing levou cinco propostas à área de produto. Na arbitragem entre produto, marketing e vendas, parte delas já foi aprovada. O restante depende dos sócios ou do parecer jurídico.</p>
+  <table class="tabela zebra">
+    <thead><tr><th>Ponto</th><th>Proposta do marketing</th><th>Situação</th></tr></thead>
+    <tbody>
+      <tr><th>Preço na página pública</th><td>Mostrar a tabela de planos já na página, com o pagamento liberado só depois da pré-triagem.</td><td><span class="pill ok">Aprovado</span> A tabela aparece na página, sem adjetivos promocionais.</td></tr>
+      <tr><th>Valor no dia 1</th><td>Entregar um plano dos primeiros 15 dias e um guia de exames logo depois da primeira consulta.</td><td><span class="pill ok">Aprovado</span> Item obrigatório da primeira versão. O piloto mede o efeito.</td></tr>
+      <tr><th>Estreia das marcas</th><td>Lançar uma marca primeiro e a outra 45 dias depois. Com 50 a 150 pacientes por mês, as duas juntas ficariam com 25 a 75 cada.</td><td><span class="pill ok">Sequência aprovada</span> Decidida na arbitragem entre as áreas. Os sócios escolhem qual marca estreia primeiro, depois do teste de 14 dias.</td></tr>
+      <tr><th>Médica da marca Ela</th><td>Separar no orçamento a função de Diretor Técnico da função de <span class="t" data-g="co-rosto">médica educadora</span>, se não for a mesma pessoa.</td><td><span class="pill pend">Decisão dos sócios</span></td></tr>
+      <tr><th>Medição sem rastreador</th><td>Um único <span class="t" data-g="capi">aviso de compra enviado à plataforma de anúncio</span>, sem dado clínico, e a pergunta "Como você conheceu a gente?" depois do pagamento.</td><td><span class="pill ok">Pergunta aprovada</span> <span class="pill pend">Aviso: parecer jurídico</span> Sem aval, o aviso não é usado.</td></tr>
+    </tbody>
+  </table>
+
+  <p class="fontes">Fontes: 02_MARKETING §5, §6 e §7 · 04_WAR_ROOM §2 e §3 · CONTRATO_PRODUTO_GTM §6 · 06_MODELO_NEGOCIO §2.1, §2.1B e §2.3.</p>
+</section>

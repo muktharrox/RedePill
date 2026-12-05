@@ -1,0 +1,332 @@
+/* Consolidados RedePill (Vendas, Marketing, Produto): folha de impressão A4 retrato para o Chrome sem interface. */
+
+/* ---------- Fonte: Archivo local (eixos de largura e peso) ---------- */
+@font-face { font-family: "Archivo"; font-style: normal; font-weight: 100 900; font-stretch: 62% 125%; font-display: block;
+  src: url(fontes/archivo-latin.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Archivo"; font-style: normal; font-weight: 100 900; font-stretch: 62% 125%; font-display: block;
+  src: url(fontes/archivo-latin-ext.woff2) format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Archivo"; font-style: italic; font-weight: 100 900; font-stretch: 62% 125%; font-display: block;
+  src: url(fontes/archivo-italic-latin.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Archivo"; font-style: italic; font-weight: 100 900; font-stretch: 62% 125%; font-display: block;
+  src: url(fontes/archivo-italic-latin-ext.woff2) format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+:root {
+  --tinta: #101114; --noite: #06070B; --branco: #FFFFFF; --nevoa: #F2F4F7; --filete: #D9DCE3;
+  --cinza: #5B606B; --cinza-claro: #8A8F99;
+  --lima: #C8F031; --lima-fundo: #F5FBDF; --lima-escuro: #5E7A00;
+  --azul: #2340FF; --verde: #0A7F55; --tangerina: #FF8A3D; --ameixa: #4B1D6B; --vermelho: #C81E3A;
+  --verde-fundo: #E3F3EC; --tang-fundo: #FFF0E5; --verm-fundo: #FDECEF; --azul-fundo: #E8ECFF;
+  --ele: #2340FF; --ela: #C2367A; --b2b: #4B1D6B;
+  /* cor do documento (trocada por data-doc) */
+  --acento: #2340FF; --viva: #8094FF; --suave: #E8ECFF;
+}
+html[data-doc="vendas"]    { --acento: #0A7F55; --viva: #3DDC97; --suave: #E3F3EC; }
+html[data-doc="marketing"] { --acento: #D2540A; --viva: #FF8A3D; --suave: #FFF0E5; }
+html[data-doc="produto"]   { --acento: #2340FF; --viva: #8094FF; --suave: #E8ECFF; }
+
+/* ---------- Páginas ---------- */
+@page {
+  size: 210mm 297mm;
+  margin: 22mm 18mm 20mm 18mm;
+  @bottom-right { content: counter(page); font: 800 8pt/1 "Archivo"; color: #101114; vertical-align: top; padding-top: 7mm; }
+  @bottom-left { content: "RedePill · documento interno"; font: 400 7pt/1 "Archivo"; color: #8A8F99; vertical-align: top; padding-top: 7.3mm; letter-spacing: .02em; }
+  @top-right { content: "RedePill"; font: 800 7.5pt/1 "Archivo"; color: #101114; vertical-align: bottom; padding-bottom: 7mm; letter-spacing: .04em; }
+  @top-left { content: ""; font: 600 7pt/1 "Archivo"; color: #5B606B; vertical-align: bottom; padding-bottom: 7.1mm; letter-spacing: .03em; }
+}
+@page capa { margin: 0; @bottom-right { content: none } @bottom-left { content: none } @top-right { content: none } @top-left { content: none } }
+@page abertura { margin: 0; @bottom-right { content: none } @bottom-left { content: none } @top-right { content: none } @top-left { content: none } }
+
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; background: transparent; }
+body {
+  margin: 0; font-family: "Archivo", "Segoe UI", sans-serif; font-weight: 400; font-stretch: 100%;
+  font-size: 9.8pt; line-height: 1.5; color: var(--tinta);
+  font-kerning: normal; text-rendering: geometricPrecision; orphans: 3; widows: 3;
+}
+* { box-sizing: border-box; }
+p { margin: 0 0 2.6mm; }
+strong, b { font-weight: 700; }
+em, i { font-style: italic; }
+a { color: inherit; text-decoration: none; }
+ul, ol { margin: 0 0 3mm; padding: 0 0 0 5mm; }
+li { margin: 0 0 1.1mm; padding-left: .6mm; }
+li::marker { color: var(--acento); font-weight: 800; }
+h1, h2, h3, h4, .h3, .h4, .h5 { margin: 0; font-weight: 800; break-after: avoid; }
+.num { font-variant-numeric: tabular-nums; }
+.quebra { break-before: page; }
+.junto { break-inside: avoid; }
+
+/* ---------- Títulos dentro do capítulo ---------- */
+.corpo h2 { font-size: 19pt; line-height: 1.08; font-stretch: 87.5%; letter-spacing: -.01em; margin: 11mm 0 4.5mm; padding-top: 4.8mm; background: linear-gradient(var(--acento), var(--acento)) left top / 14mm 1.6mm no-repeat; break-inside: avoid; }
+.corpo > h2:first-child, .corpo > .resumo + h2 { margin-top: 0; }
+.corpo h3 { font-size: 12.5pt; line-height: 1.2; font-stretch: 92%; margin: 6.5mm 0 2.6mm; }
+.corpo h4, .corpo .h4 { font-size: 10pt; line-height: 1.25; margin: 0 0 1.6mm; }
+.corpo h2 + p, .corpo h3 + p { break-after: avoid; }
+.corpo p + .cards, .corpo p + .kpis, .corpo p + .fluxo, .corpo p + .funil, .corpo p + .ondas, .corpo p + .passos, .corpo p + .tabela, .corpo p + .pode-nao, .corpo p + .check, .corpo p + ul, .corpo p + ol, .corpo p + .duas, .corpo p + .fala { break-before: avoid; }
+h1, h2, h3, h4, .h3, .h4, .etiqueta, .kicker, .destaque, .ab-perg, .onda > b, .onda .quando, .fluxo > div > b, .kpi > span { text-wrap: balance; }
+p, li, td { text-wrap: pretty; }
+.kicker { display: block; font-size: 7.2pt; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--acento); margin-bottom: 2mm; }
+.lead { font-size: 12pt; line-height: 1.45; margin-bottom: 4mm; }
+.destaque { font-size: 15pt; line-height: 1.24; font-weight: 700; font-stretch: 87.5%; border-left: 3pt solid var(--acento); padding: 1mm 0 1mm 5mm; margin: 6mm 0; break-inside: avoid; }
+
+/* ---------- Resumo "Em 30 segundos" ---------- */
+.resumo { background: var(--suave); border-radius: 3mm; padding: 5mm 6mm 3.4mm; margin: 0 0 7mm; break-inside: avoid; }
+.resumo::before { content: "Em 30 segundos"; display: block; font-size: 7.2pt; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: var(--acento); margin-bottom: 2.6mm; }
+.resumo ul { margin: 0; padding-left: 4.5mm; }
+.resumo li { font-size: 10.4pt; line-height: 1.42; margin-bottom: 1.6mm; }
+
+/* ---------- Números em destaque ---------- */
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(36mm, 1fr)); gap: 5mm; margin: 4mm 0 6mm; break-inside: avoid; }
+.kpi { border-top: 2pt solid var(--tinta); padding-top: 3mm; }
+.kpi > b { display: block; font-size: 20pt; line-height: 1; font-weight: 800; font-stretch: 82%; color: var(--acento); letter-spacing: -.01em; margin-bottom: 1.8mm; }
+.kpi > span { display: block; font-size: 9pt; line-height: 1.3; font-weight: 700; margin-bottom: 1mm; }
+.kpi > small { display: block; font-size: 7.9pt; line-height: 1.38; color: var(--cinza); }
+
+/* ---------- Cartões ---------- */
+.cards { display: grid; gap: 4mm; margin: 4mm 0 5mm; }
+.cards.c2 { grid-template-columns: 1fr 1fr; }
+.cards.c3 { grid-template-columns: 1fr 1fr 1fr; }
+.cards.c4 { grid-template-columns: 1fr 1fr 1fr 1fr; }
+.card { background: #fff; border: .6pt solid var(--filete); border-radius: 2.5mm; padding: 4.4mm 4.8mm 3mm; font-size: 9pt; line-height: 1.42; break-inside: avoid; }
+.card p { margin-bottom: 2mm; }
+.card ul, .card ol { margin-bottom: 2mm; padding-left: 4.2mm; }
+.card li { margin-bottom: .8mm; }
+.card.ele, .card.ela, .card.b2b { padding-top: calc(4.4mm - 2pt); }
+.card.ele { border-top: 2.6pt solid var(--ele); }
+.card.ela { border-top: 2.6pt solid var(--ela); }
+.card.b2b { border-top: 2.6pt solid var(--b2b); }
+.card.ok { background: var(--verde-fundo); border-color: transparent; }
+.card.alerta { background: var(--tang-fundo); border-color: transparent; }
+.card.veto { background: var(--verm-fundo); border-color: transparent; }
+.card.suave { background: var(--nevoa); border-color: transparent; }
+.card.destaque { background: var(--tinta); color: #fff; border-color: transparent; font-size: 9pt; font-weight: 400; font-stretch: 100%; border-left: 0; margin: 0; padding: 4.4mm 4.8mm 3mm; }
+.card.destaque h4, .card.destaque .h4 { color: var(--lima); }
+.card.destaque li::marker { color: var(--lima); }
+.etiqueta { display: block; font-size: 6.6pt; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; color: var(--acento); margin-bottom: 1.4mm; }
+.card.ele .etiqueta { color: var(--ele); } .card.ela .etiqueta { color: var(--ela); } .card.b2b .etiqueta { color: var(--b2b); }
+.card.destaque .etiqueta { color: var(--viva); }
+
+/* ---------- Tabelas ---------- */
+.tabela { width: 100%; border-collapse: collapse; font-size: 8.6pt; line-height: 1.38; margin: 3mm 0 6mm; }
+.tabela thead { display: table-header-group; }
+.tabela thead tr { background: var(--tinta); }
+.tabela thead th { background: var(--tinta); color: #fff; font-size: 6.9pt; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; text-align: left; padding: 2.3mm 2.6mm 2.1mm; vertical-align: bottom; line-height: 1.25; }
+.tabela thead th:first-child { border-radius: 1.5mm 0 0 0; } .tabela thead th:last-child { border-radius: 0 1.5mm 0 0; }
+.tabela td, .tabela tbody th { padding: 2.2mm 2.6mm; border-bottom: .5pt solid var(--filete); vertical-align: top; text-align: left; }
+.tabela tbody th { font-weight: 700; }
+.tabela tr { break-inside: avoid; }
+.tabela tbody tr:first-child, .tabela tbody tr:nth-last-child(2) { break-after: avoid; }
+.tabela .nq { white-space: nowrap; }
+.tabela.quebra-num td.num, .tabela.quebra-num th.num { white-space: normal; }
+.tabela thead th.num { text-align: right; }
+.tabela.zebra tbody tr:nth-child(even) { background: var(--nevoa); }
+.tabela.compacta { font-size: 7.7pt; line-height: 1.34; }
+.tabela.compacta td, .tabela.compacta tbody th { padding: 1.6mm 2mm; }
+.tabela.compacta thead th { padding: 1.9mm 2mm 1.7mm; font-size: 6.4pt; }
+.tabela td.num, .tabela th.num { text-align: right; white-space: nowrap; }
+.tabela ul { margin: 0; padding-left: 3.6mm; } .tabela li { margin-bottom: .5mm; }
+.tabela p { margin-bottom: 1.2mm; } .tabela p:last-child { margin-bottom: 0; }
+.tabela tr.total td, .tabela tr.total th { font-weight: 800; border-top: 1.2pt solid var(--tinta); border-bottom: 0; }
+
+/* ---------- Passos (lista vertical numerada) ---------- */
+.passos { list-style: none; padding: 0; margin: 4mm 0 6mm; counter-reset: passo; }
+.passos > li { counter-increment: passo; position: relative; padding: .5mm 0 4.2mm 11mm; margin: 0; break-inside: avoid; }
+.passos > li::before { content: counter(passo); position: absolute; left: 0; top: 0; width: 6.6mm; height: 6.6mm; border-radius: 50%; background: var(--tinta); color: #fff; font-size: 8.4pt; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+.passos > li::after { content: ""; position: absolute; left: 3.15mm; top: 7.2mm; bottom: .8mm; width: .5pt; background: var(--filete); }
+.passos > li:last-child::after { display: none; }
+.passos > li:first-child, .passos > li:nth-last-child(2), .check > li:first-child, .check > li:nth-last-child(2), .corpo ul > li:nth-last-child(2), .corpo ol > li:nth-last-child(2) { break-after: avoid; }
+.passos > li > b:first-child { display: block; font-size: 10.2pt; font-weight: 800; margin-bottom: .8mm; }
+.passos > li p { margin-bottom: 1.4mm; }
+
+/* ---------- Fluxo (caixas lado a lado com seta) ---------- */
+.fluxo { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 5mm; margin: 4mm 0 6mm; counter-reset: fl; break-inside: avoid; }
+.fluxo > div { counter-increment: fl; position: relative; background: var(--nevoa); border-radius: 2mm; padding: 3.6mm 3.6mm 3mm; font-size: 8.3pt; line-height: 1.36; }
+.fluxo > div::before { content: counter(fl, decimal-leading-zero); display: block; font-size: 7pt; font-weight: 800; letter-spacing: .1em; color: var(--acento); margin-bottom: 1.2mm; }
+.fluxo > div::after { content: ""; position: absolute; right: -3.9mm; top: 50%; width: 2mm; height: 2mm; border-top: 1.2pt solid var(--tinta); border-right: 1.2pt solid var(--tinta); transform: translateY(-50%) rotate(45deg); }
+.fluxo > div:last-child::after { display: none; }
+.fluxo > div > b { display: block; font-size: 9.2pt; font-weight: 800; line-height: 1.2; margin-bottom: 1mm; }
+.fluxo > div > span { display: block; }
+
+/* ---------- Funil ---------- */
+.funil { margin: 5mm 0 6mm; break-inside: avoid; }
+.funil > div { margin: 0 auto 1.2mm; padding: 2.6mm 5mm; border-radius: 1.6mm; display: grid; grid-template-columns: 1fr auto; column-gap: 4mm; align-items: center; font-size: 8.5pt; line-height: 1.32; }
+.funil > div > b { font-size: 9.6pt; font-weight: 800; display: block; }
+.funil > div > span { display: block; grid-column: 1; }
+.funil > div > i { grid-column: 2; grid-row: 1 / span 2; font-style: normal; font-weight: 800; font-size: 9.4pt; text-align: right; white-space: nowrap; }
+.funil > div:nth-child(1) { width: 100%; background: color-mix(in srgb, var(--acento) 14%, white); }
+.funil > div:nth-child(2) { width: 91%; background: color-mix(in srgb, var(--acento) 26%, white); }
+.funil > div:nth-child(3) { width: 82%; background: color-mix(in srgb, var(--acento) 42%, white); }
+.funil > div:nth-child(4) { width: 73%; background: color-mix(in srgb, var(--acento) 66%, white); color: #fff; }
+.funil > div:nth-child(5) { width: 64%; background: color-mix(in srgb, var(--acento) 86%, white); color: #fff; }
+.funil > div:nth-child(n+6) { width: 55%; background: var(--tinta); color: #fff; }
+
+/* ---------- Ondas (linha do tempo lado a lado) ---------- */
+.ondas { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; grid-template-rows: auto auto auto; gap: 0; margin: 4mm 0 6mm; padding-top: 3mm; break-inside: avoid; }
+.onda { position: relative; display: grid; grid-row: 1 / span 3; grid-template-rows: subgrid; border-top: 2pt solid var(--acento); padding: 4.2mm 4mm 0 0; font-size: 8.3pt; line-height: 1.38; }
+.onda::before { content: ""; position: absolute; left: 0; top: -2.8mm; width: 3.6mm; height: 3.6mm; border-radius: 50%; background: var(--acento); }
+.onda .quando { display: block; font-size: 6.8pt; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--acento); margin-bottom: 1.2mm; }
+.onda > b { display: block; font-size: 9.6pt; font-weight: 800; line-height: 1.2; margin-bottom: 1.4mm; }
+.onda p { margin-bottom: 1.4mm; } .onda ul { padding-left: 3.6mm; margin-bottom: 1.4mm; } .onda li { margin-bottom: .6mm; }
+
+/* ---------- Notas (caixas de aviso) ---------- */
+.nota { margin: 4mm 0 5mm; padding: 3.8mm 5mm 2.2mm; border-left: 2.6pt solid var(--tinta); background: var(--nevoa); border-radius: 0 2mm 2mm 0; font-size: 9.1pt; line-height: 1.44; break-inside: avoid; }
+.nota > b:first-child { display: block; font-size: 7.1pt; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; margin-bottom: 1.6mm; color: var(--cinza); }
+.nota p { margin-bottom: 1.8mm; } .nota ul, .nota ol { margin-bottom: 1.8mm; padding-left: 4.4mm; }
+.nota.regra { border-color: var(--verde); background: var(--verde-fundo); } .nota.regra > b:first-child { color: var(--verde); }
+.nota.veto { border-color: var(--vermelho); background: var(--verm-fundo); } .nota.veto > b:first-child { color: var(--vermelho); }
+.nota.alerta { border-color: var(--tangerina); background: var(--tang-fundo); } .nota.alerta > b:first-child { color: #A8480A; }
+.nota.exemplo { border-color: var(--azul); background: var(--azul-fundo); } .nota.exemplo > b:first-child { color: var(--azul); }
+.nota.decisao { border-left: 0; background: var(--tinta); color: #fff; border-radius: 2mm; padding: 4.4mm 5.4mm 2.8mm; } .nota.decisao > b:first-child { color: var(--lima); }
+.nota.decisao li::marker { color: var(--lima); }
+.nota.pendente { background: #fff; border: 1pt dashed var(--cinza-claro); border-radius: 2mm; } .nota.pendente > b:first-child { color: var(--cinza); }
+
+/* ---------- Pode / Não pode ---------- */
+.pode-nao { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0 6mm; break-inside: avoid; }
+.pode-nao > div { border-top: 2.6pt solid var(--verde); padding-top: 3mm; font-size: 9pt; line-height: 1.42; }
+.pode-nao > .nao { border-color: var(--vermelho); }
+.pode-nao h4, .pode-nao .h4 { font-size: 8pt; letter-spacing: .13em; text-transform: uppercase; color: var(--verde); margin-bottom: 2.2mm; }
+.pode-nao .nao h4, .pode-nao .nao .h4 { color: var(--vermelho); }
+.pode-nao ul { list-style: none; padding: 0; margin: 0; }
+.pode-nao li { position: relative; padding: 0 0 0 5.4mm; margin-bottom: 1.6mm; }
+.pode-nao .pode li::before { content: ""; position: absolute; left: .9mm; top: .5mm; width: 1.3mm; height: 2.5mm; border: solid var(--verde); border-width: 0 1.3pt 1.3pt 0; transform: rotate(45deg); }
+.pode-nao .nao li::before, .pode-nao .nao li::after { content: ""; position: absolute; left: .2mm; top: 2mm; width: 3mm; height: 1.3pt; background: var(--vermelho); transform: rotate(45deg); }
+.pode-nao .nao li::after { transform: rotate(-45deg); }
+
+/* ---------- Falas (roteiros, pitches, textos prontos) ---------- */
+.fala { margin: 3mm 0 4mm; padding: 3.6mm 5mm 2mm; background: var(--nevoa); border-radius: 3mm 3mm 3mm 0; font-size: 9.2pt; line-height: 1.46; break-inside: avoid; max-width: 150mm; }
+.fala::before { content: attr(data-quem); display: block; font-size: 6.6pt; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; color: var(--acento); margin-bottom: 1.4mm; }
+.fala.cliente { background: #fff; border: .6pt solid var(--filete); border-radius: 3mm 3mm 0 3mm; margin-left: auto; }
+.fala.cliente::before { color: var(--cinza); }
+.fala p { margin-bottom: 1.6mm; }
+.card .fala, .tabela .fala { max-width: none; margin: 2mm 0; border-radius: 2mm; }
+
+/* ---------- Listas de conferência ---------- */
+.check { list-style: none; padding: 0; margin: 3mm 0 5mm; }
+.check li { position: relative; padding-left: 6.4mm; margin-bottom: 1.8mm; break-inside: avoid; }
+.check li::before { content: ""; position: absolute; left: 0; top: .7mm; width: 3.1mm; height: 3.1mm; border: 1pt solid var(--tinta); border-radius: .7mm; }
+
+/* ---------- Duas colunas, etiquetas pequenas, fontes ---------- */
+.duas { display: grid; grid-template-columns: 1fr 1fr; gap: 7mm; margin: 3mm 0 4mm; }
+.ref { display: inline-block; font-size: 6.6pt; line-height: 1.2; font-weight: 700; letter-spacing: .03em; color: var(--cinza); background: var(--nevoa); border-radius: 1mm; padding: .35mm 1.3mm .25mm; white-space: nowrap; vertical-align: .25mm; font-style: normal; }
+.card.destaque .ref, .nota.decisao .ref { background: #2A2C33; color: #C9CDD6; }
+.pill { margin: .5mm 0; display: inline-block; font-size: 6.5pt; line-height: 1; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; padding: 1.1mm 2mm 1mm; border-radius: 99px; white-space: nowrap; vertical-align: .3mm; background: var(--nevoa); color: var(--tinta); }
+.pill.ok { background: var(--verde); color: #fff; } .pill.pend { background: var(--tangerina); color: var(--tinta); }
+.pill.veto { background: var(--vermelho); color: #fff; } .pill.teste { background: var(--azul); color: #fff; } .pill.fase { background: var(--tinta); color: #fff; }
+.fontes { break-before: avoid; font-size: 7.4pt; line-height: 1.4; color: var(--cinza); border-top: .5pt solid var(--filete); padding-top: 2.2mm; margin-top: 7mm; }
+
+/* ---------- Termos explicados ---------- */
+.t { font-weight: inherit; display: inline !important; grid-column: auto; }
+.t.novo { font-weight: 700; background: linear-gradient(transparent 58%, var(--lima) 58%, var(--lima) 94%, transparent 94%); padding: 0; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.card.destaque .t.novo, .nota.decisao .t.novo, .tabela thead .t.novo, .funil > div:nth-child(n+4) .t.novo { background: none; border-bottom: 1.4pt solid var(--lima); font-weight: inherit; }
+.dic { margin: 1mm 0 5mm; padding: 3mm 4.4mm 1.6mm; background: var(--lima-fundo); border-left: 2.6pt solid var(--lima); border-radius: 0 2mm 2mm 0; font-size: 8.2pt; line-height: 1.42; break-inside: avoid; break-before: avoid; }
+.dic-rot { display: block; font-size: 6.4pt; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; color: var(--lima-escuro); margin-bottom: 1.5mm; }
+.dic p { margin: 0 0 1.5mm; break-inside: avoid; }
+.dic.multi { font-size: 8pt; line-height: 1.4; }
+.dic.multi .dic-cols { display: grid; grid-template-columns: 1fr 1fr; column-gap: 7mm; align-items: start; }
+.dic-cols { break-inside: avoid; }
+.dic-rot { break-after: avoid; }
+.dic.partivel { break-inside: auto; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.dic.partivel .dic-cols { break-inside: auto; }
+.dic.solta { break-before: auto; }
+
+.dic b { font-weight: 800; }
+.dic .ext { font-weight: 600; }
+.dic .ex { color: #3D4047; }
+.dic .ex::before { content: "Exemplo: "; font-weight: 700; color: var(--lima-escuro); }
+
+/* ---------- Capa ---------- */
+.capa { page: capa; position: relative; width: 210mm; height: 297mm; overflow: hidden; background: var(--noite); color: #fff; break-after: page; }
+.capa img { position: absolute; left: 0; bottom: 0; width: 210mm; height: 297mm; object-fit: cover; object-position: 50% 100%; }
+.capa::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 150mm; background: linear-gradient(#06070B 0%, rgba(6,7,11,.92) 45%, rgba(6,7,11,0) 100%); z-index: 1; }
+.capa-topo { position: absolute; z-index: 2; left: 18mm; right: 18mm; top: 16mm; display: flex; justify-content: space-between; align-items: baseline; }
+.marca-texto { font-weight: 800; font-size: 15pt; letter-spacing: -.01em; }
+.marca-texto i { font-style: normal; display: inline-block; width: 2.3mm; height: 2.3mm; border-radius: 50%; background: var(--viva); margin-left: .7mm; vertical-align: .2mm; }
+.capa-conf { font-size: 7.2pt; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; color: #C9CDD6; }
+.capa-titulo { position: absolute; z-index: 2; left: 18mm; right: 18mm; top: 40mm; }
+.capa-titulo .kicker { color: var(--viva); font-size: 8pt; margin-bottom: 4mm; }
+.capa h1 { font-size: 92pt; line-height: .86; font-stretch: 70%; letter-spacing: -.025em; font-weight: 800; margin: 0 0 6mm -1mm; }
+.capa .sub { font-size: 15pt; line-height: 1.3; max-width: 132mm; font-weight: 500; margin: 0 0 7mm; color: #E6E8EE; }
+.capa .data { font-size: 8.4pt; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; display: inline-block; border-top: 1.5pt solid var(--viva); padding-top: 2.6mm; }
+.capa-pe { position: absolute; z-index: 2; left: 18mm; right: 18mm; bottom: 13mm; display: flex; justify-content: space-between; align-items: flex-end; font-size: 7.2pt; letter-spacing: .05em; color: #C9CDD6; }
+.capa::after { content: ""; position: absolute; inset: auto 0 0 0; height: 46mm; background: linear-gradient(rgba(6,7,11,0), rgba(6,7,11,.88)); z-index: 1; }
+.serie { display: flex; gap: 2mm; }
+.serie span { font-size: 7pt; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; padding: 1.5mm 2.8mm 1.3mm; border-radius: 99px; border: .7pt solid #5B606B; color: #C9CDD6; }
+.serie span.atual { background: var(--viva); border-color: var(--viva); color: var(--noite); }
+
+/* ---------- Páginas iniciais: como ler e sumário ---------- */
+.frente { break-after: page; }
+.frente h1 { font-size: 26pt; line-height: 1.04; font-stretch: 87.5%; letter-spacing: -.01em; margin-bottom: 7mm; }
+.frente h3, .frente .h3, .final .h3 { font-size: 11.5pt; line-height: 1.2; margin: 0 0 2.4mm; }
+.ler-grade { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm 8mm; margin-bottom: 6mm; }
+.ler-bloco { font-size: 9.2pt; line-height: 1.45; break-inside: avoid; }
+.ler-bloco .nota, .ler-bloco .dic { margin: 2mm 0 0; }
+.legenda { display: grid; gap: 1.8mm; margin-top: 1mm; }
+.legenda div { display: grid; grid-template-columns: 5mm 1fr; align-items: baseline; font-size: 8.8pt; line-height: 1.38; }
+.legenda i { display: block; width: 3mm; height: 3mm; border-radius: .8mm; transform: translateY(.4mm); }
+.trio { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4mm; margin-top: 2mm; }
+.trio div { border-radius: 2.5mm; padding: 4mm 4.4mm 3.4mm; font-size: 8.5pt; line-height: 1.4; background: var(--nevoa); border-top: 2.6pt solid var(--cinza-claro); }
+.trio div.atual { background: var(--tinta); color: #fff; border-top-color: var(--viva); }
+.trio b { display: block; font-size: 11.5pt; font-weight: 800; font-stretch: 87.5%; margin-bottom: 1.2mm; }
+.trio small { display: block; font-size: 6.6pt; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; margin-bottom: 1.6mm; color: var(--cinza); }
+.trio div.atual small { color: var(--viva); }
+
+.sumario { list-style: none; padding: 0; margin: 0; }
+.sumario > li { display: grid; grid-template-columns: 13mm 1fr 10mm; align-items: baseline; padding: 3.1mm 0 2.9mm; border-top: .5pt solid var(--filete); margin: 0; break-inside: avoid; }
+.sumario > li:first-child { border-top: 1.5pt solid var(--tinta); }
+.sumario .n { font-size: 15pt; font-weight: 800; font-stretch: 82%; color: var(--acento); line-height: 1; }
+.sumario .tit { font-size: 11.5pt; font-weight: 800; font-stretch: 92%; line-height: 1.2; display: block; }
+.sumario .perg { display: block; font-size: 8.3pt; line-height: 1.35; color: var(--cinza); margin-top: .8mm; }
+.sumario .pg { font-size: 10pt; font-weight: 800; text-align: right; font-variant-numeric: tabular-nums; }
+.sumario > li.extra .n { font-size: 9pt; color: var(--cinza-claro); }
+.sumario > li.extra .tit { font-size: 10pt; }
+
+/* ---------- Abertura de capítulo ---------- */
+.abertura { page: abertura; position: relative; width: 210mm; height: 297mm; overflow: hidden; background: var(--noite); color: #fff; break-after: page; break-before: page; }
+.ab-img { position: absolute; left: 0; top: 13mm; width: 210mm; height: 139mm; overflow: hidden; }
+.ab-img img { width: 100%; height: 100%; object-fit: contain; object-position: 50% 50%; display: block; }
+.ab-img::after { content: ""; position: absolute; inset: 0; background: linear-gradient(#06070B 0%, rgba(6,7,11,0) 7%, rgba(6,7,11,0) 90%, #06070B 100%), linear-gradient(90deg, #06070B 0%, #06070B 4%, rgba(6,7,11,0) 12%, rgba(6,7,11,0) 88%, #06070B 96%, #06070B 100%); }
+.ab-topo { position: absolute; left: 18mm; right: 18mm; top: 16mm; display: flex; justify-content: space-between; align-items: baseline; z-index: 2; }
+.ab-topo .capa-conf { color: #AEB3BD; }
+.ab-txt { position: absolute; left: 18mm; right: 18mm; top: 151mm; z-index: 2; }
+.ab-num { font-size: 64pt; line-height: .82; font-weight: 800; font-stretch: 70%; color: var(--viva); letter-spacing: -.02em; }
+.ab-txt .kicker { color: #AEB3BD; margin: 4mm 0 2.4mm; }
+.ab-txt h1 { font-size: 35pt; line-height: 1; font-stretch: 84%; letter-spacing: -.015em; max-width: 165mm; margin-bottom: 4.5mm; }
+.ab-perg { font-size: 13pt; line-height: 1.36; color: #D5D8DF; max-width: 150mm; margin: 0; }
+.ab-base { position: absolute; left: 18mm; right: 18mm; bottom: 25mm; display: grid; grid-template-columns: 1.15fr 1fr; gap: 10mm; z-index: 2; align-items: start; }
+.ab-base .h5 { margin: 0 0 2.4mm; font-size: 6.8pt; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; color: var(--viva); }
+.ab-fontes { position: absolute; left: 18mm; right: 18mm; bottom: 10mm; margin: 0; font-size: 6.6pt; line-height: 1.45; color: #8A8F99; z-index: 2; max-height: 9mm; overflow: hidden; }
+.ab-fontes b { font-weight: 800; letter-spacing: .12em; text-transform: uppercase; font-size: 6pt; color: #AEB3BD; margin-right: 1.5mm; }
+.ab-lista { list-style: none; margin: 0; padding: 0; }
+.ab-lista li { display: grid; grid-template-columns: 1fr 8mm; padding: 1.5mm 0 1.3mm; border-top: .5pt solid #33363E; font-size: 8.8pt; line-height: 1.3; margin: 0; }
+.ab-lista li span:last-child { text-align: right; font-weight: 800; font-variant-numeric: tabular-nums; color: #AEB3BD; }
+.ab-termos { display: flex; flex-wrap: wrap; gap: 1.5mm; }
+.ab-termos span { font-size: 7.2pt; font-weight: 700; padding: 1.1mm 2.2mm 1mm; border-radius: 99px; background: #1D1F25; color: #E6E8EE; border: .5pt solid #33363E; }
+
+@page glossario { @top-left { content: "Glossário"; } }
+@page anexos { @top-left { content: "Anexos"; } }
+/* ---------- Glossário final ---------- */
+.glossario { break-before: page; page: glossario; }
+.glossario h1 { font-size: 26pt; line-height: 1.04; font-stretch: 87.5%; letter-spacing: -.01em; margin-bottom: 3mm; }
+.glossario .lead { font-size: 10.5pt; color: var(--cinza); margin-bottom: 7mm; max-width: 150mm; }
+.gl-colunas { columns: 2; column-gap: 9mm; }
+.gl-letra { font-size: 15pt; font-weight: 800; font-stretch: 82%; color: var(--acento); border-bottom: 1.5pt solid var(--tinta); padding-bottom: 1mm; margin: 4mm 0 2.4mm; break-after: avoid; }
+.gl-letra:first-child { margin-top: 0; }
+.gl-item { break-inside: avoid; padding: 0 0 2.6mm; margin-bottom: 2.6mm; border-bottom: .5pt solid var(--filete); font-size: 8.2pt; line-height: 1.42; }
+.gl-item .h4 { font-size: 9.8pt; font-weight: 800; margin: 0 0 .5mm; }
+.gl-item .ext { font-size: 7.8pt; font-weight: 600; color: var(--cinza); margin-bottom: 1.3mm; }
+.gl-item p { margin: 0 0 1.1mm; }
+.gl-item .rot { font-weight: 800; font-size: 6.4pt; letter-spacing: .12em; text-transform: uppercase; color: var(--lima-escuro); margin-right: 1mm; }
+.gl-item .onde { font-size: 7pt; color: var(--cinza-claro); margin: 0; }
+
+/* ---------- Página final ---------- */
+.final { break-before: page; page: anexos; }
+.final h1 { font-size: 22pt; line-height: 1.06; font-stretch: 87.5%; margin-bottom: 5mm; }
+.final .tabela { font-size: 8pt; }
+.final .duas { align-items: start; margin-bottom: 0; }
+.final .duas > div > :last-child { margin-bottom: 0; }
+.final .passos { margin: 2mm 0 4mm; font-size: 8.8pt; line-height: 1.42; }
+.final .passos > li { padding-bottom: 2.6mm; }
+.final .passos > li > b:first-child { font-size: 9.6pt; }

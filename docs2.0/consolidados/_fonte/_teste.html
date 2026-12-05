@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="pt-BR" data-doc="vendas">
+<head>
+<meta charset="utf-8">
+<title>Consolidado de Vendas · RedePill</title>
+<link rel="stylesheet" href="base.css">
+<style>
+@page { @bottom-left { content: "Consolidado de Vendas · RedePill · documento interno"; } }
+@page cap1 { @top-left { content: "01 · Vendas em uma página"; } }
+.pg-cap-1 { page: cap1; }
+@page cap2 { @top-left { content: "02 · O que vendemos e para quem"; } }
+.pg-cap-2 { page: cap2; }
+</style>
+</head>
+<body>
+<div id="frente"></div>
+<section class="cap" data-num="1" data-titulo="Vendas em uma página" data-pergunta="O que a área de vendas faz, quando pode começar e o que nunca faz?">
+  <div class="resumo"><ul>
+    <li>Vendas só começa depois de três travas cumpridas: parecer jurídico, médico responsável e teste de 14 dias.</li>
+    <li>O consultor orienta e tira dúvidas. Quem decide o tratamento é sempre o médico.</li>
+    <li>O custo para trazer um assinante tem teto, e o <span class="t" data-g="cac">CAC</span> é medido toda semana.</li>
+  </ul></div>
+  <h2>O papel de vendas</h2>
+  <p class="lead">Vendas existe para levar a pessoa certa até a avaliação médica, sem prometer resultado e sem empurrar plano.</p>
+  <p>O consultor atende pelo WhatsApp, responde em minutos e encaminha quem tem perfil. Cada etapa tem um <span class="t" data-g="sla">SLA</span> combinado com marketing e com a clínica. Quando a agenda médica enche, as vendas param.</p>
+  <div class="kpis">
+    <div class="kpi"><b>R$ 65–120</b><span>Teto de custo por assinante</span><small>O máximo que podemos gastar para trazer um assinante novo.</small></div>
+    <div class="kpi"><b>≤ 3 meses</b><span>Tempo de retorno</span><small>Prazo para a mensalidade pagar o custo de aquisição.</small></div>
+    <div class="kpi"><b>15 min</b><span>Primeira resposta</span><small>No horário comercial, pelo WhatsApp.</small></div>
+    <div class="kpi"><b>50–150</b><span>Novos assinantes por mês</span><small>Faixa do piloto da primeira versão.</small></div>
+  </div>
+  <h2>Quando vendas pode começar</h2>
+  <p>Há três condições. Cada uma é um <span class="t" data-g="hard-gate">hard gate</span>: enquanto não for cumprida, a etapa seguinte fica parada. O <span class="t" data-g="payback">payback</span> só é calculado depois do primeiro mês de vendas.</p>
+  <ol class="passos">
+    <li><b>Parecer jurídico assinado</b><p>O advogado responde as 32 perguntas. Prazo combinado: 10 dias.</p></li>
+    <li><b>Médico responsável contratado</b><p>Ele assina os protocolos mínimos da primeira versão.</p></li>
+    <li><b>Teste de 14 dias concluído</b><p>Mede o interesse real e o preço, sem cobrar ninguém.</p></li>
+  </ol>
+  <div class="fluxo">
+    <div><b>Atrair</b><span>Conteúdo educativo e anúncio.</span></div>
+    <div><b>Conversar</b><span>WhatsApp com o consultor.</span></div>
+    <div><b>Avaliar</b><span>Formulário e consulta médica.</span></div>
+    <div><b>Acompanhar</b><span>Retorno no primeiro mês.</span></div>
+  </div>
+  <aside class="nota decisao"><b>Decisão dos sócios</b><p>Escolher qual dos três modelos de preço vai para o lançamento, com base no resultado do teste. <span class="ref">DEC-014</span></p></aside>
+  <aside class="nota pendente"><b>Ainda não validado</b><p>As taxas de conversão do funil são estimativas. O teste de 14 dias traz o número real.</p></aside>
+  <p class="fontes">Fontes: 03_VENDAS_PLAYBOOK §1 e §8 · governanca/04_PENDENCIAS_VALIDACAO.</p>
+</section>
+<section class="cap" data-num="2" data-titulo="O que vendemos e para quem" data-pergunta="Qual é a oferta, quem é o cliente certo e por que ele escolheria o RedePill?">
+  <div class="resumo"><ul>
+    <li>Uma base única atende duas marcas, uma para ele e outra para ela.</li>
+    <li>O <span class="t" data-g="churn">churn</span> do primeiro trimestre é o número que mais pesa.</li>
+  </ul></div>
+  <h2>As duas marcas</h2>
+  <div class="cards c2">
+    <article class="card ela"><span class="etiqueta">Marca Ela</span><h4>Mulheres de 40 a 55 anos</h4><p>Sono, queda de cabelo e as mudanças que vêm antes da menopausa.</p><ul><li>Quer ser ouvida.</li><li>Desconfia de promessa fácil.</li></ul></article>
+    <article class="card ele"><span class="etiqueta">Marca Ele</span><h4>Homens de 30 a 50 anos</h4><p>Cabelo, vida sexual, sono e estresse.</p><ul><li>Quer resolver sem exposição.</li><li>Compara preço.</li></ul></article>
+  </div>
+  <div class="cards c3">
+    <article class="card ok"><h4>Verde</h4><p>Cartão de ponto positivo.</p></article>
+    <article class="card alerta"><h4>Laranja</h4><p>Cartão de cuidado.</p></article>
+    <article class="card destaque"><span class="etiqueta">Destaque</span><h4>Preto</h4><p>Cartão de destaque com o termo <span class="t" data-g="cac">CAC</span>.</p></article>
+  </div>
+  <h2>O caminho do cliente</h2>
+  <div class="funil">
+    <div><b>Visitantes</b><span>Chegam à página.</span><i>100%</i></div>
+    <div><b>Interessados</b><span>Deixam o contato.</span><i>meta 8%</i></div>
+    <div><b>Conversas</b><span>Falam com o consultor.</span><i>meta 60%</i></div>
+    <div><b>Avaliações</b><span>Pagam a avaliação médica.</span><i>meta 35%</i></div>
+    <div><b>Assinantes</b><span>Começam o plano.</span><i>meta 70%</i></div>
+  </div>
+  <table class="tabela zebra">
+    <thead><tr><th>Etapa</th><th>O que acontece</th><th>Quem faz</th><th>Status</th><th>Prazo</th></tr></thead>
+    <tbody>
+      <tr><th>Contato</th><td>O consultor responde no WhatsApp e entende o motivo.</td><td>Consultor</td><td><span class="pill ok">Na V1</span></td><td class="num">15 min</td></tr>
+      <tr><th>Avaliação</th><td>Formulário de saúde e consulta com o médico.</td><td>Médico</td><td><span class="pill teste">Em teste</span></td><td class="num">48 h</td></tr>
+      <tr><th>Plano</th><td>O médico decide. O consultor explica o plano e o preço.</td><td>Consultor</td><td><span class="pill pend">Pendente</span></td><td class="num">24 h</td></tr>
+      <tr><th>Academias</th><td>Venda para empresas e academias parceiras.</td><td>Sócio</td><td><span class="pill fase">Fase 2</span></td><td class="num">90 dias</td></tr>
+    </tbody>
+  </table>
+  <h2>O que dizer</h2>
+  <blockquote class="fala cliente" data-quem="Cliente"><p>"Achei caro. Na farmácia eu compro o remédio por menos."</p></blockquote>
+  <blockquote class="fala" data-quem="Consultor"><p>Entendo. Aqui o valor inclui a avaliação com o médico e o acompanhamento. O remédio, se ele indicar, você compra onde quiser.</p></blockquote>
+  <div class="pode-nao">
+    <div class="pode"><h4>Pode</h4><ul><li>Falar de rotina, sono e sintomas.</li><li>Explicar como funciona a consulta.</li></ul></div>
+    <div class="nao"><h4>Não pode</h4><ul><li>Prometer resultado.</li><li>Citar nome de remédio controlado.</li></ul></div>
+  </div>
+  <div class="ondas">
+    <div class="onda"><span class="quando">Dez/2026</span><b>Teste de 14 dias</b><p>Mede interesse sem cobrar.</p></div>
+    <div class="onda"><span class="quando">Jan/2027</span><b>Fundação</b><p>Marca, médico e regras.</p></div>
+    <div class="onda"><span class="quando">Fev–Mar/2027</span><b>Piloto</b><p>De 50 a 150 novos por mês.</p></div>
+    <div class="onda"><span class="quando">2º semestre</span><b>Escala</b><p>Só com as contas fechando.</p></div>
+  </div>
+  <aside class="nota regra"><b>Regra</b><p>O consultor nunca indica tratamento.</p></aside>
+  <aside class="nota veto"><b>Proibido</b><p>Antes e depois, promessa de resultado e nome de remédio controlado.</p></aside>
+  <aside class="nota alerta"><b>Atenção</b><p>Se a agenda médica passar de 85% de ocupação, as campanhas param.</p></aside>
+  <aside class="nota exemplo"><b>Exemplo</b><p>Com 100 conversas e 20 assinaturas, a taxa de fechamento é de 20%.</p></aside>
+  <p class="destaque">Vendemos acesso a um médico que acompanha, não um remédio.</p>
+  <ul class="check"><li>Roteiros aprovados pelo médico responsável.</li><li>Planilha de controle criada.</li></ul>
+  <p class="fontes">Fontes: 03_VENDAS_PLAYBOOK §2 a §5.</p>
+</section>
+<div id="fim"></div>
+<script>window.DOC = {"id": "_teste", "titulo": "Vendas", "n": 1, "prefixo": "v", "sub": "Como o RedePill vende, o que o consultor diz, quanto cobra e que números acompanha.", "sobre": "Este documento junta, num só lugar, tudo o que foi decidido para a área de vendas do RedePill: a oferta, o passo a passo da venda, os roteiros, o preço em teste, os indicadores e as regras que o consultor não pode quebrar.", "origem": "O conteúdo vem dos seis documentos de vendas da pasta docs2.0/estrategia (playbook, processo, roteiros, objeções, monetização e indicadores), na versão revisada depois das quatro auditorias, de 05/12/2026.", "data": "5 de dezembro de 2026", "fontes": ["estrategia/03_VENDAS_PLAYBOOK.md", "estrategia/vendas/PROCESSO_COMERCIAL.md", "estrategia/vendas/SCRIPTS_COMERCIAIS.md", "estrategia/vendas/MATRIZ_OBJECOES.md", "estrategia/vendas/ESTRATEGIA_MONETIZACAO.md", "estrategia/vendas/INDICADORES_COMERCIAIS.md"], "comuns": ["00_RESUMO_EXECUTIVO.md", "estrategia/06_MODELO_NEGOCIO.md", "estrategia/produto/CONTRATO_PRODUTO_GTM.md", "governanca/04_PENDENCIAS_VALIDACAO.md"]};
+window.GLOSSARIO = [{"k": "cac", "termo": "CAC", "nome": "Customer Acquisition Cost (custo de aquisição de cliente)", "o_que_e": "Quanto gastamos, em média, em anúncios e vendas para conquistar um novo assinante.", "exemplo": "Se gastarmos R$ 10.000 em anúncios num mês e entrarem 100 assinantes, o CAC é R$ 100.", "no_redepill": "Teto da V1: de R$ 65 a R$ 120 por assinante."}, {"k": "churn", "termo": "churn", "nome": "taxa de cancelamento", "o_que_e": "A parte dos assinantes que cancela em um período, normalmente um mês.", "exemplo": "Se temos 200 assinantes e 10 cancelam no mês, o churn é de 5%.", "no_redepill": ""}, {"k": "hard-gate", "termo": "hard gate", "nome": "trava obrigatória", "o_que_e": "Uma condição que precisa estar cumprida antes de a etapa seguinte começar. Sem ela, nada avança.", "exemplo": "Sem o parecer jurídico assinado, nenhum anúncio vai ao ar.", "no_redepill": "Há três travas antes da primeira venda."}, {"k": "sla", "termo": "SLA", "nome": "Service Level Agreement (acordo de nível de serviço)", "o_que_e": "Um prazo combinado entre áreas para responder ou entregar algo.", "exemplo": "O consultor responde o contato novo em até 15 minutos no horário comercial.", "no_redepill": ""}, {"k": "payback", "termo": "payback", "nome": "tempo de retorno", "o_que_e": "Em quantos meses a mensalidade paga de volta o que gastamos para trazer o cliente.", "exemplo": "Se o cliente custou R$ 120 e deixa R$ 40 de sobra por mês, o payback é de 3 meses.", "no_redepill": "Meta: até 3 meses."}];
+window.PAGINAS = {"cap-1": 4, "cap-1-s1": 5, "cap-1-s2": 5, "cap-2": 7, "cap-2-s1": 8, "cap-2-s2": 9, "cap-2-s3": 9, "como-ler": 2, "fontes-metodo": 12, "glossario": 11};</script>
+<script src="base.js"></script>
+</body>
+</html>

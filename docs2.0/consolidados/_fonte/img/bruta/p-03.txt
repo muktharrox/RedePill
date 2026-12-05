@@ -1,0 +1,2 @@
+Acertou na cápsula de vidro e cerâmica branca e na árvore com flores azuis e rosa-coral, com pétalas das duas cores na grama. O [p-03.png](sandbox:/C:/Projetos/RedePill/docs2.0/consolidados/_fonte/img/bruta/p-03.png) foi salvo em 1536 × 1024.  
+A cápsula ocupou cerca de 84% da altura, em vez de 78%, e o fundo ficou mais escuro que o `#0B0C0F` especificado.

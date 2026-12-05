@@ -1,0 +1,544 @@
+{
+ "capitulos": [
+  {
+   "capitulo": "vendas-01",
+   "nota": 8,
+   "achados": 6,
+   "confirmados": 5,
+   "semVeredicto": false,
+   "aplicadas": 5,
+   "integro": true,
+   "nao_aplicadas": [],
+   "termos_novos": [],
+   "corrigido": [
+    "[numero-divergente/media] O cartão mostra \"R$ 65–120\" como teto. Esse número bate com o Playbook §8 e com 06_MODELO_NEGOCIO §2.3, mas a Tabela Canônica (§2.1B) fixa o teto em R$ 74 no cenário conservador e R$ 108 no base",
+    "[omissao-grave/media] O capítulo pede a aprovação do orçamento citando só o cenário base. As fontes pedem que os sócios aprovem o teto cientes do cenário de estresse, de R$ 260 mil a R$ 300 mil. Sem esse número, o sócio ",
+    "[erro-de-fato/baixa] A fonte proíbe cobrança de paciente e gasto com mídia paga. Não proíbe todo anúncio ou publicação: o próprio capítulo diz que no Sprint se publica uma página de teste antes do parecer, e na Onda 0 há",
+    "[clareza/baixa] O capítulo fala em \"quatro temas de saúde da V1\" e não diz quais são em nenhum ponto. Em um capítulo que resume a área de vendas em uma página, o sócio leigo fica sem saber o que afinal é vendido.",
+    "[clareza/baixa] Logo abaixo deste título vêm três cartões de números (50–150, 48–72 h e teto de custo) sem frase de ligação. Eles são limites de operação já fixados no Contrato de Produto, não decisões em aberto. O leigo"
+   ]
+  },
+  {
+   "capitulo": "vendas-02",
+   "nota": 8,
+   "achados": 6,
+   "confirmados": 5,
+   "semVeredicto": false,
+   "aplicadas": 5,
+   "integro": true,
+   "nao_aplicadas": [],
+   "termos_novos": [],
+   "corrigido": [
+    "[erro-de-fato/media] Nem todo item da coluna da direita tem fase prevista. Nas fontes, pronto-atendimento 24 horas e remédio de tarja preta (B1) estão \"Fora\", sem fase, e pulseiras e anéis próprios são Fase 3. O próprio ",
+    "[omissao-grave/media] O capítulo diz que a coluna da esquerda \"pode ser prometida com exatidão\" e lista a receita sem a ressalva de que ela depende do médico. As fontes proíbem prometer receita (regra 1 do consultor e ve",
+    "[omissao-grave/media] O Perfil 3 aparece ao lado dos outros dois como cliente atual, sem dizer que a venda para academias e empresas só começa na Fase 1B ou na Fase 2. Na Onda 0 só cabem conversas sem compromisso, e na V",
+    "[hipotese-como-fato/baixa] A aceitação do pedido pelo convênio é apresentada como certa, numa coluna que \"pode ser prometida com exatidão\". As fontes tratam a recusa do convênio como risco ainda em teste no Sprint e proí",
+    "[clareza/baixa] A linha \"Como cobra\" compara R$ 99,90 a R$ 149,90 do RedePill com R$ 55 da Manual sem dizer que o preço da Manual já inclui o remédio e o do RedePill não. A fonte marca essa diferença (\"c/ fármaco\"), e el"
+   ]
+  },
+  {
+   "capitulo": "vendas-03",
+   "nota": 8,
+   "achados": 8,
+   "confirmados": 5,
+   "semVeredicto": false,
+   "aplicadas": 5,
+   "integro": true,
+   "nao_aplicadas": [],
+   "termos_novos": [],
+   "corrigido": [
+    "[erro-de-fato/media] O capítulo inverte o sentido do número. A fonte diz que de 30% a 50% dos assinantes abandonam no primeiro mês por causa do exame (espera ou recusa do convênio). O capítulo diz que o exame responde po",
+    "[erro-de-fato/media] \"Só quatro dados\" não se sustenta. O PROCESSO_COMERCIAL §2.1 lista quatro metadados, mas o INDICADORES_COMERCIAIS §6 (arquivo citado na linha Fontes) lista dez campos no CRM, entre eles nome, telefon",
+    "[omissao-grave/media] O capítulo descreve o que o consultor responde, mas não diz o que ele faz quando a dúvida é de saúde. A fonte tem uma regra expressa no fluxo do WhatsApp: o consultor nunca opina e manda a dúvida pa",
+    "[omissao-grave/baixa] Falta o piso que torna o relatório seguro: a academia só recebe números de grupos com 10 pessoas ou mais. Sem o piso, \"números somados\" de 2 ou 3 alunos ainda identificariam pessoas. Além disso, \"ou",
+    "[clareza/baixa] O capítulo define D0 como \"o dia do abandono\" na seção da sequência de mensagens. Na tabela do pós-venda, D0 passa a ser o dia do pagamento, sem aviso. O leigo lê D+2 e D+27 contando a partir do abandono."
+   ]
+  },
+  {
+   "capitulo": "vendas-04",
+   "nota": 9,
+   "achados": 8,
+   "confirmados": 2,
+   "semVeredicto": false,
+   "aplicadas": 2,
+   "integro": true,
+   "nao_aplicadas": [],
+   "termos_novos": [],
+   "corrigido": [
+    "[clareza/media] O capítulo não mostra nenhum preço dos planos: tirou o \"[R$ 99–149]\" e o \"[R$ 149,90] / [R$ 99,90]\" das objeções. Os únicos valores visíveis são os dos concorrentes (R$ 55 e R$ 69). O leigo pode entender ",
+    "[erro-de-fato/baixa] Na fonte, a academia é patrocinadora e divulgadora: paga o patrocínio fixo e não interfere no atendimento. \"Só divulga\" contradiz as linhas vizinhas da mesma tabela, que falam de verba e de patrocíni"
+   ]
+  },
+  {
+   "capitulo": "vendas-05",
+   "nota": 8,
+   "achados": 12,
+   "confirmados": 11,
+   "semVeredicto": false,
+   "aplicadas": 11,
+   "integro": true,
+   "nao_aplicadas": [],
+   "termos_novos": [
+    "capital-de-giro"
+   ],
+   "corrigido": [
+    "[numero-divergente/media] A reação ao presencial custeado está incompleta frente à Tabela Canônica. Nela, esse mesmo gatilho também leva o Plus+ para R$ 169,90 a R$ 179,90. Como está, o sócio entende que o Plus+ continua",
+    "[omissao-grave/media] A tabela se chama \"Onde o modelo quebra\" e a coluna é \"Cenário ruim\", mas a linha do imposto traz só o lado favorável. A fonte de vendas prevê também carga de cerca de 17% com a reforma tributária d",
+    "[clareza/media] Dois parágrafos antes, o capítulo diz que o payback tem de ficar em até 3 meses. Aqui aparece 3,7 meses sem explicar a diferença nem a consequência. Faltam a condição (CAC de R$ 108), a comparação com a c",
+    "[clareza/media] R$ 129,90 não é preço de nenhum plano. O leitor vê R$ 99,90 e R$ 149,90 no resto do capítulo e não sabe de onde vem esse valor. Também não fica dito que a divisão entre os planos é premissa.",
+    "[hipotese-como-fato/media] O preço do plano da Fase 2 é projeção na fonte e o capítulo o apresenta sem ressalva. O valor da Cellfit, no bloco ao lado, recebeu a ressalva. Além disso, o 06_MODELO_NEGOCIO §1 traz outra fai",
+    "[erro-de-fato/baixa] A fonte classifica a proteção do Modelo A como média, não como pouca.",
+    "[erro-de-fato/baixa] A fonte calcula margem de zero a negativa, e não apenas zero. \"Zera\" suaviza o motivo de o modelo original ter sido descartado.",
+    "[clareza/baixa] A frase permite ler \"desistir 7 dias antes da data da consulta\". A regra é desistir em até 7 dias da compra, desde que a consulta ainda não tenha acontecido.",
+    "[hipotese-como-fato/baixa] O prejuízo vale para um cenário específico da fonte: de 150 a 200 pacientes, com baixa ocupação do médico. O capítulo o afirma para qualquer volume.",
+    "[clareza/baixa] O leitor leigo não sabe o que é Hello Alpha. O nome aparece sem dizer que é uma empresa nem por que serve de referência.",
+    "[erro-de-fato/baixa] A linha de fontes não cita a seção de onde vêm a permanência média de 6,5 a 8 meses e a regra de LTV 3 vezes maior que o CAC. A fonte de vendas traz 6 a 8 meses; o capítulo usou o número do 06 §2.3, "
+   ]
+  },
+  {
+   "capitulo": "vendas-06",
+   "nota": 8,
+   "achados": 10,
+   "confirmados": 8,
+   "semVeredicto": false,
+   "aplicadas": 8,
+   "integro": true,
+   "nao_aplicadas": [],
+   "termos_novos": [],
+   "corrigido": [
+    "[omissao-grave/media] A linha do ponto de equilíbrio só traz a estrutura enxuta. A Tabela Canônica tem um segundo cenário, com a médica Co-Rosto da marca Ela, que quase dobra o número de assinantes necessários, e um runw",
+    "[omissao-grave/media] A linha do CAC dá só a faixa de R$ 65 a R$ 120 e o gatilho de 3 meses. Faltam os tetos canônicos por cenário (R$ 74 e R$ 108), a pausa automática acima de R$ 120 e o aviso de que o payback real do P",
+    "[omissao-grave/baixa] O capítulo não diz que o painel das academias pertence ao piloto da Fase 1B/2, e não à V1. O painel do WhatsApp e o das academias aparecem como se valessem ao mesmo tempo.",
+    "[erro-de-fato/baixa] A afirmação vale para os painéis do WhatsApp e dos sócios. No painel das academias a fonte não tem gatilho vermelho: a terceira coluna é \"Trava Legal / Operacional\", como o próprio capítulo mostra na",
+    "[erro-de-fato/baixa] A regra da fonte é mais ampla do que \"pixel de anúncio\". Ela proíbe também Hotjar e Clarity, que são ferramentas de gravação da navegação, e não de anúncio.",
+    "[erro-de-fato/baixa] Na fonte, a meta de perimenopausa é um piso (70% ou mais). O capítulo a apresenta como valor exato.",
+    "[termo-sem-explicacao/baixa] \"WhatsApp administrativo\" é rótulo interno: uma das duas filas de atendimento. O capítulo não o explica nem o marca, e o glossário tem a entrada \"duas-filas\".",
+    "[clareza/baixa] \"Aviso de 3 dias\" não se explica sozinho. O leigo não sabe que é a mensagem enviada 3 dias antes de cada cobrança, nem que o problema da fatura é a clareza do nome que aparece nela."
+   ]
+  },
+  {
+   "capitulo": "vendas-07",
+   "nota": 9,
+   "achados": 7,
+   "confirmados": 2,
+   "semVeredicto": false,
+   "aplicadas": 2,
+   "integro": true,
+   "nao_aplicadas": [],
+   "termos_novos": [],
+   "corrigido": [
+    "[erro-de-fato/media] A fonte liga o bloqueio imediato à violação de regra da Lista Vermelha, não a qualquer uma das dez regras do consultor. As regras 5 (orientação clínica na fila administrativa), 7 (reembolso) e 8 (exa",
+    "[clareza/baixa] O capítulo não diz quais são os dois casos. O leitor leigo fica sem a regra, que só aparece em outro capítulo."
+   ]
+  },
+  {
+   "capitulo": "marketing-01",
+   "nota": 7,
+   "achados": 9,
+   "confirmados": 8,
+   "semVeredicto": false,
+   "aplicadas": 8,
+   "integro": true,
+   "nao_aplicadas": [],
+   "termos_novos": [],
+   "corrigido": [
+    "[numero-divergente/alta] O capítulo apresenta R$ 65–120 como o teto do custo por assinante em três pontos (resumo, parágrafo de abertura e quadro de limites). Esse número bate com 02_MARKETING e com a 'Regra de Ouro' do ",
+    "[omissao-grave/media] A aposta do capítulo depende da médica da marca Ela, mas o texto não diz que ela tem custo nem que esse custo quase dobra o número de assinantes necessário para a operação se pagar. Também falta o c",
+    "[omissao-grave/media] Dois problemas no mesmo quadro. (a) O prazo de retorno é calculado sobre o que sobra da mensalidade depois dos custos (cerca de R$ 38 a R$ 47), não sobre a mensalidade cheia; como está, o leigo conc",
+    "[erro-de-fato/media] O prazo da etapa de escala diverge da fonte citada no rodapé. O Resumo Executivo põe a data-alvo da fase seguinte em junho a agosto de 2027, e o glossário deste mesmo documento (verbete Fase 1B) repe",
+    "[hipotese-como-fato/media] A sobra por assinante é afirmada como fato. Na fonte, toda a tabela de onde ela sai está marcada como premissa (custo médico, imposto e taxas ainda sem cotação real), e há um piso de estresse d",
+    "[omissao-grave/media] O quadro 'Decisão dos sócios' lista três decisões e deixa de fora a assinatura do acordo de sócios, que é a primeira das cinco condições do próprio capítulo, a decisão 3 do Resumo Executivo e uma pe",
+    "[clareza/baixa] Frase ambígua para o leigo: 'máximo' pode ser lido como 'o prazo mais longo'. A regra da fonte é que o marketing não pode prometer prazo menor que 48 a 72 horas úteis. O quadro de limites também não traz ",
+    "[erro-de-fato/baixa] O cancelamento em 1 clique vale só para o plano mensal. Nos planos longos (o trimestral faz parte da oferta em estudo), a regra é devolução proporcional. Sem a ressalva, o sócio entende que vale para"
+   ]
+  },
+  {
+   "capitulo": "marketing-02",
+   "nota": 9,
+   "achados": 6,
+   "confirmados": 3,
+   "semVeredicto": false,
+   "aplicadas": 3,
+   "integro": true,
+   "nao_aplicadas": [],
+   "termos_novos": [],
+   "corrigido": [
+    "[omissao-grave/media] A nota só traz um dos dois ramos do critério de decisão. O sócio conclui que, se o número der 25% ou mais, a marca Ela dispensa a médica. A fonte diz que a médica mulher continua na comunicação clín",
+    "[termo-sem-explicacao/baixa] Expressão em inglês sem marcação nem explicação neste capítulo. A explicação só aparece no capítulo 3 e o glossário não tem a entrada. O leitor não sabe por que isso afasta a cliente.",
+    "[termo-sem-explicacao/baixa] \"Shape\" é gíria em inglês de academia, sem marcação neste capítulo e sem entrada no glossário."
+   ]
+  },
+  {
+   "capitulo": "marketing-03",
+   "nota": 8,
+   "achados": 10,
+   "confirmados": 8,
+   "semVeredicto": false,
+   "aplicadas": 8,
+   "integro": true,
+   "nao_aplicadas": [],
+   "termos_novos": [],
+   "corrigido": [
+    "[hipotese-como-fato/media] O capítulo trata a separação em duas marcas e o CNPJ neutro como já decididos (resumo: \"São duas marcas separadas\") e deixa pendentes só os nomes. Nas fontes, a mesma pendência DEC-PEND-04 cobr",
+    "[erro-de-fato/media] A regra está mais ampla do que nas fontes. O cancelamento em 1 clique vale só para o plano mensal; nos planos trimestrais vale arrependimento em 7 dias e depois regra pró-rata. Como o plano trimestra",
+    "[erro-de-fato/baixa] R$ 9,90 não é preço de consulta avulsa: é a mensalidade do cartão de desconto do dr.consulta, como a própria tabela do capítulo mostra logo abaixo. A consulta avulsa mais barata citada é de R$ 69. A ",
+    "[hipotese-como-fato/baixa] A fonte fala em \"percepção\" de vínculo obrigatório ao kit do concorrente Manual. O capítulo afirma o vínculo como fato sobre uma empresa nomeada.",
+    "[clareza/baixa] O filtro ficou mais rígido do que na fonte e contradiz a tabela seguinte, que lista candidatos com mais de 3 sílabas (Vértice Saúde, Ampara Saúde, Norte Clínico). O leitor conclui que esses nomes já estão",
+    "[clareza/baixa] O capítulo dá duas faixas de idade diferentes para a mesma coisa: aqui 28 a 50 anos; na lista \"Pode\", 28 a 35 e 42 a 55 anos. As duas existem na fonte, mas lado a lado parecem erro.",
+    "[termo-sem-explicacao/baixa] \"WhatsApp clínico\" é rótulo interno e \"Diário de sintomas\" é um recurso do produto. Os dois têm verbete no glossário (duas-filas e diario-sintomas), mas não estão marcados em nenhum ponto des",
+    "[clareza/baixa] Um leigo não sabe que \"Manual\" é o nome de uma empresa e pode ler como adjetivo. O mesmo vale para \"Referências: Clue, Flo, Elektra e Charli\", no cartão da marca Ela: nada indica que são marcas de saúde f"
+   ]
+  },
+  {
+   "capitulo": "marketing-04",
+   "nota": 8,
+   "achados": 10,
+   "confirmados": 10,
+   "semVeredicto": false,
+   "aplicadas": 10,
+   "integro": true,
+   "nao_aplicadas": [],
+   "termos_novos": [],
+   "corrigido": [
+    "[omissao-grave/media] A lista de proibições da frente Sono deixou de fora \"tarja preta\" e a promessa de remédios psiquiátricos, que a fonte proíbe. O corte esconde uma contradição da própria fonte: a mensagem central cit",
+    "[hipotese-como-fato/media] A fonte trata as frases substitutas como texto-base que ainda vai à aprovação do Diretor Técnico, não como aprovação final. O Diretor Técnico ainda não foi contratado: a contratação é condição ",
+    "[erro-de-fato/media] O texto aparece entre aspas, com o rótulo \"Resposta aprovada\", mas foi editado. Saíram a abertura, a palavra \"gratuita\", o trecho \"que já identifica se o programa faz sentido para o seu caso\" e \"(ou ",
+    "[omissao-grave/media] A frase de posicionamento obrigatório do veto 4 foi encurtada dentro das aspas. Sumiram \"com escopo delimitado\" e o aviso de que o serviço não é pronto-socorro, com os telefones de emergência. Esse ",
+    "[erro-de-fato/baixa] O aviso obrigatório do veto 3 está entre aspas, mas perdeu as palavras \"ou prescrição\". Por ser texto obrigatório, precisa aparecer exato.",
+    "[erro-de-fato/baixa] A regra do veto 9 exige o nome e também o número de registro (CRM/RQE) do Diretor Técnico. O capítulo cita só o nome e fala em \"quatro dados\". Um rodapé feito por essa descrição ficaria incompleto.",
+    "[omissao-grave/baixa] A tabela parece ser a lista completa dos dados permitidos, mas traz três dos cinco da fonte. Faltam o avanço de diabetes, obesidade e hipertensão e os 53 milhões de brasileiros com plano de saúde. E",
+    "[erro-de-fato/baixa] O pitch de 30 segundos para academias aparece entre aspas como texto aprovado, mas foi cortado sem indicação. Saíram \"de valor agregado\", \"(LGPD)\" e o fecho sobre educação prática.",
+    "[termo-sem-explicacao/baixa] \"Higiene do sono\" é jargão clínico. Não está marcado no capítulo e não existe no glossário.",
+    "[termo-sem-explicacao/baixa] \"Ambulatorial\" aparece na frase obrigatória do veto 4 e no pitch para academias. Não tem explicação no capítulo nem entrada no glossário."
+   ]
+  },
+  {
+   "capitulo": "marketing-05",
+   "nota": 8,
+   "achados": 12,
+   "confirmados": 10,
+   "semVeredicto": false,
+   "aplicadas": 10,
+   "integro": true,
+   "nao_aplicadas": [],
+   "termos_novos": [],
+   "corrigido": [
+    "[hipotese-como-fato/media] A seção \"Quanto podemos pagar por assinante\" apresenta receita líquida (R$ 102,62), margem (R$ 38 a 47), LTV (R$ 223 e R$ 325) e teto de R$ 74 a R$ 108 como números fechados. Na fonte, a receit",
+    "[omissao-grave/media] A tabela dá às academias de 10% a 20% dos primeiros pacientes, mas não diz que a ativação da Cellfit só acontece no mês 3 ou 4 do piloto, em uma unidade, e com três condições. O sócio fica com a imp",
+    "[clareza/baixa] Os três indicadores lado a lado sugerem que o teto de R$ 74 a R$ 108 sai da margem de R$ 38 a R$ 47. Não sai: a fonte calcula o teto com margens menores (R$ 34,30 e R$ 43,35). Com os números mostrados, a ",
+    "[erro-de-fato/baixa] A fonte lista cinco camadas de medição sem dizer que a pergunta é a principal. A hierarquia foi criada pelo capítulo.",
+    "[clareza/baixa] O número 2,5 aparece sem ter sido apresentado antes no capítulo. O leitor não sabe de onde ele vem.",
+    "[clareza/baixa] O sexto \"canal\" da tabela está bloqueado e tem peso zero. Quem lê só o resumo ou o título entende que há seis canais em uso.",
+    "[erro-de-fato/baixa] A fonte permite, na zona pública, também um pixel de anúncio restrito a registrar a visita. O capítulo descreve só a contagem de visitas, o que dá a entender que não há nenhum rastreador de anúncio e",
+    "[erro-de-fato/baixa] A fonte diz que a marca Ela é prioritária nesse canal, não que a marca Ele entra depois. O texto sugere uma sequência no tempo que a fonte não define.",
+    "[termo-sem-explicacao/baixa] \"Dossiê\" é rótulo interno de uma entrega do produto (Dossiê Clínico Portável) e não está marcado em nenhum ponto do capítulo, embora o glossário tenha a entrada \"dossie-clinico\". Na seção de ",
+    "[clareza/baixa] O capítulo cita \"pergunta 12\" e \"pergunta 10\" sem dizer que são itens de uma lista de 32 perguntas enviadas aos advogados. Para o leigo, são números soltos."
+   ]
+  },
+  {
+   "capitulo": "marketing-06",
+   "nota": 8,
+   "achados": 10,
+   "confirmados": 8,
+   "semVeredicto": false,
+   "aplicadas": 8,
+   "integro": true,
+   "nao_aplicadas": [],
+   "termos_novos": [],
+   "corrigido": [
+    "[omissao-grave/alta] A trava 2 (entrada no piloto) não diz que o parecer jurídico precisa estar concluído por escrito antes de cobrar paciente ou gastar com anúncio. Como a trava 1 pede só o parecer \"contratado\", o sócio",
+    "[erro-de-fato/media] A frase diz que 60% dos 300 assinantes ativos precisam estar ativos no 3º mês, o que não faz sentido. A fonte pede duas condições separadas: 300 ativos e retenção de 60% no 3º mês, medida por grupo d",
+    "[omissao-grave/media] Falta a regra que decide se a verba de anúncio pode crescer: o teste precisa provar custo por assinante de até R$ 120 e retorno em até 3 meses. É o limite financeiro que o sócio precisa conhecer, e ",
+    "[clareza/media] O texto cita R$ 4.000 por mês para a médica e as criadoras e, logo depois, um salto de R$ 16 mil para R$ 29 mil, sem explicar os outros R$ 9 mil. Na fonte, as demais despesas fixas também sobem nesse cená",
+    "[hipotese-como-fato/media] O capítulo apresenta a faixa de 30% a 50% de cancelamento no mês 1 como dado certo. O serviço ainda não tem assinantes, e a fonte declara que todos os números de retenção do plano são hipótese ",
+    "[erro-de-fato/baixa] A tabela põe os roteiros nas semanas 1 a 3 da Onda 0. Na fonte, as três semanas contam a partir da contratação do Diretor Técnico, que é uma das tarefas da própria Onda 0. Se a contratação atrasar, o",
+    "[clareza/baixa] A frase não diz a que se refere o prazo. O leigo não sabe que é o prazo para a primeira consulta por vídeo.",
+    "[clareza/baixa] \"Pergunta 9\" é referência interna à lista de perguntas enviada aos advogados. O leitor não sabe o que ela decide."
+   ]
+  },
+  {
+   "capitulo": "marketing-07",
+   "nota": 7,
+   "achados": 12,
+   "confirmados": 11,
+   "semVeredicto": false,
+   "aplicadas": 11,
+   "integro": true,
+   "nao_aplicadas": [
+    "a11 (parte 3 apenas): não tirei \"Topo\" da lista de formas do termo funil em C:\\Projetos\\RedePill\\docs2.0\\consolidados\\_fonte\\conteudo\\_inventario\\marketing-b.json (linha 1127), porque a tarefa só permite editar o HTML do capítulo e o patch de glossário. As duas trocas no HTML foram feitas. Sem esse ajuste no inventário, a marcação pode voltar numa nova passada automática."
+   ],
+   "termos_novos": [],
+   "corrigido": [
+    "[erro-de-fato/alta] A tabela mostra o modelo B com acompanhamento de R$ 59 por mês. Esse valor foi descartado: dava margem negativa e foi recalibrado para R$ 79 por mês, restrito às frentes simples. A nota 'Valores a ali",
+    "[hipotese-como-fato/media] A campanha 6 (Cellfit) aparece como pronta, sem condição. Na fonte ela só existe depois de resposta favorável à pergunta 10 do parecer jurídico. Também falta a proibição de repassar dado de saú",
+    "[omissao-grave/media] O texto sugere que, com 25% ou mais, a marca Ela dispensa a médica. A fonte diz que a médica continua na comunicação clínica nos dois casos. Abaixo de 25%, a fonte também exige de 8 a 12 criadoras d",
+    "[erro-de-fato/baixa] A coluna Quando traz \"Meses 1 e 2\", como no roteiro da área. A arbitragem posterior decidiu que o preço visível na página pública é o padrão e que esse experimento só pode rodar do mês 2 em diante. O",
+    "[erro-de-fato/baixa] A coluna Quando traz \"Meses 3 e 4\". A fonte citada no capítulo diz mês 2. O valor do capítulo está certo pela arbitragem, mas esse documento não aparece na linha de fontes, e faltam as condições do p",
+    "[erro-de-fato/baixa] Na fonte, 300 é o mínimo desejado, e a taxa de 8% a 12% é um piso. Escrito como faixa, o texto dá a entender que 13% não seria sinal verde. Falta também a confirmação pelas entrevistas, que faz parte",
+    "[hipotese-como-fato/baixa] A fonte marca o limite de 3% como hipótese. O capítulo apresenta como regra fechada. O cartão ao lado, do teste de preço, já traz o aviso \"(hipótese)\".",
+    "[omissao-grave/baixa] A caixa obrigatória tem quatro itens na fonte. O capítulo lista três e deixa de fora o compromisso de cobrança: aviso 3 dias antes e cancelamento em 1 clique no plano mensal.",
+    "[clareza/baixa] A coluna Quando usa \"Mês 1\", \"Meses 2 a 4\" e \"Mês 3 em diante\" sem dizer a partir de quando se conta. Na fonte, são meses da primeira versão do serviço, isto é, do piloto. O leigo não tem como saber.",
+    "[clareza/baixa] Na tabela da página da marca Ela, a palavra \"Topo\" está marcada com o termo de glossário \"funil\" (funil de vendas). Aqui ela significa a parte de cima da página, a mesma coisa que o \"Topo\" sem marcação da",
+    "[clareza/baixa] O rótulo pode ser lido como \"recomendado para cada produto\". A fonte diz que é a recomendação do responsável pela área de produto."
+   ]
+  },
+  {
+   "capitulo": "marketing-08",
+   "nota": 7,
+   "achados": 9,
+   "confirmados": 8,
+   "semVeredicto": false,
+   "aplicadas": 8,
+   "integro": true,
+   "nao_aplicadas": [],
+   "termos_novos": [],
+   "corrigido": [
+    "[erro-de-fato/alta] A seção apresenta como \"em aberto\" duas propostas que já foram aprovadas na arbitragem da War Room (Rodada 4, decisão vinculante). \"Preço na página pública\" e \"Valor no dia 1\" aparecem com a etiqueta ",
+    "[erro-de-fato/alta] A linha \"Estreia das marcas\" traz a situação \"Decisão dos sócios\", como se lançar em sequência ainda estivesse em discussão. A estreia em sequência já foi aprovada como obrigatória. O que resta aos só",
+    "[omissao-grave/media] O capítulo dá a meta de payback de até 3 meses e o limite de 3,5 meses sem avisar que a Tabela Canônica calcula payback real de cerca de 3,7 meses para o plano mais completo, quando a primeira consu",
+    "[numero-divergente/media] A meta do CAC combinado bate com 02_MARKETING §5 e com 06 §2.3, mas a Tabela Canônica fixa o teto em R$ 74 (cenário conservador) e R$ 108 (cenário base), e trata R$ 120 apenas como ponto de paus",
+    "[erro-de-fato/baixa] A situação \"Parecer jurídico\" vale só para o aviso de compra enviado à plataforma de anúncio. A pergunta \"Como você conheceu a gente?\" já foi aprovada como item obrigatório da primeira versão e não d",
+    "[hipotese-como-fato/baixa] O valor de cerca de R$ 38 é a margem do cenário conservador e está marcado como premissa na fonte. O capítulo o apresenta como dado, sem dizer o cenário. No cenário base a Tabela Canônica usa R",
+    "[clareza/baixa] A coluna se chama \"Quem cuida e em quanto tempo\", mas esta célula não diz quem cuida nem o prazo. A arbitragem definiu que a recuperação de pagamento abandonado fica toda com vendas, sem disparo duplicado",
+    "[termo-sem-explicacao/baixa] \"Rastreador\" (rastreador de anúncio, o pixel) aparece duas vezes no capítulo, aqui e em \"Medição sem rastreador\", sem marcação de glossário. O leigo não sabe de que rastreador se trata. O glo"
+   ]
+  },
+  {
+   "capitulo": "produto-01",
+   "nota": 8,
+   "achados": 9,
+   "confirmados": 8,
+   "semVeredicto": false,
+   "aplicadas": 8,
+   "integro": true,
+   "nao_aplicadas": [],
+   "termos_novos": [],
+   "corrigido": [
+    "[hipotese-como-fato/alta] O capítulo dá o escopo da primeira versão como fechado, aqui e no resumo (\"A primeira versão cobre quatro tipos de cuidado e não usa nenhum remédio controlado\"). Nas fontes, o escopo ainda depen",
+    "[hipotese-como-fato/media] O resumo afirma como decidido algo que a fonte traz como proposta a votar em ata (decisão 6). A própria tabela do capítulo mostra o item como \"Descartar dezembro de 2026\" na coluna de ação, o q",
+    "[numero-divergente/media] A faixa de 20 a 60 anos vem do 01_PRODUTO_PO. O Resumo Executivo, que o capítulo também cita como fonte, e o Modelo de Negócio dão 35 a 55 anos para a marca Ela. A Tabela Canônica (§2.1B) não tr",
+    "[omissao-grave/media] A decisão 6 que os sócios aprovam inclui a data-alvo da etapa que traz a reposição de testosterona dentro da lei (junho a agosto de 2027). O capítulo diz que o produto não é fonte de testosterona pa",
+    "[omissao-grave/media] A linha do acordo de sócios deixa de fora duas cláusulas que as duas fontes listam e que afetam diretamente os sócios: a regra de aquisição gradual da participação (vesting) e a política de conflito",
+    "[clareza/media] \"A etapa seguinte\" não foi nomeada em nenhum ponto do capítulo, então o leigo não sabe o que fica travado. A frase também parece contradizer o resumo, que diz que nada é construído \"antes do parecer juríd",
+    "[termo-sem-explicacao/media] \"Cenário de estresse\" é jargão financeiro, não está marcado e não é explicado. O sócio não sabe em que situação o orçamento sobe até R$ 80 mil. A Tabela Canônica define o cenário com precisão",
+    "[clareza/baixa] O leigo não sabe homologação de quê. A fonte nomeia o sistema (SNCR), que tem verbete no glossário mas não aparece no capítulo. O superlativo \"mais demorada\" também não está na fonte, que só diz que a hom"
+   ]
+  },
+  {
+   "capitulo": "produto-02",
+   "nota": 8,
+   "achados": 11,
+   "confirmados": 7,
+   "semVeredicto": false,
+   "aplicadas": 7,
+   "integro": true,
+   "nao_aplicadas": [],
+   "termos_novos": [],
+   "corrigido": [
+    "[hipotese-como-fato/media] O capítulo dá como resolvido que a consulta presencial dos 180 dias é feita pelo médico do próprio paciente. Nas fontes, quem faz e quem paga essa consulta ainda depende do parecer jurídico, e ",
+    "[erro-de-fato/media] A nota \"Quem é barrado antes de pagar\" se apresenta como lista completa, com quatro casos. A fonte traz um quinto grupo (\"Red Flag Grave\"), que inclui as contraindicações à terapia hormonal na perime",
+    "[erro-de-fato/media] Dois desvios na mesma nota. (1) A pergunta sigilosa é feita na ficha de saúde a todos, não só a quem usou; quem responde sim é que passa por vídeo e exames antes de qualquer receita. (2) A frase segu",
+    "[omissao-grave/baixa] A fonte registra que a paciente da marca Ela rejeita também o nome \"red pill\". O capítulo manteve a rejeição ao visual e cortou a rejeição ao nome, que pesa na decisão dos sócios sobre o nome das ma",
+    "[termo-sem-explicacao/baixa] \"Teste de 14 dias\" é rótulo interno e aparece sem marcação. O glossário tem a entrada sprint-14d. Além disso, o número de 15 a 20 entrevistas com pacientes está correto, mas não vem das seçõe",
+    "[clareza/baixa] O leigo não sabe a que se referem os três aceites.",
+    "[clareza/baixa] Falta a unidade do valor. Sem ela, o leitor não sabe se é por consulta, por mês ou por tratamento."
+   ]
+  },
+  {
+   "capitulo": "produto-03",
+   "nota": 8,
+   "achados": 12,
+   "confirmados": 10,
+   "semVeredicto": false,
+   "aplicadas": 10,
+   "integro": true,
+   "nao_aplicadas": [],
+   "termos_novos": [],
+   "corrigido": [
+    "[hipotese-como-fato/media] O capítulo dá o escopo da V1 como fechado. Na fonte, é uma decisão arbitrada que ainda depende da aprovação dos sócios e do Diretor Técnico (DEC-PEND-05) e do parecer jurídico. O capítulo só ma",
+    "[erro-de-fato/media] O resumo contradiz a tabela do próprio capítulo e a fonte: remédio de tarja preta e pronto atendimento 24 horas não têm fase nem condição (\"Sem data / Fora do plano\").",
+    "[erro-de-fato/media] A frase permite entender que a primeira tela do questionário de saúde pode ter rastreador. O contrato vinculante e o PRD proíbem a partir da primeira tela do questionário, inclusive. A frase também n",
+    "[clareza/media] O leitor leigo encontra o WhatsApp como \"separado\" na camada 1 e como parte da \"base única\" na camada 3. A tabela logo abaixo ainda diz que as camadas 2 e 3 trocam o visual e o nome por marca. Fica contra",
+    "[clareza/media] \"Conselhos\" pode ser lido como orientações, e \"a fundação\" não é explicada. O leigo não entende que são dois órgãos reguladores a mais, com efeito de atraso na estreia.",
+    "[termo-sem-explicacao/baixa] Quatro nomes próprios sem explicação. O sócio leigo não sabe que são marcas digitais de saúde feminina usadas como referência visual.",
+    "[termo-sem-explicacao/baixa] \"Voy Brasil\" aparece sem dizer o que é. O leitor não sabe que se trata de uma concorrente, o que dá o peso do alerta.",
+    "[clareza/baixa] \"Estética hormonal\" é jargão interno. O leigo não entende que a proibição é de imagem e discurso de hormônio para corpo, músculo ou desempenho.",
+    "[clareza/baixa] \"Rede de crise\" não diz ao leigo para onde o paciente é encaminhado.",
+    "[erro-de-fato/baixa] A linha de fontes não cita as seções de onde saiu a nota sobre a escada de três planos do Renato (preços R$ 99,90, R$ 149,90 e R$ 199,90 e a recomendação de produto)."
+   ]
+  },
+  {
+   "capitulo": "produto-04",
+   "nota": 8,
+   "achados": 11,
+   "confirmados": 4,
+   "semVeredicto": false,
+   "aplicadas": 4,
+   "integro": true,
+   "nao_aplicadas": [],
+   "termos_novos": [],
+   "corrigido": [
+    "[hipotese-como-fato/alta] O capítulo apresenta o protocolo de saúde feminina (hormônios na perimenopausa) como permitido, sem ressalva. No PRD, o protocolo inteiro está sujeito à pergunta 4 do parecer jurídico, e o termo",
+    "[clareza/media] A vírgula faz a frase parecer uma lista de dois itens. O leigo pode entender que qualquer remédio para o coração bloqueia o atendimento. A fonte bloqueia só os nitratos e substâncias de ação parecida.",
+    "[erro-de-fato/media] Logo depois de 'triagem de depressão, ansiedade e risco de suicídio', a expressão 'qualquer sinal' dá a entender que qualquer sinal de depressão ou ansiedade interrompe o atendimento. Na fonte, a int",
+    "[clareza/baixa] O texto não diz que roteiros são esses nem quem aprova. O leigo não tem como saber que são roteiros de conteúdo de marketing aprovados pelo Diretor Técnico."
+   ]
+  },
+  {
+   "capitulo": "produto-05",
+   "nota": 9,
+   "achados": 8,
+   "confirmados": 5,
+   "semVeredicto": false,
+   "aplicadas": 5,
+   "integro": true,
+   "nao_aplicadas": [],
+   "termos_novos": [],
+   "corrigido": [
+    "[omissao-grave/media] O capítulo diz que \"nota maior vai primeiro\" e põe uma função da V1 (bloqueio de rastreadores) em 2º lugar e outra (identidade e idade mínima) em 6º. Falta a regra da fonte: a nota não passa por cim",
+    "[termo-sem-explicacao/baixa] \"Trava de fila\" é rótulo interno (o circuit breaker das fontes) e aparece sem marcação nem explicação neste capítulo. O glossário já tem a entrada \"circuit-breaker\".",
+    "[clareza/baixa] Não fica claro quem é pago. Num produto de assinatura, o leigo lê \"pagamento por atendimento\" como o paciente pagando por consulta. A fonte fala da remuneração dos médicos por atendimento concluído. O mes",
+    "[clareza/baixa] \"Registro do médico\" é ambíguo: o leigo entende como o número de registro do médico no conselho (o capítulo usa \"registro no CRM\" duas linhas acima). A fonte trata da anotação da consulta no prontuário.",
+    "[clareza/baixa] \"Desvio de crise\" é jargão interno. O leigo não sabe que se trata de encaminhar na hora quem relata risco à vida para os serviços de emergência."
+   ]
+  },
+  {
+   "capitulo": "produto-06",
+   "nota": 8,
+   "achados": 12,
+   "confirmados": 11,
+   "semVeredicto": false,
+   "aplicadas": 11,
+   "integro": true,
+   "nao_aplicadas": [],
+   "termos_novos": [],
+   "corrigido": [
+    "[omissao-grave/media] A trava 3 (V1 para Fase 1B) está incompleta, embora o capítulo diga que \"todas as condições precisam estar cumpridas\". Faltam duas condições da fonte: a comissão de IA com auditoria de segurança pro",
+    "[omissao-grave/media] A trava 1 pede que os sócios aprovem orçamento e runway, mas o capítulo não diz o valor nem que o acordo é 50/50. É a decisão de dinheiro que o sócio precisa ver. Atenção: o ROADMAP traz R$ 120 mil ",
+    "[hipotese-como-fato/media] Os dois quadros de ponto de equilíbrio (340 a 466 e 614 a 845) aparecem como números certos. Os números batem com a Tabela Canônica, mas a fonte marca o custo fixo e a margem por assinante como",
+    "[numero-divergente/baixa] A faixa R$ 65 a R$ 120 vem do ROADMAP e do §2.3 do modelo de negócio. A Tabela Canônica fixa o teto em R$ 74 (conservador) e R$ 108 (base), com pausa acima de R$ 120. O piso de R$ 65 não existe ",
+    "[hipotese-como-fato/baixa] A linha da Fase 3 está na coluna \"Entregas principais\" como se fosse entrega prevista. A fonte chama de entregas condicionadas e fala em avaliar, não em entregar.",
+    "[clareza/baixa] Do jeito que está escrito, a faixa de 35 a 55 anos vale para os dois grupos. Na fonte a faixa acompanha só a marca Ela. O público da marca Ele é de 28 a 50 anos.",
+    "[termo-sem-explicacao/baixa] \"Relatório de impacto\" é o RIPD. O termo está no glossário (chave \"ripd\"), mas não foi marcado em nenhum ponto do capítulo. O leigo não sabe impacto de quê.",
+    "[clareza/baixa] \"Base própria\" não diz ao leigo o que será construído. A expressão aparece de novo na nota \"Ordem que não se inverte\", que é a regra mais importante da Onda 0.",
+    "[clareza/baixa] A frase não diz rastreador de quê nem testes de quê. O termo \"pixel\" (rastreador de anúncio) está no glossário, mas não foi marcado no capítulo.",
+    "[clareza/baixa] A frase não diz o que é medido nem com quem se compara. \"Ficar 10 pontos a mais\" não se entende sem a palavra retenção. \"Aparelho conectado\" também sugere aparelho da empresa. Na Fase 2 são aparelhos e ap",
+    "[clareza/baixa] O leigo não entende o que é a trilha nem por que essa faixa importa. Faltam \"com sintomas\" e o que a trilha faz."
+   ]
+  },
+  {
+   "capitulo": "produto-07",
+   "nota": 8,
+   "achados": 12,
+   "confirmados": 8,
+   "semVeredicto": false,
+   "aplicadas": 8,
+   "integro": true,
+   "nao_aplicadas": [],
+   "termos_novos": [
+    "conduta"
+   ],
+   "corrigido": [
+    "[clareza/media] Na coluna \"O que destrava\", a linha da Onda 0 mistura o que é preciso para entrar na etapa com o que só fica pronto durante ela. O sócio lê que a empresa precisa estar registrada no CRM antes de a Onda 0 ",
+    "[numero-divergente/media] A Tabela Canônica diz que, com consulta presencial custeada pela empresa, o plano completo sobe para R$ 169,90 a R$ 179,90. O capítulo só cita esse aumento para o caso do médico especialista aci",
+    "[clareza/media] \"Sobram\" sugere lucro por assinante, mas R$ 78,92 e R$ 102,62 são receita líquida, antes de pagar médico, atendimento e sistema. O mesmo capítulo e o glossário usam \"sobra\" para a margem de contribuição (",
+    "[omissao-grave/baixa] A Tabela Canônica tem um segundo gatilho, que não aparece: anúncio pago é pausado quando o CAC passa de R$ 120. O capítulo cita R$ 120 só como ponta da faixa de meta.",
+    "[erro-de-fato/baixa] Na fonte, esse indicador vale só para perimenopausa e queda capilar feminina. O capítulo apresenta como meta de todos os assinantes. Além disso, \"conduta\" é jargão médico sem explicação.",
+    "[hipotese-como-fato/baixa] O verbo no presente diz que os roteiros já existem. Na fonte, eles são uma entrega a fazer na Onda 0 e condição para abrir a V1.",
+    "[termo-sem-explicacao/baixa] \"Diário\" é rótulo interno (diário de sintomas de 30 segundos), sem marcação neste capítulo e sem verbete no glossário. O leitor também não sabe o que conta como \"uso\".",
+    "[clareza/baixa] Frase truncada e confusa: parece dizer que não há reembolso porque o médico emitiu receita. A regra da fonte é que o reembolso nunca depende de haver ou não receita."
+   ]
+  },
+  {
+   "capitulo": "produto-08",
+   "nota": 8,
+   "achados": 12,
+   "confirmados": 7,
+   "semVeredicto": false,
+   "aplicadas": 7,
+   "integro": true,
+   "nao_aplicadas": [],
+   "termos_novos": [],
+   "corrigido": [
+    "[erro-de-fato/media] Pela coluna de urgência da fonte, o ponto mais urgente é o 4 (veto regulatório nas mãos de sócio tributarista): é o único com urgência \"Hoje\" e tem impacto existencial. Os pontos 1 e 2 têm urgência \"",
+    "[erro-de-fato/media] A coluna \"Quem cuida\" corta responsáveis que a fonte nomeia em 7 dos 9 riscos críticos. O risco 3 perde o Renato, e os riscos 2, 6 e 17 perdem o Diretor Técnico.",
+    "[omissao-grave/media] O risco 17 da fonte tem duas partes. O capítulo só traz a dispensa dos advogados. Falta a proibição do fluxo em que o sistema entrega a decisão pronta e o médico só clica em OK, que é regra de produ",
+    "[erro-de-fato/baixa] Na fonte, congelar anúncios é imediato. O limite de metade do runway vale para renegociar o custo fixo, ação que o capítulo não cita.",
+    "[termo-sem-explicacao/baixa] \"Primeira trava\" é o rótulo do Gate 1 e não está marcado em nenhum ponto do capítulo. O leigo não sabe que trava é essa.",
+    "[clareza/baixa] A frase é um slogan interno. O leigo não entende qual é o custo escondido.",
+    "[clareza/baixa] Não diz quem recebe nem pelo quê. O leigo não liga a frase às dúvidas de WhatsApp depois da consulta."
+   ]
+  }
+ ],
+ "faltaram": 0,
+ "glossarios": [
+  {
+   "doc": "vendas",
+   "corrigidas": 7,
+   "json_valido": true,
+   "exemplos": [
+    "break-even: a conta 16.000 / 47,22 dá 338,8 e não 340; o exemplo passou a dizer 'cerca de 340' e mostra a divisão. Também troquei 'consumir caixa' por 'gastar mais do que recebe'.",
+    "glp-1: a sigla não estava expandida; nome agora é 'Glucagon-Like Peptide-1 (peptídeo semelhante ao glucagon tipo 1)' e o 'o que é' diz de onde vem o nome.",
+    "teste-fumaca: 'fake door' estava sem tradução; nome agora é 'Smoke test ou fake door (teste de fumaça ou porta falsa)'.",
+    "concierge: 'Nunca fala de sintoma, exame ou remédio' contradizia a fonte (ele explica exames pelo convênio e remédios pagos à parte); agora 'Nunca interpreta exame, indica remédio nem opina sobre sintoma'.",
+    "payback: no_redepill ganhou o dado da Tabela Canônica que faltava: os 2,5 meses são média, e no Plus+ com a primeira consulta paga inteira no mês 1 o retorno real leva cerca de 3,7 meses.",
+    "runway: a definição falava só em dinheiro e o exemplo concluía em meses; acrescentei 'Também se mede pelo tempo que esse dinheiro dura'.",
+    "fase-1b: o 'o que é' explicava o termo com outro rótulo interno ('depois da V1'); agora 'depois da primeira versão do serviço (V1)'.",
+    "Avisos sem correção (dependem de decisão): a chave 'crm' é o sistema de vendas aqui e o Conselho de Medicina no glossário de marketing; Fase 2 a R$ 199,90-249,90 (fonte de vendas) diverge de R$ 229-249 no quadro do 06, fora da Tabela Canônica; LTV usa sobra de R$ 43,35 e margem/unit-economics usam R$ 47,22, ambos como 'cenário base' nas fontes; turismo-consulta: refazendo a conta o piso dá -R$ 12, a fonte diz -R$ 15 (mantido)."
+   ]
+  },
+  {
+   "doc": "marketing",
+   "corrigidas": 16,
+   "json_valido": true,
+   "exemplos": [
+    "vigitel: o nome não expandia a sigla; agora traz 'Vigilância de Fatores de Risco e Proteção para Doenças Crônicas por Inquérito Telefônico'.",
+    "nps: o exemplo só definia 'promotor'; agora mostra a conta (60 promotores menos 15 notas de 0 a 6 em 100 respostas = NPS 45) e o nome virou 'índice de recomendação'.",
+    "arpu e ticket-medio: as duas chaves tinham quase a mesma definição; ticket médio ficou como o preço antes de impostos e taxas (R$ 129,90) e ARPU líquido como o que a empresa recebe depois (R$ 102,62).",
+    "arpu: o exemplo dizia 'menos 21% de descontos', que parece desconto de preço; agora diz 'menos 21% de impostos, taxas de cartão e estornos'.",
+    "cac-blended: definição se confundia com a de 'cac'; agora diz que soma todos os canais juntos em vez de olhar um por vez, e que é assim que o marketing mede o CAC.",
+    "fase-2: o 'o que é' explicava com outro rótulo interno ('posterior à Fase 1B'); agora diz 'terceira etapa, depois da primeira versão e da primeira ampliação'.",
+    "cdc, chargeback, cohort, dm, north-star e perimenopausa: exemplos hipotéticos reescritos para começar por 'Se'.",
+    "anti-icp, capi e cnpj-neutro: siglas expandidas no nome (Ideal Customer Profile, 'interface de conversões', Cadastro Nacional da Pessoa Jurídica); controlados: clonazepam deixou de ser chamado de 'remédio para dormir'."
+   ]
+  },
+  {
+   "doc": "produto",
+   "corrigidas": 10,
+   "json_valido": true,
+   "exemplos": [
+    "break-even: a conta do exemplo não fechava (R$ 16.000 ÷ R$ 47,22 = 338,8, não 340). Agora mostra a divisão, diz que a Tabela Canônica arredonda para 340 e explica que 466 e 845 valem com sobra de R$ 34,30.",
+    "glp-1: a sigla não estava expandida. Nome passou a ser 'Glucagon-Like Peptide-1 (peptídeo semelhante ao glucagon tipo 1)' e o 'o que é' diz de onde vem o nome (29 palavras).",
+    "payback: 'na conta real' ficava sem explicação e parecia contradizer a regra de 3 meses. Agora cita os 2,5 meses da média e os 3,7 meses do plano completo com a primeira consulta paga inteira no mês 1, como na Tabela Canônica.",
+    "copiloto-ia: o nome citava 'LLM' sem expandir. Agora traz 'Large Language Model (modelo de linguagem de grande porte)'.",
+    "cnpj-neutro: CNPJ sem expansão e 'razão social' usada como explicação. Nome agora diz 'Cadastro Nacional da Pessoa Jurídica' e o exemplo fala em 'nome oficial de empresa (razão social)'.",
+    "cohort: exemplo hipotético não começava por 'Se'. Reescrito como 'Se 100 pessoas assinam em março e 60 seguem ativas em junho...' (60%, conta conferida).",
+    "sprint-14d e historia-usuario: faltava a tradução do inglês no nome ('Sprint: corrida curta', 'User story: história de usuário'). No sprint, o custo virou 'de zero a R$ 1.000', como em 08_VALIDACAO_MERCADO.md.",
+    "opcao-a-limpa e selo-transparencia: troquei 'exigência mais demorada de homologação' por 'aprovação oficial do sistema de receitas controladas'. No selo, avisei que 06_MODELO_NEGOCIO.md inclui também a pré-triagem antes de pagar (o glossário de Vendas fala em quatro pontos, o de Produto em três)."
+   ]
+  }
+ ],
+ "divergencias": [
+  {
+   "doc": "vendas",
+   "confirmadas": 11,
+   "derrubadas": 0,
+   "novas": 5,
+   "json_valido": true
+  },
+  {
+   "doc": "marketing",
+   "confirmadas": 10,
+   "derrubadas": 0,
+   "novas": 4,
+   "json_valido": true
+  },
+  {
+   "doc": "produto",
+   "confirmadas": 9,
+   "derrubadas": 0,
+   "novas": 3,
+   "json_valido": true
+  }
+ ]
+}

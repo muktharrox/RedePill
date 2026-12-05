@@ -1,0 +1,770 @@
+<!doctype html>
+<html lang="pt-BR" data-doc="produto">
+<head>
+<meta charset="utf-8">
+<title>Consolidado de Produto · RedePill</title>
+<link rel="stylesheet" href="base.css">
+<style>
+@page { @bottom-left { content: "Consolidado de Produto · RedePill · documento interno"; } }
+@page cap1 { @top-left { content: "01 · Produto em uma página"; } }
+.pg-cap-1 { page: cap1; }
+@page cap2 { @top-left { content: "02 · Para quem e qual caminho"; } }
+.pg-cap-2 { page: cap2; }
+@page cap3 { @top-left { content: "03 · O que é o produto"; } }
+.pg-cap-3 { page: cap3; }
+@page cap4 { @top-left { content: "04 · Como funciona por dentro"; } }
+.pg-cap-4 { page: cap4; }
+@page cap5 { @top-left { content: "05 · O que construir primeiro"; } }
+.pg-cap-5 { page: cap5; }
+@page cap6 { @top-left { content: "06 · Quando"; } }
+.pg-cap-6 { page: cap6; }
+@page cap7 { @top-left { content: "07 · As regras do jogo"; } }
+.pg-cap-7 { page: cap7; }
+@page cap8 { @top-left { content: "08 · Riscos e pontos cegos"; } }
+.pg-cap-8 { page: cap8; }
+</style>
+</head>
+<body>
+<div id="frente"></div>
+<section class="cap" data-num="1" data-titulo="Produto em uma página" data-pergunta="O que estamos construindo, para quem e por que desse jeito?">
+  <div class="resumo"><ul>
+    <li>O RedePill é uma clínica digital por assinatura para sintomas persistentes, mal atendidos pelo plano de saúde e caros na consulta particular.</li>
+    <li>São duas marcas separadas, uma para mulheres e outra para homens, sobre a mesma base técnica e clínica.</li>
+    <li>A primeira versão proposta cobre quatro tipos de cuidado e não usa nenhum <span class="t" data-g="tarjado">remédio controlado</span>. O escopo ainda depende da aprovação dos sócios e do parecer jurídico.</li>
+    <li>Nada é construído nem cobrado antes do teste de 14 dias, do acordo de sócios, do parecer jurídico e do orçamento aprovado.</li>
+    <li>A estreia realista fica entre fevereiro e abril de 2027, conforme o cenário que os sócios aprovarem. A proposta aos sócios é descartar a meta de dezembro de 2026.</li>
+  </ul></div>
+
+  <h2>O problema que resolvemos</h2>
+  <p class="lead">O RedePill é uma assinatura de acompanhamento médico pela internet para quem convive com sintomas que não passam e não encontra acompanhamento. Hoje essa pessoa fica entre três saídas ruins.</p>
+  <div class="cards c3">
+    <article class="card suave"><h4>Plano de saúde</h4><p>53,1 milhões de pessoas têm plano. A consulta rápida ignora queixas persistentes de sono, cansaço, cabelo, vida sexual e <span class="t" data-g="perimenopausa">perimenopausa</span>.</p></article>
+    <article class="card suave"><h4>Consulta particular</h4><p>Com especialista, custa de R$ 700 a R$ 2.000 por consulta avulsa. É cara demais para repetir todo mês.</p></article>
+    <article class="card alerta"><h4>Mercado paralelo</h4><p>Automedicação e produtos sem controle, com risco à saúde.</p></article>
+  </div>
+  <div class="kpis">
+    <div class="kpi"><b>31,7%</b><span>dos adultos têm sintomas de insônia</span><small>Pesquisa Vigitel 2025, do Ministério da Saúde.</small></div>
+    <div class="kpi"><b>20,2%</b><span>dormem menos de 6 horas por noite</span><small>Mesma pesquisa.</small></div>
+  </div>
+
+  <h2>O que o produto é e o que não é</h2>
+  <div class="pode-nao">
+    <div class="pode"><h4>É</h4><ul>
+      <li>Clínica digital de acompanhamento contínuo e acessível, focada em sintomas persistentes mal atendidos.</li>
+      <li>Duas marcas sobre um <span class="t" data-g="chassi-unico">chassi único</span>: marca Ela, para mulheres de 20 a 60 anos, com foco principal em 35 a 55 anos, e marca Ele, para homens de 28 a 50 anos ou mais.</li>
+    </ul></div>
+    <div class="nao"><h4>Não é</h4><ul>
+      <li>Fábrica de receitas, nem fluxo em que o médico "só clica OK".</li>
+      <li>Fonte de anabolizante ou de testosterona para estética ou desempenho.</li>
+      <li>Plano de saúde.</li>
+      <li>Consulta avulsa barata. Nesse preço já existem Medleve (R$ 69) e dr.consulta (R$ 9,90 a R$ 34,90).</li>
+    </ul></div>
+  </div>
+
+  <h2>Os quatro cuidados da estreia</h2>
+  <p>A <span class="t" data-g="v1">V1</span> segue a <span class="t" data-g="opcao-a-limpa">Opção A Limpa</span> e tem quatro <span class="t" data-g="pilar">pilares</span>. Esse escopo é a proposta do projeto e ainda depende da aprovação dos sócios e do parecer jurídico. A perimenopausa só entra se a pergunta 4 do parecer confirmar. Os planos em estudo custam R$ 99,90 e R$ 149,90 por mês, sem remédio e sem exame.</p>
+  <table class="tabela zebra">
+    <thead><tr><th>Pilar</th><th>Marca</th><th>Papel na estreia</th></tr></thead>
+    <tbody>
+      <tr><th>Perimenopausa e saúde feminina</th><td>Ela</td><td>É o que diferencia o produto. Exige consulta por vídeo e exames.</td></tr>
+      <tr><th>Queda capilar</th><td>Ele e Ela</td><td>Avaliação médica e investigação das causas.</td></tr>
+      <tr><th>Saúde sexual</th><td>Ele</td><td>Disfunção erétil e ejaculação precoce, com avaliação do coração obrigatória.</td></tr>
+      <tr><th>Sono, estresse e hábitos</th><td>Ele e Ela</td><td>Sem remédio controlado. Inclui triagem de depressão e de risco de suicídio.</td></tr>
+    </tbody>
+  </table>
+  <aside class="nota"><b>Por que desse jeito</b><p>Sem remédio controlado, a estreia não precisa esperar a aprovação no sistema oficial de receitas controladas (<span class="t" data-g="sncr">SNCR</span>). Com a perimenopausa, a oferta deixa de competir só por preço com Manual (cerca de R$ 55 por mês com remédio) e Medleve.</p></aside>
+
+  <h2>O que depende dos sócios agora</h2>
+  <p>Nenhum real vai para sistema ou anúncio antes das travas do projeto. Sete decisões estão na pauta de 5 de dezembro de 2026.</p>
+  <table class="tabela zebra">
+    <thead><tr><th>Decisão</th><th>O que os sócios aprovam</th><th>Ação imediata</th></tr></thead>
+    <tbody>
+      <tr><th><span class="t" data-g="parecer-32">Parecer das 32 perguntas</span></th><td>Duas fases. A primeira responde 10 perguntas em cerca de 10 dias.</td><td>Enviar as 10 perguntas nesta semana.</td></tr>
+      <tr><th><span class="t" data-g="sprint-14d">Sprint de Evidência de 14 dias</span></th><td>Testes sem <span class="t" data-g="codigo">código</span>, sem cobrança e com custo perto de zero.</td><td>Começar já.</td></tr>
+      <tr><th>Acordo de sócios</th><td>Divisão 50/50, regra de desempate, aquisição gradual da participação de cada sócio (vesting), propriedade de marcas e canais, política de conflito de interesse da importadora do Renato e veto do médico responsável técnico.</td><td>Minuta em 15 dias.</td></tr>
+      <tr><th>Orçamento</th><td>R$ 160 mil a R$ 220 mil para a fundação e os seis primeiros meses. No <span class="t" data-g="teste-de-estresse">cenário de estresse</span> (com a médica porta-voz da marca Ela contratada e só 250 assinantes ativos no mês 12), R$ 260 mil a R$ 300 mil.</td><td>Aprovar o teto em ata.</td></tr>
+      <tr><th>Empresa e marcas</th><td>Empresa com nome neutro e duas marcas. A proposta em pauta é estrear uma por vez, com 45 dias de intervalo. O <span class="t" data-g="roadmap">roadmap</span> ainda admite estrear as duas juntas. A decisão é dos sócios.</td><td>Abrir a empresa sem esperar o nome das marcas.</td></tr>
+      <tr><th>Cronograma</th><td>Cenário otimista em fevereiro de 2027. Cenário base entre março e abril. Data-alvo da <span class="t" data-g="fase-1b">Fase 1B</span>, a etapa que traz a reposição de testosterona para quem tem falta comprovada do hormônio: junho a agosto de 2027. O roadmap fala em 3º trimestre.</td><td>Descartar dezembro de 2026.</td></tr>
+      <tr><th>Impostos</th><td>Validação do regime tributário com a contabilidade Capitol.</td><td>Protocolar nesta semana.</td></tr>
+    </tbody>
+  </table>
+  <aside class="nota decisao"><b>Decisão dos sócios</b><p>Sem acordo de sócios assinado, orçamento aprovado e parecer jurídico contratado, a etapa de fundação da empresa (<span class="t" data-g="onda-0">Onda 0</span>) não começa. A construção do sistema espera, além disso, a resposta positiva do parecer.</p></aside>
+
+  <p class="fontes">Fontes: 01_PRODUTO_PO §1 · 00_RESUMO_EXECUTIVO §1 e §2 · 06_MODELO_NEGOCIO §2.1B · 04_PENDENCIAS_VALIDACAO §1 · produto/ROADMAP §2.</p>
+</section>
+
+<section class="cap" data-num="2" data-titulo="Para quem e qual caminho" data-pergunta="Quem usa o produto e o que cada pessoa vive do primeiro clique ao acompanhamento?">
+  <div class="resumo"><ul>
+    <li>Quatro perfis usam o produto: a paciente da marca Ela, o paciente da marca Ele, o médico parceiro e o médico responsável técnico.</li>
+    <li>O paciente só paga depois de responder um questionário de saúde que barra os casos de risco.</li>
+    <li>A primeira consulta é por vídeo, em 48 a 72 horas úteis. O acompanhamento segue por seis meses.</li>
+    <li>O WhatsApp tem duas filas: uma administrativa e uma clínica. Quem atende a primeira nunca opina sobre saúde.</li>
+    <li>Emergência não é atendida pelo produto. A resposta automática orienta ligar para o SAMU 192 ou para o 188.</li>
+  </ul></div>
+
+  <h2>Os quatro perfis de quem usa</h2>
+  <p class="lead">O documento de requisitos descreve quatro <span class="t" data-g="persona">personas</span>. Elas orientam o que construir e como falar com cada público.</p>
+  <div class="cards c2">
+    <article class="card ela"><span class="etiqueta">Marca Ela</span><h4>Carla, 44 anos</h4><p>Classe B ou C alta, renda familiar de R$ 7 mil a R$ 18 mil por mês, plano de saúde da empresa e rotina sobrecarregada.</p><ul>
+      <li><strong>Dores:</strong> insônia, ondas de calor à noite, queda de libido e cabelo raleando. Ouviu "é estresse" numa consulta de 10 minutos. A clínica particular de menopausa cobra de R$ 800 a R$ 1.500 por consulta avulsa.</li>
+      <li><strong>Medos:</strong> visual masculino ou de academia, o nome "<span class="t" data-g="red-pill">red pill</span>", hormônio sem controle, renovação escondida e pagar para ficar parada por causa de <span class="t" data-g="glosa">glosa</span> dos exames.</li>
+      <li><strong>Valoriza:</strong> visual limpo e científico, médica que escuta por vídeo, exames bem explicados e <span class="t" data-g="diario-30s">diário de sintomas</span> pelo WhatsApp.</li>
+    </ul></article>
+    <article class="card ele"><span class="etiqueta">Marca Ele</span><h4>Marcos, 36 anos</h4><p>Classe B ou C alta, acostumado ao digital. Busca discrição e solução.</p><ul>
+      <li><strong>Dores:</strong> vergonha de falar de disfunção erétil ou de queda capilar no consultório, sono abaixo de 6 horas e consultas avulsas de 5 minutos, sem continuidade.</li>
+      <li><strong>Medo:</strong> renovação automática que não avisa.</li>
+      <li><strong>Dois subperfis de risco:</strong> quem usa anabolizante clandestino e chega pela queda capilar, e quem está cansado, tem exame normal e pede testosterona.</li>
+    </ul></article>
+    <article class="card"><span class="etiqueta">Médico parceiro</span><h4>Dra. Beatriz e Dr. Lucas</h4><p>São dois perfis desde o primeiro dia. Um clínico geral ou médico de família para cabelo, saúde sexual e sono. Um médico com prática em menopausa para a <span class="t" data-g="perimenopausa">perimenopausa</span>.</p><ul>
+      <li><strong>Dores:</strong> plantões exaustivos, medo de exposição ética e formulários desorganizados. Recusa "só clicar OK em receita pronta".</li>
+      <li><strong>Precisa:</strong> ficha organizada com alertas, autonomia, pagamento justo por atendimento e <span class="t" data-g="seguro-rc">seguro de responsabilidade civil</span>.</li>
+    </ul></article>
+    <article class="card destaque"><span class="etiqueta">Guardião das regras</span><h4>Médico responsável técnico</h4><p>O <span class="t" data-g="diretor-tecnico">Diretor Técnico</span> tem registro ativo no <span class="t" data-g="crm-conselho">CRM</span> do estado da sede. Responde legalmente por todos os atendimentos e pela publicidade.</p><ul>
+      <li><strong>Precisa:</strong> painel para auditar prontuários, alerta de médico que receita em mais de 95% das consultas, revisão de peças de marketing em 24 a 48 horas e veto garantido no acordo de sócios.</li>
+    </ul></article>
+  </div>
+  <aside class="nota regra"><b>Como o produto trata os dois subperfis de risco</b><p>Sem punir. O questionário de saúde do homem traz uma pergunta sigilosa sobre uso de anabolizante nos últimos 12 meses. Quem responde sim é atendido por vídeo e faz exames de segurança antes de qualquer receita. Testosterona não é receitada na primeira versão do produto. Quem está cansado e tem exame normal segue na trilha de sono, estresse e causas reversíveis.</p></aside>
+  <aside class="nota pendente"><b>Ainda não validado</b><p>Os perfis foram deduzidos das reuniões e das referências de mercado. As 15 a 20 entrevistas com pacientes e as 10 com médicos, previstas no <span class="t" data-g="sprint-14d">Sprint de Evidência de 14 dias</span>, confirmam ou corrigem.</p></aside>
+
+  <h2>Do primeiro clique ao sexto mês</h2>
+  <p>A <span class="t" data-g="jornada">jornada</span> do paciente é a mesma nas duas marcas. O que muda é o visual e a linguagem.</p>
+  <ol class="passos">
+    <li><b>Chega pela página da marca</b><p>Marca Ele ou marca Ela, com conteúdo feito por pessoas reais.</p></li>
+    <li><b>Confirma identidade e aceita os termos</b><p>Idade de 18 anos ou mais, CPF e três aceites separados: termo do serviço, uso dos dados de saúde e consulta a distância. Daqui em diante não existe nenhum <span class="t" data-g="pixel">pixel</span>.</p></li>
+    <li><b>Responde o questionário de saúde</b><p>É a <span class="t" data-g="pre-triagem">pré-triagem</span>. O paciente preenche o <span class="t" data-g="perfil-clinico-unico">perfil clínico único</span> e as perguntas do <span class="t" data-g="pilar">pilar</span> escolhido.</p></li>
+    <li><b>Recebe o resultado na hora</b><p>Caso de risco grave é bloqueado, recebe orientação e não paga nada. Quem pode ser atendido vê os planos e o aviso de que remédio e exame são pagos à parte.</p></li>
+    <li><b>Paga e agenda</b><p>A consulta por vídeo é marcada para 48 a 72 horas úteis. O médico recebe as respostas organizadas.</p></li>
+    <li><b>Faz a consulta por vídeo</b><p>O médico decide a <span class="t" data-g="conduta">conduta</span> com autonomia. O portal libera a <span class="t" data-g="receita-aberta">receita aberta</span>, o pedido de exames e um <span class="t" data-g="guia-pratico-de-farmacia">guia de farmácia</span>.</p></li>
+    <li><b>É acompanhado do mês 1 ao mês 6</b><p>Responde um diário de 30 segundos pelo WhatsApp, envia exames e tira dúvidas na fila clínica. Recebe aviso 3 dias antes de cada cobrança e cancela em 1 clique quando quiser.</p></li>
+  </ol>
+  <aside class="nota veto"><b>Quem é barrado antes de pagar</b><p>Crise com risco de suicídio. Uso de nitrato, um remédio para o coração, ou doença grave do coração na saúde sexual. Gravidez nos tratamentos com risco para o bebê. Contraindicação ao hormônio na perimenopausa, como histórico de câncer de mama ou de trombose. Pedido de hormônio para estética. O bloqueio vem com orientação: SAMU 192, <span class="t" data-g="cvv">CVV 188</span> ou atendimento presencial.</p></aside>
+
+  <h2>O calendário dos seis meses</h2>
+  <p>Cada paciente vê no portal um calendário com os marcos do tratamento.</p>
+  <div class="ondas">
+    <div class="onda"><span class="quando">Dia 1</span><b>Avaliação</b><p>Consulta por vídeo e plano dos primeiros 15 dias.</p></div>
+    <div class="onda"><span class="quando">Dia 15</span><b>Como está indo</b><p>Checagem de como o paciente tolera o tratamento.</p></div>
+    <div class="onda"><span class="quando">Dia 30</span><b>Exames</b><p>Revisão dos exames enviados.</p></div>
+    <div class="onda"><span class="quando">Dias 60 e 90</span><b>Ajuste e revisão</b><p>Ajuste da conduta e revisão do trimestre.</p></div>
+    <div class="onda"><span class="quando">Mês 5</span><b><span class="t" data-g="dossie-180d">Dossiê</span></b><p>PDF com sintomas, exames e remédios em uso.</p></div>
+  </div>
+  <p>O dossiê do mês 5 existe por causa da <span class="t" data-g="regra-180-dias">regra dos 180 dias</span>. O paciente leva o resumo ao médico presencial dele. O parecer jurídico ainda vai dizer se a empresa tem de pagar essa consulta presencial.</p>
+
+  <h2>O atendimento por WhatsApp</h2>
+  <p>O <span class="t" data-g="whatsapp-dual-lane">WhatsApp de duas filas</span> começa com uma triagem automática. Ela avisa que é um assistente automático e nunca finge ser gente.</p>
+  <div class="cards c3">
+    <article class="card suave"><span class="etiqueta">Fila administrativa</span><h4>Cobrança, acesso e agenda</h4><p>Atendente humano responde em até 2 horas úteis. É proibido opinar sobre dose ou sintoma. Se o paciente citar sintoma, a conversa passa para a fila clínica.</p></article>
+    <article class="card ok"><span class="etiqueta">Fila clínica</span><h4>Sintomas, efeitos e exames</h4><p>Equipe clínica habilitada, de segunda a sexta, das 9h às 18h. Responde em até 8 horas úteis. Toda conversa vai para o <span class="t" data-g="prontuario-ngs2">prontuário NGS2</span>.</p></article>
+    <article class="card veto"><span class="etiqueta">Crise, 24 horas</span><h4>Palavras de emergência</h4><p>Suicídio, dor no peito, falta de ar, desmaio ou reação alérgica grave geram resposta imediata: SAMU 192, pronto-socorro ou CVV 188. O médico de plantão é avisado.</p></article>
+  </div>
+  <aside class="nota"><b>Fora do horário</b><p>A fila clínica responde com uma mensagem automática, que informa o horário de atendimento e a orientação de urgência.</p></aside>
+
+  <p class="fontes">Fontes: produto/PRD_REDEPILL §2 e §3 · 01_PRODUTO_PO §4.2 · produto/BACKLOG_PRIORIZADO §3.</p>
+</section>
+
+<section class="cap" data-num="3" data-titulo="O que é o produto" data-pergunta="O que entra na primeira versão, o que fica de fora e como uma base serve duas marcas?">
+  <div class="resumo"><ul>
+    <li>Uma única base técnica e clínica atende as duas marcas. O paciente vê só a marca dele.</li>
+    <li>A primeira versão cobre quatro tipos de cuidado. Não tem <span class="t" data-g="tarjado">remédio controlado</span>, nutricionista, treino, pulseira nem inteligência artificial própria.</li>
+    <li>O que é regulado compramos pronto: prontuário, receita digital e biblioteca médica. O que diferencia construímos.</li>
+    <li>Quase tudo que ficou de fora tem fase definida e condição objetiva para entrar. Remédio de tarja preta e pronto atendimento 24 horas ficam fora, sem data.</li>
+  </ul></div>
+
+  <h2>Uma base, duas marcas</h2>
+  <p class="lead">O <span class="t" data-g="chassi-unico">chassi único</span> tem três camadas. A primeira é separada por marca. As outras duas são compartilhadas e só mostram o visual e o nome de cada marca. <span class="ref">DEC-008</span></p>
+  <div class="fluxo">
+    <div><b>1. Marcas</b><span>Site, nome, visual, redes sociais e número de WhatsApp separados.</span></div>
+    <div><b>2. Portão ético</b><span>Identidade, termos e questionário de saúde antes do pagamento.</span></div>
+    <div><b>3. Base única</b><span>Portal do paciente, atendimento por WhatsApp e <span class="t" data-g="retaguarda">retaguarda clínica</span>.</span></div>
+  </div>
+  <div class="cards c2">
+    <article class="card ela"><span class="etiqueta">Marca Ela</span><h4>Mulheres de 20 a 60 anos, com foco em 35 a 55</h4><p>Visual adulto, científico e acolhedor, na linha de marcas digitais de saúde feminina como Clue, Flo, Elektra e Charli.</p><ul><li><span class="t" data-g="perimenopausa">Perimenopausa</span> e saúde feminina</li><li>Queda capilar</li><li>Sono, estresse e hábitos</li></ul></article>
+    <article class="card ele"><span class="etiqueta">Marca Ele</span><h4>Homens de 28 a 50 anos ou mais</h4><p>Visual masculino, direto e maduro. Sem estética de academia e sem o estigma "<span class="t" data-g="red-pill">red pill</span>".</p><ul><li>Queda capilar</li><li>Saúde sexual</li><li>Sono, estresse e hábitos</li></ul></article>
+  </div>
+  <table class="tabela zebra">
+    <thead><tr><th>Parte do produto</th><th>As marcas dividem?</th><th>Regra que não se quebra</th></tr></thead>
+    <tbody>
+      <tr><th>Site, nome, visual, textos, redes e número de WhatsApp</th><td>Não</td><td>Sem nome de remédio de receita, sem apelo a hormônio para estética ou ganho de músculo e só com pessoas reais nas peças.</td></tr>
+      <tr><th>Identidade, <span class="t" data-g="pre-triagem">pré-triagem</span> e <span class="t" data-g="perfil-clinico-unico">perfil clínico único</span></th><td>Sim, com o visual de cada marca</td><td>Zero <span class="t" data-g="pixel">pixel</span> a partir da primeira tela da avaliação, a de identidade e aceites.</td></tr>
+      <tr><th>Pagamento, renovação e cancelamento</th><td>Sim, pelo <span class="t" data-g="cnpj-neutro">CNPJ neutro</span></td><td>Contrato de serviço médico próprio, que não é plano de saúde.</td></tr>
+      <tr><th>Prontuário, vídeo e receita</th><td>Sim</td><td>Guarda de 20 anos e lista fechada de remédios, sem controlados.</td></tr>
+      <tr><th><span class="t" data-g="whatsapp-dual-lane">WhatsApp de duas filas</span> e auditoria</th><td>Sim, com o nome de cada marca</td><td>Atendente leigo nunca opina sobre dose ou efeito.</td></tr>
+    </tbody>
+  </table>
+  <aside class="nota pendente"><b>Ainda não validado</b><p>A estreia tem duas versões. O <span class="t" data-g="roadmap">roadmap</span> admite as marcas juntas ou com 30 a 45 dias de intervalo. O resumo executivo do projeto propõe uma marca por vez, com 45 dias de intervalo. A ordem sai dos dados do <span class="t" data-g="sprint-14d">Sprint de Evidência de 14 dias</span> e a decisão é dos sócios. Os nomes das duas marcas ainda não existem.</p></aside>
+
+  <h2>Os quatro cuidados da estreia</h2>
+  <p>A <span class="t" data-g="v1">V1</span> segue a <span class="t" data-g="opcao-a-limpa">Opção A Limpa</span>: nenhum remédio da <span class="t" data-g="portaria-344">Portaria 344</span>. São quatro <span class="t" data-g="pilar">pilares</span>. Esse escopo ainda depende da aprovação formal dos sócios e da confirmação do <span class="t" data-g="parecer-32">parecer das 32 perguntas</span>. <span class="ref">DEC-010</span></p>
+  <table class="tabela zebra">
+    <thead><tr><th>Pilar</th><th>O que inclui</th><th>Cuidado principal</th></tr></thead>
+    <tbody>
+      <tr><th>Perimenopausa e saúde feminina <span class="pill">Ela</span></th><td>Consulta por vídeo obrigatória, exames antes e acompanhamento de ondas de calor, sono, humor e libido. Pode incluir <span class="t" data-g="estradiol-progesterona">estradiol e progesterona</span> convencionais registrados na <span class="t" data-g="anvisa">Anvisa</span>, a critério médico.</td><td>Sem testosterona e sem hormônio manipulado. Depende da pergunta 4 do parecer das 32 perguntas.</td></tr>
+      <tr><th>Queda capilar <span class="pill">Ele e Ela</span></th><td>Avaliação médica e investigação de causas, com exames quando indicados.</td><td>Bloqueio rigoroso para gestantes e termo de consentimento nas mulheres.</td></tr>
+      <tr><th>Saúde sexual <span class="pill">Ele</span></th><td>Disfunção erétil e ejaculação precoce. A queixa de libido é acolhida na marca Ela.</td><td>Avaliação do coração obrigatória. Quem usa nitrato, um remédio para o coração, é bloqueado.</td></tr>
+      <tr><th>Sono, estresse e hábitos <span class="pill">Ele e Ela</span></th><td>Rotina de sono estruturada, educação comportamental para insônia e opções não controladas quando indicadas.</td><td>Triagem de depressão e de risco de suicídio, com encaminhamento imediato para o <span class="t" data-g="cvv">CVV 188</span> e o SAMU 192.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>O que o paciente recebe</h2>
+  <div class="duas">
+    <div><ul>
+      <li><strong>Questionário de saúde antes de pagar.</strong> Quem não pode ser atendido não é cobrado.</li>
+      <li><strong>Consulta com médico.</strong> A primeira é por vídeo.</li>
+      <li><strong>Receita digital.</strong> É uma <span class="t" data-g="receita-aberta">receita aberta</span>, com assinatura <span class="t" data-g="icp-brasil">ICP-Brasil</span>. Vale em qualquer farmácia, sem <span class="t" data-g="venda-casada">venda casada</span> e sem comissão.</li>
+      <li><strong>Pedidos de exame válidos.</strong> O paciente faz pelo plano dele ou paga à parte.</li>
+    </ul></div>
+    <div><ul>
+      <li><strong>Portal no celular.</strong> <span class="t" data-g="diario-30s">Diário de sintomas</span> de 30 segundos, linha do tempo de exames, receitas, calendário de seis meses e <span class="t" data-g="dossie-180d">dossiê</span> no mês 5.</li>
+      <li><strong>WhatsApp.</strong> Fila administrativa separada da fila clínica.</li>
+      <li><strong>Transparência.</strong> Aviso 3 dias antes de cada cobrança e cancelamento em 1 clique no plano mensal.</li>
+    </ul></div>
+  </div>
+  <aside class="nota regra"><b>Regra de comunicação</b><p>Remédios e exames não estão inclusos na assinatura. Essa frase aparece em destaque antes do pagamento.</p></aside>
+
+  <h2>O que compramos e o que construímos</h2>
+  <div class="cards c2">
+    <article class="card ok"><span class="etiqueta">Construímos</span><h4>O que diferencia</h4><ul>
+      <li>Sites separados das duas marcas.</li>
+      <li>Questionário de saúde por regras fixas.</li>
+      <li>Tela de pagamento transparente.</li>
+      <li>Portal do paciente, com diário, exames, dossiê e cancelamento em 1 clique.</li>
+      <li>Organizador das duas filas do WhatsApp.</li>
+    </ul></article>
+    <article class="card suave"><span class="etiqueta">Compramos pronto</span><h4>O que é regulado</h4><ul>
+      <li><span class="t" data-g="prontuario-ngs2">Prontuário NGS2</span>, com guarda legal de 20 anos.</li>
+      <li>Sistema de receita digital, já preparado para remédios controlados no futuro.</li>
+      <li>Doctor Wise PRO, biblioteca médica de apoio. Custa de R$ 19 a R$ 35 por médico por mês e só pode ser usada sem nenhum dado que identifique o paciente.</li>
+    </ul></article>
+  </div>
+  <aside class="nota alerta"><b>Por que não ter inteligência artificial própria agora</b><p>A Anvisa suspendeu a concorrente Voy Brasil por cerca de 40 dias, sob suspeita de usar programa médico sem registro. Um <span class="t" data-g="copiloto-ia">copiloto de IA</span> próprio traria esse risco e um custo de engenharia sem retorno para 50 a 250 pacientes. <span class="ref">DEC-011</span></p></aside>
+  <aside class="nota decisao"><b>Depende do parecer</b><p>A Rapidoc, empresa médica já regulada, só pode servir de ponte temporária ou de retaguarda de pronto atendimento se a pergunta 11 do parecer aprovar. Ela nunca substitui os protocolos próprios.</p></aside>
+
+  <h2>O que fica de fora e quando entra</h2>
+  <table class="tabela zebra">
+    <thead><tr><th>Etapa</th><th>O que entra</th><th>Condição para abrir</th></tr></thead>
+    <tbody>
+      <tr><th><span class="t" data-g="fase-1b">Fase 1B</span></th><td><span class="t" data-g="trt">TRT</span> com falta do hormônio comprovada em exame, trilha investigativa para homens com sintomas e testosterona entre 300 e 500, sono e saúde mental com remédios controlados e copiloto de IA de bastidor.</td><td>Parecer favorável, <span class="t" data-g="sncr">SNCR</span> <span class="t" data-g="homologacao">homologado</span>, <span class="t" data-g="retencao">retenção</span> do mês 3 validada e 300 assinantes ativos ou mais.</td></tr>
+      <tr><th><span class="t" data-g="fase-2">Fase 2</span></th><td>Emagrecimento com <span class="t" data-g="glp-1">GLP-1</span> registrado, nutricionista e educador físico, clube de desconto em farmácia sem comissão, conexão com relógios inteligentes e venda <span class="t" data-g="b2b2c">B2B2C</span> para academias.</td><td><span class="t" data-g="break-even">Ponto de equilíbrio</span> atingido e parecer para as novas profissões.</td></tr>
+      <tr><th><span class="t" data-g="fase-3">Fase 3</span></th><td>Aparelho próprio de medição, novos cuidados femininos e serviços financeiros.</td><td>Ganho de permanência comprovado com aparelhos conectados e distribuição em grande escala.</td></tr>
+      <tr><th>Sem data</th><td>Remédios de tarja preta e pronto atendimento 24 horas.</td><td>Fora do plano.</td></tr>
+    </tbody>
+  </table>
+  <p>A tabela resume as condições. A lista completa de cada passagem está no capítulo 6.</p>
+  <aside class="nota pendente"><b>A escada de três planos, em teste no Sprint</b><p>Renato propôs três planos: R$ 99,90 com médico, R$ 149,90 com nutricionista e R$ 199,90 com treino. A recomendação de produto mantém dois ou três planos, mas só com escopo médico na V1. Nutrição e treino reduzem a sobra por assinante e obrigam a cumprir as regras de mais dois conselhos de classe, o dos nutricionistas e o dos educadores físicos, o que atrasa a estreia.</p></aside>
+  <aside class="nota veto"><b>Proibido prometer na V1</b><p>Testosterona, remédio controlado, caneta emagrecedora, nutricionista, treino, pulseira, inteligência artificial que diagnostica e remédio incluso.</p></aside>
+
+  <p class="fontes">Fontes: 01_PRODUTO_PO §1.2, §1.3, §1.4 e §2 · produto/PRD_REDEPILL §1 · produto/CONTRATO_PRODUTO_GTM §2 e §4.1.</p>
+</section>
+
+<section class="cap" data-num="4" data-titulo="Como funciona por dentro" data-pergunta="Quais funções, regras e proteções de dados o produto precisa ter?">
+  <div class="resumo"><ul>
+    <li>O produto tem 31 funções descritas, em sete módulos. 29 são obrigatórias para lançar.</li>
+    <li>Oito exigências cuidam de privacidade, segurança, rapidez e <span class="t" data-g="disponibilidade">disponibilidade</span>.</li>
+    <li>Seis protocolos precisam da assinatura do médico responsável técnico antes do primeiro paciente.</li>
+    <li>Duas listas de conferência dizem quando começar a construir e quando liberar o primeiro paciente pagante.</li>
+  </ul></div>
+
+  <h2>As funções, em sete módulos</h2>
+  <p class="lead">O <span class="t" data-g="prd">PRD</span> lista 31 funções. Cada uma é um <span class="t" data-g="rf">RF</span>.</p>
+  <table class="tabela zebra">
+    <thead><tr><th>Módulo</th><th>O que faz</th><th>Funções</th></tr></thead>
+    <tbody>
+      <tr><th>Marcas e identidade</th><td>A mesma base mostra duas marcas. O rodapé traz o registro no <span class="t" data-g="crm-conselho">CRM</span> e o nome do <span class="t" data-g="diretor-tecnico">Diretor Técnico</span>, que aprova cada página antes de ir ao ar.</td><td class="num">3</td></tr>
+      <tr><th>Entrada e segurança</th><td>CPF, bloqueio de menor de 18 anos, documento com selfie e três aceites separados. A <span class="t" data-g="pre-triagem">pré-triagem</span> usa regras fixas, sem inteligência artificial, e nunca sugere remédio ou dose. O <span class="t" data-g="perfil-clinico-unico">perfil clínico único</span> vale para todos os <span class="t" data-g="pilar">pilares</span>.</td><td class="num">5</td></tr>
+      <tr><th>Pagamento e planos</th><td>Planos ajustáveis sem mexer no sistema, resumo claro antes de pagar, aviso 72 horas antes de cada cobrança, cancelamento em 1 clique e <span class="t" data-g="circuit-breaker">circuit breaker</span> de fila.</td><td class="num">5</td></tr>
+      <tr><th>Portal do paciente</th><td>Calendário de seis meses, <span class="t" data-g="diario-30s">diário de 30 segundos</span>, envio de exames com lista de laboratórios de preço popular, receitas com <span class="t" data-g="guia-pratico-de-farmacia">guia de farmácia</span> e <span class="t" data-g="dossie-180d">dossiê</span> no mês 5.</td><td class="num">5</td></tr>
+      <tr><th><span class="t" data-g="retaguarda">Retaguarda clínica</span></th><td><span class="t" data-g="prontuario-ngs2">Prontuário NGS2</span>, sala de vídeo protegida, respostas originais do paciente na tela do médico, receita travada na lista de remédios permitidos e extrato de pagamento por atendimento, sem bônus por receita.</td><td class="num">7</td></tr>
+      <tr><th>WhatsApp</th><td>Números oficiais por marca, com reserva. Duas filas, detecção de crise 24 horas e toda conversa clínica copiada para o prontuário.</td><td class="num">4</td></tr>
+      <tr><th><span class="t" data-g="painel-auditoria-dt">Painel de auditoria</span></th><td>Revisão de 100% dos 50 primeiros atendimentos de cada pilar e médico, e de 10% ou mais depois. Alertas automáticos.</td><td class="num">2</td></tr>
+      <tr class="total"><th>Total</th><td>29 obrigatórias e 2 importantes.</td><td class="num">31</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Privacidade, segurança e qualidade</h2>
+  <p>As oito exigências abaixo são os <span class="t" data-g="rnf">RNF</span>. Metade delas vem da <span class="t" data-g="lgpd">LGPD</span>.</p>
+  <table class="tabela zebra">
+    <thead><tr><th>Tema</th><th>Exigência</th></tr></thead>
+    <tbody>
+      <tr><th>Zero rastreador</th><td>Nenhum <span class="t" data-g="pixel">pixel</span> nas páginas de avaliação, pagamento, portal e prontuário.</td></tr>
+      <tr><th>Governança de dados</th><td><span class="t" data-g="dpo">DPO</span> nomeado e publicado no site. <span class="t" data-g="ripd">RIPD</span> assinado antes do primeiro paciente real.</td></tr>
+      <tr><th>Dados fora do Brasil</th><td>Contrato de proteção de dados com cada fornecedor estrangeiro.</td></tr>
+      <tr><th>Academias e empresas</th><td>Relatórios só com números somados de 10 pessoas ou mais. Nunca diagnóstico, pilar ou receita.</td></tr>
+      <tr><th>Segurança</th><td>Dados codificados no envio e na guarda. Acesso em duas etapas para médicos e administradores. Atendente administrativo nunca vê prontuário.</td></tr>
+      <tr><th>Rapidez no celular</th><td>Questionário e diário abrem em menos de 2,5 segundos em 4G.</td></tr>
+      <tr><th>Disponibilidade</th><td>No ar 99,5% do tempo ou mais. Cópia de segurança diária. Em pane, volta em até 4 horas e perde no máximo 24 horas de dados.</td></tr>
+      <tr><th>Rastro de auditoria</th><td>Registros que não podem ser alterados de aceites, termos, vetos, receitas e conversas clínicas.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Sete regras de negócio</h2>
+  <table class="tabela zebra">
+    <thead><tr><th>Regra</th><th>O que determina</th></tr></thead>
+    <tbody>
+      <tr><th>1. Não é plano de saúde</th><td>O contrato descreve serviço médico digital prestado só pela equipe própria, com escopo e frequência definidos. Sem rede de terceiros, internação, exame ou remédio incluso.</td></tr>
+      <tr><th>2. Preço só com escopo médico</th><td>Nutrição e treino não entram na <span class="t" data-g="v1">V1</span>. Os planos se diferenciam por complexidade clínica, número de pilares e frequência de acompanhamento.</td></tr>
+      <tr><th>3. Reembolso ético</th><td>Devolução de 100% só para quem é barrado no questionário ou desiste em 7 dias, antes da consulta, como garante o <span class="t" data-g="cdc">CDC</span>. Nunca ligada à emissão de receita. Como o questionário vem antes do pagamento, quem é barrado normalmente nem chega a pagar. <span class="ref">DEC-013</span></td></tr>
+      <tr><th>4. Planos longos</th><td>Trimestral e anual permitem cancelar depois de 7 dias, com devolução proporcional e sem multa abusiva.</td></tr>
+      <tr><th>5. Médico pago por atendimento</th><td>Tabela por complexidade, mais cobertura do acompanhamento de 30 dias. Sem hora fixa ociosa e sem comissão por receita. <span class="ref">DEC-012</span></td></tr>
+      <tr><th>6. Autonomia médica</th><td>Toda receita é <span class="t" data-g="receita-aberta">receita aberta</span>, sem comissão de farmácia. Proibidos meta de receita e tempo máximo punitivo de consulta.</td></tr>
+      <tr><th>7. Veto do Diretor Técnico</th><td>Protocolo, peça de marketing e mudança na lista de remédios permitidos exigem aprovação formal. Marketing em 24 a 48 horas. Segurança clínica na hora.</td></tr>
+    </tbody>
+  </table>
+  <aside class="nota decisao"><b>Depende dos advogados</b><p>A redação final das regras 1 e 4 sai das perguntas 1 e 8 do <span class="t" data-g="parecer-32">parecer das 32 perguntas</span>. O protocolo de saúde feminina, logo abaixo, só vale se a pergunta 4 do parecer confirmar o uso de hormônios convencionais na V1.</p></aside>
+
+  <h2>Seis protocolos clínicos mínimos</h2>
+  <p>Cada <span class="t" data-g="protocolo-clinico">protocolo clínico</span> abaixo é o mínimo que o Diretor Técnico assina. Nenhum pilar vai ao ar sem o seu.</p>
+  <div class="cards c2">
+    <article class="card ela"><span class="etiqueta">1 · Marca Ela</span><h4>Saúde feminina</h4><ul>
+      <li><strong>Permite:</strong> na <span class="t" data-g="perimenopausa">perimenopausa</span>, só <span class="t" data-g="estradiol-progesterona">estradiol e progesterona</span> convencionais registrados na <span class="t" data-g="anvisa">Anvisa</span> e terapias não hormonais sem <span class="t" data-g="tarjado">controle especial</span>.</li>
+      <li><strong>Exige:</strong> vídeo com médico treinado e exames recentes avaliados antes.</li>
+      <li><strong>Bloqueia:</strong> histórico de câncer de mama ou de útero, trombose, AVC ou infarto, doença ativa do fígado, sangramento sem investigação e gravidez.</li>
+    </ul></article>
+    <article class="card"><span class="etiqueta">2 · Ele e Ela</span><h4>Queda capilar</h4><ul>
+      <li><strong>Exige:</strong> diferenciar os tipos de queda e pedir exames, sobretudo nas mulheres.</li>
+      <li><strong>Bloqueia:</strong> remédios com risco para o bebê em gestantes, lactantes e mulheres que tentam engravidar.</li>
+      <li><strong>Termos:</strong> <span class="t" data-g="tcle">TCLE</span> específico para esse risco e para uso <span class="t" data-g="off-label">off-label</span>.</li>
+    </ul></article>
+    <article class="card ele"><span class="etiqueta">3 · Marca Ele</span><h4>Saúde sexual masculina</h4><ul>
+      <li><strong>Exige:</strong> avaliação do coração e instrução escrita de quando procurar o pronto-socorro.</li>
+      <li><strong>Bloqueia:</strong> uso atual ou eventual de nitratos, um tipo de remédio para o coração.</li>
+      <li><strong>Alerta:</strong> combinação com remédios que também baixam a pressão.</li>
+    </ul></article>
+    <article class="card"><span class="etiqueta">4 · Ele e Ela</span><h4>Sono, estresse e hábitos</h4><ul>
+      <li><strong>Permite:</strong> rotina de sono, educação comportamental, investigação de <span class="t" data-g="apneia">apneia</span> e opções sem controle especial.</li>
+      <li><strong>Proíbe:</strong> remédio de tarja preta para dormir e antidepressivo controlado.</li>
+      <li><strong>Exige:</strong> triagem de depressão, ansiedade e risco de suicídio. Qualquer sinal de pensamento suicida, de psicose ou de transtorno bipolar fora de controle interrompe o fluxo e aciona <span class="t" data-g="cvv">CVV 188</span>, SAMU 192 e a equipe clínica.</li>
+    </ul></article>
+    <article class="card alerta"><span class="etiqueta">5 · Marca Ele</span><h4>Quem usou anabolizante</h4><ul>
+      <li><strong>Pergunta sigilosa obrigatória:</strong> uso de testosterona, anabolizantes ou similares nos últimos 12 meses.</li>
+      <li><strong>Se a resposta for sim:</strong> o atendimento continua, mas exige vídeo, exames de segurança e medida de pressão antes de qualquer receita.</li>
+      <li><strong>Proíbe:</strong> receita com fim estético ligada a ciclo de anabolizante.</li>
+    </ul></article>
+    <article class="card suave"><span class="etiqueta">6 · Todos</span><h4>Identidade, reações e guarda</h4><ul>
+      <li>Bloqueio de menor de 18 anos e documento conferido antes da primeira consulta.</li>
+      <li>Reação adversa moderada ou grave vira ficha interna e notificação no <span class="t" data-g="notivisa">Notivisa</span>.</li>
+      <li><span class="t" data-g="seguro-rc">Seguro de responsabilidade civil</span> contratado na <span class="t" data-g="onda-0">Onda 0</span>.</li>
+      <li>Conversas clínicas guardadas por 20 anos.</li>
+    </ul></article>
+  </div>
+
+  <h2>Quando construir e quando lançar</h2>
+  <p>Os <span class="t" data-g="criterio-aceite">critérios de aceite</span> finais estão em duas listas. A <span class="t" data-g="dor">DoR</span> libera o início da construção. A <span class="t" data-g="dod">DoD</span> libera o primeiro paciente pagante.</p>
+  <div class="duas">
+    <div><h3>Para começar a construir</h3><ul class="check">
+      <li><span class="t" data-g="sprint-14d">Sprint de Evidência de 14 dias</span> concluído, com preço e ordem das marcas definidos.</li>
+      <li>Acordo de sócios assinado e orçamento aprovado.</li>
+      <li>Parecer das 32 perguntas entregue e aprovado pelos sócios.</li>
+      <li><span class="t" data-g="cnpj-neutro">CNPJ neutro</span> aberto, Diretor Técnico contratado, pedido no CRM encaminhado e protocolos assinados.</li>
+    </ul></div>
+    <div><h3>Para liberar o primeiro pagante</h3><ul class="check">
+      <li>Registro da empresa no CRM aprovado, ou ponte com empresa parceira aprovada no parecer.</li>
+      <li>Zero rastreador comprovado, DPO nomeado e RIPD assinado.</li>
+      <li>Sete testes do caminho completo aprovados pelo <span class="t" data-g="po">PO</span> e pelo Diretor Técnico.</li>
+      <li>Seguro ativo, biblioteca de 20 a 30 roteiros de conteúdo de marketing aprovada pelo Diretor Técnico e 2 a 4 médicos treinados.</li>
+    </ul></div>
+  </div>
+  <aside class="nota decisao"><b>Decisão dos sócios</b><p>As fontes dão duas regras para o início da construção. A lista "Para começar a construir" vem do PRD e é a mais dura: parecer completo e protocolos assinados antes de construir. O <span class="t" data-g="roadmap">roadmap</span>, no capítulo 6, libera a construção quando o parecer responder de forma positiva sobre o modelo de assinatura. Nele, o parecer completo e os seis protocolos assinados são condição do primeiro paciente pagante. Os sócios precisam escolher qual regra vale.</p></aside>
+  <aside class="nota exemplo"><b>Os sete testes</b><p>Menor de 18 anos barrado. Nitrato barrado. Gestante barrada. Crise desviada para CVV 188 e SAMU 192. Receita que recusa remédio controlado. Conversa clínica copiada para o prontuário. Aviso de 3 dias com cancelamento em 1 clique.</p></aside>
+
+  <p class="fontes">Fontes: produto/PRD_REDEPILL §4, §5, §6, §7 e §8.</p>
+</section>
+
+<section class="cap" data-num="5" data-titulo="O que construir primeiro" data-pergunta="Como a ordem de construção foi decidida e quais são as 15 prioridades?">
+  <div class="resumo"><ul>
+    <li>A fila de trabalho tem 40 tarefas em nove blocos. 35 são obrigatórias.</li>
+    <li>Cada tarefa recebeu duas classificações: uma de obrigatoriedade e uma nota de custo-benefício.</li>
+    <li>O topo da fila é de validação e de proteção jurídica. O sistema vem depois.</li>
+    <li>As duas primeiras prioridades têm nota 60: o retrato da audiência do Renato e o bloqueio de <span class="t" data-g="pixel">rastreadores de anúncio</span>.</li>
+    <li>Nenhuma linha de <span class="t" data-g="codigo">código</span> de produto é escrita durante o teste de 14 dias.</li>
+  </ul></div>
+
+  <h2>Dois métodos para ordenar a fila</h2>
+  <p class="lead">O <span class="t" data-g="backlog">backlog</span> tem 40 <span class="t" data-g="historia-usuario">histórias de usuário</span>, agrupadas em 9 <span class="t" data-g="epico">épicos</span>. Cada história recebeu duas classificações.</p>
+  <p>O objetivo é impedir que funções de vaidade, como inteligência artificial própria ou pulseira, passem na frente do que protege a existência do negócio.</p>
+  <h3>Primeira pergunta: é obrigatório?</h3>
+  <p>O método <span class="t" data-g="moscow">MoSCoW</span> separa as tarefas em quatro grupos.</p>
+  <table class="tabela zebra">
+    <thead><tr><th>Grupo</th><th>O que significa</th><th>Tarefas</th></tr></thead>
+    <tbody>
+      <tr><th>Must (obrigatório)</th><td>Exigido por lei, ética ou segurança clínica, ou necessário para o <span class="t" data-g="mvp">MVP</span>. Sem ele, não lança.</td><td class="num">35</td></tr>
+      <tr><th>Should (importante)</th><td>Ajuda muito a manter o paciente ou a operar. No primeiro dia, dá para contornar à mão.</td><td class="num">2</td></tr>
+      <tr><th>Could (desejável)</th><td>Entra se sobrar tempo, sem afetar o lançamento.</td><td class="num">0</td></tr>
+      <tr><th>Won't (não agora)</th><td>Vai para uma etapa futura, para proteger escopo, caixa e conformidade com as regras.</td><td class="num">3</td></tr>
+    </tbody>
+  </table>
+  <h3>Segunda pergunta: o que vem antes?</h3>
+  <p>A nota <span class="t" data-g="rice">RICE</span> multiplica alcance, impacto e confiança e divide pelo esforço. Nota maior vai primeiro.</p>
+  <table class="tabela zebra">
+    <thead><tr><th>Fator</th><th>Pergunta</th><th>Escala</th></tr></thead>
+    <tbody>
+      <tr><th>Alcance</th><td>Quantos pacientes, médicos ou partes da operação são afetados nos primeiros 90 a 180 dias?</td><td>De 1 a 10. Nota 10 é todo mundo.</td></tr>
+      <tr><th>Impacto</th><td>Quanto ajuda a destravar a regulação, a manter o paciente ou a fechar a conta?</td><td>De 0,25 a 3. Nota 3 é existencial.</td></tr>
+      <tr><th>Confiança</th><td>Quanta evidência existe hoje?</td><td>De 50% a 100%. Regra legal vale 100%.</td></tr>
+      <tr><th>Esforço</th><td>Quanto trabalho custa?</td><td>De 0,5 a 5. Meio ponto são dias. Cinco é mais de um mês.</td></tr>
+    </tbody>
+  </table>
+  <aside class="nota exemplo"><b>Exemplo com duas tarefas obrigatórias</b><p>Retrato da audiência do Instagram do Renato: alcance 10, impacto 3, confiança 100% e esforço 0,5. Nota: 10 × 3 × 1 ÷ 0,5 = 60.</p><p><span class="t" data-g="parecer-32">Parecer das 32 perguntas</span>: alcance 10, impacto 3, confiança 100% e esforço 2. Nota: 15.</p><p>As duas precisam acontecer. A nota só diz qual começa antes: a primeira custa minutos.</p></aside>
+
+  <h2>O mapa da jornada por versão</h2>
+  <p>O <span class="t" data-g="user-story-mapping">User Story Mapping</span> põe os sete passos da <span class="t" data-g="jornada">jornada</span> em linhas e as etapas do projeto em colunas. Cada coluna é um corte: o que precisa estar pronto para aquela etapa valer.</p>
+  <table class="tabela zebra compacta">
+    <thead><tr><th>Passo da jornada</th><th><span class="t" data-g="sprint-14d">Sprint de Evidência de 14 dias</span></th><th><span class="t" data-g="onda-0">Onda 0</span></th><th><span class="t" data-g="v1">V1</span></th></tr></thead>
+    <tbody>
+      <tr><th>1. Descoberta</th><td>Retrato da audiência do Renato, 15 a 20 entrevistas com pacientes e 10 com médicos.</td><td>Nome e identidade das duas marcas. Biblioteca de 20 a 30 roteiros.</td><td>Sites separados das marcas Ele e Ela.</td></tr>
+      <tr><th>2. Entrada legal</th><td>Nada.</td><td>Acordo de sócios, parecer, empresa com registro no <span class="t" data-g="crm-conselho">CRM</span>, <span class="t" data-g="diretor-tecnico">Diretor Técnico</span>, seguro e proteção de dados.</td><td>Idade mínima, aceites separados e zero rastreador.</td></tr>
+      <tr><th>3. Segurança clínica</th><td>Teste de aceitação de pedidos de exame em 3 a 5 planos e laboratórios.</td><td><span class="t" data-g="protocolo-clinico">Protocolos clínicos</span> assinados.</td><td><span class="t" data-g="perfil-clinico-unico">Perfil clínico único</span>, <span class="t" data-g="pre-triagem">pré-triagem</span> dos quatro <span class="t" data-g="pilar">pilares</span> e encaminhamento imediato de casos de crise ao <span class="t" data-g="cvv">CVV 188</span> ou ao SAMU 192.</td></tr>
+      <tr><th>4. Oferta e pagamento</th><td><span class="t" data-g="landing-page">Landing page</span> sem cobrança, com três modelos de preço.</td><td>Parecer tributário e orçamento aprovado.</td><td>Pagamento transparente, aviso de 3 dias, cancelamento em 1 clique e <span class="t" data-g="circuit-breaker">pausa automática de fila</span>.</td></tr>
+      <tr><th>5. Consulta e receita</th><td>Nada.</td><td>Contratação do <span class="t" data-g="prontuario-ngs2">prontuário</span>, do sistema de receitas e da biblioteca médica.</td><td>Vídeo, anotação da consulta no prontuário, termos de consentimento e <span class="t" data-g="receita-aberta">receita aberta</span>.</td></tr>
+      <tr><th>6. Cuidado de seis meses</th><td>Nada.</td><td>Números oficiais de WhatsApp.</td><td>Portal, <span class="t" data-g="diario-30s">diário de 30 segundos</span>, envio de exames, <span class="t" data-g="guia-pratico-de-farmacia">guia de farmácia</span> e <span class="t" data-g="whatsapp-dual-lane">WhatsApp de duas filas</span>.</td></tr>
+      <tr><th>7. Retaguarda</th><td>Nada.</td><td>Recrutar e treinar 2 a 4 médicos.</td><td>Extrato de pagamento dos médicos por atendimento, <span class="t" data-g="painel-auditoria-dt">painel de auditoria</span> e <span class="t" data-g="dossie-180d">dossiê</span> do mês 5.</td></tr>
+    </tbody>
+  </table>
+  <p>O mapa tem mais três colunas: <span class="t" data-g="fase-1b">Fase 1B</span>, <span class="t" data-g="fase-2">Fase 2</span> e <span class="t" data-g="fase-3">Fase 3</span>. As três histórias dessas colunas estão no grupo "não agora".</p>
+
+  <h2>Os nove blocos de trabalho</h2>
+  <table class="tabela zebra">
+    <thead><tr><th>Épico</th><th>Objetivo</th><th>Histórias</th></tr></thead>
+    <tbody>
+      <tr><th>1. Sprint de 14 dias</th><td>Trocar suposição por dado em 14 dias, sem código pesado e sem esperar registro.</td><td class="num">5</td></tr>
+      <tr><th>2. Onda 0</th><td>Zerar os riscos existenciais antes do primeiro real em sistema ou anúncio.</td><td class="num">13</td></tr>
+      <tr><th>3. V1: marcas e entrada</th><td>Duas marcas sobre a mesma base, identidade e zero rastreador.</td><td class="num">3</td></tr>
+      <tr><th>4. V1: segurança clínica</th><td>Perfil clínico único, pré-triagem e bloqueio de riscos.</td><td class="num">2</td></tr>
+      <tr><th>5. V1: pagamento</th><td>Pagamento transparente e controle de capacidade.</td><td class="num">3</td></tr>
+      <tr><th>6. V1: consulta</th><td>Vídeo, prontuário, termos de consentimento e receita aberta.</td><td class="num">2</td></tr>
+      <tr><th>7. V1: acompanhamento</th><td>Portal, diário, WhatsApp e dossiê.</td><td class="num">7</td></tr>
+      <tr><th>8. V1: governança médica</th><td>Pagamento dos médicos por atendimento realizado, auditoria e registro de reações adversas.</td><td class="num">2</td></tr>
+      <tr><th>9. Etapas futuras</th><td><span class="t" data-g="tarjado">Remédios controlados</span>, novos profissionais e aparelhos.</td><td class="num">3</td></tr>
+      <tr class="total"><th>Total</th><td>35 obrigatórias, 2 importantes e 3 fora da V1.</td><td class="num">40</td></tr>
+    </tbody>
+  </table>
+  <aside class="nota"><b>Duas histórias acrescentadas na arbitragem entre as áreas</b><p>Um aviso para vendas quando alguém aprovado abandona o pagamento, sem nenhum dado clínico. E o plano dos primeiros 15 dias, entregue na primeira consulta.</p></aside>
+
+  <h2>As 15 prioridades</h2>
+  <p>Todas são obrigatórias. Cinco pertencem ao Sprint, seis à Onda 0 e quatro à V1. Na coluna Etapa, V1 indica que a tarefa faz parte do sistema da primeira versão. Esse sistema é construído durante a Onda 0 e precisa estar testado antes do primeiro paciente pagante. A nota não antecipa a construção: ela só começa depois de cumprida a primeira <span class="t" data-g="hard-gate">trava obrigatória</span> e de o parecer responder de forma positiva sobre o modelo de assinatura.</p>
+  <table class="tabela zebra compacta">
+    <thead><tr><th>Nº</th><th>Prioridade</th><th>Etapa</th><th>Nota</th><th>Por que está no topo</th></tr></thead>
+    <tbody>
+      <tr><td class="num">1</td><th>Retrato da audiência do Instagram do Renato</th><td>Sprint</td><td class="num">60,0</td><td>Dois minutos de esforço definem como a marca Ela chega ao público.</td></tr>
+      <tr><td class="num">2</td><th>Bloqueio de rastreadores a partir da primeira tela da avaliação</th><td>V1</td><td class="num">60,0</td><td>Esforço baixo que elimina um risco bilionário de privacidade.</td></tr>
+      <tr><td class="num">3</td><th>Orçamento e capital aprovados</th><td>Onda 0</td><td class="num">57,0</td><td>Evita quebra de caixa e desalinhamento entre sócios no mês 3.</td></tr>
+      <tr><td class="num">4</td><th>Parecer tributário da contabilidade Capitol</th><td>Onda 0</td><td class="num">38,0</td><td>Define quanto sobra de cada mensalidade depois dos impostos.</td></tr>
+      <tr><td class="num">5</td><th>Acordo de sócios 50/50, com veto do Diretor Técnico</th><td>Onda 0</td><td class="num">30,0</td><td>Trava societária antes de gastar qualquer capital.</td></tr>
+      <tr><td class="num">6</td><th>Identidade, idade mínima e aceites separados</th><td>V1</td><td class="num">30,0</td><td>Primeira proteção na porta de entrada.</td></tr>
+      <tr><td class="num">7</td><th>Teste real de aceitação de exames em 3 a 5 planos e laboratórios</th><td>Sprint</td><td class="num">28,8</td><td>Desarma o maior atrito oculto de cancelamento no mês 1 da <span class="t" data-g="perimenopausa">perimenopausa</span>.</td></tr>
+      <tr><td class="num">8</td><th>15 a 20 entrevistas com pacientes</th><td>Sprint</td><td class="num">27,0</td><td>Troca achismo pela voz do cliente antes de programar.</td></tr>
+      <tr><td class="num">9</td><th>10 entrevistas e cotações com médicos</th><td>Sprint</td><td class="num">27,0</td><td>Valida o custo médico real, do clínico geral ao especialista em menopausa.</td></tr>
+      <tr><td class="num">10</td><th>Biblioteca de 20 a 30 roteiros e prazo de revisão</th><td>Onda 0</td><td class="num">25,7</td><td>Protege o Diretor Técnico e destrava a produção de conteúdo do Renato.</td></tr>
+      <tr><td class="num">11</td><th>Landing page com três modelos de preço</th><td>Sprint</td><td class="num">25,5</td><td>Resolve o dilema de preço sem cobrar ninguém.</td></tr>
+      <tr><td class="num">12</td><th>Protocolos clínicos assinados</th><td>Onda 0</td><td class="num">20,0</td><td>Base obrigatória de segurança clínica.</td></tr>
+      <tr><td class="num">13</td><th><span class="t" data-g="dpo">Encarregado de dados</span>, relatório de impacto e contratos de dados no exterior</th><td>Onda 0</td><td class="num">19,0</td><td>Proteção de dados completa, além do bloqueio de rastreadores.</td></tr>
+      <tr><td class="num">14</td><th>Perfil clínico único entre pilares</th><td>V1</td><td class="num">19,0</td><td>Previne mistura perigosa de remédios e detecta uso de anabolizantes.</td></tr>
+      <tr><td class="num">15</td><th>Pagamento transparente, aviso de 3 dias, extrato de pagamento dos médicos por atendimento e auditoria</th><td>V1</td><td class="num">19,0</td><td>Núcleo de transparência, de conta que fecha e de governança médica.</td></tr>
+    </tbody>
+  </table>
+  <aside class="nota pendente"><b>Lista a atualizar</b><p>As duas histórias acrescentadas têm notas 34,2 e 28,5 e não aparecem na lista da fonte. Pela nota, entrariam entre as dez primeiras.</p></aside>
+
+  <p class="fontes">Fontes: produto/BACKLOG_PRIORIZADO §1, §2, §3 e §4.</p>
+</section>
+
+<section class="cap" data-num="6" data-titulo="Quando" data-pergunta="Em que ordem as entregas acontecem e o que trava cada etapa?">
+  <div class="resumo"><ul>
+    <li>O plano tem seis etapas. Cada uma só começa quando a anterior cumpre condições objetivas.</li>
+    <li>A proposta é descartar o lançamento em dezembro de 2026: faltam empresa aberta, médico responsável, parecer jurídico e registro no conselho de medicina.</li>
+    <li>O que dá para fazer já é o teste de 14 dias, sem <span class="t" data-g="codigo">código</span> e sem cobrança.</li>
+    <li>A fundação leva de 8 a 10 semanas. O primeiro paciente pagante fica para fevereiro ou março de 2027 pelo <span class="t" data-g="roadmap">roadmap</span>. O resumo executivo propõe fevereiro no cenário otimista e março ou abril no cenário base. Os sócios ainda vão aprovar um calendário único.</li>
+    <li>Existe um plano B de cronograma com empresa parceira. Ele só vale se o parecer aprovar.</li>
+  </ul></div>
+
+  <h2>O caminho em seis etapas</h2>
+  <p class="lead">O <span class="t" data-g="roadmap">roadmap</span> tem seis etapas: <span class="t" data-g="sprint-14d">Sprint de Evidência de 14 dias</span>, <span class="t" data-g="onda-0">Onda 0</span>, <span class="t" data-g="v1">V1</span>, <span class="t" data-g="fase-1b">Fase 1B</span>, <span class="t" data-g="fase-2">Fase 2</span> e <span class="t" data-g="fase-3">Fase 3</span>.</p>
+  <div class="ondas">
+    <div class="onda"><span class="quando">Dezembro de 2026</span><b>Sprint de 14 dias</b><p>Valida demanda, preço e custo médico. Sem código, sem registro e sem cobrança.</p></div>
+    <div class="onda"><span class="quando">Dezembro de 2026 a fevereiro de 2027</span><b>Onda 0</b><p>Fundação legal, clínica e operacional, em 8 a 10 semanas.</p></div>
+    <div class="onda"><span class="quando">Estreia entre fevereiro e abril de 2027, até agosto</span><b>V1</b><p>Quatro cuidados, sem <span class="t" data-g="tarjado">remédio controlado</span>. Piloto de 50 a 150 novos pacientes por mês. Data de estreia a aprovar.</p></div>
+  </div>
+  <div class="ondas">
+    <div class="onda"><span class="quando">Junho a agosto ou 3º trimestre de 2027</span><b>Fase 1B</b><p>Remédios controlados e inteligência artificial de apoio ao médico. Data a aprovar.</p></div>
+    <div class="onda"><span class="quando">Fim de 2027 ao início de 2028</span><b>Fase 2</b><p>Novos profissionais, emagrecimento, aparelhos conectados e academias.</p></div>
+    <div class="onda"><span class="quando">2028 em diante</span><b>Fase 3</b><p>Aparelho próprio e novos mercados.</p></div>
+  </div>
+  <p>As datas da V1 e da Fase 1B têm duas versões nas fontes. A nota no fim deste capítulo mostra as duas.</p>
+  <aside class="nota alerta"><b>Por que não em dezembro de 2026</b><p>Ainda não existem empresa aberta, <span class="t" data-g="diretor-tecnico">Diretor Técnico</span>, <span class="t" data-g="parecer-32">parecer das 32 perguntas</span>, registro no <span class="t" data-g="crm-conselho">CRM</span> nem documentos de proteção de dados. Cartórios, Junta Comercial e CRM entram em recesso entre dezembro e janeiro.</p></aside>
+
+  <h2>As cinco travas entre as etapas</h2>
+  <p>Cada passagem tem uma <span class="t" data-g="hard-gate">hard gate</span>. Todas as condições precisam estar cumpridas.</p>
+  <table class="tabela zebra">
+    <thead><tr><th>Passagem</th><th>O que precisa estar cumprido</th></tr></thead>
+    <tbody>
+      <tr><th>1. Do Sprint para a Onda 0</th><td>Preço e ordem das marcas escolhidos com base nos testes. Acordo de sócios 50/50 assinado, com veto do Diretor Técnico. Orçamento e <span class="t" data-g="runway">runway</span> aprovados: de R$ 160 mil a R$ 220 mil para a Onda 0 e os seis primeiros meses (de R$ 260 mil a R$ 300 mil no <span class="t" data-g="teste-de-estresse">cenário de estresse</span>). Parecer contratado.</td></tr>
+      <tr><th>2. Da Onda 0 para a V1</th><td>Parecer concluído sem impedimento grave. Registro no CRM aprovado, ou ponte com empresa parceira aprovada no parecer. Seis <span class="t" data-g="protocolo-clinico">protocolos clínicos</span> assinados, seguro ativo e proteção de dados em ordem. Auditoria que comprove zero <span class="t" data-g="pixel">rastreador de anúncio</span> a partir da primeira tela da avaliação, a de identidade e aceites. Sete testes finais do sistema aprovados. De 2 a 4 médicos treinados.</td></tr>
+      <tr><th>3. Da V1 para a Fase 1B</th><td>300 assinantes ativos ou mais, com prazos de resposta cumpridos. <span class="t" data-g="retencao">Retenção</span> de 60% ou mais no mês 3 (70% ou mais na perimenopausa). <span class="t" data-g="margem">Margem de contribuição</span> de R$ 30 ou mais por assinante por mês. Zero falha clínica grave e contestação de cobrança abaixo de 1,5%. <span class="t" data-g="sncr">SNCR</span> <span class="t" data-g="homologacao">homologado</span>. Comissão de inteligência artificial e auditoria de segurança prontas.</td></tr>
+      <tr><th>4. Da Fase 1B para a Fase 2</th><td><span class="t" data-g="break-even">Ponto de equilíbrio</span> atingido. <span class="t" data-g="payback">Payback</span> de até 3 meses em pelo menos 2 canais. Pareceres concluídos para nutrição, treino, emagrecimento, clube de desconto e academias.</td></tr>
+      <tr><th>5. Da Fase 2 para a Fase 3</th><td>A retenção no mês 6 dos assinantes que conectaram relógio ou aplicativo de saúde fica pelo menos 10 pontos percentuais acima da dos que não conectaram. Base acima de 2.500 a 3.000 assinantes ativos.</td></tr>
+    </tbody>
+  </table>
+  <div class="kpis">
+    <div class="kpi"><b>340 a 466</b><span>assinantes para o ponto de equilíbrio, na operação enxuta</span><small>Estimativa. Custo fixo previsto de R$ 16 mil por mês.</small></div>
+    <div class="kpi"><b>614 a 845</b><span>assinantes, com porta-voz clínica para a marca Ela</span><small>Estimativa. Custo fixo previsto de R$ 29 mil por mês.</small></div>
+  </div>
+  <aside class="nota decisao"><b>Duas listas para a Fase 1B</b><p>A passagem 3 segue o roadmap. O resumo executivo usa outra lista de condições para a Fase 1B: parecer, SNCR homologado, 75% de permanência em 30 dias e lista de espera. Os sócios ainda vão aprovar uma lista única.</p></aside>
+
+  <h2>Agora: o teste de 14 dias</h2>
+  <p>São 14 dias corridos de validação, sem sistema de receitas, sem esperar registro e sem cobrança. As cinco entregas são obrigatórias. <span class="ref">DEC-014</span></p>
+  <ul class="check">
+    <li>Retrato completo da audiência do Instagram do Renato. Dele sai a decisão sobre o <span class="t" data-g="co-rosto-feminino">Co-Rosto Feminino</span>.</li>
+    <li>Resumo de 15 a 20 entrevistas com possíveis pacientes: metade homens (marca Ele) e metade mulheres de 35 a 55 anos (marca Ela).</li>
+    <li>Resumo de 10 entrevistas e cotações com médicos: 5 generalistas e 5 com prática em menopausa.</li>
+    <li>Resultado da <span class="t" data-g="landing-page">landing page</span> sem cobrança, que compara três modelos de preço.</li>
+    <li>Teste prático de <span class="t" data-g="glosa">glosa</span>: pedidos de exame levados a 3 a 5 planos e laboratórios, mais tabela de preço popular.</li>
+  </ul>
+
+  <h2>Onda 0: quatro trilhas ao mesmo tempo</h2>
+  <div class="cards c2">
+    <article class="card"><span class="etiqueta">Trilha 1</span><h4>Jurídica e societária</h4><ul>
+      <li>Parecer jurídico, começando por plano de saúde, <span class="t" data-g="regra-180-dias">regra dos 180 dias</span> e <span class="t" data-g="perimenopausa">perimenopausa</span>.</li>
+      <li><span class="t" data-g="cnpj-neutro">CNPJ neutro</span>, parecer tributário e seguro.</li>
+      <li><span class="t" data-g="dpo">Encarregado de dados</span> e <span class="t" data-g="ripd">relatório de impacto à proteção de dados</span>.</li>
+    </ul></article>
+    <article class="card"><span class="etiqueta">Trilha 2</span><h4>Clínica e regulatória</h4><ul>
+      <li>Contratar o Diretor Técnico, com suplente e aviso prévio.</li>
+      <li>Obter o registro da empresa no CRM.</li>
+      <li>Assinar os seis protocolos.</li>
+      <li>Recrutar e treinar de 2 a 4 médicos, pagos por atendimento.</li>
+    </ul></article>
+    <article class="card"><span class="etiqueta">Trilha 3</span><h4>Produto e tecnologia</h4><ul>
+      <li>Contratar <span class="t" data-g="prontuario-ngs2">prontuário</span>, sistema de receitas e biblioteca médica.</li>
+      <li>Abrir os números oficiais de WhatsApp.</li>
+      <li>Construir o sistema próprio: questionário de saúde, pagamento, portal do paciente e atendimento por WhatsApp.</li>
+    </ul></article>
+    <article class="card"><span class="etiqueta">Trilha 4</span><h4>Marca e conteúdo</h4><ul>
+      <li>Nome e identidade visual das duas marcas, a cargo da Malu.</li>
+      <li>Biblioteca de 20 a 30 roteiros aprovados.</li>
+      <li>Preparar o Co-Rosto Feminino, se o Sprint indicar.</li>
+    </ul></article>
+  </div>
+  <aside class="nota regra"><b>Ordem que não se inverte</b><p>A construção do sistema próprio só começa depois que o parecer responder de forma positiva sobre o modelo de assinatura. A lista de conferência do capítulo 4 é mais dura: pede o parecer completo e os protocolos assinados antes de construir. Os sócios precisam escolher qual regra vale.</p></aside>
+
+  <h2>Da estreia às etapas seguintes</h2>
+  <table class="tabela zebra">
+    <thead><tr><th>Etapa</th><th>Entregas principais</th></tr></thead>
+    <tbody>
+      <tr><th>V1</th><td>Quatro <span class="t" data-g="pilar">pilares</span>. Marcas juntas ou com 30 a 45 dias de intervalo, pelo roadmap. O resumo executivo propõe uma por vez, com 45 dias. Decisão pendente. Auditoria de 100% dos 50 primeiros casos. Conteúdo gratuito e comunidade primeiro. Anúncio pago liberado aos poucos, com teto de <span class="t" data-g="cac">CAC</span> de R$ 74 no cenário conservador e R$ 108 no cenário base, e pausa acima de R$ 120.</td></tr>
+      <tr><th>Fase 1B</th><td><span class="t" data-g="trt">TRT</span> só com falta do hormônio comprovada em 2 exames. Para homens com sintomas e testosterona entre 300 e 500, uma trilha que investiga causas reversíveis, como sono, <span class="t" data-g="apneia">apneia</span>, tireoide e estresse. Sono e saúde mental com controlados, sem tarja preta. <span class="t" data-g="copiloto-ia">Copiloto de IA</span> de bastidor, que o paciente pode recusar.</td></tr>
+      <tr><th>Fase 2</th><td>Emagrecimento com <span class="t" data-g="glp-1">GLP-1</span> registrado. Planos com nutricionista e educador físico. Clube de desconto em farmácia, sem comissão. Conexão com aplicativos de saúde, como Apple Health e Google Health Connect. Venda <span class="t" data-g="b2b2c">B2B2C</span> para academias, depois do piloto com a Cellfit.</td></tr>
+      <tr><th>Fase 3</th><td>Entregas condicionadas, ainda em avaliação: pulseira ou anel próprio, que mede só batimentos e temperatura, ou parceria com aparelhos de terceiros. Novos cuidados femininos e, mais adiante, avaliação de serviços financeiros regulados.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>O plano B de cronograma</h2>
+  <p>O plano B usa uma empresa médica já regulada, como a Rapidoc, enquanto o registro próprio não sai. Depende da pergunta 11 do parecer.</p>
+  <table class="tabela zebra">
+    <thead><tr><th>Critério</th><th>Caminho A: empresa própria</th><th>Caminho B: ponte com empresa parceira</th></tr></thead>
+    <tbody>
+      <tr><th>Primeiro paciente pagante</th><td>Fevereiro ou março de 2027, pelo roadmap. Março ou abril no cenário base do resumo executivo.</td><td>Janeiro ou fevereiro de 2027. Ganho possível de 3 a 5 semanas.</td></tr>
+      <tr><th>Controle clínico</th><td>100% próprio, com médicos escolhidos e protocolos próprios.</td><td>Limitado. Serve para pronto atendimento ou clínico geral. Não serve para perimenopausa.</td></tr>
+      <tr><th>Dados e prontuário</th><td>100% próprios desde o primeiro dia.</td><td>Exige contrato que garanta levar o prontuário embora, sem amarras.</td></tr>
+      <tr><th>Recomendação</th><td>Padrão oficial. Abrir o CNPJ neutro logo depois da primeira trava.</td><td>Só como reserva, se o parecer aprovar e o registro próprio atrasar mais de 60 dias.</td></tr>
+    </tbody>
+  </table>
+  <aside class="nota decisao"><b>Decisão dos sócios</b><p>O calendário tem duas versões nas fontes. O roadmap põe a estreia em fevereiro ou março de 2027 e a Fase 1B por volta do 3º trimestre. O resumo executivo propõe aprovar dois cenários: otimista em fevereiro de 2027 e base entre março e abril de 2027, com piloto manual nos 50 primeiros pacientes. Nele, a data-alvo da Fase 1B é de junho a agosto de 2027. Os sócios ainda vão aprovar um calendário único.</p></aside>
+
+  <p class="fontes">Fontes: produto/ROADMAP §1, §2 e §3 · 06_MODELO_NEGOCIO §2.1B · 00_RESUMO_EXECUTIVO §2.</p>
+</section>
+
+<section class="cap" data-num="7" data-titulo="As regras do jogo" data-pergunta="O que o produto promete a marketing e vendas, e como medimos se está dando certo?">
+  <div class="resumo"><ul>
+    <li>Marketing e vendas só comunicam o que existe na primeira versão. Nove proibições geram veto automático.</li>
+    <li>No teste de 14 dias não se cobra. Na fundação não se vende.</li>
+    <li>O preço final ainda não está decidido. Três modelos vão a teste.</li>
+    <li>O resultado é medido por assinantes ativos e acompanhados depois de três meses. Número de receitas nunca é meta.</li>
+  </ul></div>
+
+  <h2>O que pode em cada etapa</h2>
+  <p class="lead">O contrato entre produto e <span class="t" data-g="gtm">GTM</span> é a referência obrigatória para marketing e vendas. Exceção exige revisão do <span class="t" data-g="po">PO</span>, aprovação escrita do <span class="t" data-g="diretor-tecnico">Diretor Técnico</span> e respaldo do <span class="t" data-g="parecer-32">parecer das 32 perguntas</span>.</p>
+  <table class="tabela zebra">
+    <thead><tr><th>Etapa</th><th>Pode</th><th>Não pode</th><th>O que destrava</th></tr></thead>
+    <tbody>
+      <tr><th><span class="t" data-g="sprint-14d">Sprint de Evidência de 14 dias</span></th><td>Ver a audiência do Renato, entrevistar pacientes e médicos, publicar <span class="t" data-g="landing-page">landing page</span> sem cobrança e testar a aceitação de exames.</td><td>Cobrar, emitir receita, agendar consulta, anunciar em escala e divulgar preço de teste como oferta.</td><td>Aprovação imediata dos sócios.</td></tr>
+      <tr><th><span class="t" data-g="onda-0">Onda 0</span></th><td>Criar as identidades das marcas, publicar conteúdo educativo revisado e conversar sem compromisso com a Cellfit, de academias.</td><td>Atender paciente pagante, vender assinatura, prometer estreia em dezembro de 2026 e usar discurso de "bomba".</td><td>Para começar: acordo de sócios assinado, orçamento aprovado e parecer contratado. Para liberar a V1: parecer concluído e empresa registrada no <span class="t" data-g="crm-conselho">CRM</span>, ou ponte com empresa parceira aprovada no parecer.</td></tr>
+      <tr><th><span class="t" data-g="v1">V1</span></th><td>Buscar pacientes para os quatro <span class="t" data-g="pilar">pilares</span>, dentro dos prazos e limites. Anúncio pago liberado aos poucos, só depois de provar <span class="t" data-g="payback">payback</span> de até 3 meses.</td><td>Vender testosterona, <span class="t" data-g="tarjado">remédio controlado</span>, emagrecimento, nutrição, treino, aparelho ou inteligência artificial própria.</td><td>Tudo da Onda 0, mais protocolos e roteiros aprovados.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Os nove vetos automáticos</h2>
+  <p>A <span class="t" data-g="lista-vermelha">Lista Vermelha</span> vale para toda peça, mensagem e proposta comercial.</p>
+  <table class="tabela zebra compacta">
+    <thead><tr><th>Veto</th><th>Não pode</th><th>Obrigatório</th></tr></thead>
+    <tbody>
+      <tr><th>1. <span class="t" data-g="cfm-2333">Estética hormonal</span></th><td>"Bomba", "ganho de massa", "equilíbrio hormonal" e reposição com exame normal.</td><td>Dizer "avaliação médica de sintomas persistentes".</td></tr>
+      <tr><th>2. Nome de remédio</th><td>Citar remédio de receita em anúncio, página pública ou vídeo.</td><td>Falar do sintoma e da avaliação médica.</td></tr>
+      <tr><th>3. Promessa de receita</th><td>"Garanta sua receita", "receita em 5 minutos" e "se não prescrever, devolvemos".</td><td>Avisar que a receita depende só do médico.</td></tr>
+      <tr><th>4. Cara de plano de saúde</th><td>"Plano de saúde", "substitui seu convênio", "cobertura total" e "consultas ilimitadas".</td><td>Apresentar como acompanhamento médico digital, de escopo delimitado.</td></tr>
+      <tr><th>5. Publicidade médica vedada</th><td>"Primeira consulta grátis", sorteio, "antes e depois" e promessa de cura ou de prazo.</td><td>Seguir a norma de publicidade do <span class="t" data-g="cfm">CFM</span>.</td></tr>
+      <tr><th>6. Máquina fingindo ser gente</th><td>Vídeo 100% artificial e robô que se passa por gente.</td><td>Só pessoas reais nas peças.</td></tr>
+      <tr><th>7. Rastreador em dado de saúde</th><td><span class="t" data-g="pixel">Pixel</span> a partir da primeira tela da avaliação, a de identidade e aceites.</td><td>Só em páginas institucionais abertas.</td></tr>
+      <tr><th>8. Comissão por paciente</th><td>Comissão de farmácia, indicação paga e comissão por aluno de academia.</td><td>Cellfit só com <span class="t" data-g="patrocinio-fixo">patrocínio fixo</span>, sem dado clínico.</td></tr>
+      <tr><th>9. Identificação escondida</th><td>Página, site ou perfil sem os dados médicos obrigatórios.</td><td>Razão social, registro no CRM e nome do Diretor Técnico.</td></tr>
+    </tbody>
+  </table>
+  <aside class="nota regra"><b>Como o conteúdo é aprovado</b><p>Na Onda 0, o responsável pelo produto e o Diretor Técnico entregam de 20 a 30 roteiros aprovados de antemão. Peça nova é revisada em 24 a 48 horas úteis. O veto do Diretor Técnico é irrevogável.</p><p>Se menos de 25% da audiência do Renato for de mulheres com 35 anos ou mais, marketing monta um <span class="t" data-g="co-rosto-feminino">Co-Rosto Feminino</span> desde a Onda 0.</p></aside>
+
+  <h2>Preço em teste, reembolso e cancelamento</h2>
+  <div class="cards c3">
+    <article class="card destaque"><span class="etiqueta">Modelo A · recomendado</span><h4>Dois ou três planos</h4><p>Essencial a cerca de R$ 99,90 por mês, com um pilar simples. Completo a cerca de R$ 149,90, com <span class="t" data-g="perimenopausa">perimenopausa</span> ou vários pilares.</p><p>Mantém a <span class="t" data-g="ancoragem">ancoragem</span> contra a consulta particular de R$ 800. Se todos ficarem no Essencial, entram só R$ 78,92 líquidos por assinante, antes de pagar médico, atendimento e sistema. A sobra por assinante fica em R$ 34,92.</p></article>
+    <article class="card"><span class="etiqueta">Modelo B</span><h4>Entrada e mensalidade leve</h4><p>Avaliação inicial de R$ 79 a R$ 99 e acompanhamento de R$ 49 a R$ 59 por mês.</p><p>Desestimula quem assina só pela primeira consulta. Falta provar que cobre o custo fixo.</p></article>
+    <article class="card"><span class="etiqueta">Modelo C</span><h4>Ciclo de 90 dias</h4><p>De R$ 249 a R$ 299 por trimestre, em 3 vezes sem juros.</p><p>Acompanha o ritmo clínico. Exige explicar bem o valor do ciclo.</p></article>
+  </div>
+  <aside class="nota pendente"><b>Ainda não validado</b><p>É proibido fechar o preço final antes do Sprint. O <span class="t" data-g="ticket-medio">ticket médio</span> de referência é de R$ 129,90. Depois de impostos, taxas de cartão e estornos, entram R$ 102,62 líquidos, antes de pagar médico, atendimento e sistema. O plano completo sobe para R$ 169,90 a R$ 179,90 se o médico especialista cobrar mais de R$ 130 por atendimento ou se a empresa tiver de pagar a consulta presencial.</p></aside>
+  <div class="pode-nao">
+    <div class="pode"><h4>Reembolso de 100%</h4><ul>
+      <li>Quem é barrado na <span class="t" data-g="pre-triagem">pré-triagem</span> e já tinha pago. Normalmente essa pessoa nem chega a pagar, porque o questionário vem antes do pagamento.</li>
+      <li>Quem desiste em até 7 dias corridos, antes da consulta. É direito previsto no <span class="t" data-g="cdc">CDC</span>.</li>
+    </ul></div>
+    <div class="nao"><h4>Sem reembolso</h4><ul>
+      <li>Depois da consulta realizada.</li>
+      <li>Quando o médico decide não receitar. O reembolso nunca depende de haver ou não receita.</li>
+    </ul></div>
+  </div>
+  <p>O aviso chega 3 dias antes de cada cobrança. O plano mensal é cancelado em 1 clique. Planos longos têm devolução proporcional, sem multa abusiva.</p>
+
+  <h2>Prazos e limites de capacidade</h2>
+  <p>Marketing e vendas não prometem prazo menor que o <span class="t" data-g="sla">SLA</span> abaixo.</p>
+  <table class="tabela zebra">
+    <thead><tr><th>Item</th><th>Compromisso</th><th>Limite</th></tr></thead>
+    <tbody>
+      <tr><th>Primeira consulta por vídeo</th><td>Agendada em 48 a 72 horas úteis.</td><td>Proibido prometer "médico em 5 minutos".</td></tr>
+      <tr><th>WhatsApp administrativo</th><td>Até 2 horas úteis. Segunda a sexta, das 8h às 19h. Sábado, das 9h às 13h.</td><td>Proibido dar orientação clínica.</td></tr>
+      <tr><th><span class="t" data-g="whatsapp-dual-lane">WhatsApp clínico</span></th><td>Até 8 horas úteis. Segunda a sexta, das 9h às 18h.</td><td>Acima de 24 horas úteis: médicos de reserva ou pausa na entrada.</td></tr>
+      <tr><th>Capacidade do piloto</th><td>De 50 a 150 novos pacientes por mês, com 2 a 4 médicos.</td><td><span class="t" data-g="circuit-breaker">Circuit breaker</span>: se a espera pela primeira consulta passa de 72 horas úteis, o sistema pausa novos pagamentos e abre lista de espera. Marketing pausa os anúncios.</td></tr>
+      <tr><th>Consulta presencial</th><td>Aviso na entrada e <span class="t" data-g="dossie-180d">dossiê</span> no mês 5.</td><td>A <span class="t" data-g="regra-180-dias">regra dos 180 dias</span> depende do parecer. Se a empresa tiver de pagar, o preço mínimo vai a R$ 149,90, ou o paciente passa a pagar parte da consulta presencial, de forma explícita.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Como medimos o resultado</h2>
+  <p class="destaque">A <span class="t" data-g="north-star">North Star</span> é o número de assinantes ativos há 90 dias ou mais, com pelo menos um registro clínico nos últimos 45 dias.</p>
+  <p>A conta usa a <span class="t" data-g="cohort">coorte</span> de quem paga mês a mês. Cada <span class="t" data-g="kpi">KPI</span> tem meta e sinal vermelho. Os três últimos são <span class="t" data-g="guardrail">guardrails</span>.</p>
+  <table class="tabela zebra compacta">
+    <thead><tr><th>Indicador</th><th>Meta da V1</th><th>Sinal vermelho e ação</th></tr></thead>
+    <tbody>
+      <tr><th><span class="t" data-g="retencao">Retenção</span> no mês 3</th><td>60% ou mais. Na perimenopausa, 70%.</td><td>Abaixo de 45%: pausar anúncios pagos.</td></tr>
+      <tr><th><span class="t" data-g="vida-media">Vida média</span> do assinante</th><td>De 6 a 8 meses.</td><td>Abaixo de 4 meses: a conta não fecha.</td></tr>
+      <tr><th>Aprovados na pré-triagem</th><td>De 55% a 75%.</td><td>Abaixo de 40%: a comunicação atrai o público errado.</td></tr>
+      <tr><th>Exame feito e primeira <span class="t" data-g="conduta">conduta</span> do médico em 30 dias (perimenopausa e queda capilar feminina)</th><td>75% ou mais.</td><td>Abaixo de 60%: ativar desconto em laboratório.</td></tr>
+      <tr><th>Uso do <span class="t" data-g="diario-30s">diário de sintomas</span> (2 registros ou mais no mês)</th><td>50% ou mais. Na marca Ela, 65%.</td><td>Abaixo de 30%: simplificar o acesso.</td></tr>
+      <tr><th><span class="t" data-g="margem">Margem de contribuição</span></th><td>De R$ 38,38 a R$ 47,22 por assinante.</td><td>Abaixo de R$ 25: rever planos ou pagamento médico.</td></tr>
+      <tr><th><span class="t" data-g="cac">CAC</span> e payback</th><td>Teto de R$ 74 no cenário conservador e de R$ 108 no cenário base. Payback de até 3 meses.</td><td>Payback acima de 3,5 meses: congelar anúncios pagos. Campanha com CAC acima de R$ 120: pausar.</td></tr>
+      <tr><th>Conformidade clínica</th><td>Zero violação grave de protocolo.</td><td>Uma violação grave: congelar o pilar.</td></tr>
+      <tr><th>Taxa de receita por médico</th><td>Sem meta. Esperado: 65% a 85%.</td><td>Acima de 95% de forma persistente: auditoria.</td></tr>
+      <tr><th><span class="t" data-g="chargeback">Chargeback</span></th><td>Abaixo de 1,5%.</td><td>Acima de 2,5%: pausar novos pagamentos e anúncios e auditar o aviso de cobrança.</td></tr>
+    </tbody>
+  </table>
+  <aside class="nota pendente"><b>Metas ainda não validadas</b><p>Todas as metas são hipóteses. O teto oficial do CAC é de R$ 74 no cenário conservador e de R$ 108 no cenário base. Os documentos de produto ainda trazem como meta a faixa antiga, de R$ 65 a R$ 120. Com R$ 108, o payback real do plano completo chega a cerca de 3,7 meses.</p></aside>
+
+  <p class="fontes">Fontes: produto/CONTRATO_PRODUTO_GTM §1 a §7 · 01_PRODUTO_PO §3 · 06_MODELO_NEGOCIO §2.1 e §2.1B.</p>
+</section>
+
+<section class="cap" data-num="8" data-titulo="Riscos e pontos cegos" data-pergunta="O que pode dar errado, como percebemos cedo e o que ainda não estamos vendo?">
+  <div class="resumo"><ul>
+    <li>São 18 riscos mapeados. Nove são críticos e precisam de proteção comprovada antes do primeiro paciente pagante.</li>
+    <li>Cada risco tem um sinal de alerta, que avisa cedo, e uma resposta já combinada.</li>
+    <li>Cinco roteiros de crise dizem o que fazer nas primeiras horas.</li>
+    <li>Catorze pontos cegos seguem sem solução e oito pedem ação imediata. O único com prazo "hoje": o veto regulatório está com um sócio que não é especialista em saúde. Entre os demais de prazo imediato estão a audiência do Renato para a marca Ela e a espera pelos exames, que entram no <span class="t" data-g="sprint-14d">teste de 14 dias</span>.</li>
+  </ul></div>
+
+  <h2>O mapa de calor dos 18 riscos</h2>
+  <p class="lead">O <span class="t" data-g="mapa-calor">mapa de calor</span> cruza a chance de cada risco com o estrago que ele causaria. Os números identificam os riscos nas tabelas. <span class="ref">RSK-001 a RSK-018</span></p>
+  <table class="tabela">
+    <thead><tr><th>Impacto</th><th>Chance baixa</th><th>Chance média</th><th>Chance alta</th></tr></thead>
+    <tbody>
+      <tr><th>Existencial: interdição, cassação ou fim do negócio</th><td>Alto</td><td><span class="pill veto">Crítico</span> 2, 13 e 16</td><td><span class="pill veto">Crítico</span> 1, 3 e 17</td></tr>
+      <tr><th>Crítico: multa severa, quebra de caixa ou processo grave</th><td>Médio</td><td><span class="pill pend">Alto</span> 4</td><td><span class="pill veto">Crítico</span> 5, 6 e 7. <span class="pill pend">Alto</span> 18</td></tr>
+      <tr><th>Alto: muito cancelamento, atraso acima de 60 dias ou perda de um público</th><td><span class="pill">Médio</span> 15</td><td>Médio</td><td><span class="pill pend">Alto</span> 8, 9, 10, 11, 12 e 14</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Os nove riscos críticos</h2>
+  <p>O sinal de alerta de cada risco é o seu <span class="t" data-g="kri">KRI</span>.</p>
+  <table class="tabela zebra compacta">
+    <thead><tr><th>Nº</th><th>Risco</th><th>Quem cuida</th><th>Sinal de alerta</th><th>Resposta</th></tr></thead>
+    <tbody>
+      <tr><td class="num">1</td><th>Operar sem registro no <span class="t" data-g="crm-conselho">CRM</span> ou sem <span class="t" data-g="diretor-tecnico">Diretor Técnico</span></th><td>Ederson e Diretor Técnico</td><td>Pressão para cobrar antes do registro.</td><td>Zero cobrança antes do registro. Se atrasar, lista de espera. Ponte com empresa parceira só se o parecer aprovar.</td></tr>
+      <tr><td class="num">2</td><th>Interdição pela <span class="t" data-g="anvisa">Anvisa</span> por programa médico sem registro</th><td><span class="t" data-g="po">PO</span>, tecnologia e Diretor Técnico</td><td>Tela que sugere remédio ou dose.</td><td>Triagem por regras fixas, sem inteligência artificial própria na <span class="t" data-g="v1">V1</span>.</td></tr>
+      <tr><td class="num">3</td><th>Hormônio para estética e propaganda de remédio</th><td>Diretor Técnico, Renato e marketing</td><td>Roteiro com "bomba" ou nome de remédio.</td><td><span class="t" data-g="lista-vermelha">Veto automático</span>. Peça irregular sai do ar em menos de 2 horas.</td></tr>
+      <tr><td class="num">5</td><th>A conta por assinante não fechar</th><td>Ederson e PO</td><td><span class="t" data-g="margem">Margem de contribuição</span> abaixo de R$ 25. <span class="t" data-g="cac">CAC</span> acima de R$ 120. <span class="t" data-g="payback">Payback</span> acima de 3,5 meses.</td><td>Congelar anúncios na hora e rever os planos. Renegociar o custo fixo antes de gastar metade do <span class="t" data-g="runway">runway</span>.</td></tr>
+      <tr><td class="num">6</td><th>Comissão de farmácia ou por paciente</th><td>Ederson, jurídico e Diretor Técnico</td><td>Proposta com comissão ou repasse de farmácia.</td><td><span class="t" data-g="receita-aberta">Receita aberta</span>. Cellfit só com valor fixo. Contrato irregular é suspenso.</td></tr>
+      <tr><td class="num">7</td><th>Descumprir a <span class="t" data-g="lgpd">LGPD</span></th><td>Tecnologia, PO e <span class="t" data-g="dpo">encarregado de dados</span></td><td><span class="t" data-g="pixel">Pixel</span> detectado nas páginas de saúde.</td><td>Bloquear em menos de 1 hora e preservar os registros.</td></tr>
+      <tr><td class="num">13</td><th>Reação adversa ou falha clínica grave</th><td>Diretor Técnico, PO e operação</td><td>Erro de protocolo na auditoria. Crise não detectada no WhatsApp.</td><td>Congelar o <span class="t" data-g="pilar">pilar</span>, contatar o paciente e notificar no <span class="t" data-g="notivisa">Notivisa</span>.</td></tr>
+      <tr><td class="num">16</td><th>Assinatura tratada como plano de saúde, sem registro na <span class="t" data-g="ans">ANS</span></th><td>Jurídico, Ederson e PO</td><td>Texto com "plano de saúde" ou "cobertura".</td><td>Pergunta 1 do <span class="t" data-g="parecer-32">parecer das 32 perguntas</span>. Se houver restrição, vender pacote com número definido de consultas.</td></tr>
+      <tr><td class="num">17</td><th>Dispensar advogados especialistas ou deixar o médico só clicar em OK</th><td>Todos os sócios e Diretor Técnico</td><td>Tentativa de lançar com opinião informal ou de entregar decisão pronta para o médico aprovar com um clique.</td><td>Sem parecer escrito, pagamento e registro ficam travados. Aprovação médica de decisão pronta com um clique é proibida no produto.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Os outros nove riscos</h2>
+  <table class="tabela zebra compacta">
+    <thead><tr><th>Nº</th><th>Risco</th><th>Sinal de alerta</th><th>Resposta</th></tr></thead>
+    <tbody>
+      <tr><td class="num">4</td><th>Inteligência artificial escondida ou pressão sobre o médico</th><td>Médico com receita em mais de 95% das consultas.</td><td>Zero meta de receita. Auditar e, se preciso, descredenciar.</td></tr>
+      <tr><td class="num">8</td><th><span class="t" data-g="churn">Churn</span> alto nos meses 1 e 2</th><td><span class="t" data-g="retencao">Retenção</span> no mês 3 abaixo de 45%.</td><td><span class="t" data-g="perimenopausa">Perimenopausa</span> na V1. Se acontecer, mudar o modelo de preço e pausar anúncios.</td></tr>
+      <tr><td class="num">9</td><th><span class="t" data-g="regra-180-dias">Regra dos 180 dias</span></th><td>Parecer exige consulta presencial paga pela empresa.</td><td><span class="t" data-g="dossie-180d">Dossiê</span> no mês 5. Preço mínimo de R$ 149,90, se a empresa tiver de pagar.</td></tr>
+      <tr><td class="num">10</td><th><span class="t" data-g="tarjado">Remédios controlados</span> e <span class="t" data-g="sncr">SNCR</span></th><td>Tentativa de receitar controlado na V1.</td><td>Bloqueio no sistema de receitas. Dois fornecedores avaliados antes da <span class="t" data-g="fase-1b">Fase 1B</span>.</td></tr>
+      <tr><td class="num">11</td><th>Estigma do nome "RedePill"</th><td>Rejeição acima de 25% nas entrevistas.</td><td>Duas marcas separadas. O nome fica só na empresa.</td></tr>
+      <tr><td class="num">12</td><th>Público errado para a oferta</th><td>Menos de 25% de mulheres de 35 anos ou mais na audiência do Renato.</td><td><span class="t" data-g="co-rosto-feminino">Co-Rosto Feminino</span> na marca Ela.</td></tr>
+      <tr><td class="num">14</td><th><span class="t" data-g="glp-1">GLP-1</span> manipulado</th><td>Pressão para antecipar o emagrecimento.</td><td>Fora até a <span class="t" data-g="fase-2">Fase 2</span>, só com remédio registrado.</td></tr>
+      <tr><td class="num">15</td><th>Aparelho próprio</th><td>Tentativa de importar pulseiras cedo.</td><td>Zero aparelho até a <span class="t" data-g="fase-3">Fase 3</span>.</td></tr>
+      <tr><td class="num">18</td><th>Impasse entre sócios e risco trabalhista</th><td>Gasto antes do acordo assinado. Médico pedindo horário fixo.</td><td>Acordo de sócios assinado na <span class="t" data-g="hard-gate">primeira trava</span> do cronograma. Médico pago por atendimento.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Cinco roteiros de crise</h2>
+  <table class="tabela zebra">
+    <thead><tr><th>Crise</th><th>Primeiras horas</th><th>Em seguida</th></tr></thead>
+    <tbody>
+      <tr><th>Ofício de CRM, Anvisa, ANS ou Procon</th><td>Em 2 horas: avisar Diretor Técnico, sócios e advogados, congelar o que foi citado e preservar registros.</td><td>Em 24 horas: resposta única. Proibido improvisar nas redes.</td></tr>
+      <tr><th>Reação grave ou crise suicida</th><td>Orientar SAMU 192 ou <span class="t" data-g="cvv">CVV 188</span>. O médico entra em contato.</td><td>Se houve falha de protocolo: congelar o pilar, notificar e acionar o seguro.</td></tr>
+      <tr><th>Saída do Diretor Técnico</th><td>Prevenção: aviso prévio de 30 dias e suplente combinado.</td><td>Pausar novos pacientes e avisar o CRM. Nunca operar sem ele.</td></tr>
+      <tr><th>Bloqueio do número de WhatsApp</th><td>Prevenção: um número por marca e um de reserva.</td><td>Avisar pelo portal e por e-mail e migrar a fila.</td></tr>
+      <tr><th><span class="t" data-g="chargeback">Chargeback</span> acima de 2,5% ou espera pela primeira consulta acima de 72 horas úteis</th><td>O <span class="t" data-g="circuit-breaker">circuit breaker</span> pausa novos pagamentos e abre lista de espera. Marketing pausa os anúncios.</td><td>Auditar a origem e credenciar médicos antes de reabrir.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Catorze pontos cegos</h2>
+  <p>São pontos ainda sem solução entre os sócios. Oito pedem ação imediata: 1, 2, 3, 4, 6, 7, 10 e 14. <span class="ref">PC-01 a PC-14</span></p>
+  <table class="tabela zebra compacta">
+    <thead><tr><th>Nº</th><th>Ponto cego</th><th>Impacto</th><th>Resposta de produto</th></tr></thead>
+    <tbody>
+      <tr><td class="num">1</td><th>A audiência do Renato pode ser majoritariamente masculina. A marca Ela tem foco em mulheres de 35 a 55 anos.</th><td>Crítico</td><td>Co-Rosto Feminino desde a <span class="t" data-g="onda-0">Onda 0</span>.</td></tr>
+      <tr><td class="num">2</td><th>Espera pelos exames e <span class="t" data-g="glosa">glosa</span> do plano. Estimativa: 30% a 50% param ou cancelam no mês 1.</th><td>Crítico</td><td>Testar a glosa e entregar plano de cuidados no dia 1.</td></tr>
+      <tr><td class="num">3</td><th>Expectativa de "bomba" na marca Ele</th><td>Existencial</td><td>Alinhamento por escrito no acordo de sócios.</td></tr>
+      <tr><td class="num">4</td><th>Veto regulatório com sócio que não é especialista em saúde</th><td>Existencial</td><td>Parecer formal de especialistas.</td></tr>
+      <tr><td class="num">5</td><th>Médico pago por consulta, sem incentivo para responder o WhatsApp</th><td>Alto</td><td>Pagar ao médico uma taxa para responder às dúvidas no WhatsApp por 30 dias, ou manter um plantão clínico para isso.</td></tr>
+      <tr><td class="num">6</td><th>Duas marcas dividem o sistema, mas duplicam recrutamento de médicos, números de WhatsApp, identidade visual, vídeos e atendimento</th><td>Alto</td><td>Estrear uma marca por vez. A proposta ainda depende dos sócios.</td></tr>
+      <tr><td class="num">7</td><th>Assinar, consultar e cancelar no dia 25</th><td>Alto</td><td>Testar três modelos de preço.</td></tr>
+      <tr><td class="num">8</td><th>Remédios de pilares diferentes que não combinam</th><td>Existencial</td><td><span class="t" data-g="perfil-clinico-unico">Perfil clínico único</span>.</td></tr>
+      <tr><td class="num">9</td><th>Usuário de anabolizante que entra pela queda capilar</th><td>Crítico</td><td>Pergunta sigilosa e protocolo próprio.</td></tr>
+      <tr><td class="num">10</td><th>Nutrição e treino nos planos mais caros</th><td>Alto</td><td>Deixar para a Fase 2.</td></tr>
+      <tr><td class="num">11</td><th>Depender de um único número de WhatsApp</th><td>Crítico</td><td>Portal como fonte principal e número de reserva.</td></tr>
+      <tr><td class="num">12</td><th>Atrito no balcão da farmácia</th><td>Alto</td><td><span class="t" data-g="guia-pratico-de-farmacia">Guia de farmácia</span> junto com a receita.</td></tr>
+      <tr><td class="num">13</td><th>Concorrentes no mesmo espaço, como a Figo Saúde</th><td>Alto</td><td>Sem resposta definida.</td></tr>
+      <tr><td class="num">14</td><th>Faltar médico com prática em menopausa por R$ 40 a R$ 55 a consulta</th><td>Crítico</td><td>Cotar 10 médicos e pagar mais nesse atendimento.</td></tr>
+    </tbody>
+  </table>
+
+  <aside class="nota decisao"><b>Decisão dos sócios</b><p>Os pontos 3 e 4 só se resolvem por escrito, no acordo de sócios e no parecer de especialistas.</p></aside>
+
+  <h2>Quatro oportunidades ainda não usadas</h2>
+  <div class="cards c4">
+    <article class="card ok"><h4>Dossiê do mês 5</h4><p>Resumo em PDF para o médico presencial.</p></article>
+    <article class="card ok"><h4><span class="t" data-g="diario-30s">Diário de 30 segundos</span></h4><p>Link semanal no WhatsApp, sem aplicativo.</p></article>
+    <article class="card ok"><h4>Protocolo "causa raiz"</h4><p>Sono, estresse e tireoide para o homem cansado com exame normal.</p></article>
+    <article class="card ok"><h4>Três compromissos</h4><p><span class="t" data-g="selo-transparencia">Selo de Transparência</span>: receita sem comissão, zero rastreador e aviso antes de cobrar.</p></article>
+  </div>
+
+  <p class="fontes">Fontes: produto/MATRIZ_RISCOS §1, §2 e §3 · 01_PRODUTO_PO §4.</p>
+</section>
+<div id="fim"></div>
+<script>window.DOC = {"id": "produto", "titulo": "Produto", "n": 3, "prefixo": "p", "sub": "O que o RedePill vai construir, em que ordem, com quais regras e quais riscos.", "sobre": "Este documento junta, num só lugar, tudo o que foi decidido para o produto do RedePill: a visão, quem usa, o que entra na primeira versão, como funciona por dentro, a ordem de construção, o cronograma, as regras para marketing e vendas e os riscos.", "origem": "O conteúdo vem dos seis documentos de produto da pasta docs2.0/estrategia (visão, requisitos, lista de prioridades, cronograma, riscos e contrato com marketing e vendas), na versão revisada depois das quatro auditorias, de 05/12/2026.", "data": "5 de dezembro de 2026", "fontes": ["estrategia/01_PRODUTO_PO.md", "estrategia/produto/PRD_REDEPILL.md", "estrategia/produto/BACKLOG_PRIORIZADO.md", "estrategia/produto/ROADMAP.md", "estrategia/produto/MATRIZ_RISCOS.md", "estrategia/produto/CONTRATO_PRODUTO_GTM.md"], "comuns": ["00_RESUMO_EXECUTIVO.md", "estrategia/06_MODELO_NEGOCIO.md", "governanca/04_PENDENCIAS_VALIDACAO.md"], "revisao": {"achados": 87, "aplicadas": 60}, "divergencias": [{"tema": "Receita líquida por assinante", "lado_a": "R$ 89,70 nos documentos de produto, partindo de um preço médio de R$ 113,50 (01_PRODUTO_PO §3 e CONTRATO_PRODUTO_GTM §4.1)", "lado_b": "R$ 102,62 em 06_MODELO_NEGOCIO §2.1, partindo de um preço médio de R$ 129,90", "adotado": "R$ 102,62, o valor do modelo de negócio", "o_que_fazer": "Atualizar os documentos de produto para o valor do modelo de negócio."}, {"tema": "Margem por assinante, por mês", "lado_a": "De R$ 31,70 a R$ 45,37 nos documentos de produto (01_PRODUTO_PO §3)", "lado_b": "De R$ 38,38 no cenário conservador a R$ 47,22 no cenário base (06_MODELO_NEGOCIO §2.1)", "adotado": "De R$ 38,38 a R$ 47,22, os valores do modelo de negócio", "o_que_fazer": "Atualizar a meta de margem nos documentos de produto."}, {"tema": "Ponto de equilíbrio: quantos assinantes pagam o custo fixo", "lado_a": "De 500 a 880 assinantes nos documentos de produto. De 600 a 1.500 na lista de pendências dos sócios. O próprio 06_MODELO_NEGOCIO ainda cita 375 a 420 e 675 a 765 na seção 3.2.", "lado_b": "Tabela de números de 06_MODELO_NEGOCIO: de 340 a 466 na operação enxuta e de 614 a 845 com porta-voz clínica na marca Ela", "adotado": "De 340 a 466 e de 614 a 845, os valores da tabela", "o_que_fazer": "Corrigir os demais documentos, inclusive a condição de entrada da Fase 2, que ainda usa 500 a 880."}, {"tema": "Capital que os sócios precisam aportar", "lado_a": "De R$ 120 mil a R$ 220 mil, para a fundação e 12 meses de operação, nos documentos de produto. O fim de 06_MODELO_NEGOCIO fala em R$ 140 mil a R$ 245 mil.", "lado_b": "De R$ 160 mil a R$ 220 mil, para a fundação e os 6 primeiros meses, na tabela de números de 06_MODELO_NEGOCIO", "adotado": "De R$ 160 mil a R$ 220 mil, o valor da tabela", "o_que_fazer": "Aprovar em ata um valor único e dizer quantos meses ele cobre."}, {"tema": "Custo fixo mensal", "lado_a": "De R$ 18 mil a R$ 28 mil por mês no contrato entre produto, marketing e vendas (CONTRATO_PRODUTO_GTM §4.1)", "lado_b": "R$ 16 mil na operação enxuta e R$ 29 mil com porta-voz clínica na marca Ela (06_MODELO_NEGOCIO §2.1B e §3.2)", "adotado": "R$ 16 mil e R$ 29 mil, os valores da tabela", "o_que_fazer": "Atualizar o contrato de produto para os dois cenários da tabela."}, {"tema": "Tempo para recuperar o custo de conquistar um cliente (payback)", "lado_a": "A regra é recuperar em até 3 meses. Acima de 3,5 meses, os anúncios pagos são congelados (01_PRODUTO_PO §3.2 e 06_MODELO_NEGOCIO §2.3).", "lado_b": "A tabela de números de 06_MODELO_NEGOCIO calcula cerca de 3,7 meses no plano completo, com custo de R$ 108 por cliente.", "adotado": "Os dois: a regra de até 3 meses e, como alerta, o cálculo de 3,7 meses", "o_que_fazer": "Decidir se a regra muda ou se o custo máximo por cliente baixa até caber em 3 meses."}, {"tema": "Datas da estreia e da etapa dos remédios controlados (Fase 1B)", "lado_a": "Roteiro do produto (ROADMAP §1 e §2): estreia em fevereiro ou março de 2027. Fase 1B por volta do 3º trimestre, com 300 assinantes e 60% de permanência no mês 3.", "lado_b": "Resumo Executivo: estreia em fevereiro no cenário otimista e em março ou abril no cenário base. Fase 1B de junho a agosto, com 75% de permanência em 30 dias e lista de espera.", "adotado": "Nenhum dos dois foi adotado. O consolidado mostra as duas versões.", "o_que_fazer": "Aprovar em ata um calendário único e uma lista única de condições para a Fase 1B."}, {"tema": "Lista das 15 prioridades do produto", "lado_a": "A lista detalhada dá nota 34,2 ao aviso de abandono de pagamento, 28,5 ao plano dos primeiros 15 dias e 19,0 à contratação do prontuário e do sistema de receitas (BACKLOG_PRIORIZADO §3).", "lado_b": "O ranking das 15 maiores notas deixa os três de fora, mas inclui itens com nota menor, como 25,5 e 20,0 (BACKLOG_PRIORIZADO §4).", "adotado": "O ranking como está na fonte. Os dois primeiros itens aparecem à parte no texto.", "o_que_fazer": "Refazer o ranking com os três itens. Pelas notas, dois deles ficam entre os dez primeiros."}, {"tema": "Vida média do assinante", "lado_a": "De 6 a 8 meses na tabela de metas do produto (01_PRODUTO_PO §3.2)", "lado_b": "De 6,5 a 8 meses em 06_MODELO_NEGOCIO §2.3, que faz as contas com 6,5 e 7,5 meses", "adotado": "De 6 a 8 meses, a meta de produto. A tabela de números não traz esse item.", "o_que_fazer": "Alinhar a meta de produto com a faixa usada nas contas do modelo de negócio."}, {"tema": "Custo máximo para conquistar um cliente (CAC)", "lado_a": "De R$ 65 a R$ 120 nos documentos de produto e em 06_MODELO_NEGOCIO §2.3", "lado_b": "R$ 74 no cenário conservador e R$ 108 no cenário base, na tabela de números de 06_MODELO_NEGOCIO. Acima de R$ 120, o anúncio pago é pausado.", "adotado": "R$ 74 e R$ 108 como teto oficial. A faixa de R$ 65 a R$ 120 aparece como meta de produto.", "o_que_fazer": "Trocar a faixa antiga pelos dois tetos da tabela em todos os documentos."}, {"tema": "Estreia das duas marcas: juntas ou uma por vez", "lado_a": "As marcas estreiam juntas ou uma depois da outra, com 30 a 45 dias de intervalo. O teste de 14 dias decide (ROADMAP §2 e CONTRATO_PRODUTO_GTM §2.1).", "lado_b": "O Resumo Executivo já propõe aprovar a estreia de uma marca por vez, com 45 dias de intervalo (decisão 5).", "adotado": "Nenhum dos dois foi adotado. O consolidado mostra as duas versões.", "o_que_fazer": "Decidir em ata se estrear as duas marcas ao mesmo tempo ainda é uma opção."}, {"tema": "Idade do público de cada marca", "lado_a": "Marca Ela para mulheres de 20 a 60 anos e marca Ele para homens de 28 a 50 anos ou mais (01_PRODUTO_PO §1.1)", "lado_b": "Marca Ela para mulheres de 35 a 55 anos e marca Ele para homens de 28 a 50 anos (06_MODELO_NEGOCIO §1 e Resumo Executivo §1)", "adotado": "Marca Ela de 20 a 60 anos, com foco em 35 a 55, como está no contrato de produto. A tabela de números não traz esse item.", "o_que_fazer": "Escolher uma faixa de idade única por marca e repetir em todos os documentos."}]};
+window.GLOSSARIO = [{"k": "v1", "termo": "V1", "nome": "Versão 1 (a primeira versão do produto)", "o_que_e": "A primeira versão do produto que recebe pacientes pagantes. Tem um conjunto fechado de funções e de cuidados.", "exemplo": "A V1 atende perimenopausa, queda capilar, saúde sexual e sono. Testosterona e emagrecimento ficam para etapas seguintes.", "no_redepill": "Estreia realista entre fevereiro e março de 2027, com 50 a 150 novos pacientes por mês no início."}, {"k": "chassi-unico", "termo": "chassi único", "nome": "Base técnica e clínica compartilhada", "o_que_e": "Uma só estrutura de sistema, equipe médica e empresa que serve as duas marcas. O paciente vê apenas a marca dele.", "exemplo": "É como uma fábrica que monta dois carros de aparência diferente sobre o mesmo chassi. Marca Ele e marca Ela usam o mesmo prontuário, o mesmo pagamento e o mesmo atendimento.", "no_redepill": "Uma empresa de nome neutro opera as duas marcas. Site, visual, redes sociais e WhatsApp são separados."}, {"k": "opcao-a-limpa", "termo": "Opção A Limpa", "nome": "Nome interno do escopo escolhido para a primeira versão", "o_que_e": "A decisão de estrear sem nenhum remédio da lista de controle especial do governo. Assim, a estreia não depende da aprovação oficial do sistema de receitas controladas.", "exemplo": "Na estreia não entram testosterona, remédio de tarja preta para dormir nem antidepressivo controlado. Entram perimenopausa com hormônios convencionais, queda capilar, saúde sexual e sono.", "no_redepill": "Decisão já tomada no projeto. Depende da confirmação do parecer jurídico."}, {"k": "diretor-tecnico", "termo": "Diretor Técnico", "nome": "Médico responsável técnico da clínica (as fontes abreviam como DT)", "o_que_e": "O médico que responde legalmente, perante o conselho de medicina, por todos os atendimentos e pela publicidade da empresa.", "exemplo": "Se um vídeo do Renato citar nome de remédio, o Diretor Técnico veta a peça antes de ela ir ao ar.", "no_redepill": "Assina os seis protocolos clínicos, audita 100% dos 50 primeiros casos e tem veto garantido no acordo de sócios. Revisa peças de marketing em 24 a 48 horas."}, {"k": "hard-gate", "termo": "hard gate", "nome": "Trava obrigatória (em inglês, portão rígido)", "o_que_e": "Condição que precisa estar cumprida para o projeto passar à etapa seguinte. Enquanto ela não é cumprida, a etapa não começa.", "exemplo": "Sem o registro da empresa aprovado no conselho de medicina, nenhum paciente pode ser cobrado.", "no_redepill": "São cinco travas entre as seis etapas do cronograma. A primeira exige acordo de sócios assinado, orçamento aprovado e parecer jurídico contratado."}, {"k": "sprint-14d", "termo": "Sprint de Evidência de 14 dias", "nome": "Sprint (em inglês, corrida curta): período curto de trabalho com meta fechada. As fontes também chamam esta etapa de Pré-Onda", "o_que_e": "Duas semanas de testes baratos para trocar suposição por dado real, antes de gastar com sistema ou anúncio. Não tem cobrança nem consulta.", "exemplo": "Em 14 dias: ver a audiência do Instagram do Renato, entrevistar 15 a 20 pacientes e 10 médicos, testar três modelos de preço numa página sem cobrança e checar se os planos de saúde aceitam os pedidos de exame.", "no_redepill": "Pode começar em dezembro de 2026, sem esperar empresa aberta nem registro no conselho de medicina. Custo estimado: de zero a R$ 1.000."}, {"k": "north-star", "termo": "North Star", "nome": "North Star Metric (métrica estrela-guia)", "o_que_e": "O número principal que diz se o produto está dando certo. As outras medidas servem para explicar esse número.", "exemplo": "Se 100 pessoas assinam em janeiro e 60 continuam ativas e acompanhadas em abril, a North Star dessa turma é 60.", "no_redepill": "Assinantes ativos há 90 dias ou mais, com pelo menos um registro clínico nos últimos 45 dias: diário preenchido, exame enviado ou retorno médico."}, {"k": "guardrail", "termo": "guardrail", "nome": "Limite de segurança (em inglês, mureta de proteção)", "o_que_e": "Um limite que não pode ser ultrapassado enquanto se busca crescer. Se o número passa do limite, uma ação obrigatória é disparada.", "exemplo": "Se um médico emite receita em mais de 95% das consultas, de forma persistente, o Diretor Técnico audita os prontuários dele.", "no_redepill": "São três: clínico (zero violação grave de protocolo), ético (taxa de receita nunca é meta) e de reputação (contestação de cobrança abaixo de 1,5%)."}, {"k": "circuit-breaker", "termo": "circuit breaker", "nome": "Disjuntor (trava automática de capacidade)", "o_que_e": "Regra que pausa a entrada de novos pacientes quando a fila de consultas fica longa demais, como um disjuntor que desarma para proteger a casa.", "exemplo": "Se a espera pela primeira consulta passar de 72 horas úteis, a tela de pagamento fecha e quem chega vai para uma lista de espera.", "no_redepill": "Limite de 72 horas úteis. Marketing pausa os anúncios até o Diretor Técnico credenciar mais médicos."}, {"k": "prd", "termo": "PRD", "nome": "Product Requirements Document (documento de requisitos do produto)", "o_que_e": "O documento que descreve tudo que o produto precisa fazer, para quem e com quais regras, antes de alguém programar.", "exemplo": "O PRD diz, por exemplo, que o botão de cancelar a assinatura tem de funcionar em 1 clique.", "no_redepill": "Traz 4 perfis de usuário, 31 funções, 8 exigências de qualidade, 7 regras de negócio e 6 protocolos clínicos mínimos."}, {"k": "backlog", "termo": "backlog", "nome": "Fila de trabalho priorizada", "o_que_e": "A lista de tudo que precisa ser feito, em ordem de prioridade. O que está no topo é feito primeiro.", "exemplo": "No topo do backlog está pedir ao Renato o retrato da audiência do Instagram. É rápido e muda decisões grandes.", "no_redepill": "Tem 40 itens em 9 blocos. 35 são obrigatórios, 2 são importantes e 3 ficam para etapas futuras."}, {"k": "roadmap", "termo": "roadmap", "nome": "Plano de entregas no tempo (em inglês, mapa da estrada)", "o_que_e": "O plano que mostra em que ordem as entregas acontecem e o que precisa estar pronto antes de cada etapa.", "exemplo": "O roadmap diz que a testosterona só entra depois que a primeira versão tiver 300 assinantes ativos e boa permanência.", "no_redepill": "Seis etapas: Sprint de 14 dias, Onda 0, V1, Fase 1B, Fase 2 e Fase 3."}, {"k": "mvp", "termo": "MVP", "nome": "Minimum Viable Product (produto mínimo viável)", "o_que_e": "A versão mais simples do produto que já entrega valor a um cliente real e permite aprender com o uso.", "exemplo": "Se a ideia é uma clínica completa, o MVP é atender bem quatro tipos de cuidado com poucos médicos, antes de ampliar.", "no_redepill": "O MVP é a V1. Um item é obrigatório quando, sem ele, a V1 não pode ser lançada."}, {"k": "lgpd", "termo": "LGPD", "nome": "Lei Geral de Proteção de Dados", "o_que_e": "A lei brasileira que define como empresas podem coletar, guardar e usar dados pessoais. Dados de saúde têm proteção reforçada.", "exemplo": "A resposta de uma paciente sobre ondas de calor não pode ser enviada a uma rede social para direcionar anúncios.", "no_redepill": "Nenhum rastreador de anúncio a partir da primeira tela do questionário de saúde. Encarregado de dados nomeado e relatório de impacto assinado antes do primeiro paciente."}, {"k": "cfm", "termo": "CFM", "nome": "Conselho Federal de Medicina", "o_que_e": "O órgão que define as regras da profissão médica no Brasil, inclusive para consulta a distância, publicidade médica e uso de inteligência artificial.", "exemplo": "Uma regra do CFM proíbe receitar hormônio para fins estéticos ou de desempenho esportivo.", "no_redepill": "Quatro resoluções moldam o produto: 2.314 (consulta a distância), 2.333 (hormônios), 2.336 (publicidade) e 2.454 (inteligência artificial)."}, {"k": "anvisa", "termo": "Anvisa", "nome": "Agência Nacional de Vigilância Sanitária", "o_que_e": "O órgão federal que registra e fiscaliza remédios e produtos de saúde, inclusive programas de computador usados em diagnóstico.", "exemplo": "A Anvisa suspendeu a Voy Brasil por cerca de 40 dias, sob suspeita de usar um programa médico sem registro.", "no_redepill": "A V1 só usa remédios registrados na Anvisa e adia a inteligência artificial própria para não correr esse risco."}, {"k": "cdc", "termo": "CDC", "nome": "Código de Defesa do Consumidor", "o_que_e": "A lei que protege quem compra produtos e serviços. Garante, por exemplo, o direito de desistir em 7 dias de uma compra feita pela internet.", "exemplo": "Se a pessoa assina e se arrepende em 5 dias, antes da consulta, recebe 100% do valor de volta.", "no_redepill": "Reembolso integral só antes da consulta. Planos longos permitem cancelar com devolução proporcional, sem multa abusiva."}, {"k": "sla", "termo": "SLA", "nome": "Service Level Agreement (acordo de nível de serviço)", "o_que_e": "O prazo máximo que a empresa promete para responder ou entregar algo.", "exemplo": "Se a paciente manda uma dúvida sobre efeito colateral às 10h de segunda-feira, a equipe clínica responde até as 18h do mesmo dia.", "no_redepill": "WhatsApp administrativo em até 2 horas úteis. WhatsApp clínico em até 8 horas úteis. Primeira consulta em 48 a 72 horas úteis."}, {"k": "kpi", "termo": "KPI", "nome": "Key Performance Indicator (indicador-chave de desempenho)", "o_que_e": "Um número acompanhado toda semana ou todo mês para saber se uma parte do negócio vai bem.", "exemplo": "Percentual de assinantes que preenchem o diário de sintomas pelo menos duas vezes no mês. Meta: 50% ou mais.", "no_redepill": "São 12 indicadores de produto. Cada um tem meta e um sinal vermelho com ação obrigatória."}, {"k": "cac", "termo": "CAC", "nome": "Customer Acquisition Cost (custo de aquisição de cliente)", "o_que_e": "Quanto gastamos, em média, em anúncios e vendas para conquistar um novo assinante.", "exemplo": "Se gastarmos R$ 10.000 em anúncios num mês e entrarem 100 assinantes, o CAC é R$ 100.", "no_redepill": "Teto da V1: de R$ 65 a R$ 120 por assinante. A tabela oficial fixa R$ 74 no cenário conservador e R$ 108 no cenário base. Acima de R$ 120, os anúncios pagos param."}, {"k": "payback", "termo": "payback", "nome": "Tempo de retorno do investimento", "o_que_e": "Quantos meses um assinante leva para devolver, em sobra de mensalidade, o que custou para trazê-lo.", "exemplo": "Se trazer um assinante custa R$ 90 e ele deixa R$ 45 de sobra por mês, o payback é de 2 meses.", "no_redepill": "Regra: até 3 meses. Acima de 3,5 meses, os anúncios pagos congelam. Na média, o cenário base dá 2,5 meses. Como a primeira consulta é paga inteira no mês 1, o plano completo, com custo de aquisição de R$ 108, leva cerca de 3,7 meses e pede mais caixa no início."}, {"k": "churn", "termo": "churn", "nome": "Taxa de cancelamento", "o_que_e": "O percentual de assinantes que cancelam em um período.", "exemplo": "Se o mês começa com 200 assinantes e 20 cancelam, o churn do mês é de 10%.", "no_redepill": "O maior risco é o cancelamento nos meses 1 e 2, quando a paciente paga e fica esperando exames."}, {"k": "gtm", "termo": "GTM", "nome": "Go-to-Market (ida ao mercado)", "o_que_e": "O conjunto de ações de marketing e vendas para levar o produto até o cliente.", "exemplo": "Os vídeos do Renato, as páginas das marcas, os anúncios e o atendimento de vendas no WhatsApp fazem parte do GTM.", "no_redepill": "Um contrato interno define o que marketing e vendas podem prometer, com nove vetos automáticos."}, {"k": "pixel", "termo": "pixel", "nome": "Rastreador de anúncio", "o_que_e": "Um código invisível instalado no site que avisa redes sociais e buscadores sobre o que cada visitante fez, para direcionar anúncios.", "exemplo": "Com um pixel na página, a rede social fica sabendo que a pessoa clicou em \"tenho queda de libido\".", "no_redepill": "Zero pixel a partir da primeira tela do questionário de saúde, no portal, no prontuário e no WhatsApp clínico. Só páginas institucionais abertas podem ter."}, {"k": "persona", "termo": "persona", "nome": "Perfil representativo de usuário", "o_que_e": "Um personagem inventado que resume um tipo de cliente real, com idade, rotina, dores e medos. Ajuda a decidir o que construir.", "exemplo": "Carla, 44 anos, com insônia e ondas de calor, que ouviu \"é estresse\" numa consulta de 10 minutos.", "no_redepill": "São quatro: Carla (marca Ela), Marcos (marca Ele), o médico parceiro e o Diretor Técnico."}, {"k": "jornada", "termo": "jornada", "nome": "Caminho do usuário", "o_que_e": "A sequência de passos que a pessoa vive com o produto, do primeiro contato até o uso contínuo.", "exemplo": "Ver a página da marca, responder o questionário, pagar, fazer a consulta por vídeo, receber a receita e ser acompanhada por seis meses.", "no_redepill": "A jornada do paciente tem sete passos. A partir do segundo, não há nenhum rastreador de anúncio."}, {"k": "margem", "termo": "margem de contribuição", "nome": "Sobra por assinante", "o_que_e": "O que sobra da mensalidade de um assinante depois de pagar impostos, taxas, médico, atendimento e sistema. Essa sobra paga os custos fixos.", "exemplo": "No plano de R$ 99,90 entram R$ 78,92 líquidos. Saem R$ 26,00 de médico e R$ 18,00 de atendimento e sistema. Sobram R$ 34,92 por mês.", "no_redepill": "Entre R$ 38,38 e R$ 47,22 por assinante por mês, conforme a combinação de planos. Abaixo de R$ 25, os planos ou o pagamento médico são revistos."}, {"k": "cohort", "termo": "coorte", "nome": "Cohort (turma de clientes que entrou no mesmo período)", "o_que_e": "Um grupo de assinantes que começou no mesmo mês, acompanhado em separado ao longo do tempo para ver quantos continuam.", "exemplo": "Se 100 pessoas assinam em março e 60 seguem ativas em junho, a coorte de março tem 60% de permanência no mês 3.", "no_redepill": "A medição usa só quem paga mês a mês. Planos anuais ficam de fora porque escondem cancelamentos."}, {"k": "ancoragem", "termo": "ancoragem", "nome": "Efeito de ancoragem de preço", "o_que_e": "Mostrar um preço de referência mais alto para que o preço oferecido pareça justo ou vantajoso.", "exemplo": "Ao lado de uma consulta particular de R$ 800, um plano de R$ 149,90 por mês parece acessível.", "no_redepill": "Dois ou três planos lado a lado, separados por complexidade clínica. Na V1, sem nutricionista e sem treino."}, {"k": "lista-vermelha", "termo": "Lista Vermelha", "nome": "Lista de proibições com veto automático", "o_que_e": "As nove coisas que nenhuma peça de marketing ou fala de vendas pode conter. Quem descumpre tem a peça barrada na hora.", "exemplo": "Um anúncio com \"garanta sua receita\" é vetado. Um vídeo que cita o nome de um remédio de receita também.", "no_redepill": "O veto é do responsável pelo produto e do Diretor Técnico, sem recurso."}, {"k": "selo-transparencia", "termo": "Selo de Transparência", "nome": "Selo de Transparência Radical", "o_que_e": "Três compromissos públicos com o paciente, fáceis de conferir e difíceis de copiar por concorrentes que ganham com remédio e renovação escondida.", "exemplo": "\"Receita 100% sua, zero comissão de farmácia\", \"zero rastreador de anúncio nos seus dados de saúde\" e \"aviso 3 dias antes de cobrar, com cancelamento em 1 clique\".", "no_redepill": "Os três compromissos já são regras da V1. Usá-los como selo público é uma recomendação de produto. O modelo de negócio também inclui no selo a pré-triagem antes de pagar."}, {"k": "b2b2c", "termo": "B2B2C", "nome": "Business to Business to Consumer (de empresa para empresa para consumidor)", "o_que_e": "Vender para uma empresa que oferece o serviço aos próprios clientes ou funcionários.", "exemplo": "Uma rede de academias paga um valor fixo e oferece o acompanhamento médico como benefício aos alunos.", "no_redepill": "Previsto para a Fase 2, depois de um piloto com a Cellfit. Sem comissão por paciente e com relatórios que somam no mínimo 10 pessoas."}, {"k": "landing-page", "termo": "landing page", "nome": "Página de entrada (também chamada de LP)", "o_que_e": "Uma página única na internet feita para apresentar uma oferta e medir quantas pessoas se interessam.", "exemplo": "Se 400 pessoas visitam a página e 40 clicam em \"quero saber mais\", 10% demonstraram interesse.", "no_redepill": "No Sprint de 14 dias, uma página sem cobrança compara três modelos de preço. As fontes chamam esse teste de \"teste de fumaça\"."}, {"k": "ticket-medio", "termo": "ticket médio", "nome": "Receita média por assinante (em inglês, ARPU: Average Revenue Per User)", "o_que_e": "Quanto cada assinante paga por mês, em média, somando todos os planos.", "exemplo": "Com 40% dos assinantes no plano de R$ 99,90 e 60% no de R$ 149,90, o ticket médio é de R$ 129,90.", "no_redepill": "Dos R$ 129,90, sobram R$ 102,62 líquidos depois de 21% de impostos, taxas de cartão e estornos."}, {"k": "po", "termo": "PO", "nome": "Product Owner (dono do produto)", "o_que_e": "A pessoa que decide o que o produto faz e em que ordem as coisas são construídas.", "exemplo": "O PO decide que o bloqueio de rastreadores vem antes do painel de relatórios.", "no_redepill": "Aprova, junto com o Diretor Técnico, os sete testes finais antes do primeiro paciente pagante."}, {"k": "epico", "termo": "épico", "nome": "Bloco grande de trabalho", "o_que_e": "Um conjunto de tarefas que, juntas, entregam um objetivo maior.", "exemplo": "O épico de pagamento reúne três tarefas: tela de pagamento clara, aviso antes da cobrança e trava de fila.", "no_redepill": "São 9 épicos: 1 do Sprint de 14 dias, 1 da Onda 0, 6 da V1 e 1 das etapas futuras."}, {"k": "historia-usuario", "termo": "história de usuário", "nome": "User story (em inglês, história de usuário)", "o_que_e": "Uma tarefa descrita do ponto de vista de quem vai usar: quem é a pessoa, o que ela quer e para quê.", "exemplo": "'Como paciente, quero receber aviso 3 dias antes de toda cobrança e poder cancelar em 1 clique.'", "no_redepill": "São 40 histórias. Cada uma diz como conferir se ficou pronta e traz duas classificações de prioridade."}, {"k": "criterio-aceite", "termo": "critério de aceite", "nome": "Condição para considerar uma tarefa pronta", "o_que_e": "O teste objetivo que diz se uma tarefa foi entregue como combinado.", "exemplo": "Para o bloqueio de rastreadores: a inspeção técnica mostra zero chamada para redes de anúncio nas páginas de saúde.", "no_redepill": "Há duas listas finais: uma para começar a construir a V1 e outra para liberar o primeiro paciente pagante."}, {"k": "rice", "termo": "RICE", "nome": "Reach, Impact, Confidence, Effort (alcance, impacto, confiança, esforço)", "o_que_e": "Uma nota de custo-benefício para cada tarefa. Multiplica alcance, impacto e confiança e divide pelo esforço. Nota maior vai primeiro.", "exemplo": "Pedir o retrato da audiência do Instagram: alcance 10, impacto 3, confiança 100% e esforço 0,5. Nota: 10 × 3 × 1 ÷ 0,5 = 60.", "no_redepill": "As notas vão de 2,6, nos itens de etapas futuras, a 60,0, nas duas primeiras prioridades."}, {"k": "moscow", "termo": "MoSCoW", "nome": "Must, Should, Could, Won't (obrigatório, importante, desejável, não agora)", "o_que_e": "Uma classificação que separa o que é obrigatório do que pode esperar. O nome junta as iniciais das quatro categorias em inglês.", "exemplo": "O bloqueio de menores de 18 anos é obrigatório. O dossiê em PDF do mês 5 é importante. A inteligência artificial própria fica para depois.", "no_redepill": "Das 40 tarefas, 35 são obrigatórias, 2 importantes, nenhuma apenas desejável e 3 ficam fora da V1."}, {"k": "user-story-mapping", "termo": "User Story Mapping", "nome": "Mapa de histórias de usuário (mapa da jornada por versão)", "o_que_e": "Um quadro que cruza os passos do cliente com as etapas do projeto. Mostra o que precisa estar pronto em cada etapa.", "exemplo": "No passo de pagamento, o Sprint tem uma página de teste de preços e a V1 tem a tela de pagamento com aviso de 3 dias.", "no_redepill": "Sete passos da jornada cruzados com seis etapas: Sprint de 14 dias, Onda 0, V1, Fase 1B, Fase 2 e Fase 3."}, {"k": "kri", "termo": "KRI", "nome": "Key Risk Indicator (indicador-chave de risco)", "o_que_e": "Um sinal de alerta que avisa cedo que um risco está perto de acontecer, antes de virar problema.", "exemplo": "Se menos de 45% dos assinantes continuam ativos no terceiro mês, é sinal de que o cancelamento precoce está se confirmando.", "no_redepill": "Cada um dos 18 riscos tem pelo menos um sinal de alerta e uma resposta combinada."}, {"k": "rf", "termo": "RF", "nome": "Requisito funcional", "o_que_e": "Uma função que o produto precisa ter, descrita de forma que se possa conferir se foi feita.", "exemplo": "\"O portal tem um botão de cancelar assinatura em 1 clique.\"", "no_redepill": "São 31, em sete módulos. 29 são obrigatórios e 2 são importantes."}, {"k": "rnf", "termo": "RNF", "nome": "Requisito não funcional", "o_que_e": "Uma exigência de qualidade do produto, como segurança, privacidade, rapidez e disponibilidade. Diz como as funções devem se comportar.", "exemplo": "\"A tela do questionário carrega em menos de 2,5 segundos no celular com 4G.\"", "no_redepill": "São 8. Quatro tratam de privacidade e da lei de proteção de dados."}, {"k": "dor", "termo": "DoR", "nome": "Definition of Ready (definição de pronto para começar)", "o_que_e": "A lista de condições que precisam estar cumpridas antes de a equipe começar a construir.", "exemplo": "Sem acordo de sócios assinado e parecer jurídico aprovado, a construção da V1 não começa.", "no_redepill": "Quatro condições: Sprint concluído, acordo e orçamento aprovados, parecer aprovado e empresa aberta com Diretor Técnico e protocolos assinados."}, {"k": "dod", "termo": "DoD", "nome": "Definition of Done (definição de pronto para entregar)", "o_que_e": "A lista de condições que precisam estar cumpridas para considerar o trabalho concluído e liberar o uso.", "exemplo": "O primeiro paciente pagante só entra depois de sete testes aprovados, como o bloqueio de menor de 18 anos.", "no_redepill": "Quatro condições: registro aprovado no conselho de medicina, proteção de dados comprovada, sete testes aprovados e equipe médica treinada, com seguro ativo."}, {"k": "onda-0", "termo": "Onda 0", "nome": "Etapa de fundação legal e operacional", "o_que_e": "O período de preparação antes do primeiro paciente: abrir a empresa, obter os registros, contratar o médico responsável e montar a base do sistema.", "exemplo": "Na Onda 0 a empresa contrata o prontuário eletrônico e o Diretor Técnico assina os protocolos. Ninguém é atendido nem cobrado.", "no_redepill": "Dura de 8 a 10 semanas, de dezembro de 2026 a fevereiro de 2027. Custo estimado: de R$ 42 mil a R$ 84 mil."}, {"k": "fase-1b", "termo": "Fase 1B", "nome": "Etapa dos remédios controlados", "o_que_e": "A etapa seguinte à primeira versão. Acrescenta tratamentos com remédios de controle especial e um assistente de inteligência artificial para o médico.", "exemplo": "Reposição de testosterona só para quem tem falta do hormônio comprovada em dois exames, com consulta por vídeo obrigatória.", "no_redepill": "Só abre com 300 assinantes ativos, permanência de 60% no mês 3 e sistema de receitas controladas homologado. Previsão: por volta do terceiro trimestre de 2027."}, {"k": "fase-2", "termo": "Fase 2", "nome": "Etapa de ampliação do serviço", "o_que_e": "A etapa em que o produto ganha novos profissionais, novos cuidados e novos canais de venda, depois que a operação se paga.", "exemplo": "Entram nutricionista, educador físico, emagrecimento com remédios registrados, desconto em farmácias e parceria com academias.", "no_redepill": "Só abre depois do ponto de equilíbrio e de novos pareceres. Previsão: do fim de 2027 ao começo de 2028."}, {"k": "fase-3", "termo": "Fase 3", "nome": "Etapa de aparelhos próprios e novos mercados", "o_que_e": "A etapa mais distante do plano. Avalia aparelho próprio de medição e novos serviços para a mulher.", "exemplo": "Uma pulseira ou anel que mede batimentos e temperatura, sem medir oxigênio no sangue nem pressão.", "no_redepill": "Só abre se os assinantes com aparelho conectado ficarem pelo menos 10 pontos percentuais a mais no mês 6. Previsão: de 2028 em diante."}, {"k": "portaria-344", "termo": "Portaria 344", "nome": "Portaria 344 de 1998, do Ministério da Saúde", "o_que_e": "A norma federal que lista os remédios de controle especial, como calmantes, antidepressivos e anabolizantes. Eles exigem receita especial e registro.", "exemplo": "Testosterona, zolpidem e trazodona estão na lista. Estradiol e progesterona convencionais não estão.", "no_redepill": "A V1 não receita nenhum item da lista. O sistema de receitas bloqueia a tentativa."}, {"k": "sncr", "termo": "SNCR", "nome": "Sistema Nacional de Controle de Receituários", "o_que_e": "O sistema oficial que registra as receitas de remédios de controle especial. Para emitir essas receitas, o programa da clínica precisa ser aprovado.", "exemplo": "Para receitar testosterona pela internet, o sistema de receitas da clínica precisa estar aprovado no SNCR.", "no_redepill": "Fica fora do caminho da V1. A aprovação é uma das condições para abrir a Fase 1B."}, {"k": "icp-brasil", "termo": "ICP-Brasil", "nome": "Infraestrutura de Chaves Públicas Brasileira", "o_que_e": "O sistema oficial de assinatura digital do país. Um documento assinado assim tem o mesmo valor de um assinado à mão.", "exemplo": "A receita em PDF traz um código que o balconista da farmácia confere num site oficial para confirmar que é verdadeira.", "no_redepill": "Toda receita da V1 é digital e assinada com ICP-Brasil. Um guia de farmácia ensina o balconista a validar."}, {"k": "receita-aberta", "termo": "receita aberta", "nome": "Receita que vale em qualquer farmácia", "o_que_e": "Receita entregue ao paciente, que escolhe onde comprar. A clínica não vende o remédio nem ganha comissão da farmácia.", "exemplo": "A paciente baixa a receita no portal e compra na farmácia do bairro ou na que tiver o melhor preço.", "no_redepill": "Regra da V1: zero venda casada e zero comissão de farmácia. Remédios e exames são pagos à parte."}, {"k": "prontuario-ngs2", "termo": "prontuário NGS2", "nome": "Prontuário eletrônico com Nível de Garantia de Segurança 2", "o_que_e": "O programa onde o médico registra o atendimento, com certificação de segurança e registro de quem acessou cada dado. Guarda as informações com valor legal.", "exemplo": "Uma conversa da paciente com a equipe clínica no WhatsApp é copiada para o prontuário com data, hora e nome do profissional.", "no_redepill": "Comprado pronto de um fornecedor. Guarda obrigatória de 20 anos."}, {"k": "pre-triagem", "termo": "pré-triagem", "nome": "Questionário de saúde antes do pagamento", "o_que_e": "Perguntas de saúde respondidas antes de pagar. Regras fixas barram casos de risco e evitam cobrar de quem não pode ser atendido.", "exemplo": "Um homem que usa nitrato, um remédio para o coração, é barrado no cuidado de saúde sexual e não paga nada.", "no_redepill": "Funciona por regras fixas, sem inteligência artificial. Nunca sugere remédio ou dose. Meta: de 55% a 75% das pessoas aprovadas."}, {"k": "perfil-clinico-unico", "termo": "perfil clínico único", "nome": "Master Medical Profile (perfil médico mestre)", "o_que_e": "Uma ficha de saúde única por paciente, usada em todos os cuidados. Reúne alergias, remédios em uso, pressão e histórico.", "exemplo": "Se o paciente trata queda capilar e pede cuidado sexual, o sistema avisa o médico de que os dois remédios juntos podem baixar demais a pressão.", "no_redepill": "Inclui uma pergunta sigilosa sobre uso de hormônios ou anabolizantes nos últimos 12 meses."}, {"k": "whatsapp-dual-lane", "termo": "WhatsApp de duas filas", "nome": "WhatsApp Dual-Lane (em inglês, duas pistas)", "o_que_e": "O atendimento por WhatsApp separado em duas filas, com equipes diferentes: uma para assuntos administrativos e outra para dúvidas de saúde.", "exemplo": "Dúvida sobre cobrança vai para o atendente. Dúvida sobre efeito colateral vai para a equipe clínica e fica registrada no prontuário.", "no_redepill": "Fila administrativa: resposta em até 2 horas úteis. Fila clínica: até 8 horas úteis. O atendente administrativo é proibido de opinar sobre dose ou sintoma."}, {"k": "ans", "termo": "ANS", "nome": "Agência Nacional de Saúde Suplementar", "o_que_e": "O órgão federal que regula os planos de saúde. Vender algo que funcione como plano de saúde sem registro na agência é irregular.", "exemplo": "Prometer \"consultas ilimitadas para qualquer problema\" faz a assinatura parecer um plano de saúde.", "no_redepill": "É a primeira pergunta do parecer jurídico. O contrato descreve um serviço médico próprio, de escopo limitado, sem internação e sem exames inclusos."}, {"k": "crm-conselho", "termo": "CRM", "nome": "Conselho Regional de Medicina", "o_que_e": "O órgão estadual que registra e fiscaliza médicos e clínicas. A sigla também nomeia o número de registro de cada médico.", "exemplo": "Uma clínica só pode atender pacientes depois que o conselho do estado aprova o registro da empresa.", "no_redepill": "Sem o registro da empresa aprovado no CRM, nenhum paciente é cobrado. O rodapé de todas as páginas mostra esse registro e o CRM do Diretor Técnico."}, {"k": "tcle", "termo": "TCLE", "nome": "Termo de Consentimento Livre e Esclarecido", "o_que_e": "Documento em que o paciente declara que entendeu os riscos de um tratamento e concorda em fazê-lo.", "exemplo": "Antes de receber um remédio para queda capilar com risco na gravidez, a paciente assina o termo e confirma que usa método contraceptivo.", "no_redepill": "Sem o termo assinado, o sistema bloqueia a emissão da receita nos casos em que ele é exigido."}, {"k": "off-label", "termo": "off-label", "nome": "Uso fora da bula", "o_que_e": "Quando o médico receita um remédio para uma finalidade diferente da que está registrada na bula. É permitido, mas exige mais cuidado.", "exemplo": "O minoxidil em comprimido, em dose baixa, usado para queda capilar.", "no_redepill": "Exige checagem de pressão e de histórico do coração, além de um termo de consentimento específico."}, {"k": "protocolo-clinico", "termo": "protocolo clínico", "nome": "Também chamado de POP (procedimento operacional padrão)", "o_que_e": "O documento que define, para cada cuidado, o que o médico precisa checar, o que é permitido e o que é proibido.", "exemplo": "O protocolo de saúde sexual manda avaliar o coração e proíbe atender quem usa nitrato.", "no_redepill": "São seis, assinados pelo Diretor Técnico. Nenhum cuidado vai ao ar sem o seu."}, {"k": "notivisa", "termo": "Notivisa", "nome": "Sistema de Notificações em Vigilância Sanitária", "o_que_e": "O sistema do governo federal onde profissionais de saúde registram reações indesejadas a remédios.", "exemplo": "Se uma paciente relata uma reação forte a um remédio, o médico abre uma ficha interna e registra o caso no Notivisa.", "no_redepill": "Toda reação moderada ou grave relatada no WhatsApp clínico ou no retorno gera notificação obrigatória."}, {"k": "dpo", "termo": "DPO", "nome": "Data Protection Officer (encarregado de dados)", "o_que_e": "A pessoa responsável por cuidar da proteção dos dados pessoais na empresa e por atender clientes e autoridades sobre o assunto.", "exemplo": "Se um paciente pede para saber quais dados a empresa guarda sobre ele, é o encarregado que responde.", "no_redepill": "Precisa estar nomeado, com contato publicado no site, antes do primeiro paciente real."}, {"k": "ripd", "termo": "RIPD", "nome": "Relatório de Impacto à Proteção de Dados", "o_que_e": "Documento que descreve quais dados pessoais a empresa trata, quais riscos isso traz e como ela os reduz.", "exemplo": "O relatório registra que as respostas de saúde ficam guardadas no prontuário e que nenhum rastreador de anúncio tem acesso a elas.", "no_redepill": "Precisa estar assinado antes do primeiro paciente real."}, {"k": "copiloto-ia", "termo": "copiloto de IA", "nome": "Assistente de inteligência artificial para o médico. As fontes dizem copiloto LLM: Large Language Model (modelo de linguagem de grande porte), o tipo de programa que lê e escreve texto", "o_que_e": "Um programa de inteligência artificial que lê as respostas do paciente e prepara um rascunho para o médico revisar. Não atende o paciente.", "exemplo": "Antes da consulta, o programa resume o questionário. O médico vê o resumo e as respostas originais lado a lado.", "no_redepill": "Não existe na V1. Fica para a Fase 1B, com 300 assinantes ou mais, só no bastidor e com direito do paciente de recusar."}, {"k": "chargeback", "termo": "chargeback", "nome": "Contestação de cobrança no cartão", "o_que_e": "Quando o cliente pede ao banco para desfazer uma cobrança no cartão, por não reconhecer ou não concordar com ela.", "exemplo": "Se de R$ 10.000 faturados no mês R$ 200 forem contestados, a taxa é de 2%.", "no_redepill": "Meta: abaixo de 1,5%. Acima de 2,5%, a entrada de novos pacientes é pausada e o aviso de cobrança é auditado."}, {"k": "break-even", "termo": "ponto de equilíbrio", "nome": "Break-even (o nome em inglês do ponto de equilíbrio)", "o_que_e": "O número de assinantes a partir do qual a receita do mês cobre todos os custos do mês. Antes dele, a operação consome caixa.", "exemplo": "Com custo fixo de R$ 16 mil por mês e sobra de R$ 47,22 por assinante, a conta é R$ 16.000 ÷ R$ 47,22 = 338,8, ou seja, 339 assinantes. A tabela oficial arredonda para 340.", "no_redepill": "De 340 a 466 assinantes na operação enxuta. De 614 a 845 com o Co-Rosto Feminino na equipe. O número maior de cada faixa vale se a sobra por assinante cair para R$ 34,30."}, {"k": "runway", "termo": "runway", "nome": "Fôlego de caixa (em inglês, pista de decolagem)", "o_que_e": "Por quanto tempo o dinheiro disponível paga as contas enquanto a receita ainda não cobre os custos.", "exemplo": "Se há R$ 100 mil em caixa e o prejuízo mensal é de R$ 20 mil, o runway é de 5 meses.", "no_redepill": "Capital recomendado: de R$ 160 mil a R$ 220 mil para a Onda 0 e os seis primeiros meses. No cenário de estresse, de R$ 260 mil a R$ 300 mil."}, {"k": "glosa", "termo": "glosa", "nome": "Recusa de cobertura pelo plano de saúde", "o_que_e": "Quando o plano de saúde se nega a pagar um exame ou procedimento. Pode acontecer se o pedido vem de um médico de fora da rede do plano.", "exemplo": "A paciente leva ao laboratório o pedido de exame da médica do RedePill e ouve que o plano dela não cobre.", "no_redepill": "O Sprint de 14 dias testa a aceitação em 3 a 5 planos e laboratórios. A estimativa é de 30% a 50% de pacientes paradas ou canceladas no mês 1 por causa da espera pelos exames."}, {"k": "trt", "termo": "TRT", "nome": "Terapia de reposição de testosterona", "o_que_e": "Tratamento com testosterona para homens que têm falta comprovada do hormônio. Para estética ou desempenho esportivo, é proibido pelo conselho de medicina.", "exemplo": "Um homem com dois exames de testosterona baixa e sintomas pode ser avaliado. Um homem com exame normal que quer ganhar músculo não pode.", "no_redepill": "Fora da V1. Entra na Fase 1B, com consulta por vídeo obrigatória e receita controlada."}, {"k": "glp-1", "termo": "GLP-1", "nome": "Glucagon-Like Peptide-1 (peptídeo semelhante ao glucagon tipo 1), o hormônio que as canetas emagrecedoras imitam", "o_que_e": "Uma classe de remédios injetáveis usada no tratamento de diabetes e de obesidade, conhecida como canetas emagrecedoras. O nome vem de um hormônio do corpo que esses remédios imitam.", "exemplo": "Semaglutida e tirzepatida são as substâncias mais conhecidas da classe.", "no_redepill": "Fora da V1 e da Fase 1B. Entra só na Fase 2, com remédio registrado e receita retida. Versões manipuladas são proibidas."}, {"k": "perimenopausa", "termo": "perimenopausa", "nome": "Período de transição para a menopausa", "o_que_e": "Os anos antes da última menstruação, em que os hormônios oscilam e surgem sintomas como ondas de calor, insônia e mudança de humor.", "exemplo": "Uma mulher de 44 anos que ainda menstrua, mas acorda à noite com calor e dorme mal.", "no_redepill": "É o cuidado que diferencia a marca Ela. Exige consulta por vídeo e exames antes de qualquer hormônio."}, {"k": "cnpj-neutro", "termo": "CNPJ neutro", "nome": "Empresa com nome oficial neutro. CNPJ é o Cadastro Nacional da Pessoa Jurídica, o registro da empresa na Receita Federal", "o_que_e": "Uma empresa aberta com nome genérico, que não é o de nenhuma das marcas. Ela é a dona das duas marcas e aparece nos contratos.", "exemplo": "Um nome oficial de empresa (razão social) do tipo \"clínica de saúde\", em vez de \"RedePill\".", "no_redepill": "Deve ser aberto logo depois da primeira trava, sem esperar o nome final das marcas, para não atrasar o registro no conselho de medicina."}, {"k": "co-rosto-feminino", "termo": "Co-Rosto Feminino", "nome": "Porta-voz clínica mulher para a marca Ela", "o_que_e": "Uma médica que divide com o Renato o papel de rosto público e fala com as mulheres da marca Ela.", "exemplo": "Uma Diretora Técnica mulher ou uma médica embaixadora que grava os vídeos sobre perimenopausa.", "no_redepill": "Obrigatório se menos de 25% da audiência do Renato for de mulheres com 35 anos ou mais. No cenário com Co-Rosto, o custo fixo é de R$ 29 mil por mês, contra R$ 16 mil no cenário enxuto."}, {"k": "regra-180-dias", "termo": "regra dos 180 dias", "nome": "Exigência de consulta presencial a cada 180 dias", "o_que_e": "Regra do conselho de medicina para tratamentos longos a distância: o paciente precisa de consulta presencial em intervalos de até 180 dias.", "exemplo": "No mês 5, a paciente recebe um resumo em PDF do tratamento para levar ao médico do plano dela na consulta presencial.", "no_redepill": "O parecer jurídico vai dizer quem faz e quem paga essa consulta. Se a empresa tiver de pagar, o custo sobe de R$ 25 a R$ 35 por assinante por mês e o preço mínimo vai a R$ 149,90."}, {"k": "parecer-32", "termo": "parecer das 32 perguntas", "nome": "Parecer jurídico formal", "o_que_e": "A resposta escrita e assinada de advogados especialistas a 32 perguntas sobre o que o negócio pode ou não fazer perante as leis de saúde.", "exemplo": "Pergunta 1: a assinatura pode ser confundida com plano de saúde? Pergunta 4: a perimenopausa com hormônios convencionais pode entrar na V1?", "no_redepill": "Sem ele, nenhum real vai para anúncio ou cobrança. A proposta é começar por 10 perguntas, respondidas em cerca de 10 dias."}, {"k": "mapa-calor", "termo": "mapa de calor", "nome": "Quadro de probabilidade e impacto", "o_que_e": "Um quadro que cruza a chance de um risco acontecer com o estrago que ele causaria. Quanto mais provável e mais grave, mais quente.", "exemplo": "Operar sem registro no conselho de medicina tem chance alta de dar problema e pode fechar a empresa. Fica no canto mais quente.", "no_redepill": "Dos 18 riscos, 9 são críticos, 8 são altos e 1 é médio."}, {"k": "retencao", "termo": "retenção", "nome": "Permanência dos assinantes", "o_que_e": "O percentual de assinantes que continua pagando depois de um tempo. É o contrário do cancelamento.", "exemplo": "Se 100 pessoas assinam em março e 60 seguem ativas em junho, a retenção no mês 3 é de 60%.", "no_redepill": "Meta no mês 3: 60% ou mais, e 70% na perimenopausa. Abaixo de 45%, os anúncios pagos são pausados."}, {"k": "cvv", "termo": "CVV 188", "nome": "Centro de Valorização da Vida", "o_que_e": "Serviço gratuito de apoio emocional e prevenção do suicídio, que atende pelo telefone 188.", "exemplo": "Se o paciente escreve que pensa em se machucar, recebe na hora a orientação de ligar para o 188.", "no_redepill": "A resposta de crise funciona 24 horas no WhatsApp e no questionário de saúde, junto com o SAMU 192 para emergências médicas."}, {"k": "pilar", "termo": "pilar", "nome": "Linha de cuidado", "o_que_e": "Cada tipo de problema de saúde que o produto trata, com regras e acompanhamento próprios.", "exemplo": "Queda capilar é um pilar. Sono, estresse e hábitos é outro.", "no_redepill": "A V1 tem quatro: perimenopausa e saúde feminina, queda capilar, saúde sexual, e sono, estresse e hábitos."}, {"k": "conduta", "termo": "conduta", "nome": "Conduta médica (a decisão do médico sobre o que fazer)", "o_que_e": "O que o médico decide depois de avaliar o paciente: tratar, pedir mais exames, só acompanhar ou encaminhar a outro profissional.", "exemplo": "Se a paciente faz o exame no dia 10 e o médico define o tratamento no dia 20, a primeira conduta saiu em 20 dias.", "no_redepill": "Meta da V1 para perimenopausa e queda capilar feminina: 75% ou mais com exame feito e primeira conduta em até 30 dias."}, {"k": "teste-de-estresse", "termo": "cenário de estresse", "nome": "Cenário de estresse (a conta refeita para o caso ruim)", "o_que_e": "A conta do negócio refeita supondo que as coisas saem pior do que o previsto. Mostra quanto dinheiro é preciso ter guardado para aguentar.", "exemplo": "No cenário de estresse do projeto, a marca Ela contrata a médica porta-voz e a base chega a só 250 assinantes no mês 12.", "no_redepill": "Nesse cenário, o capital recomendado sobe de R$ 160 mil a R$ 220 mil para R$ 260 mil a R$ 300 mil."}, {"k": "codigo", "termo": "código", "nome": "Código de programação", "o_que_e": "As instruções que programadores escrevem para um sistema funcionar. Testar sem código é testar a ideia sem construir sistema nenhum.", "exemplo": "Se um formulário pronto e uma planilha bastam para medir o interesse das pessoas, o teste é feito sem código.", "no_redepill": "No teste de 14 dias, nenhuma linha de código do produto é escrita."}, {"k": "seguro-rc", "termo": "seguro de responsabilidade civil", "nome": "Seguro de responsabilidade civil (as fontes abreviam como Seguro RC)", "o_que_e": "Seguro que paga a defesa e a indenização quando um paciente processa a empresa ou o médico por um dano no atendimento.", "exemplo": "Se um paciente processar a clínica por uma reação grave a um remédio, o seguro cobre o advogado e a indenização.", "no_redepill": "Contratado na Onda 0, antes do primeiro paciente pagante."}, {"k": "diario-30s", "termo": "diário de sintomas", "nome": "Diário de sintomas de 30 segundos", "o_que_e": "Registro rápido que o paciente faz dos próprios sintomas, num link enviado pelo WhatsApp. Leva 30 segundos e não exige baixar aplicativo.", "exemplo": "Se a paciente responde toda semana a três perguntas sobre ondas de calor, sono e humor, a médica vê a evolução antes da consulta.", "no_redepill": "Meta da V1: metade dos assinantes com 2 registros ou mais no mês. Na marca Ela, 65%. Abaixo de 30%, o acesso é simplificado."}, {"k": "guia-pratico-de-farmacia", "termo": "guia de farmácia", "nome": "Guia Prático de Farmácia", "o_que_e": "Folha de orientação que acompanha a receita digital. Ensina o paciente e o balconista da farmácia a conferir que a receita é válida.", "exemplo": "Se o balconista desconfia da receita no celular, o paciente mostra o guia com o passo a passo para conferir a receita.", "no_redepill": "Vai junto com a receita na V1. Responde ao risco de a farmácia recusar a receita digital no balcão."}, {"k": "dossie-180d", "termo": "dossiê", "nome": "Dossiê Clínico Portável (resumo do tratamento para levar a outro médico)", "o_que_e": "Resumo do tratamento em PDF, com sintomas, exames e remédios em uso. O paciente leva o arquivo ao médico que o atende em pessoa.", "exemplo": "Se a paciente tem consulta com o ginecologista dela, leva o dossiê e ele vê o que foi feito nos cinco meses de tratamento.", "no_redepill": "Sai no mês 5. Apoia a consulta presencial que o conselho de medicina exige a cada 180 dias."}, {"k": "red-pill", "termo": "red pill", "nome": "Red pill (em inglês, pílula vermelha)", "o_que_e": "Expressão da internet ligada a grupos de homens com discurso agressivo contra as mulheres. Uma marca que lembre esse universo afasta o público feminino.", "exemplo": "Se uma mulher de 45 anos encontra uma clínica com nome parecido com red pill, ela liga a marca a esse discurso e desiste.", "no_redepill": "O nome RedePill lembra a expressão. Por isso há duas marcas separadas, e o nome fica só na empresa. Rejeição acima de 25% nas entrevistas é o sinal de alerta."}, {"k": "estradiol-progesterona", "termo": "estradiol e progesterona", "nome": "Hormônios femininos usados na reposição hormonal", "o_que_e": "Os dois hormônios femininos que caem na menopausa. Podem ser repostos com remédio, sob controle médico, para aliviar os sintomas.", "exemplo": "Se a paciente tem ondas de calor fortes e os exames permitem, a médica pode receitar estradiol em gel e progesterona em cápsula.", "no_redepill": "Só versões comuns, registradas na Anvisa. O uso na V1 depende da resposta à pergunta 4 do parecer jurídico."}, {"k": "tarjado", "termo": "remédio controlado", "nome": "Remédio de controle especial (inclui os de tarja preta)", "o_que_e": "Remédio que a farmácia só vende com receita especial, que fica retida e registrada. Os de tarja preta têm a regra mais rígida.", "exemplo": "Um calmante para dormir costuma ser de tarja preta. Um antidepressivo é controlado, mas tem tarja vermelha.", "no_redepill": "A V1 não receita nenhum remédio controlado. A Fase 1B inclui controlados, sem tarja preta. Tarja preta fica fora do plano, sem data."}, {"k": "retaguarda", "termo": "retaguarda clínica", "nome": "Retaguarda clínica (os bastidores do atendimento médico)", "o_que_e": "A estrutura que funciona por trás da consulta e que o paciente não vê: ficha médica, sala de vídeo, programa de receitas e pagamento dos médicos.", "exemplo": "Se a paciente entra na consulta por vídeo, a ficha dela e o programa de receitas já estão abertos na tela do médico.", "no_redepill": "É um dos sete módulos do produto. A parte regulada é comprada pronta: prontuário, receita digital e biblioteca médica."}, {"k": "venda-casada", "termo": "venda casada", "nome": "Venda casada (prática proibida pela lei do consumidor)", "o_que_e": "Obrigar o cliente a comprar uma coisa para poder levar outra. A lei de defesa do consumidor proíbe.", "exemplo": "Se a clínica só entregasse a receita a quem comprasse o remédio na farmácia indicada por ela, seria venda casada.", "no_redepill": "A receita vale em qualquer farmácia. O paciente compra o remédio onde quiser, e a clínica não ganha comissão."}, {"k": "homologacao", "termo": "homologado", "nome": "Homologação (aprovação oficial depois de testes)", "o_que_e": "Aprovado de forma oficial, depois de testes, por quem tem autoridade para isso. Sem essa aprovação, o sistema não pode ser usado.", "exemplo": "Se o programa de receitas da clínica passa nos testes do sistema oficial do governo, ele está homologado e pode emitir receita de remédio controlado.", "no_redepill": "A aprovação no sistema oficial de receitas controladas é uma das condições para abrir a Fase 1B."}, {"k": "disponibilidade", "termo": "disponibilidade", "nome": "Disponibilidade do sistema (tempo no ar)", "o_que_e": "A parcela do tempo em que o sistema está no ar e funcionando para pacientes e médicos.", "exemplo": "Se o sistema fica no ar 99,5% do tempo, ele pode ficar fora por cerca de 3 horas e meia em um mês.", "no_redepill": "Meta: no ar 99,5% do tempo ou mais. Em pane, o sistema volta em até 4 horas."}, {"k": "painel-auditoria-dt", "termo": "painel de auditoria", "nome": "Painel de auditoria do Diretor Técnico", "o_que_e": "Tela em que o médico responsável revisa os atendimentos dos outros médicos, para achar erros e padrões estranhos.", "exemplo": "Se um médico receita em mais de 95% das consultas, o painel dispara um alerta e os atendimentos dele são revisados.", "no_redepill": "Revisão de 100% dos 50 primeiros atendimentos de cada pilar e de cada médico. Depois, de 10% ou mais."}, {"k": "apneia", "termo": "apneia", "nome": "Apneia do sono", "o_que_e": "Problema em que a pessoa para de respirar por instantes, várias vezes, enquanto dorme. Ela acorda cansada mesmo depois de uma noite inteira.", "exemplo": "Se um homem ronca alto e vive cansado, o cansaço pode vir da apneia, e não de falta de hormônio.", "no_redepill": "É investigada no cuidado de sono da V1. Na Fase 1B, entra na trilha do homem com sintomas e testosterona entre 300 e 500."}, {"k": "patrocinio-fixo", "termo": "patrocínio fixo", "nome": "Patrocínio de valor fixo", "o_que_e": "Parceria com valor fixo por mês, combinado antes. O valor não muda conforme o número de pacientes que o parceiro traz.", "exemplo": "Se a parceria vale R$ 5.000 por mês, o valor é o mesmo com 10 ou com 100 alunos atendidos.", "no_redepill": "É o único formato permitido com a rede de academias Cellfit. Comissão por aluno é proibida, e nenhum dado de saúde é repassado."}, {"k": "vida-media", "termo": "vida média", "nome": "Vida média do assinante (tempo médio de permanência)", "o_que_e": "Quantos meses, em média, um assinante continua pagando antes de cancelar.", "exemplo": "Se 15% dos assinantes cancelam a cada mês, a vida média fica perto de 6,7 meses.", "no_redepill": "Meta da V1: de 6 a 8 meses. Abaixo de 4 meses, a conta não fecha. O modelo de negócio usa 6,5 meses no cenário conservador e 7,5 no cenário base."}, {"k": "cfm-2333", "termo": "estética hormonal", "nome": "Uso de hormônio para fins estéticos (proibido pela Resolução 2.333 de 2023 do Conselho Federal de Medicina)", "o_que_e": "Receitar hormônio para ganhar músculo, melhorar a aparência ou o desempenho, sem doença que justifique. O conselho de medicina proíbe.", "exemplo": "Se um homem com exame normal pede testosterona para crescer na academia, o médico não pode atender esse pedido.", "no_redepill": "É o veto número 1 da Lista Vermelha. Nenhuma peça pode falar em \"bomba\", \"ganho de massa\" ou \"equilíbrio hormonal\"."}];
+window.PAGINAS = {"cap-1": 4, "cap-1-s1": 5, "cap-1-s2": 6, "cap-1-s3": 6, "cap-1-s4": 7, "cap-2": 9, "cap-2-s1": 10, "cap-2-s2": 12, "cap-2-s3": 14, "cap-2-s4": 14, "cap-3": 16, "cap-3-s1": 17, "cap-3-s2": 19, "cap-3-s3": 20, "cap-3-s4": 21, "cap-3-s5": 22, "cap-4": 24, "cap-4-s1": 25, "cap-4-s2": 26, "cap-4-s3": 27, "cap-4-s4": 28, "cap-4-s5": 30, "cap-5": 32, "cap-5-s1": 33, "cap-5-s2": 35, "cap-5-s3": 36, "cap-5-s4": 37, "cap-6": 39, "cap-6-s1": 40, "cap-6-s2": 41, "cap-6-s3": 43, "cap-6-s4": 43, "cap-6-s5": 44, "cap-6-s6": 45, "cap-7": 47, "cap-7-s1": 48, "cap-7-s2": 49, "cap-7-s3": 50, "cap-7-s4": 51, "cap-7-s5": 52, "cap-8": 55, "cap-8-s1": 56, "cap-8-s2": 57, "cap-8-s3": 58, "cap-8-s4": 59, "cap-8-s5": 60, "cap-8-s6": 61, "como-ler": 2, "divergencias": 75, "fontes-metodo": 77, "glossario": 62};</script>
+<script src="base.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<section class="cap" data-num="5" data-titulo="O que construir primeiro" data-pergunta="Como a ordem de construção foi decidida e quais são as 15 prioridades?">
+  <div class="resumo"><ul>
+    <li>A fila de trabalho tem 40 tarefas em nove blocos. 35 são obrigatórias.</li>
+    <li>Cada tarefa recebeu duas classificações: uma de obrigatoriedade e uma nota de custo-benefício.</li>
+    <li>O topo da fila é de validação e de proteção jurídica. O sistema vem depois.</li>
+    <li>As duas primeiras prioridades têm nota 60: o retrato da audiência do Renato e o bloqueio de <span class="t" data-g="pixel">rastreadores de anúncio</span>.</li>
+    <li>Nenhuma linha de código de produto é escrita nesta fase.</li>
+  </ul></div>
+
+  <h2>Dois métodos para ordenar a fila</h2>
+  <p class="lead">O <span class="t" data-g="backlog">backlog</span> tem 40 <span class="t" data-g="historia-usuario">histórias de usuário</span>, agrupadas em 9 <span class="t" data-g="epico">épicos</span>. Cada história recebeu duas classificações.</p>
+  <p>O objetivo é impedir que funções de vaidade, como inteligência artificial própria ou pulseira, passem na frente do que protege a existência do negócio.</p>
+  <h3>Primeira pergunta: é obrigatório?</h3>
+  <p>O método <span class="t" data-g="moscow">MoSCoW</span> separa as tarefas em quatro grupos.</p>
+  <table class="tabela zebra">
+    <thead><tr><th>Grupo</th><th>O que significa</th><th>Tarefas</th></tr></thead>
+    <tbody>
+      <tr><th>Must (obrigatório)</th><td>Exigido por lei, ética ou segurança clínica, ou necessário para o <span class="t" data-g="mvp">MVP</span>. Sem ele, não lança.</td><td class="num">35</td></tr>
+      <tr><th>Should (importante)</th><td>Ajuda muito a manter o paciente ou a operar. No primeiro dia, dá para contornar à mão.</td><td class="num">2</td></tr>
+      <tr><th>Could (desejável)</th><td>Entra se sobrar tempo, sem afetar o lançamento.</td><td class="num">0</td></tr>
+      <tr><th>Won't (não agora)</th><td>Vai para uma etapa futura, para proteger escopo, caixa e conformidade com as regras.</td><td class="num">3</td></tr>
+    </tbody>
+  </table>
+  <h3>Segunda pergunta: o que vem antes?</h3>
+  <p>A nota <span class="t" data-g="rice">RICE</span> multiplica alcance, impacto e confiança e divide pelo esforço. Nota maior vai primeiro.</p>
+  <table class="tabela zebra">
+    <thead><tr><th>Fator</th><th>Pergunta</th><th>Escala</th></tr></thead>
+    <tbody>
+      <tr><th>Alcance</th><td>Quantos pacientes, médicos ou partes da operação são afetados nos primeiros 90 a 180 dias?</td><td>De 1 a 10. Nota 10 é todo mundo.</td></tr>
+      <tr><th>Impacto</th><td>Quanto ajuda a destravar a regulação, a manter o paciente ou a fechar a conta?</td><td>De 0,25 a 3. Nota 3 é existencial.</td></tr>
+      <tr><th>Confiança</th><td>Quanta evidência existe hoje?</td><td>De 50% a 100%. Regra legal vale 100%.</td></tr>
+      <tr><th>Esforço</th><td>Quanto trabalho custa?</td><td>De 0,5 a 5. Meio ponto são dias. Cinco é mais de um mês.</td></tr>
+    </tbody>
+  </table>
+  <aside class="nota exemplo"><b>Exemplo com duas tarefas obrigatórias</b><p>Retrato da audiência do Instagram do Renato: alcance 10, impacto 3, confiança 100% e esforço 0,5. Nota: 10 × 3 × 1 ÷ 0,5 = 60.</p><p><span class="t" data-g="parecer-32">Parecer das 32 perguntas</span>: alcance 10, impacto 3, confiança 100% e esforço 2. Nota: 15.</p><p>As duas precisam acontecer. A nota só diz qual começa antes: a primeira custa minutos.</p></aside>
+
+  <h2>O mapa da jornada por versão</h2>
+  <p>O <span class="t" data-g="user-story-mapping">User Story Mapping</span> põe os sete passos da <span class="t" data-g="jornada">jornada</span> em linhas e as etapas do projeto em colunas. Cada coluna é um corte: o que precisa estar pronto para aquela etapa valer.</p>
+  <table class="tabela zebra compacta">
+    <thead><tr><th>Passo da jornada</th><th><span class="t" data-g="sprint-14d">Sprint de Evidência de 14 dias</span></th><th><span class="t" data-g="onda-0">Onda 0</span></th><th><span class="t" data-g="v1">V1</span></th></tr></thead>
+    <tbody>
+      <tr><th>1. Descoberta</th><td>Retrato da audiência do Renato, 15 a 20 entrevistas com pacientes e 10 com médicos.</td><td>Nome e identidade das duas marcas. Biblioteca de 20 a 30 roteiros.</td><td>Sites separados das marcas Ele e Ela.</td></tr>
+      <tr><th>2. Entrada legal</th><td>Nada.</td><td>Acordo de sócios, parecer, empresa com registro no <span class="t" data-g="crm-conselho">CRM</span>, <span class="t" data-g="diretor-tecnico">Diretor Técnico</span>, seguro e proteção de dados.</td><td>Idade mínima, aceites separados e zero rastreador.</td></tr>
+      <tr><th>3. Segurança clínica</th><td>Teste de aceitação de pedidos de exame em 3 a 5 planos e laboratórios.</td><td><span class="t" data-g="protocolo-clinico">Protocolos clínicos</span> assinados.</td><td><span class="t" data-g="perfil-clinico-unico">Perfil clínico único</span>, <span class="t" data-g="pre-triagem">pré-triagem</span> dos quatro <span class="t" data-g="pilar">pilares</span> e encaminhamento imediato de casos de crise ao <span class="t" data-g="cvv">CVV 188</span> ou ao SAMU 192.</td></tr>
+      <tr><th>4. Oferta e pagamento</th><td><span class="t" data-g="landing-page">Landing page</span> sem cobrança, com três modelos de preço.</td><td>Parecer tributário e orçamento aprovado.</td><td>Pagamento transparente, aviso de 3 dias, cancelamento em 1 clique e <span class="t" data-g="circuit-breaker">trava de fila</span>.</td></tr>
+      <tr><th>5. Consulta e receita</th><td>Nada.</td><td>Contratação do prontuário, do sistema de receitas e da biblioteca médica.</td><td>Vídeo, anotação da consulta no prontuário, termos de consentimento e <span class="t" data-g="receita-aberta">receita aberta</span>.</td></tr>
+      <tr><th>6. Cuidado de seis meses</th><td>Nada.</td><td>Números oficiais de WhatsApp.</td><td>Portal, diário de 30 segundos, envio de exames, guia de farmácia e <span class="t" data-g="whatsapp-dual-lane">WhatsApp de duas filas</span>.</td></tr>
+      <tr><th>7. Retaguarda</th><td>Nada.</td><td>Recrutar e treinar 2 a 4 médicos.</td><td>Extrato de pagamento dos médicos por atendimento, painel de auditoria e dossiê do mês 5.</td></tr>
+    </tbody>
+  </table>
+  <p>O mapa tem mais três colunas: <span class="t" data-g="fase-1b">Fase 1B</span>, <span class="t" data-g="fase-2">Fase 2</span> e <span class="t" data-g="fase-3">Fase 3</span>. As três histórias dessas colunas estão no grupo "não agora".</p>
+
+  <h2>Os nove blocos de trabalho</h2>
+  <table class="tabela zebra">
+    <thead><tr><th>Épico</th><th>Objetivo</th><th>Histórias</th></tr></thead>
+    <tbody>
+      <tr><th>1. Sprint de 14 dias</th><td>Trocar suposição por dado em 14 dias, sem código pesado e sem esperar registro.</td><td class="num">5</td></tr>
+      <tr><th>2. Onda 0</th><td>Zerar os riscos existenciais antes do primeiro real em sistema ou anúncio.</td><td class="num">13</td></tr>
+      <tr><th>3. V1: marcas e entrada</th><td>Duas marcas sobre a mesma base, identidade e zero rastreador.</td><td class="num">3</td></tr>
+      <tr><th>4. V1: segurança clínica</th><td>Perfil clínico único, pré-triagem e bloqueio de riscos.</td><td class="num">2</td></tr>
+      <tr><th>5. V1: pagamento</th><td>Pagamento transparente e controle de capacidade.</td><td class="num">3</td></tr>
+      <tr><th>6. V1: consulta</th><td>Vídeo, prontuário, termos de consentimento e receita aberta.</td><td class="num">2</td></tr>
+      <tr><th>7. V1: acompanhamento</th><td>Portal, diário, WhatsApp e dossiê.</td><td class="num">7</td></tr>
+      <tr><th>8. V1: governança médica</th><td>Pagamento dos médicos por atendimento realizado, auditoria e registro de reações adversas.</td><td class="num">2</td></tr>
+      <tr><th>9. Etapas futuras</th><td>Remédios controlados, novos profissionais e aparelhos.</td><td class="num">3</td></tr>
+      <tr class="total"><th>Total</th><td>35 obrigatórias, 2 importantes e 3 fora da V1.</td><td class="num">40</td></tr>
+    </tbody>
+  </table>
+  <aside class="nota"><b>Duas histórias acrescentadas na arbitragem entre as áreas</b><p>Um aviso para vendas quando alguém aprovado abandona o pagamento, sem nenhum dado clínico. E o plano dos primeiros 15 dias, entregue na primeira consulta.</p></aside>
+
+  <h2>As 15 prioridades</h2>
+  <p>Todas são obrigatórias. Cinco pertencem ao Sprint, seis à Onda 0 e quatro à V1. A nota não antecipa a construção: as quatro da V1 só começam a ser construídas depois de cumpridas as <span class="t" data-g="hard-gate">travas obrigatórias</span>.</p>
+  <table class="tabela zebra compacta">
+    <thead><tr><th>Nº</th><th>Prioridade</th><th>Etapa</th><th>Nota</th><th>Por que está no topo</th></tr></thead>
+    <tbody>
+      <tr><td class="num">1</td><th>Retrato da audiência do Instagram do Renato</th><td>Sprint</td><td class="num">60,0</td><td>Dois minutos de esforço definem como a marca Ela chega ao público.</td></tr>
+      <tr><td class="num">2</td><th>Bloqueio de rastreadores depois da primeira tela</th><td>V1</td><td class="num">60,0</td><td>Esforço baixo que elimina um risco bilionário de privacidade.</td></tr>
+      <tr><td class="num">3</td><th>Orçamento e capital aprovados</th><td>Onda 0</td><td class="num">57,0</td><td>Evita quebra de caixa e desalinhamento entre sócios no mês 3.</td></tr>
+      <tr><td class="num">4</td><th>Parecer tributário da contabilidade Capitol</th><td>Onda 0</td><td class="num">38,0</td><td>Define quanto sobra de cada mensalidade depois dos impostos.</td></tr>
+      <tr><td class="num">5</td><th>Acordo de sócios 50/50, com veto do Diretor Técnico</th><td>Onda 0</td><td class="num">30,0</td><td>Trava societária antes de gastar qualquer capital.</td></tr>
+      <tr><td class="num">6</td><th>Identidade, idade mínima e aceites separados</th><td>V1</td><td class="num">30,0</td><td>Primeira proteção na porta de entrada.</td></tr>
+      <tr><td class="num">7</td><th>Teste real de aceitação de exames em 3 a 5 planos e laboratórios</th><td>Sprint</td><td class="num">28,8</td><td>Desarma o maior atrito oculto de cancelamento no mês 1 da <span class="t" data-g="perimenopausa">perimenopausa</span>.</td></tr>
+      <tr><td class="num">8</td><th>15 a 20 entrevistas com pacientes</th><td>Sprint</td><td class="num">27,0</td><td>Troca achismo pela voz do cliente antes de programar.</td></tr>
+      <tr><td class="num">9</td><th>10 entrevistas e cotações com médicos</th><td>Sprint</td><td class="num">27,0</td><td>Valida o custo médico real, do clínico geral ao especialista em menopausa.</td></tr>
+      <tr><td class="num">10</td><th>Biblioteca de 20 a 30 roteiros e prazo de revisão</th><td>Onda 0</td><td class="num">25,7</td><td>Protege o Diretor Técnico e destrava a produção de conteúdo do Renato.</td></tr>
+      <tr><td class="num">11</td><th>Landing page com três modelos de preço</th><td>Sprint</td><td class="num">25,5</td><td>Resolve o dilema de preço sem cobrar ninguém.</td></tr>
+      <tr><td class="num">12</td><th>Protocolos clínicos assinados</th><td>Onda 0</td><td class="num">20,0</td><td>Base obrigatória de segurança clínica.</td></tr>
+      <tr><td class="num">13</td><th><span class="t" data-g="dpo">Encarregado de dados</span>, relatório de impacto e contratos de dados no exterior</th><td>Onda 0</td><td class="num">19,0</td><td>Proteção de dados completa, além do bloqueio de rastreadores.</td></tr>
+      <tr><td class="num">14</td><th>Perfil clínico único entre pilares</th><td>V1</td><td class="num">19,0</td><td>Previne mistura perigosa de remédios e detecta uso de anabolizantes.</td></tr>
+      <tr><td class="num">15</td><th>Pagamento transparente, aviso de 3 dias, extrato de pagamento dos médicos por atendimento e auditoria</th><td>V1</td><td class="num">19,0</td><td>Núcleo de transparência, de conta que fecha e de governança médica.</td></tr>
+    </tbody>
+  </table>
+  <aside class="nota pendente"><b>Lista a atualizar</b><p>As duas histórias acrescentadas têm notas 34,2 e 28,5 e não aparecem na lista da fonte. Pela nota, entrariam entre as dez primeiras.</p></aside>
+
+  <p class="fontes">Fontes: produto/BACKLOG_PRIORIZADO §1, §2, §3 e §4.</p>
+</section>

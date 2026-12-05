@@ -1,0 +1,706 @@
+[
+ {
+  "doc": "marketing",
+  "pagina": 5,
+  "tipo": "pagina-vazia",
+  "gravidade": "alta",
+  "onde": "meio e base, depois de \"Por isso o marketing se apoia em três vantagens.\"",
+  "descricao": "Mais da metade inferior da página fica em branco no meio do capítulo. O parágrafo termina em \"Por isso o marketing se apoia em três vantagens.\" e os três cartões das vantagens só aparecem no topo da página 6, separados da frase que os anuncia."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 6,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "base, quarta coluna da linha do tempo, \"Escala\"",
+  "descricao": "Na linha do tempo, o rótulo da quarta etapa (\"A PARTIR DO 3º TRIMESTRE DE 2027\") quebra em duas linhas. Com isso o título \"Escala\" e o texto dele ficam uma linha abaixo de \"Teste de 14 dias\", \"Preparação\" e \"Piloto\"."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 6,
+  "tipo": "outro",
+  "gravidade": "baixa",
+  "onde": "meio, primeira caixa verde-clara \"EM PORTUGUÊS CLARO\"",
+  "descricao": "Na caixa \"Em português claro\", o termo aparece repetido igual dos dois lados do ponto: \"Co-Rosto Clínico Feminino · Co-Rosto Clínico Feminino (a médica que é o rosto da marca Ela)\". Parece duplicação. Na mesma caixa, a entrada \"Selo de Transparência Radical:\" "
+ },
+ {
+  "doc": "marketing",
+  "pagina": 10,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "topo, tabela, linha \"O que sente\": \"Sintomas de perimenopausa :\"",
+  "descricao": "O marca-texto verde deixa um espaço visível entre o termo e a pontuação seguinte: \"perimenopausa :\" nesta página. O mesmo acontece na página 11 (\"receita aberta ,\"), na página 6 (\"14 dias .\" e \"V1 ,\") e na página 2 (\"marcado assim .\")."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 17,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "meio da página, cabeçalho \"ALTERNATIVA DE HOJE / ONDE DÓI PARA O PACIENTE / COMO RESPONDEMOS\"",
+  "descricao": "No cabeçalho preto da tabela, a célula do meio (\"ONDE DÓI PARA O PACIENTE\") é cerca de 1 a 2 px mais alta que as vizinhas: sobra um degrau em cima e embaixo da faixa preta. Só se nota com zoom."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 17,
+  "tipo": "outro",
+  "gravidade": "baixa",
+  "onde": "meio da página, cartão \"Privacidade blindada\" e a caixa verde logo abaixo",
+  "descricao": "O termo marcado no cartão é \"rastreador de anúncio\", mas a caixa \"EM PORTUGUÊS CLARO\" abre o verbete como \"Pixel · Pixel de anúncio (rastreador)\", então o leitor não acha o termo pelo nome. O mesmo acontece na p. 25: \"Rastreador de anúncio\" (p. 24) vira \"Pixel"
+ },
+ {
+  "doc": "marketing",
+  "pagina": 17,
+  "tipo": "outro",
+  "gravidade": "baixa",
+  "onde": "topo e meio da página, as duas caixas verdes \"EM PORTUGUÊS CLARO\"",
+  "descricao": "Dentro da mesma caixa \"EM PORTUGUÊS CLARO\" os verbetes usam separadores diferentes: \"V1 · Versão 1\" e \"Pixel · Pixel de anúncio\" com ponto médio, \"Selo de Transparência Radical:\" e \"Dossiê Clínico Portátel:\" com dois-pontos. Repete-se na p. 25 (\"Taxa de elegib"
+ },
+ {
+  "doc": "marketing",
+  "pagina": 21,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "meio da página, cabeçalho \"DADO / FONTE / PARA QUE SERVE\"",
+  "descricao": "Mesmo degrau no cabeçalho preto da tabela: a célula \"FONTE\" fica 1 a 2 px mais alta que \"DADO\" e \"PARA QUE SERVE\"."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 22,
+  "tipo": "caixa-quebrada",
+  "gravidade": "media",
+  "onde": "base da página, linhas \"Perimenopausa\" e \"Queda capilar\"; continua no topo da p. 23",
+  "descricao": "A tabela \"Frente / Palavras e promessas proibidas\" tem só 4 linhas e é partida ao meio: 2 linhas na base da p. 22 (Perimenopausa, Queda capilar) e 2 no topo da p. 23 (Saúde sexual, Sono), com o cabeçalho repetido. A tabela também começa sem frase de introdução"
+ },
+ {
+  "doc": "marketing",
+  "pagina": 22,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "meio da página, cartões \"Perimenopausa e saúde feminina\" / \"Queda capilar\" e \"Saúde sexual\" / \"Sono, estresse e hábitos\"",
+  "descricao": "Na grade de quatro cartões, os da esquerda (brancos, com borda e filete colorido no topo) e os da direita (cinza, sem borda) têm os rótulos em alturas diferentes: \"MARCA ELA\" e \"MARCA ELE\" ficam uns 2 px abaixo de \"MARCAS ELE E ELA\", e os títulos seguem o mesm"
+ },
+ {
+  "doc": "marketing",
+  "pagina": 24,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "base da página, coluna VETO, linhas \"5. Publicidade médica\" e \"6. Inteligência artificial\"",
+  "descricao": "As etiquetas de norma na coluna \"VETO\" não seguem um padrão: nas linhas 1, 2, 4 e 7 a etiqueta fica na linha de baixo (\"CFM 2.333\", \"Lei 9.294/96\"), e nas linhas 5 e 6 fica na mesma linha do texto (\"médica CFM 2.336\", \"artificial CFM 2.454\")."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 25,
+  "tipo": "caixa-quebrada",
+  "gravidade": "media",
+  "onde": "topo da página, linha \"9. Identificação / CFM 2.336\"",
+  "descricao": "A tabela das nove proibições (começa na p. 24) quebra deixando só a última linha, \"9. Identificação\", sozinha no topo da p. 25, com o cabeçalho repetido. Por causa disso, a caixa \"EM PORTUGUÊS CLARO\" que explica os termos marcados na p. 24 (tarjado, elegibilid"
+ },
+ {
+  "doc": "marketing",
+  "pagina": 25,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "topo da página, cabeçalho \"VETO / NUNCA DIGA OU FAÇA / DIGA OU FAÇA NO LUGAR\"",
+  "descricao": "Mesmo degrau no cabeçalho preto: a célula \"NUNCA DIGA OU FAÇA\" sobe 1 a 2 px acima de \"VETO\" e \"DIGA OU FAÇA NO LUGAR\". O mesmo aparece no cabeçalho dessa tabela na p. 24."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 29,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "meio da página, tabela \"PASSAGEM / META MARCA ELA / META MARCA ELE\"",
+  "descricao": "Nas colunas numéricas, o título da coluna está alinhado à esquerda e os valores à direita, de modo que o título não fica sobre os números (\"META MARCA ELA\" começa bem à esquerda de \"12% a 20%\"). Repete-se na p. 30 (\"CUSTO POR ASSINANTE\" e \"PESO NOS PRIMEIROS P"
+ },
+ {
+  "doc": "marketing",
+  "pagina": 30,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "meio da página, cabeçalho da tabela \"# CANAL MARCA CUSTO POR ASSINANTE (HIPÓTESE)\"",
+  "descricao": "A faixa preta do cabeçalho da tabela não é um retângulo limpo: as células têm alturas diferentes e formam degraus de 1 a 2 px na borda de cima (a célula \"#\" à esquerda e a célula \"TRAVA\" à direita começam mais baixo que as do meio). Confirmado em recorte ampli"
+ },
+ {
+  "doc": "marketing",
+  "pagina": 31,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "base da página, cabeçalho \"ETAPA DA MÍDIA PAGA / VERBA MENSAL / CONDIÇÃO PARA ABRIR\"",
+  "descricao": "No cabeçalho preto da tabela, a célula \"VERBA MENSAL\" desce 1 a 2 px abaixo das vizinhas e mostra filetes verticais claros dos dois lados, dando a impressão de uma peça encaixada torta. Confirmado em recorte ampliado. Repete-se no cabeçalho repetido da mesma t"
+ },
+ {
+  "doc": "marketing",
+  "pagina": 32,
+  "tipo": "caixa-quebrada",
+  "gravidade": "media",
+  "onde": "topo da página, linha \"Etapa 2 · R$ 8 mil a R$ 12 mil\"",
+  "descricao": "A tabela de etapas da mídia paga começa na p. 31 e deixa só uma linha (\"Etapa 2\") para a p. 32, com o cabeçalho repetido só para ela. Linha viúva de tabela: o leitor precisa virar a página para ver a última das três etapas."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 32,
+  "tipo": "elemento-solto",
+  "gravidade": "baixa",
+  "onde": "meio da página, abaixo de \"Pergunta de 1 clique depois do pagamento\"",
+  "descricao": "A linha vertical cinza da lista numerada continua abaixo do passo 4 e termina no vazio, sem bolinha nem conteúdo, porque o passo 5 foi para a página seguinte. O mesmo ocorre na p. 28, onde a linha desce abaixo do passo 4 (\"Pagamento transparente\") e os passos "
+ },
+ {
+  "doc": "marketing",
+  "pagina": 33,
+  "tipo": "caixa-quebrada",
+  "gravidade": "media",
+  "onde": "topo da página, passo 5 \"Menos dependência de anúncio\"",
+  "descricao": "A lista numerada de cinco camadas é partida: os passos 1 a 4 ficam na p. 32, que termina com cerca de um quinto da página em branco, e o passo 5 (\"Menos dependência de anúncio\", duas linhas) aparece sozinho no topo da p. 33, embora coubesse na página anterior."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 34,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "base da página, rótulos \"NESTE CAPÍTULO\" e \"TERMOS EXPLICADOS AQUI\"",
+  "descricao": "Na abertura do capítulo 6, os dois blocos da base não começam na mesma altura: o rótulo \"NESTE CAPÍTULO\" fica cerca de 20 px acima de \"TERMOS EXPLICADOS AQUI\". Na abertura do capítulo 5 (p. 27) a diferença existe, mas é menor e invertida."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 35,
+  "tipo": "caixa-quebrada",
+  "gravidade": "media",
+  "onde": "base da página, tabela \"TRAVA / O QUE PRECISA ESTAR CUMPRIDO\"",
+  "descricao": "A tabela das três travas começa no fim da página com o cabeçalho e uma única linha (\"1. Do teste para a Onda 0\"); as outras duas linhas ficam na p. 36. Tabela pequena, de três linhas, partida entre páginas."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 35,
+  "tipo": "desalinhamento",
+  "gravidade": "media",
+  "onde": "meio da página, quarta coluna da linha do tempo, \"Onda 2: escala\"",
+  "descricao": "Na linha do tempo de quatro colunas, a etiqueta da quarta (\"A PARTIR DO 3º TRIMESTRE DE 2027\") quebra em duas linhas e empurra o título \"Onda 2: escala\" e o texto para baixo, desalinhados dos outros três títulos (\"Pré-Onda: teste\", \"Onda 0: fundação\", \"Onda 1:"
+ },
+ {
+  "doc": "marketing",
+  "pagina": 35,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "meio da página, linha do tempo, título \"Onda 0: fundação\"",
+  "descricao": "O marca-texto verde cria um espaço visível entre o termo e a pontuação seguinte: \"Onda 0 : fundação\" (no título da coluna), \"V1 : de 50 a 150\", \"Fase 1B .\". O mesmo acontece na p. 30 dentro de parênteses (\"( Founder-Led Growth )\", \"( B2B2C ),\", \"( SEO )\"), na "
+ },
+ {
+  "doc": "marketing",
+  "pagina": 36,
+  "tipo": "tabela-espremida",
+  "gravidade": "baixa",
+  "onde": "base da página, tabela \"DIAS / O QUE SE FAZ / QUEM FAZ / PROIBIDO\"",
+  "descricao": "A coluna \"DIAS\" é estreita demais e os intervalos quebram em duas linhas (\"4 a / 10\", \"11 e / 12\", \"13 e / 14\"), enquanto há folga nas outras colunas. Legível, mas feio."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 39,
+  "tipo": "outro",
+  "gravidade": "baixa",
+  "onde": "meio e base da página, caixas \"EM PORTUGUÊS CLARO\" antes e depois da tabela \"MOMENTO / O QUE O ASSINANTE RECEBE\"",
+  "descricao": "Formato inconsistente nas caixas \"EM PORTUGUÊS CLARO\": alguns verbetes usam dois-pontos (\"Abismo do exame:\", \"Diário de sintomas de 30 segundos:\", \"Dossiê Clínico Portável:\") e os demais usam o padrão \"Termo · Explicação.\". Além disso, o termo marcado no texto"
+ },
+ {
+  "doc": "marketing",
+  "pagina": 40,
+  "tipo": "pagina-vazia",
+  "gravidade": "media",
+  "onde": "topo, linha \"Fontes: PLANO_GTM §1 a §6 · CONTRATO_PRODUTO_GTM §1, §5 e §6...\"",
+  "descricao": "A página contém apenas a linha de fontes do capítulo 06 (\"Fontes: PLANO_GTM §1 a §6 · CONTRATO_PRODUTO_GTM...\") e todo o resto fica em branco. É fim de capítulo, mas a linha de fontes sobrou sozinha numa página inteira; deveria caber no fim da página 39."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 43,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "meio, cabeçalho \"# | CAMPANHA | MARCA | FORMATO | IDEIA CENTRAL\"",
+  "descricao": "A faixa preta do cabeçalho das tabelas tem um degrau de cerca de 1 px: as células do meio ficam um pouco mais altas que a primeira e a última, o que deixa a borda superior e inferior da faixa irregular. Visível só de perto. Repete-se nas tabelas das páginas 44"
+ },
+ {
+  "doc": "marketing",
+  "pagina": 44,
+  "tipo": "elemento-solto",
+  "gravidade": "baixa",
+  "onde": "topo, caixa \"Se você passou dos 38, acorda às 3 da manhã suando...\"",
+  "descricao": "A citação de abertura da Campanha 1 ficou separada da tabela de campanhas a que pertence: a tabela \"Seis campanhas com roteiro pronto\" e a caixa de glossário ficam na página 43 e a citação aparece sozinha no topo da 44, logo antes de um título de outra seção."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 48,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "base da 48, tabela \"Os sete indicadores e seus limites\", coluna \"META DO PILOTO\"; topo da 49",
+  "descricao": "Na tabela dos sete indicadores, o cabeçalho \"META DO PILOTO\" está alinhado à esquerda, mas os valores da coluna (\"R$ 65 a R$ 120\", \"Até 3 meses\", \"55% a 75%\") estão alinhados à direita, longe do cabeçalho. O mesmo se repete na continuação da tabela na página 4"
+ },
+ {
+  "doc": "marketing",
+  "pagina": 51,
+  "tipo": "caixa-quebrada",
+  "gravidade": "media",
+  "onde": "topo da 51, linha \"Pagamento abandonado\"; base da 50, depois de \"MQL e SQL de academias e empresas\"",
+  "descricao": "A tabela \"Definições comuns com vendas\" quebra entre as páginas 50 e 51 deixando uma única linha (\"Pagamento abandonado\") sozinha no topo da 51, com o cabeçalho repetido. A página 50 termina com cerca de 20% em branco abaixo da linha \"MQL e SQL de academias e "
+ },
+ {
+  "doc": "marketing",
+  "pagina": 51,
+  "tipo": "titulo-orfao",
+  "gravidade": "media",
+  "onde": "base da 51, depois da caixa \"SLA · Service Level Agreement\"; topo da 52",
+  "descricao": "A seção \"O que cada área entrega à outra\" fica na página 51 só com a frase de abertura e a caixa do termo SLA, seguida de cerca de um quarto da página em branco. O conteúdo de fato (colunas \"Marketing entrega a vendas\" e \"Vendas devolve a marketing, toda seman"
+ },
+ {
+  "doc": "marketing",
+  "pagina": 53,
+  "tipo": "outro",
+  "gravidade": "baixa",
+  "onde": "topo da página, linha do cabeçalho, à esquerda de \"RedePill\" (acima de \"PARA CONSULTAR / Glossário\")",
+  "descricao": "O cabeçalho das páginas 53 a 64 (Glossário e Fontes e método) traz só \"RedePill\" à direita; o lado esquerdo, onde deveria vir o nome do capítulo ou da seção, está vazio. Pode ser intencional por não serem capítulos numerados, mas foge do padrão descrito. Vale "
+ },
+ {
+  "doc": "produto",
+  "pagina": 6,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "base da página, tabela \"PILAR / MARCA / PAPEL NA ESTREIA\", coluna MARCA",
+  "descricao": "No cabeçalho preto da tabela, a célula \"MARCA\" desce cerca de 1 px a mais que as vizinhas e deixa um traço preto solto acima de \"Ela\" na primeira linha."
+ },
+ {
+  "doc": "produto",
+  "pagina": 7,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "meio da página, cabeçalho da tabela \"DECISÃO / O QUE OS SÓCIOS APROVAM / AÇÃO IMEDIATA\"",
+  "descricao": "Cabeçalho preto da tabela com emendas visíveis: uma linha vertical clara separa \"DECISÃO\" de \"O QUE OS SÓCIOS APROVAM\", e as células do cabeçalho têm alturas ligeiramente diferentes (degrau na borda de cima e de baixo, perto de \"AÇÃO IMEDIATA\"). Só se nota de "
+ },
+ {
+  "doc": "produto",
+  "pagina": 7,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "meio da página, primeira coluna da tabela de decisões, duas primeiras linhas",
+  "descricao": "O marca-texto desloca o termo para a direita quando ele começa a linha: \"Parecer das 32\" e \"Sprint de Evidência\" ficam recuados em relação à segunda linha (\"perguntas\", \"de 14 dias\") e aos outros itens da coluna (\"Acordo de sócios\", \"Orçamento\")."
+ },
+ {
+  "doc": "produto",
+  "pagina": 9,
+  "tipo": "outro",
+  "gravidade": "baixa",
+  "onde": "meio da página, caixa \"persona · Perfil representativo de usuário\", no exemplo",
+  "descricao": "Aspas inconsistentes na mesma página: a caixa \"Em português claro\" usa aspas simples ('é estresse'), e o cartão da Carla, logo abaixo, usa aspas duplas (\"é estresse\"). As aspas simples se repetem na página 11 ('tenho queda de libido')."
+ },
+ {
+  "doc": "produto",
+  "pagina": 10,
+  "tipo": "titulo-orfao",
+  "gravidade": "media",
+  "onde": "base da página, título \"Do primeiro clique ao sexto mês\" e caixa \"jornada · Caminho do usuário\"",
+  "descricao": "O título de seção \"Do primeiro clique ao sexto mês\" fica na base da página só com a frase de abertura e a caixa \"Em português claro\" (jornada). Os 7 passos numerados, que são o conteúdo da seção, começam na página 11, sem título nenhum no topo."
+ },
+ {
+  "doc": "produto",
+  "pagina": 10,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "topo da página, cartão \"Dra. Beatriz e Dr. Lucas\", fim do primeiro parágrafo",
+  "descricao": "O marca-texto deixa um espaço visível entre o termo e a pontuação seguinte, e recua o termo quando ele abre a linha: \"perimenopausa .\" no cartão Médico parceiro. O mesmo acontece em \"marcado assim .\" (p. 2), \"perimenopausa .\" (p. 5), \"chassi único :\" (p. 6), \""
+ },
+ {
+  "doc": "produto",
+  "pagina": 12,
+  "tipo": "titulo-orfao",
+  "gravidade": "baixa",
+  "onde": "base da página, título \"O atendimento por WhatsApp\" e caixa \"WhatsApp de duas filas\"",
+  "descricao": "O título \"O atendimento por WhatsApp\" fica na base da página com a frase de abertura e a caixa de explicação. Os três cartões das filas (Fila administrativa, Fila clínica, Crise 24 horas) só aparecem no topo da página 13, sem título. Sobra cerca de um sexto da"
+ },
+ {
+  "doc": "produto",
+  "pagina": 15,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "base da página, cabeçalho \"PARTE DO PRODUTO / AS MARCAS DIVIDEM? / REGRA QUE NÃO SE QUEBRA\"",
+  "descricao": "No cabeçalho preto da tabela, a célula do meio (\"AS MARCAS DIVIDEM?\") está deslocada cerca de 1 px em relação às vizinhas e forma um degrau nas bordas de cima e de baixo da faixa preta. O mesmo degrau aparece nos cabeçalhos das tabelas das páginas 18 (\"O QUE E"
+ },
+ {
+  "doc": "produto",
+  "pagina": 20,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "base da página, rótulos \"NESTE CAPÍTULO\" e \"TERMOS EXPLICADOS AQUI\"",
+  "descricao": "Na abertura do capítulo 04, o rótulo \"TERMOS EXPLICADOS AQUI\" fica cerca de 20 px abaixo do rótulo \"NESTE CAPÍTULO\" da coluna ao lado. Na abertura do capítulo 03 (página 14) o desnível é inverso, de cerca de 10 px para cima. As duas colunas não começam no mesm"
+ },
+ {
+  "doc": "produto",
+  "pagina": 22,
+  "tipo": "caixa-quebrada",
+  "gravidade": "baixa",
+  "onde": "topo da página, linha \"Total\" sob o cabeçalho \"MÓDULO / O QUE FAZ / FUNÇÕES\"",
+  "descricao": "A tabela dos sete módulos quebra de modo que só a linha \"Total · 29 obrigatórias e 2 importantes · 31\" fica no topo da página 22, com o cabeçalho repetido. O total fica separado das linhas que ele soma, e a página 21 termina com uma faixa em branco onde ele ca"
+ },
+ {
+  "doc": "produto",
+  "pagina": 23,
+  "tipo": "pagina-vazia",
+  "gravidade": "media",
+  "onde": "base da página, depois da linha \"6. Autonomia médica\"",
+  "descricao": "A tabela \"Sete regras de negócio\" para na linha 6 e deixa cerca de um quarto da página em branco. A linha 7 (\"Veto do Diretor Técnico\") vai sozinha para o topo da página 24, com o cabeçalho repetido. Havia espaço para ela na página 23."
+ },
+ {
+  "doc": "produto",
+  "pagina": 24,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "base da página, cartões \"Saúde feminina\" e \"Queda capilar\"",
+  "descricao": "Nos dois cartões lado a lado, o texto do cartão com faixa colorida no topo (\"1 · MARCA ELA / Saúde feminina\") fica cerca de 2 px mais baixo que o do cartão sem faixa (\"2 · ELE E ELA / Queda capilar\"). Rótulos, títulos e primeiras linhas não ficam na mesma linh"
+ },
+ {
+  "doc": "produto",
+  "pagina": 25,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "topo da página, cartões \"Saúde sexual masculina\" e \"Sono, estresse e hábitos\"",
+  "descricao": "Mesmo desnível da página 24: o cartão \"3 · MARCA ELE / Saúde sexual masculina\", com faixa azul no topo, tem o texto cerca de 2 px abaixo do cartão \"4 · ELE E ELA / Sono, estresse e hábitos\"."
+ },
+ {
+  "doc": "produto",
+  "pagina": 28,
+  "tipo": "caixa-quebrada",
+  "gravidade": "baixa",
+  "onde": "base da página, tabela \"GRUPO / O QUE SIGNIFICA / TAREFAS\"",
+  "descricao": "A tabela do MoSCoW começa no fim da página com o cabeçalho e uma única linha (\"Must (obrigatório)\"). As outras três linhas vão para a página 29, com o cabeçalho repetido."
+ },
+ {
+  "doc": "produto",
+  "pagina": 30,
+  "tipo": "contraste",
+  "gravidade": "media",
+  "onde": "meio da página, cabeçalho da tabela \"PASSO DA JORNADA / SPRINT DE EVIDÊNCIA DE 14 DIAS / ONDA 0 / V1\"",
+  "descricao": "No cabeçalho preto da tabela, os termos com marca-texto verde-limão (\"SPRINT DE EVIDÊNCIA DE 14 DIAS\", \"ONDA 0\", \"V1\") ficam com a faixa verde atravessando as letras brancas pequenas, como se estivessem riscados. A leitura fica difícil e parece erro. O marca-t"
+ },
+ {
+  "doc": "produto",
+  "pagina": 30,
+  "tipo": "caixa-quebrada",
+  "gravidade": "baixa",
+  "onde": "base da página 30 (\"pré-triagem · Questionário de saúde antes do pagamento\") e topo da página 31 (\"pilar · Linha de cuid",
+  "descricao": "A caixa \"EM PORTUGUÊS CLARO\" em duas colunas é partida entre as páginas 30 e 31. Na página 31 a continuação (\"pilar\", \"landing page\", \"receita aberta\", \"WhatsApp de duas filas\") aparece colada ao cabeçalho, sem o rótulo e sem respiro no topo. Na página 30 a ca"
+ },
+ {
+  "doc": "produto",
+  "pagina": 32,
+  "tipo": "tabela-espremida",
+  "gravidade": "baixa",
+  "onde": "meio da página, tabela das 15 prioridades, coluna ETAPA (linhas 3, 4, 5, 10, 12 e 13)",
+  "descricao": "A coluna ETAPA é estreita demais: \"Onda 0\" quebra em duas linhas (\"Onda\" / \"0\") em todas as seis ocorrências, o que aumenta a altura das linhas sem necessidade."
+ },
+ {
+  "doc": "produto",
+  "pagina": 33,
+  "tipo": "pagina-vazia",
+  "gravidade": "media",
+  "onde": "topo da página, linha \"Fontes: produto/BACKLOG_PRIORIZADO\"",
+  "descricao": "Página praticamente em branco: só a linha \"Fontes: produto/BACKLOG_PRIORIZADO §1, §2, §3 e §4.\" no topo. É fim de capítulo, mas a linha de fontes sobrou sozinha numa página inteira; caberia na base da página 32, que tem espaço livre."
+ },
+ {
+  "doc": "produto",
+  "pagina": 35,
+  "tipo": "elemento-solto",
+  "gravidade": "baixa",
+  "onde": "base da página, à esquerda das bolinhas acima de \"DEZEMBRO DE 2026\" e de \"POR VOLTA DO 3º TRIMESTRE DE 2027\"",
+  "descricao": "Na linha do tempo, à esquerda da primeira bolinha azul de cada uma das duas fileiras, aparece um pequeno toco de traço, como um parêntese solto na margem."
+ },
+ {
+  "doc": "produto",
+  "pagina": 35,
+  "tipo": "outro",
+  "gravidade": "baixa",
+  "onde": "meio da página, frase \"O roadmap tem seis etapas: ...\" logo abaixo do título \"O caminho em seis etapas\"",
+  "descricao": "O termo com marca-texto \"Fase 2\" quebra entre linhas (\"Fase\" no fim de uma linha, \"2\" no início da outra), e o marca-texto fica partido em dois pedaços."
+ },
+ {
+  "doc": "produto",
+  "pagina": 36,
+  "tipo": "caixa-quebrada",
+  "gravidade": "media",
+  "onde": "base da página, depois da linha \"4. Da Fase 1B para a Fase 2\"",
+  "descricao": "A tabela das cinco travas é partida: as linhas 1 a 4 ficam na página 36 e a linha 5 (\"Da Fase 2 para a Fase 3\") vai sozinha para o topo da página 37, com o cabeçalho repetido. Sobra cerca de um quinto da página 36 em branco abaixo da tabela, onde a linha caber"
+ },
+ {
+  "doc": "produto",
+  "pagina": 37,
+  "tipo": "caixa-quebrada",
+  "gravidade": "media",
+  "onde": "base da página, depois de \"Resultado da landing page sem cobrança, que compara três modelos de preço.\"",
+  "descricao": "A lista de cinco entregas com caixinhas de marcar é partida: quatro itens ficam na página 37 e o quinto (\"Teste prático de glosa\") vai sozinho para o topo da página 38. Sobra espaço em branco na base da página 37, e a lista parece ter só quatro itens."
+ },
+ {
+  "doc": "produto",
+  "pagina": 42,
+  "tipo": "caixa-quebrada",
+  "gravidade": "media",
+  "onde": "base da página 42, depois da linha \"Onda 0\"; continua no topo da 43 com a linha \"V1\"",
+  "descricao": "A tabela ETAPA / PODE / NÃO PODE / O QUE DESTRAVA é partida entre as páginas 42 e 43: duas linhas (Sprint de Evidência, Onda 0) ficam na 42, que termina com cerca de um quinto da página em branco, e a última linha (V1) vai sozinha para o topo da 43, com o cabe"
+ },
+ {
+  "doc": "produto",
+  "pagina": 44,
+  "tipo": "caixa-quebrada",
+  "gravidade": "media",
+  "onde": "topo da página 44, linha \"9. Identificação escondida\" (as linhas 1 a 8 estão na base da 43)",
+  "descricao": "A tabela dos nove vetos é partida de modo que só a última linha (\"9. Identificação escondida\") passa para a página 44, sozinha sob o cabeçalho repetido VETO / NÃO PODE / OBRIGATÓRIO. Uma linha viúva de tabela no topo da página."
+ },
+ {
+  "doc": "produto",
+  "pagina": 45,
+  "tipo": "outro",
+  "gravidade": "baixa",
+  "onde": "base da página 45, tabela ITEM / COMPROMISSO / TRAVA, linha \"WhatsApp clínico\"; o verbete está no meio da página 46",
+  "descricao": "O termo marcado com marca-texto na tabela é \"WhatsApp clínico\", mas a caixa \"EM PORTUGUÊS CLARO\" que o explica, na página 46, traz o verbete \"WhatsApp de duas filas\". O termo destacado não tem um verbete com o mesmo nome, e a explicação está na página seguinte"
+ },
+ {
+  "doc": "produto",
+  "pagina": 49,
+  "tipo": "sobreposicao",
+  "gravidade": "baixa",
+  "onde": "meio da página, tabela IMPACTO / CHANCE BAIXA / CHANCE MÉDIA / CHANCE ALTA, linha \"Crítico: multa severa, quebra de caix",
+  "descricao": "Na célula \"Crítico x Chance alta\" do mapa de calor, as etiquetas CRÍTICO (vermelha) e ALTO (laranja) ficam empilhadas sem espaço entre elas: a de baixo encosta na de cima e a invade um pouco. Nas células em que a lista de números quebra de linha (\"2, 13 e 16\","
+ },
+ {
+  "doc": "produto",
+  "pagina": 49,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "topo de cada tabela, na faixa preta do cabeçalho; mais visível na página 49, sobre \"CHANCE BAIXA\", e na 46, sobre \"META ",
+  "descricao": "A faixa preta do cabeçalho das tabelas tem um degrau de cerca de 1 px: as células do meio ficam um pouco mais altas ou mais baixas que as células das pontas, que têm o canto arredondado, e aparece uma emenda vertical fina entre a primeira e a segunda coluna. C"
+ },
+ {
+  "doc": "produto",
+  "pagina": 53,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "meio/base da página, cartão \"Três compromissos\" da seção \"Quatro oportunidades ainda não usadas\"",
+  "descricao": "No quarto cartão, o termo com marca-texto \"Selo de Transparência\" tem um espaço sobrando antes dos dois-pontos (\"Transparência :\") e o grifo começa um pouco antes da palavra \"Selo\", como se houvesse um espaço dentro do marca-texto."
+ },
+ {
+  "doc": "produto",
+  "pagina": 60,
+  "tipo": "outro",
+  "gravidade": "baixa",
+  "onde": "topo, coluna direita, verbete \"payback\", parágrafo NO REDEPILL (\"Com o custo de aquisição em R$ / 108\")",
+  "descricao": "Quebra de linha separa o símbolo da moeda do valor: a linha termina em \"em R$\" e a seguinte começa com \"108\". Falta espaço não separável entre \"R$\" e o número."
+ },
+ {
+  "doc": "produto",
+  "pagina": 61,
+  "tipo": "outro",
+  "gravidade": "baixa",
+  "onde": "base da coluna esquerda, verbete \"ponto de equilíbrio\", parágrafo EXEMPLO (\"sobra de R$ / 47,22 por assinante\")",
+  "descricao": "Quebra de linha separa o símbolo da moeda do valor: a linha termina em \"sobra de R$\" e a seguinte começa com \"47,22\"."
+ },
+ {
+  "doc": "produto",
+  "pagina": 62,
+  "tipo": "outro",
+  "gravidade": "baixa",
+  "onde": "topo/meio, coluna direita, verbete \"RICE\", parágrafo EXEMPLO",
+  "descricao": "A conta do exemplo é partida entre linhas no meio da expressão: a linha termina em \"10 × 3 × 1 ÷\" e a seguinte começa com \"0,5 = 60\"."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 4,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "base da página escura, rótulos \"NESTE CAPÍTULO\" e \"TERMOS EXPLICADOS AQUI\"",
+  "descricao": "Na abertura de capítulo, os rótulos das duas colunas do pé não ficam na mesma linha: \"NESTE CAPÍTULO\" está cerca de 25 px acima de \"TERMOS EXPLICADOS AQUI\". Na abertura da página 8 acontece o inverso (\"TERMOS EXPLICADOS AQUI\" fica cerca de 10 px acima), então "
+ },
+ {
+  "doc": "vendas",
+  "pagina": 6,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "meio da página, coluna FASE da tabela, células \"Sprint de 14 dias\", \"Onda 0 (8 a 10 semanas)\" e \"Fase 1B e Fase 2\"",
+  "descricao": "Na primeira coluna da tabela, os termos com marca-texto começam deslocados para a direita em relação à linha de baixo e às células sem marca-texto: \"Sprint de 14\" fica recuado em relação a \"dias\", e o mesmo acontece em \"Onda 0\" e \"Fase 1B\" / \"Fase 2\". O mesmo "
+ },
+ {
+  "doc": "vendas",
+  "pagina": 9,
+  "tipo": "pagina-vazia",
+  "gravidade": "baixa",
+  "onde": "base da página, abaixo da caixa \"EM PORTUGUÊS CLARO\" do termo ICP",
+  "descricao": "Cerca de 31% da página fica em branco no meio da seção \"Um serviço, duas marcas\": o texto para na caixa do ICP e os cartões Marca Ela / Marca Ele, que continuam a mesma seção, foram para a página 10. O vazio não antecede um título novo, e sim a continuação da "
+ },
+ {
+  "doc": "vendas",
+  "pagina": 10,
+  "tipo": "outro",
+  "gravidade": "baixa",
+  "onde": "topo da página, dentro dos cartões Marca Ela e Marca Ele, caixas \"CLIENTE DA MARCA ELA\" e \"CLIENTE DA MARCA ELE\"",
+  "descricao": "As duas caixas de citação internas têm o canto inferior direito reto e a borda direita/inferior mais marcada, enquanto os outros três cantos são arredondados. Parece falha de borda ou sombra."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 10,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "topo da página, cartão \"MARCA ELA · Mulheres de 20 a 60 anos, com foco em 35 a 55\"",
+  "descricao": "Os dois cartões têm a mesma altura, mas o conteúdo não: a caixa de citação do cartão Marca Ela termina cerca de 20 px acima da do cartão Marca Ele, deixando uma faixa vazia maior no pé do cartão esquerdo. O título do cartão Ela também quebra deixando \"a 55\" so"
+ },
+ {
+  "doc": "vendas",
+  "pagina": 11,
+  "tipo": "caixa-quebrada",
+  "gravidade": "media",
+  "onde": "base da página, caixa \"EM PORTUGUÊS CLARO\" que começa em \"Pré-triagem · Pré-triagem clínica\" e termina em \"Duas filas\"",
+  "descricao": "A caixa verde-clara \"EM PORTUGUÊS CLARO\" parte entre as páginas 11 e 12. Na página 11 ela termina com uma faixa vazia de cerca de 60 px abaixo da última linha (\"vai para a fila clínica.\"), e as três definições restantes (TRT, GLP-1, CVV) vão para a página segu"
+ },
+ {
+  "doc": "vendas",
+  "pagina": 12,
+  "tipo": "caixa-quebrada",
+  "gravidade": "media",
+  "onde": "topo da página, logo abaixo do cabeçalho, em \"TRT · Terapia de reposição de testosterona\" e \"GLP-1 · Medicamentos da cla",
+  "descricao": "Continuação da caixa \"EM PORTUGUÊS CLARO\" da página 11: começa colada no topo da área de conteúdo, sem o rótulo, sem cantos arredondados em cima e sem respiro interno (a primeira linha encosta na borda superior da caixa). Parece um bloco cortado. Além disso, a"
+ },
+ {
+  "doc": "vendas",
+  "pagina": 13,
+  "tipo": "tabela-espremida",
+  "gravidade": "baixa",
+  "onde": "topo da página, tabela \"Como nos comparamos\", linha \"Como cobra\", coluna MANUAL",
+  "descricao": "Tabela de sete colunas com a coluna MANUAL estreita: a célula \"Venda recorrente de remédio, a partir de cerca de R$ 55 por mês\" quebra em seis linhas de uma ou duas palavras e estica a linha \"Como cobra\". Legível, mas apertada. As colunas PARTICULAR PRESENCIAL"
+ },
+ {
+  "doc": "vendas",
+  "pagina": 13,
+  "tipo": "pagina-vazia",
+  "gravidade": "baixa",
+  "onde": "base da página, abaixo da caixa \"CONCORRENTES NO PÚBLICO FEMININO\"",
+  "descricao": "O conteúdo termina na caixa \"CONCORRENTES NO PÚBLICO FEMININO\", a cerca de 57% da altura, e uns 38% da página ficam em branco no meio do capítulo 2, um pouco acima do limite de um terço. A seção seguinte (\"Os três argumentos vencedores\") começa só na página 14"
+ },
+ {
+  "doc": "vendas",
+  "pagina": 17,
+  "tipo": "desalinhamento",
+  "gravidade": "alta",
+  "onde": "meio da página, funil, cartão \"Pré-triagem\" (\"Respondem ao questionário de saúde, sem nenhum rastreador de anúncio\"), ao",
+  "descricao": "No cartão \"Pré-triagem\" do funil, o termo com marca-texto \"rastreador de anúncio\" caiu sozinho numa linha. O sublinhado verde-limão se estica por toda a largura da coluna de texto, muito além da palavra, e o ponto final da frase ficou sozinho na linha de baixo"
+ },
+ {
+  "doc": "vendas",
+  "pagina": 19,
+  "tipo": "caixa-quebrada",
+  "gravidade": "media",
+  "onde": "base da página 19, depois de \"6 Assinatura e ativação\"; continua no topo da página 20, \"7 Piloto de 90 dias\"",
+  "descricao": "A lista numerada \"O caminho com academias\" foi partida entre páginas: os passos 1 a 6 ficam na página 19 e o passo 7 (\"Piloto de 90 dias\") vai sozinho para o topo da página 20, embora sobre espaço em branco no fim da página 19. A linha vertical da lista contin"
+ },
+ {
+  "doc": "vendas",
+  "pagina": 24,
+  "tipo": "erro-de-portugues",
+  "gravidade": "baixa",
+  "onde": "meio da página, caixa \"EM PORTUGUÊS CLARO\", item \"Pitch · Elevator pitch\", fim do exemplo",
+  "descricao": "Pontuação duplicada no fim do exemplo do termo Pitch: aspas de fechamento entre dois pontos finais (\"...saúde sexual e sono.\".)."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 28,
+  "tipo": "caixa-quebrada",
+  "gravidade": "media",
+  "onde": "topo da página, linha \"Por que um plano custa mais? Inclui nutricionista e treino?\"",
+  "descricao": "A tabela \"Objeções da marca Ela\" (iniciada na p. 27) continua na p. 28 com uma única linha solta sob o cabeçalho repetido. A p. 27 termina com cerca de 15% de espaço livre, onde essa linha caberia."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 31,
+  "tipo": "pagina-vazia",
+  "gravidade": "baixa",
+  "onde": "base da página, abaixo dos cartões \"R$ 102,62 / R$ 47,22 / R$ 74–108 / 340–466\"",
+  "descricao": "Cerca de 28% da página fica em branco depois dos quatro cartões de números, no meio da seção \"A conta por assinante\"; o parágrafo seguinte (\"O CAC só é aceito...\") foi empurrado para a p. 32 junto com a caixa de glossário. Está dentro do limite de um terço, ma"
+ },
+ {
+  "doc": "vendas",
+  "pagina": 33,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "meio/base da página, cartões \"Modelo A / Modelo B / Modelo C\"",
+  "descricao": "O rótulo do terceiro cartão, \"MODELO C · COMBINAR COM O A\", quebra deixando a letra \"A\" sozinha na segunda linha. Com isso o título \"Ciclo de 90 dias\" fica mais baixo que os títulos dos cartões A e B."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 34,
+  "tipo": "caixa-quebrada",
+  "gravidade": "baixa",
+  "onde": "base da página, linha \"A empresa paga a consulta presencial da regra dos 180 dias\"",
+  "descricao": "A tabela dos testes de estresse (\"Cenário ruim / Efeito / Reação já combinada\") mostra só a primeira linha nesta página; as outras quatro ficam na p. 35 com o cabeçalho repetido."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 39,
+  "tipo": "caixa-quebrada",
+  "gravidade": "media",
+  "onde": "base da página, linha \"Redes qualificadas em negociação\"",
+  "descricao": "A seção \"O painel das academias\" começa no fim da página com título, cabeçalho da tabela e apenas uma linha; o resto da tabela vai para a p. 40. Fica quase um título órfão."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 41,
+  "tipo": "titulo-orfao",
+  "gravidade": "media",
+  "onde": "base da página, título \"A reunião de toda segunda\"",
+  "descricao": "O título \"A reunião de toda segunda\" fica no fim da página só com a frase de abertura (\"São 45 minutos, com pauta fechada...\"). Toda a pauta numerada (Minutos 0 a 10, 10 a 20 etc.) começa só na página 42. Não é órfão puro, porque a frase acompanha o título, ma"
+ },
+ {
+  "doc": "vendas",
+  "pagina": 41,
+  "tipo": "outro",
+  "gravidade": "baixa",
+  "onde": "topo da página, linha \"Distância até o ponto de equilíbrio\"",
+  "descricao": "A tabela \"O painel dos sócios\" (página 40) deixa uma única linha para a página seguinte (\"Distância até o ponto de equilíbrio\"), com o cabeçalho preto repetido só para ela. Havia cerca de 20% de espaço em branco no fim da página 40."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 46,
+  "tipo": "outro",
+  "gravidade": "baixa",
+  "onde": "topo da página, linha \"10 Finge ser médico...\"",
+  "descricao": "A tabela das dez regras do consultor (página 45) deixa só a linha 10 (\"Finge ser médico ou deixa automação se passar por gente\") para a página seguinte, com o cabeçalho preto repetido só para ela."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 48,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "meio da página, \"da Onda 0 . Sem todos os itens marcados\" e coluna TRAVA da tabela",
+  "descricao": "Quando um termo com marca-texto verde-limão é seguido de pontuação, aparece um espaço visível antes do ponto, da vírgula ou dos dois-pontos. Exemplos: \"Onda 0 .\", \"circuit breaker .\" e \"parecer jurídico .\" na página 48; \"perimenopausa : 70%\" na página 40; \"fil"
+ },
+ {
+  "doc": "vendas",
+  "pagina": 49,
+  "tipo": "caixa-quebrada",
+  "gravidade": "baixa",
+  "onde": "topo da página, item \"Consultor treinado e certificado nos dias 1 a 3\"",
+  "descricao": "A lista de conferência \"Antes de abrir: os últimos 10 dias\" (página 48) é partida: o último item (\"Consultor treinado e certificado nos dias 1 a 3...\") fica sozinho no topo da página 49, embora sobre espaço em branco no fim da página 48. A caixa \"EM PORTUGUÊS "
+ },
+ {
+  "doc": "vendas",
+  "pagina": 53,
+  "tipo": "outro",
+  "gravidade": "baixa",
+  "onde": "topo da página, cabeçalho, lado esquerdo, acima de \"CVV\"",
+  "descricao": "O cabeçalho só tem \"RedePill\" à direita; falta o nome do capítulo ou seção à esquerda (por exemplo, Glossário). O mesmo acontece em todas as páginas do lote, da 53 à 61. Pode ser intencional nos anexos, mas foge do padrão descrito para páginas de conteúdo."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 57,
+  "tipo": "erro-de-portugues",
+  "gravidade": "baixa",
+  "onde": "topo da coluna direita, verbete \"Pitch\", linha EXEMPLO: \"...saúde sexual e sono.\".\"",
+  "descricao": "Pontuação dupla no fim do exemplo: ponto final dentro das aspas e outro logo depois (sono.\".)."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 60,
+  "tipo": "erro-de-portugues",
+  "gravidade": "baixa",
+  "onde": "topo da coluna esquerda, verbete \"Van Westendorp\", linha EXEMPLO: \"...Que valor faria você desistir?\".\"",
+  "descricao": "Pontuação dupla no fim do exemplo: interrogação, aspas e mais um ponto final (desistir?\".)."
+ }
+]

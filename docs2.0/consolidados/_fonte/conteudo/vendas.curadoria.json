@@ -1,0 +1,240 @@
+{
+ "explicar": [
+  {
+   "k": "protocolo-clinico",
+   "termo": "Protocolos clínicos",
+   "formas": ["protocolos clínicos"],
+   "nome": "Protocolo clínico (roteiro médico escrito)",
+   "o_que_e": "Regras escritas que dizem ao médico o que checar, o que pode e o que não pode fazer em cada tipo de atendimento.",
+   "exemplo": "O protocolo de saúde sexual obriga o médico a checar o coração antes de indicar qualquer tratamento.",
+   "no_redepill": "Precisam estar assinados pelo Diretor Técnico antes de a V1 abrir. É uma das travas de vendas."
+  },
+  {
+   "k": "patrocinio-fixo",
+   "termo": "Patrocínio fixo",
+   "formas": ["patrocínio fixo", "patrocínio de valor fixo"],
+   "nome": "Patrocínio de valor fixo (modelo de parceria com academias e empresas)",
+   "o_que_e": "A empresa parceira paga o mesmo valor todo mês para oferecer o serviço ao seu público. O valor não muda com o número de pessoas atendidas.",
+   "exemplo": "Se a academia paga R$ 2.000 por mês, o valor é o mesmo com 10 ou com 100 alunos usando o serviço.",
+   "no_redepill": "Meta do piloto, ainda em hipótese: de R$ 1.500 a R$ 4.000 por mês por unidade, sem ligação com o número de receitas médicas."
+  },
+  {
+   "k": "controlados",
+   "termo": "Remédio controlado",
+   "formas": ["remédio controlado", "remédios controlados", "tarja preta"],
+   "nome": "Medicamento de controle especial",
+   "o_que_e": "Remédio que só pode ser vendido com receita especial, que fica retida na farmácia. O governo fiscaliza a venda de perto.",
+   "exemplo": "Os remédios de tarja preta para dormir são controlados. A testosterona também.",
+   "no_redepill": "Nenhum entra na V1. Parte fica para a Fase 1B."
+  },
+  {
+   "k": "linha-do-tempo-exames",
+   "termo": "Linha do tempo de exames",
+   "formas": ["linha do tempo de exames"],
+   "nome": "",
+   "o_que_e": "Tela que mostra os resultados dos exames do paciente em ordem de data, para comparar um com o outro.",
+   "exemplo": "Se um exame de sangue deu resultado baixo em março e subiu em junho, a tela mostra a melhora.",
+   "no_redepill": "Fica no portal do paciente, na V1."
+  },
+  {
+   "k": "teleconsulta",
+   "termo": "Teleconsulta",
+   "formas": ["teleconsulta"],
+   "nome": "Teleconsulta (consulta médica a distância)",
+   "o_que_e": "Consulta médica feita a distância, por chamada de vídeo, sem o paciente ir ao consultório.",
+   "exemplo": "O paciente fala com o médico por vídeo, de casa, pelo celular.",
+   "no_redepill": "A primeira acontece de 48 a 72 horas úteis depois da aprovação no questionário de saúde. É proibido prometer médico em 5 minutos."
+  },
+  {
+   "k": "venda-casada",
+   "termo": "Venda casada",
+   "formas": ["venda casada"],
+   "nome": "",
+   "o_que_e": "Obrigar o cliente a comprar um produto para poder levar outro. A lei de defesa do consumidor proíbe.",
+   "exemplo": "Se a consulta só valesse para quem comprasse o remédio da própria clínica, seria venda casada.",
+   "no_redepill": "Não existe: a receita é aberta e o paciente compra o remédio onde quiser."
+  },
+  {
+   "k": "motivos-de-perda",
+   "termo": "Motivo de perda",
+   "formas": ["motivo de perda", "motivos de perda"],
+   "nome": "Motivo de perda da venda",
+   "o_que_e": "A razão pela qual uma venda não aconteceu, escolhida numa lista fechada. Cada venda perdida recebe exatamente uma.",
+   "exemplo": "A pessoa achou caro, esperava remédio incluso ou parou de responder.",
+   "no_redepill": "São 9 motivos para o cliente final e 5 para academias. A lista é revista na reunião de toda segunda-feira."
+  },
+  {
+   "k": "qualificacao",
+   "termo": "Qualificação",
+   "formas": ["Qualificação", "Redes qualificadas"],
+   "nome": "Qualificação de vendas",
+   "o_que_e": "Separar quem tem chance real de virar cliente de quem não tem, para gastar tempo com as pessoas e empresas certas.",
+   "exemplo": "Se a academia exige comissão por aluno, ela é desqualificada e a conversa termina ali.",
+   "no_redepill": "A academia só recebe proposta se passar no filtro de 15 minutos e fizer 14 de 20 pontos na ficha de avaliação."
+  },
+  {
+   "k": "descoberta",
+   "termo": "Reunião de descoberta",
+   "formas": ["Reunião de descoberta"],
+   "nome": "",
+   "o_que_e": "Conversa feita para ouvir e entender o problema da outra parte, antes de oferecer qualquer coisa.",
+   "exemplo": "Se a academia perde alunos, o vendedor pergunta quantos saem por mês e por quê, sem apresentar preço.",
+   "no_redepill": "Com academias, dura 30 minutos e usa as perguntas do método SPIN."
+  },
+  {
+   "k": "arrependimento",
+   "termo": "Direito de arrependimento",
+   "formas": ["direito de arrependimento"],
+   "nome": "Direito de arrependimento (artigo 49 do Código de Defesa do Consumidor)",
+   "o_que_e": "Direito de desistir, em até 7 dias, de uma compra feita pela internet ou por telefone, e receber todo o dinheiro de volta.",
+   "exemplo": "Se a pessoa assina na segunda-feira e desiste na quinta, antes da consulta, recebe o valor inteiro de volta.",
+   "no_redepill": "Vale por 7 dias, desde que a primeira consulta ainda não tenha acontecido. Depois da consulta feita, não há devolução."
+  },
+  {
+   "k": "guia-pratico-farmacia",
+   "termo": "Guia Prático de Farmácia",
+   "formas": ["Guia Prático de Farmácia"],
+   "nome": "",
+   "o_que_e": "Passo a passo enviado ao paciente explicando como usar a receita digital no balcão da farmácia.",
+   "exemplo": "O guia mostra como o atendente da farmácia confere o código da receita.",
+   "no_redepill": "Enviado 5 dias depois do pagamento, para evitar desistência no balcão. Também fica no portal."
+  },
+  {
+   "k": "prontuario-ngs2",
+   "termo": "Prontuário",
+   "formas": ["prontuário", "Prontuário médico"],
+   "nome": "Prontuário médico eletrônico",
+   "o_que_e": "A ficha médica digital do paciente. Guarda tudo o que foi dito, pedido e receitado no atendimento, com acesso restrito.",
+   "exemplo": "Respostas do questionário de saúde, exames, anotações do médico, receitas e conversas com a equipe de saúde ficam ali.",
+   "no_redepill": "Guarda de 20 anos. Fica separado do sistema de vendas, e só profissionais de saúde e o Diretor Técnico têm acesso."
+  },
+  {
+   "k": "tabela-particular",
+   "termo": "Tabela popular",
+   "formas": ["tabela popular"],
+   "nome": "Tabela popular de exames (preços para quem paga do próprio bolso)",
+   "o_que_e": "Lista de preços mais baixos combinada com laboratórios, para quem paga o exame do próprio bolso, sem usar o convênio.",
+   "exemplo": "Se o convênio recusar o pedido, a paciente faz o exame num laboratório da lista, pelo preço combinado.",
+   "no_redepill": "Será fechada antes da V1 se a maioria dos convênios e laboratórios do teste recusar pedido de médico de fora. O serviço não recebe comissão."
+  },
+  {
+   "k": "tres-modelos-de-preco",
+   "termo": "Ciclo trimestral",
+   "formas": ["ciclo trimestral"],
+   "nome": "Ciclo trimestral (plano de 3 meses, um dos três modelos de preço em teste)",
+   "o_que_e": "Plano em que o cliente contrata 3 meses de uma vez e paga em 3 parcelas no cartão, com desconto sobre o preço mensal.",
+   "exemplo": "O Plus+ custa R$ 149,90 no plano mensal e 3 parcelas de R$ 134,91 no ciclo trimestral.",
+   "no_redepill": "Desconto de 10%. Essencial em 3 vezes de R$ 89,91 e Plus+ em 3 vezes de R$ 134,91. Preços ainda em teste."
+  },
+  {
+   "k": "taxa-prescricao",
+   "termo": "Taxa de prescrição",
+   "formas": ["taxa de prescrição"],
+   "nome": "",
+   "o_que_e": "A parcela das consultas que termina com receita. Serve só de alerta para o médico responsável. Nunca é meta de vendas.",
+   "exemplo": "Se um médico faz 20 consultas e emite receita em todas, a taxa dele é 100% e o caso é investigado.",
+   "no_redepill": "Esperado: de 65% a 85%. Acima de 95% de forma persistente, o Diretor Técnico é avisado."
+  },
+  {
+   "k": "gatilho-vermelho",
+   "termo": "Gatilho vermelho",
+   "formas": ["gatilho vermelho"],
+   "nome": "",
+   "o_que_e": "O valor de um indicador que, quando atingido, obriga a empresa a tomar uma ação já combinada.",
+   "exemplo": "Se a sobra por assinante cai abaixo de R$ 25 por mês, os anúncios pagos são congelados.",
+   "no_redepill": "Nos painéis do WhatsApp e dos sócios, cada indicador tem o seu, com a ação obrigatória escrita ao lado."
+  },
+  {
+   "k": "seguro-rc",
+   "termo": "Seguro de responsabilidade civil",
+   "formas": ["seguro de responsabilidade civil"],
+   "nome": "Seguro de responsabilidade civil (seguro RC)",
+   "o_que_e": "Seguro que paga a indenização se um paciente for prejudicado pelo atendimento e processar a clínica ou o médico.",
+   "exemplo": "Se um paciente ganha na Justiça uma indenização por erro no atendimento, o seguro paga até o limite contratado.",
+   "no_redepill": "É uma das travas da Onda 0: sem ele contratado, vendas não começa. Também é argumento de segurança para as academias."
+  },
+  {
+   "k": "medicina-baseada-em-evidencia",
+   "termo": "Baseado em evidências",
+   "formas": ["baseado em evidências"],
+   "nome": "Medicina baseada em evidências",
+   "o_que_e": "Cuidado médico que só usa tratamentos com resultado comprovado em estudos científicos sérios.",
+   "exemplo": "Se um tratamento da moda não tem estudo que comprove resultado, o médico não o indica.",
+   "no_redepill": "O consultor diz \"acompanhamento clínico baseado em evidências\" no lugar de \"modulação hormonal\" e \"equilíbrio hormonal\"."
+  },
+  {
+   "k": "cfm-2454",
+   "termo": "Resolução 2.454/2026 do CFM",
+   "formas": ["Resolução 2.454/2026 do CFM", "Resolução 2.454/2026"],
+   "nome": "Resolução nº 2.454/2026 do Conselho Federal de Medicina (inteligência artificial na medicina)",
+   "o_que_e": "Regra do conselho de medicina sobre o uso de inteligência artificial. Proíbe máquina se passando por gente e pressão de vendas sobre a decisão do médico.",
+   "exemplo": "Toda mensagem automática se identifica como assistente digital, e nenhum vídeo usa pessoa 100% criada por computador.",
+   "no_redepill": "Base do veto 6 da Lista Vermelha. Também sustenta a regra de não haver meta nem bônus por receita emitida."
+  },
+  {
+   "k": "cfm-2336",
+   "termo": "Resolução 2.336/2023 do CFM",
+   "formas": ["Resolução 2.336/2023 do CFM", "Resolução 2.336/2023"],
+   "nome": "Resolução nº 2.336/2023 do Conselho Federal de Medicina (publicidade médica)",
+   "o_que_e": "Regra do conselho de medicina sobre propaganda. Diz o que médicos e clínicas podem anunciar e como devem se identificar.",
+   "exemplo": "Toda página traz o nome e o registro do médico responsável, e nenhuma promete cura.",
+   "no_redepill": "Base dos vetos 5 e 9 da Lista Vermelha: nada de primeira consulta grátis, sorteio, antes e depois ou página sem identificação médica."
+  },
+  {
+   "k": "cfm-2333",
+   "termo": "Resolução 2.333/2023 do CFM",
+   "formas": ["Resolução 2.333/2023"],
+   "nome": "Resolução nº 2.333/2023 do Conselho Federal de Medicina (hormônios para fins estéticos)",
+   "o_que_e": "Regra do conselho de medicina que proíbe receitar hormônios e anabolizantes para estética, ganho de músculo ou melhora de desempenho.",
+   "exemplo": "Se um cliente pede hormônio para ficar mais forte na academia, o médico não pode receitar.",
+   "no_redepill": "Base do veto 1 da Lista Vermelha. Por ela, o consultor não usa \"bomba\", \"ciclo\" nem \"ganho de massa\"."
+  },
+  {
+   "k": "terapia-hormonal",
+   "termo": "Modulação hormonal",
+   "formas": ["modulação hormonal"],
+   "nome": "",
+   "o_que_e": "Expressão de propaganda para o uso de hormônios sem doença comprovada, com promessa de estética, disposição ou rejuvenescimento.",
+   "exemplo": "Se um anúncio promete \"modulação hormonal para ter mais disposição\", ele usa a expressão proibida.",
+   "no_redepill": "Expressão banida de mensagens, anúncios e propostas, junto com \"equilíbrio hormonal\". No lugar, o consultor diz \"avaliação médica de sintomas persistentes\"."
+  },
+  {
+   "k": "lei-9656",
+   "termo": "Lei 9.656/98",
+   "formas": ["Lei 9.656/98"],
+   "nome": "Lei nº 9.656, de 1998 (Lei dos Planos de Saúde)",
+   "o_que_e": "Lei que define o que é plano de saúde e o que se exige de quem vende um.",
+   "exemplo": "Se um anúncio diz \"substitui seu convênio\" ou \"consultas ilimitadas\", o serviço passa a parecer um plano de saúde e pode ser cobrado como tal.",
+   "no_redepill": "Base do veto 4 da Lista Vermelha. O serviço não é plano de saúde e não cobre urgência nem internação."
+  },
+  {
+   "k": "lei-9294",
+   "termo": "Lei 9.294/96",
+   "formas": ["Lei 9.294/96"],
+   "nome": "Lei nº 9.294, de 1996 (limites à propaganda de remédios)",
+   "o_que_e": "Lei federal que limita a propaganda de cigarro, bebida alcoólica e remédios. Remédio vendido só com receita não pode ser anunciado ao público.",
+   "exemplo": "Se um anúncio para o público citar o nome de um remédio vendido só com receita, ele fere essa lei.",
+   "no_redepill": "Base do veto 2 da Lista Vermelha. O consultor nunca cita nome de remédio de receita em mensagem, anúncio ou proposta."
+  }
+ ],
+ "apelidos": [
+  { "k": "dual-lane", "de": "duas-filas", "formas": ["Fila Clínica", "fila clínica", "fila administrativa"] }
+ ],
+ "ignorar": [
+  "frentes-comerciais",
+  "cuidado-longitudinal",
+  "dados-sensiveis",
+  "mobile-first",
+  "arquitetura-multimarca",
+  "rebate",
+  "sintomas-vasomotores",
+  "medico-assistente",
+  "clube-de-desconto",
+  "vigitel",
+  "ativacao",
+  "lista-de-espera",
+  "notacao-dias",
+  "historia-de-usuario",
+  "analytics"
+ ]
+}

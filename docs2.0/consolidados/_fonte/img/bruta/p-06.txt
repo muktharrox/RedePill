@@ -1,0 +1,2 @@
+Deu certo — [p-06.png](sandbox:/C:/Projetos/RedePill/docs2.0/consolidados/_fonte/img/bruta/p-06.png) foi salvo em 1536 × 1024, com a cápsula centralizada e inteira, estrada sinuosa ao amanhecer e quatro bandeiras lisas.  
+Deu errado — saiu uma cancela fechada a mais, a cápsula ocupa cerca de 86% da altura em vez de 78%, o anel ficou um pouco abaixo do meio e os cantos ficaram mais escuros que `#0B0C0F`.

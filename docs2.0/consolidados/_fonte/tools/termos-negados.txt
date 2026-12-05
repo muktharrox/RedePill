@@ -1,0 +1,31 @@
+# Chaves do inventário que NÃO viram termo explicado: palavra do dia a dia para um sócio de negócio,
+# nome de empresa ou ferramenta, ou conceito que o próprio texto já explica. Uma chave por linha.
+acordo-de-socios
+anabolizantes
+ativos
+audiencia
+capital-de-giro
+classe-b-c
+conduta
+criadoras
+custo-fixo-variavel
+dominio
+escopo
+governanca
+objecao
+objecoes
+operadora
+parecer-juridico
+parecer
+piloto
+regime-tributario
+tom-de-voz
+ia
+doctor-wise
+fases-auditoria
+marca-ele-ela
+marcas-ele-ela
+pessoas-reais
+portal-paciente
+pilares
+gatilho

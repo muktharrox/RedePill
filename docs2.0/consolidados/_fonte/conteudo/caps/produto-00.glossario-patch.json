@@ -1,0 +1,82 @@
+[
+ {
+  "k": "opcao-a-limpa",
+  "termo": "Opção A Limpa",
+  "nome": "Nome interno do escopo escolhido para a primeira versão",
+  "o_que_e": "A decisão de estrear sem nenhum remédio da lista de controle especial do governo. Assim, a estreia não depende da aprovação oficial do sistema de receitas controladas.",
+  "exemplo": "Na estreia não entram testosterona, remédio de tarja preta para dormir nem antidepressivo controlado. Entram perimenopausa com hormônios convencionais, queda capilar, saúde sexual e sono.",
+  "no_redepill": "Decisão já tomada no projeto. Depende da confirmação do parecer jurídico."
+ },
+ {
+  "k": "sprint-14d",
+  "termo": "Sprint de Evidência de 14 dias",
+  "nome": "Sprint (em inglês, corrida curta): período curto de trabalho com meta fechada. As fontes também chamam esta etapa de Pré-Onda",
+  "o_que_e": "Duas semanas de testes baratos para trocar suposição por dado real, antes de gastar com sistema ou anúncio. Não tem cobrança nem consulta.",
+  "exemplo": "Em 14 dias: ver a audiência do Instagram do Renato, entrevistar 15 a 20 pacientes e 10 médicos, testar três modelos de preço numa página sem cobrança e checar se os planos de saúde aceitam os pedidos de exame.",
+  "no_redepill": "Pode começar em dezembro de 2026, sem esperar empresa aberta nem registro no conselho de medicina. Custo estimado: de zero a R$ 1.000."
+ },
+ {
+  "k": "payback",
+  "termo": "payback",
+  "nome": "Tempo de retorno do investimento",
+  "o_que_e": "Quantos meses um assinante leva para devolver, em sobra de mensalidade, o que custou para trazê-lo.",
+  "exemplo": "Se trazer um assinante custa R$ 90 e ele deixa R$ 45 de sobra por mês, o payback é de 2 meses.",
+  "no_redepill": "Regra: até 3 meses. Acima de 3,5 meses, os anúncios pagos congelam. Na média, o cenário base dá 2,5 meses. Como a primeira consulta é paga inteira no mês 1, o plano completo, com custo de aquisição de R$ 108, leva cerca de 3,7 meses e pede mais caixa no início."
+ },
+ {
+  "k": "cohort",
+  "termo": "coorte",
+  "nome": "Cohort (turma de clientes que entrou no mesmo período)",
+  "o_que_e": "Um grupo de assinantes que começou no mesmo mês, acompanhado em separado ao longo do tempo para ver quantos continuam.",
+  "exemplo": "Se 100 pessoas assinam em março e 60 seguem ativas em junho, a coorte de março tem 60% de permanência no mês 3.",
+  "no_redepill": "A medição usa só quem paga mês a mês. Planos anuais ficam de fora porque escondem cancelamentos."
+ },
+ {
+  "k": "selo-transparencia",
+  "termo": "Selo de Transparência",
+  "nome": "Selo de Transparência Radical",
+  "o_que_e": "Três compromissos públicos com o paciente, fáceis de conferir e difíceis de copiar por concorrentes que ganham com remédio e renovação escondida.",
+  "exemplo": "'Receita 100% sua, zero comissão de farmácia', 'zero rastreador de anúncio nos seus dados de saúde' e 'aviso 3 dias antes de cobrar, com cancelamento em 1 clique'.",
+  "no_redepill": "Os três compromissos já são regras da V1. Usá-los como selo público é uma recomendação de produto. O modelo de negócio também inclui no selo a pré-triagem antes de pagar."
+ },
+ {
+  "k": "historia-usuario",
+  "termo": "história de usuário",
+  "nome": "User story (em inglês, história de usuário)",
+  "o_que_e": "Uma tarefa descrita do ponto de vista de quem vai usar: quem é a pessoa, o que ela quer e para quê.",
+  "exemplo": "'Como paciente, quero receber aviso 3 dias antes de toda cobrança e poder cancelar em 1 clique.'",
+  "no_redepill": "São 40 histórias. Cada uma diz como conferir se ficou pronta e traz duas classificações de prioridade."
+ },
+ {
+  "k": "copiloto-ia",
+  "termo": "copiloto de IA",
+  "nome": "Assistente de inteligência artificial para o médico. As fontes dizem copiloto LLM: Large Language Model (modelo de linguagem de grande porte), o tipo de programa que lê e escreve texto",
+  "o_que_e": "Um programa de inteligência artificial que lê as respostas do paciente e prepara um rascunho para o médico revisar. Não atende o paciente.",
+  "exemplo": "Antes da consulta, o programa resume o questionário. O médico vê o resumo e as respostas originais lado a lado.",
+  "no_redepill": "Não existe na V1. Fica para a Fase 1B, com 300 assinantes ou mais, só no bastidor e com direito do paciente de recusar."
+ },
+ {
+  "k": "break-even",
+  "termo": "ponto de equilíbrio",
+  "nome": "Break-even (o nome em inglês do ponto de equilíbrio)",
+  "o_que_e": "O número de assinantes a partir do qual a receita do mês cobre todos os custos do mês. Antes dele, a operação consome caixa.",
+  "exemplo": "Com custo fixo de R$ 16 mil por mês e sobra de R$ 47,22 por assinante, a conta é R$ 16.000 ÷ R$ 47,22 = 338,8, ou seja, 339 assinantes. A tabela oficial arredonda para 340.",
+  "no_redepill": "De 340 a 466 assinantes na operação enxuta. De 614 a 845 com o Co-Rosto Feminino na equipe. O número maior de cada faixa vale se a sobra por assinante cair para R$ 34,30."
+ },
+ {
+  "k": "glp-1",
+  "termo": "GLP-1",
+  "nome": "Glucagon-Like Peptide-1 (peptídeo semelhante ao glucagon tipo 1), o hormônio que as canetas emagrecedoras imitam",
+  "o_que_e": "Uma classe de remédios injetáveis usada no tratamento de diabetes e de obesidade, conhecida como canetas emagrecedoras. O nome vem de um hormônio do corpo que esses remédios imitam.",
+  "exemplo": "Semaglutida e tirzepatida são as substâncias mais conhecidas da classe.",
+  "no_redepill": "Fora da V1 e da Fase 1B. Entra só na Fase 2, com remédio registrado e receita retida. Versões manipuladas são proibidas."
+ },
+ {
+  "k": "cnpj-neutro",
+  "termo": "CNPJ neutro",
+  "nome": "Empresa com nome oficial neutro. CNPJ é o Cadastro Nacional da Pessoa Jurídica, o registro da empresa na Receita Federal",
+  "o_que_e": "Uma empresa aberta com nome genérico, que não é o de nenhuma das marcas. Ela é a dona das duas marcas e aparece nos contratos.",
+  "exemplo": "Um nome oficial de empresa (razão social) do tipo 'clínica de saúde', em vez de 'RedePill'.",
+  "no_redepill": "Deve ser aberto logo depois da primeira trava, sem esperar o nome final das marcas, para não atrasar o registro no conselho de medicina."
+ }
+]

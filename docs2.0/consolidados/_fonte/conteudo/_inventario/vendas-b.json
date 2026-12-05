@@ -1,0 +1,2452 @@
+[
+  {
+    "k": "cac",
+    "termo": "CAC",
+    "formas": [
+      "CAC",
+      "Teto de CAC",
+      "Teto de CAC Vinculante"
+    ],
+    "tipo": "sigla",
+    "nome": "Customer Acquisition Cost (custo de aquisição de cliente)",
+    "o_que_e": "Quanto gastamos, em média, em anúncios e vendas para conquistar um novo assinante.",
+    "exemplo": "Se gastarmos R$ 8.000 em anúncios num mês e entrarem 100 assinantes, o CAC é R$ 80, dentro do teto de R$ 65 a R$ 120.",
+    "no_redepill": "Teto obrigatório: de R$ 65 a R$ 120 por assinante. A conta do cliente que fica um mês só usa R$ 80 de CAC.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "ltv",
+    "termo": "LTV",
+    "formas": [
+      "LTV",
+      "LTV de Contribuição"
+    ],
+    "tipo": "sigla",
+    "nome": "Lifetime Value (valor do cliente ao longo do tempo)",
+    "o_que_e": "Quanto dinheiro um assinante deixa na empresa durante todo o tempo em que fica. Aqui é contado depois de pagar os custos de atendê-lo.",
+    "exemplo": "No RedePill, com sobra de R$ 31,70 a R$ 45,37 por mês e permanência de 6 a 8 meses, cada assinante deixa de R$ 190 a R$ 360.",
+    "no_redepill": "LTV de Contribuição estimado: de R$ 190 a R$ 360. Ainda é hipótese a confirmar.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "ltv-cac",
+    "termo": "LTV/CAC",
+    "formas": [
+      "LTV/CAC",
+      "LTV/CAC ≥ 3:1"
+    ],
+    "tipo": "sigla",
+    "nome": "Relação entre LTV e CAC",
+    "o_que_e": "Comparação entre o que um assinante deixa na empresa e o que custou trazê-lo. Mostra se vale a pena gastar para conquistar clientes.",
+    "exemplo": "Se um assinante deixa R$ 240 e custou R$ 80 para ser conquistado, a relação é de 3 para 1.",
+    "no_redepill": "Exigência do projeto: no mínimo 3 para 1.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "payback",
+    "termo": "Payback",
+    "formas": [
+      "Payback",
+      "payback"
+    ],
+    "tipo": "ingles",
+    "nome": "Payback (tempo de retorno)",
+    "o_que_e": "Tempo que leva para a sobra mensal de um assinante devolver o que foi gasto para conquistá-lo.",
+    "exemplo": "Se trazer um assinante custou R$ 90 e ele deixa R$ 30 de sobra por mês, o payback é de 3 meses.",
+    "no_redepill": "Exigência do projeto: até 3 meses. Se a empresa tiver de pagar a consulta presencial, passa de 6 meses.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "arpu",
+    "termo": "ARPU",
+    "formas": [
+      "ARPU",
+      "ARPU Bruto",
+      "ARPU Líquido",
+      "ARPU Líquido Real",
+      "ARPU líquido",
+      "ARPU médio",
+      "Cascata do ARPU Líquido Real"
+    ],
+    "tipo": "sigla",
+    "nome": "Average Revenue Per User (receita média por assinante)",
+    "o_que_e": "Quanto cada assinante paga por mês, em média. O bruto é o valor cobrado; o líquido é o que sobra depois de impostos, taxas de cartão e devoluções.",
+    "exemplo": "No RedePill, o ARPU bruto de referência é R$ 113,50; tirando impostos, taxas e devoluções, sobram R$ 89,67 (79% do bruto).",
+    "no_redepill": "O ARPU líquido de R$ 89,67 é a única base permitida para calcular a sobra por assinante e o CAC.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "margem",
+    "termo": "Margem de Contribuição Unitária",
+    "formas": [
+      "Margem de Contribuição Unitária",
+      "margem de contribuição",
+      "Margem Contrib. Unitária/Mês",
+      "margem negativa",
+      "margem",
+      "Margem"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "O que sobra do pagamento de um assinante depois de pagar os custos de atendê-lo: médico, atendimento por WhatsApp e tecnologia.",
+    "exemplo": "No RedePill, dos cerca de R$ 89,70 líquidos por assinante saem de R$ 44 a R$ 58 de custos, e sobram de R$ 31,70 a R$ 45,37 por mês.",
+    "no_redepill": "De R$ 31,70 a R$ 45,37 por assinante ativo por mês (35,3% a 50,6% do ARPU líquido).",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "break-even",
+    "termo": "Break-even",
+    "formas": [
+      "Break-even",
+      "break-even",
+      "Break-even Operacional",
+      "Pós-Break-even",
+      "Equilíbrio"
+    ],
+    "tipo": "ingles",
+    "nome": "Break-even (ponto de equilíbrio)",
+    "o_que_e": "Momento em que o dinheiro que entra passa a cobrir todos os gastos do mês. Antes dele há prejuízo; depois, lucro.",
+    "exemplo": "No RedePill, o equilíbrio vem com cerca de 500 a 880 assinantes ativos, para um custo fixo de R$ 18.000 a R$ 28.000 por mês.",
+    "no_redepill": "Cerca de 500 a 880 assinantes ativos; sobe para 900 a 1.300 se quase todos escolherem o plano mais barato. A Fase 2 só começa depois dele.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "unit-economics",
+    "termo": "Unit Economics",
+    "formas": [
+      "Unit Economics",
+      "Unit Economics Honesto"
+    ],
+    "tipo": "ingles",
+    "nome": "Unit Economics (contas por unidade)",
+    "o_que_e": "Conta que mostra se um único assinante dá lucro ou prejuízo: quanto ele paga, quanto custa atendê-lo e quanto custou trazê-lo.",
+    "exemplo": "No RedePill, cada assinante paga cerca de R$ 89,70 líquidos, custa de R$ 44 a R$ 58 para atender e deixa de R$ 31,70 a R$ 45,37 por mês.",
+    "no_redepill": "A estratégia de preços foi refeita sobre essa conta depois que a auditoria derrubou os números otimistas da versão anterior.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "cohort",
+    "termo": "Coorte",
+    "formas": [
+      "Coorte",
+      "Coorte Mensal Pura"
+    ],
+    "tipo": "jargao",
+    "nome": "Coorte (em inglês, cohort)",
+    "o_que_e": "Grupo de clientes que entraram no mesmo período e são acompanhados juntos, para ver quantos continuam pagando com o passar dos meses.",
+    "exemplo": "Se 100 pessoas assinarem em março e 60 ainda pagarem em junho, a coorte de março manteve 60%.",
+    "no_redepill": "Para o grupo só de assinantes mensais, a meta é que fiquem de 6 a 8 meses, em média (hipótese).",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "vida-media",
+    "termo": "Vida média",
+    "formas": [
+      "Vida Média Alvo",
+      "Vida Média",
+      "vida média"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Quantos meses, em média, um assinante continua pagando antes de cancelar.",
+    "exemplo": "Se metade dos assinantes fica 4 meses e a outra metade fica 8, a vida média é de 6 meses.",
+    "no_redepill": "Meta: de 6 a 8 meses (hipótese). As comparações de preço usam 6 meses como referência.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "mix",
+    "termo": "Mix",
+    "formas": [
+      "Mix Base",
+      "Mix Hipotético",
+      "Mix alvo",
+      "mix base",
+      "Mix",
+      "mix"
+    ],
+    "tipo": "jargao",
+    "nome": "Mix de planos",
+    "o_que_e": "Como os assinantes se dividem entre os planos oferecidos. Muda a receita média, porque cada plano tem um preço.",
+    "exemplo": "No RedePill, o mix de referência é: 40% no mensal de R$ 129, 25% no trimestral de R$ 109 por mês e 35% no anual de R$ 99 por mês.",
+    "no_redepill": "No teste com dois planos, a hipótese é 45% no Essencial e 55% no Plus+.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "chargeback",
+    "termo": "Chargeback",
+    "formas": [
+      "Chargebacks",
+      "chargeback",
+      "Estornos"
+    ],
+    "tipo": "ingles",
+    "nome": "Chargeback (contestação da compra no cartão)",
+    "o_que_e": "Quando o cliente pede ao banco do cartão para desfazer uma cobrança. A empresa devolve o dinheiro e ainda pode ser punida se isso se repetir.",
+    "exemplo": "Se, de 1.000 cobranças no mês, 15 forem contestadas no cartão, a taxa é de 1,5%.",
+    "no_redepill": "Meta: menos de 1,5% das cobranças. Acima de 2,5%, o estrago é maior do que qualquer cliente segurado à força.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "gateway",
+    "termo": "Gateway",
+    "formas": [
+      "Gateway + Antecipação",
+      "Gateway",
+      "Antecipação"
+    ],
+    "tipo": "ingles",
+    "nome": "Gateway de pagamento",
+    "o_que_e": "Empresa que processa as cobranças no cartão e no Pix e cobra uma taxa por isso. Antecipação é receber antes o dinheiro das vendas, pagando outra taxa.",
+    "exemplo": "No RedePill, de uma receita de R$ 113,50 por assinante, cerca de 4% (R$ 4,54) ficam com o processador de pagamentos.",
+    "no_redepill": "Custo estimado: cerca de 4% da receita bruta.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "regime-tributario",
+    "termo": "Lucro Presumido e Simples (Fator R)",
+    "formas": [
+      "Lucro Presumido",
+      "Simples Fator R",
+      "Simples/Fator R",
+      "Fator R",
+      "Regime Tributário",
+      "regime ótimo"
+    ],
+    "tipo": "jargao",
+    "nome": "Regimes de imposto: Lucro Presumido e Simples Nacional (Fator R)",
+    "o_que_e": "Formas diferentes de calcular os impostos de uma empresa; a escolha muda quanto se paga. O Fator R é uma regra do Simples que pode reduzir o imposto.",
+    "exemplo": "No RedePill, a conta usa cerca de 14% de imposto (Lucro Presumido); pode variar de uns 10% (Simples com Fator R) a uns 17%.",
+    "no_redepill": "Cada 3 pontos a mais de imposto tiram cerca de R$ 3,40 por assinante por mês. O regime será validado com a Capitol antes da tabela final de preços.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "ibs-cbs",
+    "termo": "IBS/CBS",
+    "formas": [
+      "transição IBS/CBS",
+      "IBS/CBS",
+      "Reforma 2027"
+    ],
+    "tipo": "sigla",
+    "nome": "Imposto sobre Bens e Serviços / Contribuição sobre Bens e Serviços",
+    "o_que_e": "Os dois novos impostos sobre vendas e serviços criados pela reforma tributária, que substituem aos poucos vários impostos atuais.",
+    "exemplo": "Se a mudança elevar o imposto de 14% para 17%, cada assinante deixa cerca de R$ 3,40 a menos por mês.",
+    "no_redepill": "A troca de impostos a partir de 2027 é um dos cinco testes de resistência do preço.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "pp",
+    "termo": "p.p.",
+    "formas": [
+      "p.p."
+    ],
+    "tipo": "sigla",
+    "nome": "Pontos percentuais",
+    "o_que_e": "Diferença simples entre duas porcentagens, contada em pontos.",
+    "exemplo": "Se o imposto sobe de 14% para 17%, ele subiu 3 p.p. No RedePill, isso tira cerca de R$ 3,40 por assinante por mês.",
+    "no_redepill": "Cada 3 p.p. a mais de imposto reduzem cerca de R$ 3,40 por assinante ativo por mês.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "pro-rata",
+    "termo": "Pró-rata",
+    "formas": [
+      "pró-rata transparente",
+      "pró-rata"
+    ],
+    "tipo": "jargao",
+    "nome": "Pró-rata (proporcional)",
+    "o_que_e": "Cobrança ou devolução proporcional ao que foi usado: paga-se só pelo período ou serviço aproveitado.",
+    "exemplo": "Se alguém paga R$ 300 por três meses e cancela depois de um mês, desconta-se o mês usado e devolvem-se R$ 200.",
+    "no_redepill": "Nos planos trimestral e anual, cancelar depois de 7 dias desconta só os meses e atendimentos já usados, sem multa abusiva.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "monetizacao",
+    "termo": "Monetização",
+    "formas": [
+      "Monetização",
+      "monetização",
+      "Precificação"
+    ],
+    "tipo": "jargao",
+    "nome": "Monetização e precificação",
+    "o_que_e": "Monetização é o jeito de a empresa ganhar dinheiro: de onde vem a receita. Precificação é definir quanto cobrar.",
+    "exemplo": "No RedePill, na V1, 100% da receita vem da assinatura de acompanhamento médico, com preços em teste de R$ 99,90 e R$ 149,90 por mês.",
+    "no_redepill": "Proibidos na V1: comissão de farmácia, venda de remédios, comissão por indicação e comissão por aluno de academia. Tabela final só depois do Sprint.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "revops",
+    "termo": "RevOps",
+    "formas": [
+      "Head of Sales & Revenue Operations",
+      "Head of Sales / Parcerias",
+      "Revenue Operations",
+      "Head of Sales",
+      "RevOps"
+    ],
+    "tipo": "ingles",
+    "nome": "Revenue Operations (operações de receita)",
+    "o_que_e": "Área que cuida dos números e dos processos de vendas e de receita. Head of Sales é o chefe de vendas.",
+    "exemplo": "No RedePill, foi essa análise que mostrou que cobrar R$ 49 a R$ 59 por mês depois da avaliação inicial não paga os custos.",
+    "no_redepill": "Os três documentos de vendas trazem como responsável o Head of Sales & Revenue Operations.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "sla",
+    "termo": "SLA",
+    "formas": [
+      "SLA prioritário",
+      "SLA real",
+      "SLA"
+    ],
+    "tipo": "sigla",
+    "nome": "Service Level Agreement (acordo de nível de serviço)",
+    "o_que_e": "Prazo máximo que a empresa se compromete a cumprir para responder ou entregar algo.",
+    "exemplo": "No RedePill, a fila clínica responde em até 8 horas úteis e a 1ª consulta por vídeo é marcada em 48 a 72 horas úteis.",
+    "no_redepill": "O Diretor Técnico aprova textos em 24 a 48 horas úteis.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "b2c",
+    "termo": "B2C",
+    "formas": [
+      "B2C"
+    ],
+    "tipo": "sigla",
+    "nome": "Business to Consumer (empresa vende direto ao consumidor)",
+    "o_que_e": "Venda feita direto para a pessoa que vai usar o serviço, sem outra empresa no meio.",
+    "exemplo": "No RedePill, é o homem ou a mulher que assina sozinho o plano da marca Ele ou da marca Ela.",
+    "no_redepill": "Na V1, 100% da receita vem do B2C.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "b2b2c",
+    "termo": "B2B2C",
+    "formas": [
+      "B2B2C"
+    ],
+    "tipo": "sigla",
+    "nome": "Business to Business to Consumer (empresa chega ao consumidor por meio de outra empresa)",
+    "o_que_e": "Venda em que uma empresa parceira oferece o serviço para o público dela.",
+    "exemplo": "No RedePill, é a rede de academias que oferece o acompanhamento médico como benefício a alunos e funcionários.",
+    "no_redepill": "Entra na Fase 1B, com um teste de 90 dias com academias, pago por valor fixo mensal e nunca por comissão por aluno.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "gtm",
+    "termo": "GTM",
+    "formas": [
+      "Contrato de Produto → GTM",
+      "GTM"
+    ],
+    "tipo": "sigla",
+    "nome": "Go-to-Market (ida ao mercado)",
+    "o_que_e": "O plano de como levar o serviço ao público: para quem vender, por quais canais e com qual mensagem.",
+    "exemplo": "Se o plano diz 'vender para mulheres de 35 a 55 anos pelo Instagram', isso faz parte do GTM.",
+    "no_redepill": "O 'Contrato de Produto → GTM' é o documento do projeto que traz a Lista Vermelha, as transparências obrigatórias antes do pagamento e a regra de preço mínimo.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "v1",
+    "termo": "V1",
+    "formas": [
+      "Go-Live V1",
+      "V1"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "Versão 1 (primeira versão do serviço)",
+    "o_que_e": "A primeira versão do serviço que vai ao ar, com o conjunto mais enxuto de atendimentos.",
+    "exemplo": "No RedePill, a V1 da marca Ele cuida de queda de cabelo, saúde sexual e sono e estresse; a da Ela, de perimenopausa, queda de cabelo e sono.",
+    "no_redepill": "Só assinatura médica: sem remédios controlados, nutricionista, treino, reposição hormonal masculina ou canetas emagrecedoras.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "fase-1b",
+    "termo": "Fase 1B",
+    "formas": [
+      "Fase 1B"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Etapa seguinte à V1, em que entram tratamentos com remédios de controle mais rígido e o primeiro teste com academias.",
+    "exemplo": "No RedePill, a reposição de testosterona só entra nessa fase, e só no plano Plus+, a partir de R$ 149,90 por mês.",
+    "no_redepill": "Só começa depois do SNCR e com pelo menos 60% dos assinantes ainda ativos no 3º mês.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "fase-2",
+    "termo": "Fase 2",
+    "formas": [
+      "Fase 2"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Etapa futura do projeto, quando a empresa já se paga, em que entram novos serviços e novas fontes de receita.",
+    "exemplo": "No RedePill, é quando entra o plano com médico, nutricionista e treino, projetado entre R$ 199,90 e R$ 249,90 por mês.",
+    "no_redepill": "Só depois do ponto de equilíbrio (cerca de 500 a 880 assinantes ativos). Inclui também o programa de emagrecimento.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "onda-0",
+    "termo": "Onda 0",
+    "formas": [
+      "Onda 0"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Etapa de preparação do projeto que vem logo depois do Sprint de 14 dias, quando se resolvem as pendências obrigatórias.",
+    "exemplo": "No RedePill, é na Onda 0 que se valida com a Capitol quanto de imposto a empresa vai pagar, antes de fechar a tabela de preços.",
+    "no_redepill": "Incluir nutricionista e treino na V1 travaria a Onda 0 com dois conselhos profissionais a mais.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "sprint-14d",
+    "termo": "Sprint 14d",
+    "formas": [
+      "Sprint de Evidência de 14 dias",
+      "Sprint de 14 Dias",
+      "pós-Sprint 14d",
+      "Sprint 14d",
+      "Pós-Sprint",
+      "pós-Sprint",
+      "Sprint"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "Sprint de Evidência de 14 dias",
+    "o_que_e": "Período de 14 dias de testes e entrevistas para descobrir, com dados reais, qual preço e qual modelo de plano funcionam.",
+    "exemplo": "No RedePill: 15 a 20 entrevistas com possíveis clientes, 10 com médicos e uma página de teste por marca, com pelo menos 400 visitas cada.",
+    "no_redepill": "Nenhuma cobrança real durante o Sprint. É proibido fechar a tabela de preços antes dele.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "hard-gate",
+    "termo": "Hard Gate",
+    "formas": [
+      "Hard Gate"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "Hard Gate (trava obrigatória)",
+    "o_que_e": "Condição obrigatória: enquanto ela não for cumprida, o projeto não avança para a etapa seguinte.",
+    "exemplo": "No RedePill: se menos de 25% do público do Instagram do Renato for de mulheres com 35 anos ou mais, contratar um segundo rosto, feminino, vira trava obrigatória.",
+    "no_redepill": "Trava da marca Ela na Onda 0: contratação da Co-Rosto Clínica Feminina.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "opcao-a-limpa",
+    "termo": "Opção A Limpa",
+    "formas": [
+      "Opção A Limpa"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Decisão do projeto de lançar a primeira versão sem nenhum remédio de venda controlada.",
+    "exemplo": "No RedePill, quem pede remédio de tarja preta para dormir ouve que o serviço não trabalha com isso nesta fase.",
+    "no_redepill": "Zero remédios da Portaria 344/98 na V1; canetas emagrecedoras só na Fase 2.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "lista-vermelha",
+    "termo": "Lista Vermelha",
+    "formas": [
+      "Lista Vermelha"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Lista do projeto com o que é proibido dizer, prometer ou mostrar em vendas e anúncios.",
+    "exemplo": "No RedePill, é proibido prometer 'se não sair receita, devolvemos tudo' ou citar nome de remédio controlado.",
+    "no_redepill": "Fica no Contrato de Produto → GTM. Todos os roteiros de venda foram conferidos contra ela.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "veto",
+    "termo": "VETO",
+    "formas": [
+      "VETO #1",
+      "VETO #2",
+      "VETO #3",
+      "VETO #4",
+      "VETO #6",
+      "VETO #7",
+      "VETO #8"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Proibição numerada do projeto: algo que a equipe nunca pode fazer, dizer ou prometer.",
+    "exemplo": "No RedePill, o VETO #7 proíbe rastreadores de anúncio depois da pré-triagem e o VETO #8 proíbe comissão por aluno de academia.",
+    "no_redepill": "Os documentos de vendas citam os vetos de número 1, 2, 3, 4, 6, 7 e 8.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "chassi-unico",
+    "termo": "Chassi Único",
+    "formas": [
+      "Chassi Único",
+      "Arquitetura Multimarca"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Uma só estrutura de empresa, equipe e tecnologia que sustenta duas marcas diferentes.",
+    "exemplo": "No RedePill, a marca Ele e a marca Ela têm visual e linguagem próprios, mas funcionam sobre a mesma base.",
+    "no_redepill": "O projeto é descrito como 'Chassi Único — Arquitetura Multimarca Ele & Ela'.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "diretor-tecnico",
+    "termo": "Diretor Técnico",
+    "formas": [
+      "Diretor Técnico (DT)",
+      "Diretor Técnico",
+      "DT"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "Diretor Técnico (DT)",
+    "o_que_e": "Médico que responde pela clínica perante o conselho de medicina. Tudo o que envolve atendimento e propaganda passa por ele.",
+    "exemplo": "No RedePill, todo roteiro de venda e todo material para academias precisa da assinatura dele antes de ser usado.",
+    "no_redepill": "Aprova os textos em 24 a 48 horas úteis. Seu nome e seu registro aparecem no rodapé dos e-mails.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "po",
+    "termo": "PO",
+    "formas": [
+      "RECOMENDADO PO + VENDAS",
+      "01_PRODUTO_PO.md",
+      "PO"
+    ],
+    "tipo": "sigla",
+    "nome": "Product Owner (dono do produto)",
+    "o_que_e": "Pessoa que decide o que o serviço deve ter e em que ordem cada parte é construída.",
+    "exemplo": "Se há dúvida entre lançar primeiro o diário de sintomas ou o resumo para o médico, é o PO quem decide.",
+    "no_redepill": "O Modelo A de preços é o recomendado em conjunto por PO e Vendas.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "war-room",
+    "termo": "War Room",
+    "formas": [
+      "WAR ROOM"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "War Room (sala de guerra)",
+    "o_que_e": "Reunião da liderança para olhar os dados e tomar decisões importantes em pouco tempo.",
+    "exemplo": "No RedePill, vai para a War Room o alerta de que cobrar R$ 49 a R$ 59 por mês depois da avaliação inicial não paga os custos.",
+    "no_redepill": "",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "selo-transparencia",
+    "termo": "Transparência Radical",
+    "formas": [
+      "Transparência Radical",
+      "Transparência radical",
+      "Princípio Anti-Predatório",
+      "Anti-Predatório"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Compromisso da marca de não esconder nada do cliente sobre cobrança, cancelamento e uso dos dados, e de nunca segurá-lo à força.",
+    "exemplo": "No RedePill: aviso 3 dias antes de cada cobrança, cancelamento em 1 clique no plano mensal e nenhum rastreador de anúncio na área de saúde.",
+    "no_redepill": "É um dos cinco blocos da demonstração do sistema. Uma reclamação pública de cobrança escondida é tratada como mais cara do que qualquer cliente segurado à força.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "rotulos-evidencia",
+    "termo": "[FATO], [PREMISSA] e [HIPÓTESE]",
+    "formas": [
+      "[FATO]",
+      "[PREMISSA DE MODELAGEM]",
+      "[HIPÓTESE / META DE PILOTO]",
+      "[PREMISSA]",
+      "[HIPÓTESE]",
+      "[EM TESTE]",
+      "[PROJEÇÃO FASE 2]",
+      "[PROJEÇÃO]",
+      "[META DE SPRINT]"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "Etiquetas de confiança dos números",
+    "o_que_e": "Etiquetas que dizem o quanto confiar em cada número: fato já comprovado, premissa usada na conta ou hipótese ainda a testar.",
+    "exemplo": "No RedePill, o preço de R$ 99,90 vem marcado [EM TESTE] e a permanência de 6 a 8 meses vem marcada [HIPÓTESE].",
+    "no_redepill": "Todo número de conversão, de divisão entre planos e de custo precisa trazer uma dessas etiquetas.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "auditoria-dupla",
+    "termo": "Auditoria dupla",
+    "formas": [
+      "auditoria dupla",
+      "Pós-Auditoria Opus/Fable",
+      "Opus/Fable"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "Auditoria Opus/Fable",
+    "o_que_e": "Revisão crítica dos planos do projeto feita por dois revisores independentes, chamados Opus e Fable, para achar erros de conta e de regra.",
+    "exemplo": "No RedePill, essa revisão derrubou a conta antiga, que previa R$ 119 líquidos por assinante; o número corrigido é R$ 89,67.",
+    "no_redepill": "Depois dela, o Sprint passou a ter uma só página de teste por marca, em vez de seis versões.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "agente-3",
+    "termo": "Agente 3",
+    "formas": [
+      "Agente 3"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "Agente 3 — Head of Sales & Revenue Operations",
+    "o_que_e": "Nome dado, no projeto, ao responsável pelos documentos de vendas, no papel de chefe de vendas e de receita.",
+    "exemplo": "No RedePill, os roteiros de venda, a matriz de objeções e a estratégia de preços trazem o Agente 3 como responsável.",
+    "no_redepill": "",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "go-live",
+    "termo": "Go-Live",
+    "formas": [
+      "Go-Live Controlado",
+      "Go-Live V1",
+      "Go-Live"
+    ],
+    "tipo": "ingles",
+    "nome": "Go-Live (entrada no ar)",
+    "o_que_e": "O momento em que o serviço começa a funcionar de verdade para clientes reais.",
+    "exemplo": "No RedePill, antes do Go-Live da V1, todos os roteiros de venda precisam da assinatura do Diretor Técnico.",
+    "no_redepill": "A V1 é chamada de 'Go-Live Controlado' e traz só a assinatura médica.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "piloto",
+    "termo": "Piloto Controlado",
+    "formas": [
+      "Piloto Controlado",
+      "Piloto B2B2C Cellfit",
+      "Piloto Cellfit",
+      "Piloto 90 dias",
+      "META DE PILOTO",
+      "Piloto",
+      "piloto"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Teste pequeno e com prazo marcado, feito antes de assumir um compromisso grande, para ver se a ideia funciona.",
+    "exemplo": "No RedePill, a proposta para academias é um teste de 90 dias em 1 ou 2 unidades, com meta combinada antes.",
+    "no_redepill": "Se bater a meta de adesão em 90 dias, conversa-se sobre expandir; se não bater, encerra sem multa.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "dias-d",
+    "termo": "D0, D+1, D+3, D+14 e D-3",
+    "formas": [
+      "Aviso D-3",
+      "aviso D-3",
+      "D0",
+      "D+1",
+      "D+3",
+      "D+14",
+      "D-3"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "Contagem de dias a partir de um evento",
+    "o_que_e": "Jeito curto de marcar dias: D0 é o dia do evento, D+3 é três dias depois e D-3 é três dias antes.",
+    "exemplo": "No RedePill, quem larga a compra no meio recebe mensagens em D0, D+1, D+3 e D+14; o aviso de cobrança sai em D-3.",
+    "no_redepill": "Aviso D-3 obrigatório: WhatsApp e e-mail 3 dias corridos antes de toda cobrança que se repete.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "meses-m",
+    "termo": "M1 a M6",
+    "formas": [
+      "M1–M6",
+      "M1–M3",
+      "M2–M6",
+      "Retenção M3",
+      "Mês 5",
+      "M1",
+      "M2",
+      "M3",
+      "M6"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "Mês 1 a Mês 6 do assinante",
+    "o_que_e": "Jeito curto de marcar em que mês da assinatura o cliente está: M1 é o primeiro mês, M3 é o terceiro.",
+    "exemplo": "No RedePill, o resumo para o médico presencial é gerado no Mês 5, e a Fase 1B exige 60% dos assinantes ainda ativos no M3.",
+    "no_redepill": "O acompanhamento é desenhado como um calendário de M1 a M6.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "pilares",
+    "termo": "Pilares",
+    "formas": [
+      "4 pilares da V1",
+      "4 Pilares",
+      "múltiplos pilares integrados",
+      "multipilar",
+      "pilares",
+      "Pilares",
+      "pilar"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Os temas de saúde que o serviço atende. Cada pilar é uma linha de cuidado.",
+    "exemplo": "No RedePill: queda de cabelo, saúde sexual, sono e estresse, e perimenopausa e saúde feminina.",
+    "no_redepill": "O plano Essencial cobre 1 pilar simples; o Plus+ cobre perimenopausa ou vários pilares juntos.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "tier",
+    "termo": "Tier",
+    "formas": [
+      "Tier Essencial",
+      "Tier Plus+",
+      "Tier 1",
+      "Tier 2",
+      "Tier 3",
+      "2 tiers",
+      "2 Tiers",
+      "Tier",
+      "tiers",
+      "tier",
+      "Longitudinal Integrado"
+    ],
+    "tipo": "ingles",
+    "nome": "Tier (faixa ou nível de plano)",
+    "o_que_e": "Cada nível de plano oferecido, do mais simples e barato ao mais completo e caro.",
+    "exemplo": "No RedePill, o nível 1 (Essencial) está em teste a R$ 99,90 por mês e o nível 2 (Plus+) a R$ 149,90.",
+    "no_redepill": "V1 com dois níveis. O nível 3 (Longitudinal Integrado), com nutricionista e treino, fica para a Fase 2: R$ 199,90 a R$ 249,90, em projeção.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "essencial-plus",
+    "termo": "Essencial e Plus+",
+    "formas": [
+      "Plano Completo / Plus+",
+      "Completo / Plus+",
+      "Completo/Plus+",
+      "Plano Essencial",
+      "Essencial",
+      "Plus+"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "Nomes provisórios dos planos em teste",
+    "o_que_e": "Nomes provisórios dos dois planos: Essencial é o de entrada; Plus+ (ou Completo) é o mais completo.",
+    "exemplo": "No RedePill, o Essencial (R$ 99,90) cobre um tema simples com revisão a cada três meses; o Plus+ (R$ 149,90) cobre perimenopausa ou vários temas.",
+    "no_redepill": "É proibido vender perimenopausa no Essencial. Os valores ainda estão em teste no Sprint de 14 dias.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "modelos-abc",
+    "termo": "Modelo A, Modelo B e Modelo C",
+    "formas": [
+      "Modelo A",
+      "Modelo B",
+      "Modelo C",
+      "Cenário A",
+      "Cenário B",
+      "Cenário C",
+      "Híbrido A+C",
+      "Híbrido Ideal",
+      "Candidato #1B",
+      "Candidato #1",
+      "Ciclo Clínico Trimestral"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "Os três modelos de preço em teste",
+    "o_que_e": "As três formas de cobrar que o projeto compara: A, dois planos mensais; B, taxa de entrada mais mensalidade menor; C, pacote de três meses.",
+    "exemplo": "No RedePill: A cobra R$ 99,90 ou R$ 149,90 por mês; B cobra R$ 89 na entrada e R$ 79 por mês; C cobra 3 parcelas de R$ 89,91 ou de R$ 134,91.",
+    "no_redepill": "Favorito: juntar A com a opção de três meses de C (Híbrido A+C). O B original, com R$ 49 a R$ 59 por mês, dá sobra perto de zero ou prejuízo.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "ancoragem",
+    "termo": "Ancoragem",
+    "formas": [
+      "Efeito Ancoragem",
+      "Ancoragem de Valor",
+      "Ancoragem Clínica",
+      "Âncora Externa",
+      "Âncora Interna",
+      "Âncora de Entrada",
+      "Ancoragem",
+      "ancoragem",
+      "Âncora",
+      "ancorada",
+      "ancorado",
+      "ancorar",
+      "ancora"
+    ],
+    "tipo": "jargao",
+    "nome": "Efeito ancoragem",
+    "o_que_e": "O cliente julga um preço comparando com outro que viu antes. O primeiro número vira a régua.",
+    "exemplo": "No RedePill: quem gasta R$ 800 a cada três meses em consulta particular acha vantajoso um programa abaixo de R$ 200 por mês.",
+    "no_redepill": "Âncora de fora: a consulta particular de R$ 600 a R$ 800. Âncora de dentro: mostrar 2 ou 3 planos para a escolha cair no do meio.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "turismo-m1",
+    "termo": "Turismo de 1ª Consulta",
+    "formas": [
+      "Turismo de 1ª Consulta",
+      "Turismo M1",
+      "turista"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Cliente que assina, faz a primeira consulta, pega os pedidos de exame e a receita e cancela antes de pagar o segundo mês.",
+    "exemplo": "No RedePill, cada cliente assim dá prejuízo de R$ 50 a R$ 60: paga de R$ 79 a R$ 118 líquidos, mas custa de R$ 50 a R$ 100 de médico e R$ 80 para ser conquistado.",
+    "no_redepill": "Se 40% dos assinantes mensais cancelarem no dia 25, entra o incentivo ao pacote de três meses (3 parcelas sem juros).",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "stress-test",
+    "termo": "Stress Test",
+    "formas": [
+      "Stress Tests",
+      "Cenário de Stress",
+      "Análise de Sensibilidade",
+      "Stress 1",
+      "Stress 2",
+      "Stress 3",
+      "Stress 4",
+      "Stress 5"
+    ],
+    "tipo": "ingles",
+    "nome": "Stress test (teste de resistência) e análise de sensibilidade",
+    "o_que_e": "Refazer as contas imaginando que algo dá errado, para ver até onde o plano aguenta antes de dar prejuízo.",
+    "exemplo": "No RedePill: se quase todos escolherem o plano de R$ 99,90, a receita líquida cai para R$ 78,92 e o equilíbrio sobe para 900 a 1.300 assinantes.",
+    "no_redepill": "São cinco testes obrigatórios antes de fechar qualquer preço: consulta presencial paga pela empresa, médico mais caro, concentração no plano barato, impostos e clientes de um mês só.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "gatilho",
+    "termo": "Regra de Gatilho Automático",
+    "formas": [
+      "Regra de Gatilho Automático",
+      "Decisão Pré-Travada",
+      "Cláusula de Piso Automático",
+      "piso"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Decisão combinada antes: se certo número aparecer, a reação já está definida, sem nova discussão. Piso é o preço mínimo.",
+    "exemplo": "No RedePill: se o parecer jurídico obrigar a empresa a pagar a consulta presencial, o preço mínimo da assinatura sobe na hora para R$ 149 por mês.",
+    "no_redepill": "Cada um dos cinco testes de resistência tem a sua regra. Outra: se o médico de menopausa cobrar mais de R$ 130, o Plus+ sobe para R$ 169 a R$ 179.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "roadmap",
+    "termo": "Roadmap",
+    "formas": [
+      "Roadmap de Receita",
+      "Roadmap"
+    ],
+    "tipo": "ingles",
+    "nome": "Roadmap (mapa do caminho)",
+    "o_que_e": "Plano que mostra, em ordem, o que entra em cada etapa do projeto.",
+    "exemplo": "No RedePill: V1 só com assinatura médica; Fase 1B com o teste em academias; Fase 2 com nutricionista, treino e programa de emagrecimento.",
+    "no_redepill": "O Roadmap de Receita lista, por fase, as fontes de receita permitidas e as proibidas.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "fake-door",
+    "termo": "Fake Door Ético",
+    "formas": [
+      "Fake Door Ético",
+      "LP de Intenção",
+      "Lista de Interesse",
+      "lista de interesse",
+      "lista prioritária"
+    ],
+    "tipo": "ingles",
+    "nome": "Fake door (porta de mentira) ou página de intenção",
+    "o_que_e": "Teste em que a página mostra a oferta e o preço, mas não vende: quem clica é avisado de que o serviço ainda não abriu e deixa o contato.",
+    "exemplo": "No RedePill, quem clica em 'Quero Esse Plano' lê que a clínica está finalizando o lançamento e é convidado a entrar na lista prioritária.",
+    "no_redepill": "Nenhuma cobrança real no Sprint. O plano com nutricionista e treino pode aparecer como 'Em breve', só para medir interesse.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "landing-page",
+    "termo": "LP",
+    "formas": [
+      "LP de teste",
+      "LP por marca",
+      "LP"
+    ],
+    "tipo": "sigla",
+    "nome": "Landing Page (página de entrada)",
+    "o_que_e": "Página única na internet, feita para apresentar uma oferta e levar o visitante a uma ação, como clicar num botão.",
+    "exemplo": "No RedePill, o Sprint usa 1 página por marca, com meta de pelo menos 400 visitas cada.",
+    "no_redepill": "Meta: de 8% a 12% dos visitantes clicando em 'Quero Esse Plano'.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "van-westendorp",
+    "termo": "Van Westendorp",
+    "formas": [
+      "entrevistas Van Westendorp",
+      "Van Westendorp",
+      "disposição a pagar",
+      "entrevistas qualitativas"
+    ],
+    "tipo": "metodo",
+    "nome": "Método Van Westendorp de sensibilidade a preço",
+    "o_que_e": "Método de pesquisa de preço com quatro perguntas: que valor parece barato demais, qual é justo, qual começa a ficar caro e qual faz desistir.",
+    "exemplo": "Se a maioria diz que R$ 60 gera desconfiança e R$ 200 faz desistir, o preço bom fica entre os dois.",
+    "no_redepill": "Usado nas 15 a 20 conversas do Sprint: 8 a 10 com mulheres de 35 a 55 anos e 8 a 10 com homens de 28 a 50.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "go-pivot",
+    "termo": "Go / Pivot",
+    "formas": [
+      "Go / Pivot"
+    ],
+    "tipo": "ingles",
+    "nome": "Go / Pivot (seguir ou mudar de rumo)",
+    "o_que_e": "Decisão tomada no fim de um teste: seguir com o plano como está ou mudar de direção.",
+    "exemplo": "No RedePill: se mais de 80% fugirem do plano de R$ 149,90, a oferta e a comunicação são revistas antes de avançar.",
+    "no_redepill": "Há quatro medidas para decidir: cliques na página, preço cobrado pelos médicos, aceitação dos pedidos de exame pelos convênios e perfil do público no Instagram.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "spin",
+    "termo": "SPIN Selling",
+    "formas": [
+      "Framework SPIN Selling",
+      "SPIN Selling",
+      "SPIN"
+    ],
+    "tipo": "metodo",
+    "nome": "SPIN: Situação, Problema, Implicação e Necessidade de solução",
+    "o_que_e": "Roteiro de conversa de venda em quatro passos: entender a situação, achar o problema, mostrar quanto ele custa e fazer o cliente dizer o que resolveria.",
+    "exemplo": "No RedePill, a reunião com a academia tem 10 perguntas, como: 'quais os motivos mais frequentes de cancelamento da matrícula?'",
+    "no_redepill": "Usado na reunião de 30 minutos com academias; as perguntas ocupam 15 minutos.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "bant",
+    "termo": "BANT",
+    "formas": [
+      "BANT/MEDDIC",
+      "BANT"
+    ],
+    "tipo": "metodo",
+    "nome": "Budget, Authority, Need, Timeline (verba, poder de decisão, necessidade e prazo)",
+    "o_que_e": "Lista de quatro perguntas para saber se vale insistir numa venda: tem dinheiro, quem decide, precisa mesmo e para quando.",
+    "exemplo": "Se a academia quer o benefício, mas só terá verba no ano que vem, a venda ainda não está madura.",
+    "no_redepill": "Conferido na reunião com academias, antes de fechar o tamanho do teste de 90 dias.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "meddic",
+    "termo": "MEDDIC",
+    "formas": [
+      "MEDDIC",
+      "Economic Buyer",
+      "Decision Process",
+      "Champion"
+    ],
+    "tipo": "metodo",
+    "nome": "Metrics, Economic Buyer, Decision Criteria, Decision Process, Identify Pain, Champion",
+    "o_que_e": "Lista de conferência para vendas a empresas: que resultado esperam, quem libera o dinheiro, como decidem, qual é a dor e quem defende a compra lá dentro.",
+    "exemplo": "Se o gerente da unidade adora a ideia, mas quem assina o contrato é o dono da rede, é o dono que precisa ser convencido.",
+    "no_redepill": "Na reunião com academias, confirma-se quem paga (Economic Buyer), como decidem (Decision Process) e quem defende a ideia (Champion).",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "qbr",
+    "termo": "QBR",
+    "formas": [
+      "QBR"
+    ],
+    "tipo": "sigla",
+    "nome": "Quarterly Business Review (reunião trimestral de resultados)",
+    "o_que_e": "Reunião feita a cada três meses com a empresa cliente para mostrar os resultados do período.",
+    "exemplo": "No RedePill, é nessa reunião que a academia recebe o relatório com o percentual de alunos que ativaram o benefício.",
+    "no_redepill": "O relatório mostra só números somados, e apenas para grupos com no mínimo 10 pessoas ativas.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "lead",
+    "termo": "Lead",
+    "formas": [
+      "Lead"
+    ],
+    "tipo": "ingles",
+    "nome": "Lead (contato interessado)",
+    "o_que_e": "Pessoa que mostrou interesse e deixou um contato, mas ainda não comprou.",
+    "exemplo": "No RedePill, quem fez a pré-triagem e parou antes de pagar é um lead.",
+    "no_redepill": "A matriz traz 14 falas reais desses interessados (7 da marca Ele e 7 da marca Ela), cada uma com resposta pronta.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "sql",
+    "termo": "SQL",
+    "formas": [
+      "SQL Quente",
+      "SQLs",
+      "SQL"
+    ],
+    "tipo": "sigla",
+    "nome": "Sales Qualified Lead (interessado pronto para a venda)",
+    "o_que_e": "Interessado que já deu sinais fortes de que quer comprar e merece o contato de um vendedor.",
+    "exemplo": "No RedePill, quem concluiu a pré-triagem e chegou à tela de escolha do plano sem pagar é um SQL quente.",
+    "no_redepill": "Recebe a primeira mensagem entre 30 minutos e 2 horas úteis depois de largar a compra.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "checkout",
+    "termo": "Checkout",
+    "formas": [
+      "Abandono no Checkout",
+      "Pós-Abandono de Checkout",
+      "Recuperação de Abandono",
+      "pré-checkout",
+      "Checkout",
+      "checkout"
+    ],
+    "tipo": "ingles",
+    "nome": "Checkout (tela de pagamento)",
+    "o_que_e": "A etapa final da compra pela internet, em que o cliente escolhe o plano e paga. Abandono é desistir nessa hora.",
+    "exemplo": "No RedePill, quem para na tela dos planos recebe quatro mensagens: no mesmo dia, 1 dia depois, 3 dias depois e 14 dias depois.",
+    "no_redepill": "Antes do botão 'Pagar', o cliente marca uma caixa confirmando que não há devolução condicionada à receita.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "nutricao",
+    "termo": "Nutrição (de contatos)",
+    "formas": [
+      "Nutrição B2C"
+    ],
+    "tipo": "jargao",
+    "nome": "Nutrição de leads",
+    "o_que_e": "Sequência de mensagens enviadas a quem demonstrou interesse, para tirar dúvidas e manter o contato até a pessoa decidir. Não tem relação com alimentação.",
+    "exemplo": "No RedePill, um dia depois de largar a compra, a pessoa recebe um e-mail com cinco pontos sobre como o programa funciona.",
+    "no_redepill": "",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "conversao",
+    "termo": "Conversão",
+    "formas": [
+      "Fricção na Conversão",
+      "Taxa de Clique",
+      "Conversão",
+      "conversão"
+    ],
+    "tipo": "jargao",
+    "nome": "Taxa de conversão",
+    "o_que_e": "Parte dos interessados que realmente dá o passo esperado, como clicar ou pagar.",
+    "exemplo": "Se 400 pessoas visitam a página e 40 clicam em 'Quero Esse Plano', a conversão é de 10%.",
+    "no_redepill": "Meta do Sprint: de 8% a 12% de cliques na página, com pelo menos 40% escolhendo o Plus+ na marca Ela (hipótese).",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "friccao",
+    "termo": "Fricção",
+    "formas": [
+      "Zero Atrito",
+      "Fricção",
+      "fricções"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Qualquer obstáculo que dificulta o cliente a concluir o que quer fazer, como pagar ou cancelar.",
+    "exemplo": "No RedePill, o pacote de três meses tem mais fricção na compra, porque exige limite no cartão para 3 parcelas.",
+    "no_redepill": "Cancelar tem de ser sem fricção: 1 clique no portal, sem ligação e sem formulário obrigatório.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "remarketing",
+    "termo": "Remarketing",
+    "formas": [
+      "remarketing"
+    ],
+    "tipo": "ingles",
+    "nome": "Remarketing (anúncio que persegue)",
+    "o_que_e": "Anúncios que passam a aparecer para a pessoa depois que ela visitou um site, lembrando do que ela viu.",
+    "exemplo": "Se alguém pesquisa tratamento para queda de cabelo e depois vê anúncios disso no celular, na frente de outras pessoas, é remarketing.",
+    "no_redepill": "O serviço não põe rastreadores na pré-triagem nem na área do paciente, para os dados de saúde não virarem anúncio.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "pixel",
+    "termo": "Pixel",
+    "formas": [
+      "pixels de anúncios",
+      "pixel de anúncio",
+      "rastreadores de anúncio",
+      "pixels",
+      "pixel"
+    ],
+    "tipo": "ingles",
+    "nome": "Pixel de anúncio (rastreador)",
+    "o_que_e": "Código invisível colocado num site que avisa às redes de anúncio o que cada visitante fez ali.",
+    "exemplo": "Se a página de pré-triagem tivesse esse código, a rede social saberia quem marcou um sintoma e poderia mostrar anúncios ligados a ele.",
+    "no_redepill": "Regra: zero rastreador de anúncio (Meta, Google, TikTok) na pré-triagem e na área do paciente.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "dark-patterns",
+    "termo": "Dark patterns",
+    "formas": [
+      "dark patterns"
+    ],
+    "tipo": "ingles",
+    "nome": "Dark patterns (truques de tela)",
+    "o_que_e": "Truques em sites e aplicativos feitos para o cliente gastar mais ou não conseguir cancelar.",
+    "exemplo": "Se, para cancelar, o site esconde o botão e obriga a ligar para uma central, isso é um desses truques.",
+    "no_redepill": "Resposta do projeto: aviso 3 dias antes da cobrança e cancelamento em 1 clique no plano mensal.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "placeholder",
+    "termo": "Placeholders",
+    "formas": [
+      "placeholders"
+    ],
+    "tipo": "ingles",
+    "nome": "Placeholder (marcador provisório)",
+    "o_que_e": "Valor ou texto provisório, posto só para guardar o lugar até a informação definitiva chegar.",
+    "exemplo": "No RedePill, os preços entre colchetes, como [R$ 99,90] e [R$ 149,90], são provisórios.",
+    "no_redepill": "Devem ser trocados pela tabela oficial depois do Sprint, antes de qualquer uso com clientes.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "template",
+    "termo": "Templates",
+    "formas": [
+      "templates"
+    ],
+    "tipo": "ingles",
+    "nome": "Template (modelo pronto)",
+    "o_que_e": "Texto-modelo já escrito, com espaços para trocar o nome da pessoa e outros dados.",
+    "exemplo": "No RedePill, as mensagens de WhatsApp trazem [Nome] e [Marca Ela] para o atendente preencher.",
+    "no_redepill": "Todos passam pela assinatura do Diretor Técnico antes do lançamento.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "sandbox",
+    "termo": "Sandbox",
+    "formas": [
+      "ambiente sandbox",
+      "Ambiente Sandbox",
+      "Demonstração Guiada",
+      "sandbox",
+      "Demo",
+      "demo"
+    ],
+    "tipo": "ingles",
+    "nome": "Sandbox (ambiente de teste) e demo (demonstração)",
+    "o_que_e": "Cópia do sistema usada só para testar e demonstrar, com dados inventados. Nada do que se faz ali afeta clientes de verdade.",
+    "exemplo": "No RedePill, a demonstração para academias usa um paciente que não existe e dura de 8 a 10 minutos.",
+    "no_redepill": "É proibido mostrar dados reais de pacientes, simular diagnóstico por computador ou exibir nome de remédio controlado.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "red-flag",
+    "termo": "Red flag",
+    "formas": [
+      "red flag"
+    ],
+    "tipo": "ingles",
+    "nome": "Red flag (sinal de alerta)",
+    "o_que_e": "Sinal de alerta: resposta que indica risco e faz o atendimento pela internet ser encerrado antes de começar.",
+    "exemplo": "Se a pessoa relata dor no peito na pré-triagem, o sistema encerra, orienta a buscar atendimento presencial e não cobra.",
+    "no_redepill": "A tela de encerramento ético aparece antes de qualquer pagamento.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "roleplay",
+    "termo": "Roleplay",
+    "formas": [
+      "roleplay"
+    ],
+    "tipo": "ingles",
+    "nome": "Roleplay (ensaio de papéis)",
+    "o_que_e": "Treino em que uma pessoa faz o papel do cliente e a outra pratica a resposta.",
+    "exemplo": "Se um colega finge ser o cliente que pergunta 'por que pagar mais caro?', o atendente treina a resposta pronta.",
+    "no_redepill": "Cada uma das 20 respostas da matriz de objeções foi escrita para ser copiada e treinada assim.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "objecao",
+    "termo": "Objeção",
+    "formas": [
+      "Matriz de Objeções",
+      "Objeções",
+      "Objeção"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Dúvida ou resistência que o cliente levanta antes de comprar.",
+    "exemplo": "No RedePill: 'Por que pagar R$ 99 a R$ 149 por mês se o concorrente cobra cerca de R$ 55 já com remédio?'",
+    "no_redepill": "A matriz tem 20: 7 da marca Ele, 7 da marca Ela e 6 de academias, cada uma com resposta pronta e com o que nunca dizer.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "retencao",
+    "termo": "Retenção",
+    "formas": [
+      "retenção forçada",
+      "Retenção",
+      "retenção"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Capacidade de manter os clientes pagando ao longo do tempo.",
+    "exemplo": "Se 100 pessoas assinam e 60 ainda pagam no terceiro mês, a retenção no mês 3 é de 60%.",
+    "no_redepill": "A Fase 1B só começa com retenção de pelo menos 60% no 3º mês.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "churn",
+    "termo": "Churn",
+    "formas": [
+      "churn"
+    ],
+    "tipo": "ingles",
+    "nome": "Churn (cancelamento de clientes)",
+    "o_que_e": "Clientes que cancelam e vão embora. É o contrário de manter o cliente.",
+    "exemplo": "Se uma academia tem 1.000 alunos e 50 cancelam no mês, o churn é de 5%.",
+    "no_redepill": "Para a academia, o ganho da parceria é ter menos alunos cancelando, e não receber comissão.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "recorrencia",
+    "termo": "Recorrência",
+    "formas": [
+      "cobrança recorrente",
+      "cartão recorrente",
+      "recorrência"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Cobrança que se repete sozinha em períodos fixos, como todo mês.",
+    "exemplo": "No RedePill, a assinatura mensal é cobrada todo mês, com aviso 3 dias antes de cada cobrança.",
+    "no_redepill": "",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "rebate",
+    "termo": "Rebate",
+    "formas": [
+      "rebate oculto",
+      "sem rebate",
+      "Rebate",
+      "rebate"
+    ],
+    "tipo": "jargao",
+    "nome": "Rebate (comissão de fornecedor)",
+    "o_que_e": "Dinheiro que um fornecedor devolve a quem lhe manda clientes. É uma comissão por indicação.",
+    "exemplo": "Se a farmácia pagasse à clínica 10% de cada remédio vendido a um paciente, isso seria rebate.",
+    "no_redepill": "Proibido na V1 e também na Fase 2: nem de farmácia, nem de laboratório.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "afiliados",
+    "termo": "Afiliados",
+    "formas": [
+      "comissão de afiliados/indicação",
+      "afiliados"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Pessoas ou empresas que divulgam um serviço e ganham uma comissão por cada cliente que trazem.",
+    "exemplo": "Se um influenciador recebesse 20% de cada assinatura feita pelo link dele, ele seria um afiliado.",
+    "no_redepill": "Proibido na V1: nada de comissão por indicação de paciente.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "patrocinio-fixo",
+    "termo": "Patrocínio / Benefício Corporativo Fixo",
+    "formas": [
+      "Patrocínio / Benefício Corporativo Fixo",
+      "Patrocínio/Benefício Corporativo Fixo",
+      "patrocínio institucional fixo",
+      "patrocínio / taxa institucional fixa mensal",
+      "taxa institucional fixa mensal",
+      "patrocínio fixo",
+      "benefício corporativo"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Forma de a academia pagar pela parceria: um valor fixo por mês, igual seja qual for o número de alunos que assinem.",
+    "exemplo": "No RedePill, a hipótese é de R$ 2.000 a R$ 5.000 por mês por unidade de academia.",
+    "no_redepill": "É o único modelo permitido com academias, porque a ética médica proíbe comissão por paciente indicado.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "vidas",
+    "termo": "Vidas",
+    "formas": [
+      "comissão por aluno/vida",
+      "comissão por vida/paciente",
+      "comissão por vida",
+      "vidas ativas",
+      "vidas"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "No mercado de saúde, cada pessoa atendida por um contrato é contada como uma vida.",
+    "exemplo": "Se 30 alunos de uma academia ativam o benefício, o contrato tem 30 vidas ativas.",
+    "no_redepill": "O relatório para a academia só aparece para grupos com no mínimo 10 vidas ativas. Comissão por vida é proibida.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "relatorio-agregado",
+    "termo": "Relatório Gerencial Agregado",
+    "formas": [
+      "Relatório Gerencial Agregado de Adesão",
+      "Relatório Gerencial 100% Agregado",
+      "relatório agregado"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Relatório que mostra só números somados do grupo, sem nome nem informação de saúde de ninguém.",
+    "exemplo": "No RedePill, a academia vê o percentual de alunos que ativaram o benefício no mês, e nada sobre quem são ou por que procuraram.",
+    "no_redepill": "Só é mostrado para grupos com no mínimo 10 pessoas ativas.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "coparticipacao",
+    "termo": "Coparticipação",
+    "formas": [
+      "coparticipação"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Quando o cliente paga uma parte do custo de um atendimento, além da mensalidade.",
+    "exemplo": "Se a consulta presencial custa R$ 150 e o paciente paga R$ 50 dela, esses R$ 50 são a coparticipação.",
+    "no_redepill": "É uma das saídas se a empresa for obrigada a bancar a consulta presencial a cada seis meses.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "crm",
+    "termo": "CRM (sistema de vendas)",
+    "formas": [
+      "Sem CRM"
+    ],
+    "tipo": "sigla",
+    "nome": "Customer Relationship Management (gestão do relacionamento com clientes)",
+    "o_que_e": "Programa de computador que guarda os contatos dos interessados e o histórico das conversas de venda.",
+    "exemplo": "Se o atendente anota num sistema que a Maria pediu para ser chamada na sexta, esse sistema é um CRM.",
+    "no_redepill": "O título do teste de 14 dias diz 'Sem CRM', ao lado de 'Sem Código Pesado'. Atenção: nos outros trechos, CRM quer dizer Conselho Regional de Medicina, e esse título também pode ser lido assim (teste feito antes do registro da clínica).",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "crm-conselho",
+    "termo": "CRM (Conselho Regional de Medicina)",
+    "formas": [
+      "Inscrição CRM PJ",
+      "CRM PJ",
+      "CRM/UF",
+      "CRM ativo",
+      "registro no CRM",
+      "inscrito no CRM",
+      "registrada no CRM",
+      "CRM/DT/LGPD",
+      "CRM"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Conselho Regional de Medicina",
+    "o_que_e": "Órgão de cada estado que registra e fiscaliza médicos e clínicas. O número de CRM prova que o médico pode atender. CRM PJ é o registro da clínica.",
+    "exemplo": "No RedePill, o rodapé dos e-mails traz o registro da clínica no CRM e o CRM do Diretor Técnico.",
+    "no_redepill": "A operação médica funciona sob empresa própria inscrita no CRM.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "pj",
+    "termo": "PJ médica",
+    "formas": [
+      "PJ médica independente",
+      "PJ médica",
+      "CNPJ médico",
+      "PJ"
+    ],
+    "tipo": "sigla",
+    "nome": "Pessoa Jurídica (empresa com CNPJ)",
+    "o_que_e": "Empresa registrada. PJ médica é a empresa montada para prestar atendimento médico, com registro no conselho de medicina.",
+    "exemplo": "No RedePill, a academia só divulga o benefício; quem atende e responde pelo atendimento é a empresa médica.",
+    "no_redepill": "Empresa médica própria, com registro no CRM, Diretor Técnico e seguro de responsabilidade civil.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "rqe",
+    "termo": "RQE",
+    "formas": [
+      "RQE"
+    ],
+    "tipo": "sigla",
+    "nome": "Registro de Qualificação de Especialista",
+    "o_que_e": "Número que comprova, no conselho de medicina, que o médico é especialista numa área.",
+    "exemplo": "Se um médico se apresenta como ginecologista, precisa ter um RQE dessa especialidade.",
+    "no_redepill": "Aparece ao lado do CRM do Diretor Técnico no rodapé do e-mail enviado aos interessados.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "razao-social-neutra",
+    "termo": "Razão social neutra",
+    "formas": [
+      "Razão Social Neutro LTDA",
+      "razão social neutra"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Razão social é o nome oficial da empresa. Neutra quer dizer que esse nome não revela que o serviço é de saúde.",
+    "exemplo": "Se a fatura do cartão mostrasse 'Clínica de Saúde Sexual', qualquer pessoa saberia do tratamento; com um nome neutro, não.",
+    "no_redepill": "A cobrança aparece na fatura com nome neutro, sem expor o motivo do atendimento.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "seguro-rc",
+    "termo": "Seguro de Responsabilidade Civil",
+    "formas": [
+      "Seguro de Responsabilidade Civil Médica",
+      "Seguro de Responsabilidade Civil",
+      "Seguro RC",
+      "ferramentas/RC"
+    ],
+    "tipo": "jargao",
+    "nome": "Seguro de Responsabilidade Civil (RC)",
+    "o_que_e": "Seguro que paga indenizações se um paciente for prejudicado por um erro no atendimento.",
+    "exemplo": "Se um paciente processar a clínica por um erro médico, é esse seguro que cobre a indenização.",
+    "no_redepill": "Faz parte da proteção oferecida às academias parceiras e entra no custo fixo da V1.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "cfm",
+    "termo": "CFM",
+    "formas": [
+      "Conselho Federal de Medicina",
+      "CFM"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Conselho Federal de Medicina",
+    "o_que_e": "Órgão nacional que faz as regras da profissão médica e pode punir médicos e clínicas que as descumprem.",
+    "exemplo": "No RedePill, é por regra do CFM que ninguém promete hormônio para ganhar músculo.",
+    "no_redepill": "A matriz de objeções foi conferida contra quatro resoluções do CFM: 2.314, 2.333, 2.336 e 2.454.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "cfm-2314",
+    "termo": "Resolução CFM 2.314",
+    "formas": [
+      "CFM 2.314 Art. 6º §2º",
+      "CFM 2.314"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Resolução CFM nº 2.314/2022 (telemedicina)",
+    "o_que_e": "Regra do conselho de medicina sobre atendimento médico a distância. Em acompanhamentos longos, exige consulta presencial em intervalos de até 180 dias.",
+    "exemplo": "No RedePill, é proibido dizer 'você nunca mais vai precisar pisar num consultório presencial'.",
+    "no_redepill": "No 5º mês, o paciente recebe um resumo pronto para levar ao médico presencial.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "cfm-2333",
+    "termo": "Resolução CFM 2.333/2023",
+    "formas": [
+      "Res. CFM 2.333/2023",
+      "CFM 2.333/2023",
+      "CFM 2.333"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Resolução CFM nº 2.333/2023",
+    "o_que_e": "Regra do conselho de medicina que proíbe receitar hormônios para fins de estética, ganho de músculo ou desempenho no esporte.",
+    "exemplo": "No RedePill, quem pede 'bomba' ou 'ciclo seguro' ouve que isso é proibido e que o serviço não faz.",
+    "no_redepill": "Vale também para academias parceiras: nenhuma exceção para alunos.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "cfm-2336",
+    "termo": "Resolução CFM 2.336/2023",
+    "formas": [
+      "Res. CFM 2.336/2023",
+      "CFM 2.336/2023"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Resolução CFM nº 2.336/2023 (publicidade médica)",
+    "o_que_e": "Regra do conselho de medicina sobre o que médicos e clínicas podem ou não dizer e mostrar em propaganda.",
+    "exemplo": "No RedePill, o material para TVs, QR Code e canais digitais das academias é aprovado antes pelo Diretor Técnico para cumprir essa regra.",
+    "no_redepill": "Toda peça de comunicação para academias passa antes pelo Diretor Técnico.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "cfm-2454",
+    "termo": "Resolução CFM 2.454",
+    "formas": [
+      "CFM 2.314/2.333/2.336/2.454",
+      "2.454"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Resolução CFM nº 2.454/2026 (inteligência artificial na medicina)",
+    "o_que_e": "Regra do conselho de medicina, de fevereiro de 2026, sobre o uso de inteligência artificial na medicina.",
+    "exemplo": "No RedePill, a demonstração do sistema não pode simular um computador dando diagnóstico.",
+    "no_redepill": "Aparece só na lista de normas contra as quais a matriz de objeções foi conferida.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "cem",
+    "termo": "Código de Ética Médica",
+    "formas": [
+      "Código de Ética Médica",
+      "CEM Arts. 58/68/69",
+      "CEM Arts. 58/59",
+      "CEM Art. 59",
+      "CEM"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Código de Ética Médica (CEM)",
+    "o_que_e": "Conjunto de regras de conduta que todo médico tem de seguir. Entre outras coisas, proíbe ganhar comissão por indicar paciente ou remédio.",
+    "exemplo": "No RedePill, a academia que pergunta 'quanto vocês pagam de comissão por aluno?' ouve que qualquer comissão por paciente é proibida.",
+    "no_redepill": "Por isso não há comissão de farmácia nem comissão por aluno; com academias, só valor fixo.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "anvisa",
+    "termo": "Anvisa",
+    "formas": [
+      "Anvisa"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Agência Nacional de Vigilância Sanitária",
+    "o_que_e": "Órgão do governo que autoriza e fiscaliza remédios e outros produtos de saúde no Brasil.",
+    "exemplo": "No RedePill, o futuro programa de emagrecimento só poderá usar remédio registrado na Anvisa.",
+    "no_redepill": "A demonstração do sistema foi desenhada para não violar regras do CFM nem da Anvisa.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "nt-anvisa-200",
+    "termo": "NT Anvisa 200/2025",
+    "formas": [
+      "NT Anvisa 200/2025"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Nota Técnica nº 200/2025 da Anvisa",
+    "o_que_e": "Orientação oficial da Anvisa ligada às versões de canetas emagrecedoras feitas sob encomenda em farmácias.",
+    "exemplo": "No RedePill, mesmo na Fase 2, fica proibido trabalhar com versões irregulares desses remédios feitas sob encomenda.",
+    "no_redepill": "Proibição permanente: versões manipuladas irregulares de GLP-1.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "ans",
+    "termo": "ANS",
+    "formas": [
+      "enquadramento ANS",
+      "risco ANS",
+      "anti-ANS",
+      "ANS"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Agência Nacional de Saúde Suplementar",
+    "o_que_e": "Órgão do governo que regula os planos de saúde. Quem vende algo parecido com plano de saúde sem autorização dela corre risco de ser fechado.",
+    "exemplo": "No RedePill, é proibido prometer 'consultas ilimitadas 24h' ou dizer que 'funciona quase como um plano de saúde'.",
+    "no_redepill": "O serviço se apresenta sempre como complemento do convênio, nunca como substituto.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "lei-9656",
+    "termo": "Lei 9.656/98",
+    "formas": [
+      "ANS Lei 9.656/98",
+      "Lei 9.656/98"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Lei nº 9.656/1998 (Lei dos Planos de Saúde)",
+    "o_que_e": "Lei que define o que é plano de saúde e as obrigações de quem vende um.",
+    "exemplo": "No RedePill, a resposta padrão é: 'Não somos um plano de saúde e nem pronto-socorro'.",
+    "no_redepill": "O serviço não cobre internações, exames, procedimentos de hospital nem urgências.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "lei-9294",
+    "termo": "Lei 9.294/96",
+    "formas": [
+      "Lei 9.294/96"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Lei nº 9.294/1996",
+    "o_que_e": "Lei que limita a propaganda de remédios, tratamentos, cigarro e bebida alcoólica.",
+    "exemplo": "Se um anúncio para o público mostrar o nome de um remédio de venda controlada, ele fere essa lei.",
+    "no_redepill": "A matriz de objeções foi conferida contra ela.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "portaria-344",
+    "termo": "Portaria 344/98",
+    "formas": [
+      "Portaria 344/98"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Portaria nº 344/1998 do Ministério da Saúde",
+    "o_que_e": "Norma que lista os remédios de venda controlada no Brasil e diz que tipo de receita cada um exige.",
+    "exemplo": "No RedePill, remédio de tarja preta para dormir está nessa lista; por isso fica fora da V1.",
+    "no_redepill": "V1 com zero remédios dessa lista.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "listas-controlados",
+    "termo": "C5, C1 e B1",
+    "formas": [
+      "TRT Clínica (C5)",
+      "B1/C1",
+      "C5",
+      "C1",
+      "B1"
+    ],
+    "tipo": "sigla",
+    "nome": "Listas C5, C1 e B1 da Portaria 344/98",
+    "o_que_e": "Grupos de remédios de venda controlada. C5 reúne hormônios como a testosterona; B1, calmantes e remédios para dormir de tarja preta; C1, outros de receita retida.",
+    "exemplo": "No RedePill, a reposição de testosterona (C5) e os remédios de sono e saúde mental (C1) só entram na Fase 1B.",
+    "no_redepill": "Nenhum deles na V1. Na Fase 1B, só no plano Plus+ e com consulta por vídeo obrigatória.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "controlados",
+    "termo": "Medicamentos controlados",
+    "formas": [
+      "medicamentos controlados",
+      "fármacos tarjados",
+      "opções não controladas",
+      "retenção de receita",
+      "tarja preta",
+      "controlados",
+      "tarjados",
+      "tarjado"
+    ],
+    "tipo": "jargao",
+    "nome": "Medicamentos controlados ou tarjados",
+    "o_que_e": "Remédios que só podem ser vendidos com receita especial, que fica guardada na farmácia. Tarjado é o remédio com faixa vermelha ou preta na caixa.",
+    "exemplo": "Se o médico receita um calmante de tarja preta, a farmácia fica com a receita e anota a venda.",
+    "no_redepill": "Fora da V1. E nenhum nome de remédio tarjado pode aparecer em roteiro, anúncio ou demonstração.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "sncr",
+    "termo": "SNCR",
+    "formas": [
+      "Pós-SNCR",
+      "SNCR"
+    ],
+    "tipo": "sigla",
+    "nome": "Sistema Nacional de Controle de Receituários",
+    "o_que_e": "Sistema da Anvisa para emitir e conferir pela internet as receitas de remédios controlados.",
+    "exemplo": "No RedePill, a reposição de testosterona só entra depois que esse sistema estiver valendo.",
+    "no_redepill": "É uma das duas condições para começar a Fase 1B; a outra é manter 60% dos assinantes no 3º mês.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "icp-brasil",
+    "termo": "ICP-Brasil",
+    "formas": [
+      "assinatura digital ICP-Brasil",
+      "assinatura ICP-Brasil",
+      "ICP-Brasil"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Infraestrutura de Chaves Públicas Brasileira",
+    "o_que_e": "Sistema oficial do governo de assinatura pela internet. Um documento assinado assim vale como um assinado à mão.",
+    "exemplo": "No RedePill, a receita e o pedido de exame saem com essa assinatura e com um código de conferência.",
+    "no_redepill": "Toda receita é digital, aberta e assinada com ICP-Brasil; os pedidos de exame valem em todo o Brasil.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "ngs2",
+    "termo": "NGS2",
+    "formas": [
+      "prontuário NGS2",
+      "NGS2"
+    ],
+    "tipo": "sigla",
+    "nome": "Nível de Garantia de Segurança 2",
+    "o_que_e": "Selo de segurança mais exigente para sistemas que guardam fichas médicas no computador.",
+    "exemplo": "Se o sistema tem esse nível, a ficha do paciente pode existir só no computador, sem papel, com assinatura digital do médico.",
+    "no_redepill": "A ficha médica do paciente fica em sistema com esse nível; o custo entra nos R$ 6 a R$ 8 de tecnologia por assinante por mês.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "lgpd",
+    "termo": "LGPD",
+    "formas": [
+      "LGPD Art. 11 §4",
+      "LGPD Art. 11",
+      "LGPD"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Lei Geral de Proteção de Dados",
+    "o_que_e": "Lei brasileira que diz como empresas podem guardar e usar informações das pessoas. Dados de saúde têm proteção reforçada.",
+    "exemplo": "No RedePill, o atendente nunca cita no WhatsApp qual sintoma a pessoa marcou na pré-triagem.",
+    "no_redepill": "A academia nunca recebe dados de saúde de alunos, nem com termo assinado; só números somados de grupos com 10 ou mais pessoas.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "dado-sensivel",
+    "termo": "Dado sensível",
+    "formas": [
+      "dado sensível de saúde",
+      "dado sensível",
+      "sensíveis pela LGPD",
+      "Sem_Dados_Sensiveis"
+    ],
+    "tipo": "jargao",
+    "nome": "Dado pessoal sensível",
+    "o_que_e": "Informação muito íntima de uma pessoa, como a de saúde, que a lei protege com regras mais duras.",
+    "exemplo": "Se alguém marca 'queda de cabelo' ou 'insônia' num formulário, essa resposta é um dado sensível.",
+    "no_redepill": "O link para retomar a compra é enviado sem nenhum dado de saúde.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "cdc",
+    "termo": "CDC",
+    "formas": [
+      "CDC Art. 49",
+      "CDC Art. 14",
+      "7 dias CDC",
+      "CDC 7d",
+      "CDC"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Código de Defesa do Consumidor",
+    "o_que_e": "Lei que protege quem compra. Dá, por exemplo, 7 dias para desistir de uma compra feita pela internet.",
+    "exemplo": "No RedePill, quem desiste em até 7 dias, antes de fazer a consulta, recebe todo o dinheiro de volta em até 5 dias úteis.",
+    "no_redepill": "Devolução integral em dois casos: reprovação na pré-triagem ou desistência em 7 dias antes da consulta.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "arrependimento",
+    "termo": "Direito de arrependimento",
+    "formas": [
+      "direito de arrependimento",
+      "dias de arrependimento",
+      "Arrependimento",
+      "arrependimento"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Direito de arrependimento (art. 49 do CDC)",
+    "o_que_e": "Direito de desistir, em até 7 dias, de uma compra feita fora de loja física, e receber o dinheiro de volta.",
+    "exemplo": "No RedePill, vale por 7 dias corridos, desde que a primeira consulta por vídeo ainda não tenha acontecido.",
+    "no_redepill": "Depois da consulta feita, não há devolução ligada a sair ou não receita.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "stf-1389",
+    "termo": "STF Tema 1.389",
+    "formas": [
+      "STF Tema 1.389"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Tema 1.389 do Supremo Tribunal Federal",
+    "o_que_e": "Julgamento do Supremo sobre contratar profissionais como empresa ou autônomo, em vez de com carteira assinada.",
+    "exemplo": "Se um médico pago por hora fixa pedir na Justiça para ser reconhecido como empregado, a empresa pode ter de pagar direitos trabalhistas.",
+    "no_redepill": "Pagar o médico por atendimento concluído, e não por hora, reduz esse risco.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "ftc",
+    "termo": "FTC",
+    "formas": [
+      "FTC"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Federal Trade Commission (órgão de defesa do consumidor dos Estados Unidos)",
+    "o_que_e": "Órgão do governo dos Estados Unidos que pune empresas por propaganda enganosa e mau uso de dados de clientes.",
+    "exemplo": "No RedePill, um caso desse órgão contra uma empresa americana de saúde pela internet é citado como alerta sobre sigilo.",
+    "no_redepill": "Lição aplicada: nenhum rastreador de anúncio na área de saúde.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "cfn",
+    "termo": "CFN",
+    "formas": [
+      "Nutricionista (CFN)",
+      "Nutrição (CFN)",
+      "Nutrição CFN",
+      "Nutri (CFN)",
+      "CFN"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Conselho Federal de Nutrição (antes chamado Conselho Federal de Nutricionistas)",
+    "o_que_e": "Órgão que faz as regras da profissão de nutricionista.",
+    "exemplo": "No RedePill, é proibido dizer 'o médico já passa sua dieta'.",
+    "no_redepill": "Nutricionista só na Fase 2. Na V1, incluir esse serviço derrubaria a sobra para R$ 3 a R$ 30 por mês.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "confef",
+    "termo": "CONFEF",
+    "formas": [
+      "Treino (CONFEF)",
+      "Treino CONFEF",
+      "CONFEF"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Conselho Federal de Educação Física",
+    "o_que_e": "Órgão que faz as regras dos profissionais de educação física, como o personal trainer.",
+    "exemplo": "No RedePill, é proibido dizer que o médico 'já passa o seu treino'.",
+    "no_redepill": "Treino só na Fase 2, no plano projetado de R$ 199,90 a R$ 249,90 por mês.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "febrasgo",
+    "termo": "FEBRASGO",
+    "formas": [
+      "FEBRASGO"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Federação Brasileira das Associações de Ginecologia e Obstetrícia",
+    "o_que_e": "Entidade que reúne os médicos ginecologistas e obstetras do Brasil.",
+    "exemplo": "No RedePill, o médico preparado para atender menopausa pode cobrar de R$ 90 a R$ 120 pela primeira consulta, contra R$ 40 a R$ 55 do médico geral.",
+    "no_redepill": "Por esse custo maior, perimenopausa só entra no plano Plus+.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "vigitel",
+    "termo": "Vigitel",
+    "formas": [
+      "Vigitel 2025",
+      "Vigitel"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Vigilância de Fatores de Risco e Proteção para Doenças Crônicas por Inquérito Telefônico",
+    "o_que_e": "Pesquisa feita por telefone pelo Ministério da Saúde sobre os hábitos e a saúde dos adultos brasileiros.",
+    "exemplo": "No RedePill, a proposta para academias cita essa pesquisa: 31,7% dos adultos relatam sintomas de insônia e 20,2% dormem menos de 6 horas por noite.",
+    "no_redepill": "",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "samu-cvv",
+    "termo": "SAMU 192 e CVV 188",
+    "formas": [
+      "Centro de Valorização da Vida",
+      "SAMU 192",
+      "SAMU",
+      "CVV"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Serviço de Atendimento Móvel de Urgência (SAMU) e Centro de Valorização da Vida (CVV)",
+    "o_que_e": "SAMU é a ambulância pública de emergência, pelo telefone 192. CVV é o serviço gratuito de apoio emocional, pelo 188, que atende 24 horas.",
+    "exemplo": "No RedePill, quem relata dor no peito é orientado a ligar 192; quem relata pensamentos de se machucar, a ligar 188.",
+    "no_redepill": "O roteiro de crise é de uso obrigatório: o serviço não substitui pronto-socorro.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "pa-24h",
+    "termo": "PA 24h",
+    "formas": [
+      "PA 24h"
+    ],
+    "tipo": "sigla",
+    "nome": "Pronto Atendimento 24 horas",
+    "o_que_e": "Serviço de saúde aberto dia e noite para casos urgentes.",
+    "exemplo": "No RedePill, em emergência a orientação é sempre ligar 192 ou ir ao pronto-socorro presencial.",
+    "no_redepill": "O serviço não é pronto atendimento: a fila clínica funciona em horário comercial.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "teleconsulta",
+    "termo": "Teleconsulta",
+    "formas": [
+      "teleconsulta por vídeo",
+      "consulta por vídeo",
+      "Teleconsulta",
+      "teleconsulta"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Consulta médica feita a distância, pela internet. No projeto, é por chamada de vídeo.",
+    "exemplo": "No RedePill, a primeira é marcada para 48 a 72 horas úteis depois da inscrição.",
+    "no_redepill": "Em perimenopausa, a primeira consulta é obrigatoriamente por vídeo. Vídeo não pode ser vendido como vantagem só do plano caro.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "pre-triagem",
+    "termo": "Pré-triagem",
+    "formas": [
+      "pré-triagem online de elegibilidade",
+      "pré-triagem determinística",
+      "Pré-Triagem",
+      "pré-triagem",
+      "pós-triagem",
+      "Inelegibilidade",
+      "elegibilidade",
+      "inelegível",
+      "elegível"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Questionário respondido pela internet antes de pagar, que verifica se a pessoa pode ser atendida com segurança pelo serviço.",
+    "exemplo": "No RedePill, quem é reprovado nessa etapa não paga nada ou recebe 100% do valor de volta.",
+    "no_redepill": "As regras do questionário são fixas, iguais para todos (por isso 'determinística'). O atendente nunca comenta as respostas.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "gate-etico",
+    "termo": "Gate Ético Pré-Pagamento",
+    "formas": [
+      "Gate Ético Pré-Pagamento"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Barreira de segurança colocada antes do pagamento: só chega à cobrança quem pode ser atendido com segurança.",
+    "exemplo": "No RedePill, a frase da demonstração é: 'Filtramos segurança clínica antes de cobrar qualquer real'.",
+    "no_redepill": "Ocupa 2 minutos da demonstração. É proibido simular aprovação automática de remédio.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "receita-aberta",
+    "termo": "Receita digital aberta",
+    "formas": [
+      "receita digital aberta",
+      "Receita 100% aberta",
+      "receita digital",
+      "Receita Aberta",
+      "receita aberta"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Receita médica emitida pela internet que o paciente pode usar em qualquer farmácia, sem ficar preso a um fornecedor.",
+    "exemplo": "No RedePill, se o médico indicar um tratamento, o paciente compra o remédio onde achar o menor preço.",
+    "no_redepill": "O serviço não vende remédio nem recebe comissão de farmácia. Remédios e exames são pagos à parte.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "prontuario",
+    "termo": "Prontuário",
+    "formas": [
+      "prontuário"
+    ],
+    "tipo": "jargao",
+    "nome": "Prontuário médico",
+    "o_que_e": "A ficha médica do paciente, onde ficam registrados consultas, exames, receitas e conversas com a equipe de saúde.",
+    "exemplo": "No RedePill, a resposta da equipe de saúde a uma dúvida fica registrada direto na ficha do paciente.",
+    "no_redepill": "Protegido por sigilo médico e pela LGPD. Dados reais dele nunca aparecem em demonstrações.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "ambulatorial",
+    "termo": "Ambulatorial",
+    "formas": [
+      "acompanhamento médico ambulatorial digital",
+      "acompanhamento ambulatorial digital",
+      "cobertura ambulatorial",
+      "ambulatorial"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Atendimento de consultório: consultas e acompanhamento, sem internação e sem emergência.",
+    "exemplo": "No RedePill, o serviço cuida de sono ou queda de cabelo em consultas marcadas; dor no peito é caso de pronto-socorro.",
+    "no_redepill": "O serviço se define como programa de acompanhamento médico ambulatorial digital, complementar ao plano de saúde.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "longitudinal",
+    "termo": "Cuidado longitudinal",
+    "formas": [
+      "Cuidado longitudinal",
+      "avaliação médica longitudinal",
+      "acompanhamento contínuo",
+      "Acompanhamento Contínuo",
+      "longitudinal"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Acompanhamento do mesmo paciente ao longo de meses, com retornos e ajustes, em vez de uma consulta solta.",
+    "exemplo": "No RedePill: primeira consulta, exames, retornos, diário de sintomas e um resumo no 5º mês.",
+    "no_redepill": "É a resposta a quem compara a assinatura com uma consulta avulsa de R$ 69.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "perimenopausa",
+    "termo": "Perimenopausa",
+    "formas": [
+      "Perimenopausa & Saúde Feminina",
+      "Perimenopausa/Saúde Feminina",
+      "Perimenopausa",
+      "perimenopausa",
+      "climatério",
+      "menopausa"
+    ],
+    "tipo": "jargao",
+    "nome": "Perimenopausa ou climatério",
+    "o_que_e": "Os anos antes e logo depois da última menstruação, quando os hormônios da mulher oscilam e surgem sintomas como calor, insônia e cansaço.",
+    "exemplo": "No RedePill, é o tema principal da marca Ela, voltada a mulheres de 35 a 55 anos.",
+    "no_redepill": "Só no plano Plus+ (R$ 149,90, em teste), porque pede consulta mais longa e médico preparado.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "trt",
+    "termo": "TRT",
+    "formas": [
+      "terapia de reposição hormonal masculina",
+      "reposição hormonal masculina",
+      "TRT Clínica",
+      "TRT"
+    ],
+    "tipo": "sigla",
+    "nome": "Terapia de Reposição de Testosterona",
+    "o_que_e": "Tratamento em que o médico receita testosterona para homens que têm falta comprovada desse hormônio.",
+    "exemplo": "No RedePill, quem diz 'meu exame deu 400 e vivo cansado' ouve que o serviço ainda não faz reposição, mas investiga sono e estresse.",
+    "no_redepill": "Fora da V1. Entra na Fase 1B, só no plano Plus+ e com vídeo obrigatório.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "anabolizantes",
+    "termo": "Anabolizantes",
+    "formas": [
+      "hormônios anabolizantes",
+      "estéticos/anabólicos",
+      "estética/anabólica",
+      "Estética Hormonal",
+      "anabolizantes",
+      "anabolizante",
+      "ciclo seguro",
+      "Bomba",
+      "bomba"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Hormônios usados para ganhar músculo ou melhorar o desempenho no esporte. 'Bomba' e 'ciclo' são os nomes populares desse uso.",
+    "exemplo": "No RedePill, quem pede 'receita de testosterona pra academia' ouve que isso é proibido pelo conselho de medicina.",
+    "no_redepill": "Nunca, em nenhuma fase e para nenhum parceiro. É tratado como risco capaz de acabar com o negócio.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "glp-1",
+    "termo": "GLP-1",
+    "formas": [
+      "Metabólico/GLP-1",
+      "caneta emagrecedora",
+      "canetas",
+      "GLP-1"
+    ],
+    "tipo": "sigla",
+    "nome": "Glucagon-Like Peptide-1 (remédios da família das canetas emagrecedoras)",
+    "o_que_e": "Família de remédios aplicados com caneta, usados para diabetes e para perder peso.",
+    "exemplo": "No RedePill, quem pergunta 'vocês receitam caneta emagrecedora?' ouve que o serviço não atua com isso neste momento.",
+    "no_redepill": "Só na Fase 2, com receita aberta e remédio registrado na Anvisa. Versões irregulares feitas sob encomenda ficam proibidas.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "manipulado",
+    "termo": "Manipulado",
+    "formas": [
+      "Manipulados",
+      "manipulado"
+    ],
+    "tipo": "jargao",
+    "nome": "Medicamento manipulado",
+    "o_que_e": "Remédio preparado sob encomenda por uma farmácia, em vez de vir pronto da indústria.",
+    "exemplo": "Se uma plataforma vende um kit de cápsulas feito por uma farmácia parceira, ela ganha na venda do remédio.",
+    "no_redepill": "O serviço não vende manipulado nem qualquer outro remédio; cobra só pelo acompanhamento médico.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "generico-referencia",
+    "termo": "Genérico e de referência",
+    "formas": [
+      "genérico ou de referência",
+      "genéricas ou de referência"
+    ],
+    "tipo": "jargao",
+    "nome": "Medicamento genérico e medicamento de referência",
+    "o_que_e": "O de referência é o remédio original, de marca. O genérico tem a mesma substância e o mesmo efeito, sem marca, e costuma custar menos.",
+    "exemplo": "Se o remédio de marca custa R$ 100 e o genérico R$ 40, o paciente com receita aberta pode escolher o mais barato.",
+    "no_redepill": "O paciente recebe um Guia Prático de Farmácia para pesquisar essas opções.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "transdermicos",
+    "termo": "Transdérmicos",
+    "formas": [
+      "transdérmicos"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Remédios aplicados na pele, em gel ou adesivo, que entram no corpo por ela.",
+    "exemplo": "Se o médico indica um hormônio em gel para passar no braço, é um remédio desse tipo.",
+    "no_redepill": "São citados como caso em que o preço varia muito; por isso é proibido dizer 'o remédio é baratinho'.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "glosa",
+    "termo": "Glosa",
+    "formas": [
+      "Teste de Glosa de Exames",
+      "glosar",
+      "Glosa",
+      "glosa"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Quando o plano de saúde se recusa a pagar um exame ou procedimento pedido pelo médico.",
+    "exemplo": "No RedePill, o Sprint testa 5 planos e laboratórios; a meta é que pelo menos 3 aceitem pedido de médico de fora da rede deles.",
+    "no_redepill": "Se a maioria recusar, fechar acordo de preço popular com laboratórios vira pré-requisito da V1.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "operadora",
+    "termo": "Operadora",
+    "formas": [
+      "rede credenciada",
+      "operadora"
+    ],
+    "tipo": "jargao",
+    "nome": "Operadora de plano de saúde e rede credenciada",
+    "o_que_e": "Operadora é a empresa dona do plano de saúde. Rede credenciada são os médicos, laboratórios e hospitais que atendem por esse plano.",
+    "exemplo": "Se o plano só aceita pedido de exame assinado por médico da rede dele, o pedido de um médico de fora pode ser recusado.",
+    "no_redepill": "Recomendação ao paciente: confirmar antes com a operadora. É proibido dizer que o convênio é obrigado por lei a aceitar.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "tabela-particular",
+    "termo": "Tabela particular",
+    "formas": [
+      "valores particulares acessíveis",
+      "tabela particular",
+      "tabela popular"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Lista de preços que um laboratório cobra de quem paga do próprio bolso, sem usar plano de saúde.",
+    "exemplo": "Se o plano recusar um exame, o paciente pode fazê-lo num laboratório da lista, pagando o preço combinado.",
+    "no_redepill": "O serviço oferece uma lista de laboratórios com preços acessíveis e não ganha nenhuma comissão por isso.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "regra-180d",
+    "termo": "Regra dos 180 dias",
+    "formas": [
+      "Regra dos 180d Presenciais",
+      "reavaliação presencial periódica",
+      "presencial custeado",
+      "regra 180d"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Orientação do conselho de medicina: quem é acompanhado a distância por muito tempo deve passar por consulta presencial a cada 180 dias.",
+    "exemplo": "No RedePill, no 5º mês o paciente recebe um resumo pronto para levar ao médico presencial.",
+    "no_redepill": "Se a empresa tiver de pagar essa consulta (R$ 25 a R$ 35 a mais por assinante por mês), o preço mínimo sobe para R$ 149.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "dossie",
+    "termo": "Dossiê Clínico Portável",
+    "formas": [
+      "Dossiê Clínico Portável",
+      "Dossiê Portável",
+      "Dossiê Clínico",
+      "Dossiê 180d",
+      "Dossiê"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Resumo organizado dos sintomas, exames e evolução do paciente, feito para ele levar ao médico presencial.",
+    "exemplo": "No RedePill, é gerado automaticamente no 5º mês, em PDF.",
+    "no_redepill": "É a forma de atender à orientação de consulta presencial a cada 180 dias.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "diario-30s",
+    "termo": "Diário de 30 segundos",
+    "formas": [
+      "Diário de sintomas de 30s",
+      "Diário de 30 segundos",
+      "diário de sintomas",
+      "diário de evolução",
+      "Diário 30s",
+      "diário de 30s"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Registro rápido em que o paciente anota como está se sentindo, para o médico ver a evolução no retorno.",
+    "exemplo": "No RedePill, o paciente responde por um link no WhatsApp, em cerca de 30 segundos, sem baixar aplicativo.",
+    "no_redepill": "Em demonstrações, é proibido chamá-lo de diagnóstico por inteligência artificial.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "fila-clinica",
+    "termo": "Fila Clínica",
+    "formas": [
+      "Fila Administrativa",
+      "WhatsApp Administrativo",
+      "WhatsApp Clínico",
+      "WhatsApp clínico",
+      "WhatsApp Admin",
+      "Fila Clínica",
+      "canal clínico"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "Fila Clínica e Fila Administrativa",
+    "o_que_e": "Dois atendimentos separados no WhatsApp: o clínico, com equipe de saúde, para dúvidas médicas; o administrativo, para agenda, acesso e pagamento.",
+    "exemplo": "No RedePill, a fila clínica responde de segunda a sexta, das 9h às 18h, em até 8 horas úteis.",
+    "no_redepill": "O atendente administrativo nunca orienta sobre sintomas, doses, exames ou remédios: repassa para a fila clínica.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "portal-paciente",
+    "termo": "Portal do Paciente",
+    "formas": [
+      "Portal do Paciente",
+      "Linha do Tempo de Exames",
+      "área logada"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Área do site em que o paciente entra com senha para ver exames, acompanhar o tratamento e cuidar da assinatura.",
+    "exemplo": "No RedePill, é ali que fica o botão de cancelar o plano mensal em 1 clique.",
+    "no_redepill": "Sem rastreadores de anúncio. Traz o diário, a linha do tempo de exames e o calendário dos seis meses.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "ato-clinico",
+    "termo": "Remuneração por ato",
+    "formas": [
+      "Remuneração Variável por Ato",
+      "por ato clínico concluído",
+      "remuneração por ato",
+      "Ato médico",
+      "ato médico",
+      "ato clínico"
+    ],
+    "tipo": "jargao",
+    "nome": "Remuneração variável por ato clínico",
+    "o_que_e": "Pagar o médico por atendimento feito (consulta, retorno, revisão de exame), e não por hora à disposição.",
+    "exemplo": "No RedePill: R$ 50 pela primeira consulta, R$ 20 por retorno a cada dois meses e R$ 10 por mês de revisão de exames, o que dá de R$ 28,33 a R$ 38 por assinante por mês.",
+    "no_redepill": "Obrigatória na V1. Pagar por hora (R$ 100 a R$ 150) daria prejuízo de R$ 10 a R$ 90 por paciente.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "escalonamento",
+    "termo": "Escalonamento",
+    "formas": [
+      "escalonamento"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Passar um atendimento para alguém mais preparado quando quem atendeu primeiro não pode resolver.",
+    "exemplo": "No RedePill, quando chega uma dúvida sobre sintoma, o atendente administrativo passa a conversa para a equipe de saúde.",
+    "no_redepill": "O atendimento por WhatsApp, com esse repasse, custa de R$ 10 a R$ 12 por assinante por mês (premissa).",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "medico-assistente",
+    "termo": "Médico assistente",
+    "formas": [
+      "médico assistente"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "O médico que já acompanha o paciente no dia a dia, fora do serviço.",
+    "exemplo": "Se a paciente já tem uma ginecologista de confiança, essa é a médica assistente dela.",
+    "no_redepill": "O serviço se apresenta como complemento ao convênio ou ao médico assistente, e não como substituto.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "co-rosto",
+    "termo": "Co-Rosto Clínica Feminina",
+    "formas": [
+      "Co-Rosto Clínica Feminina"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Uma profissional de saúde mulher contratada para ser, ao lado do Renato, o rosto público da marca Ela.",
+    "exemplo": "No RedePill: se menos de 25% dos seguidores do Instagram do Renato forem mulheres de 35 anos ou mais, essa contratação vira obrigatória.",
+    "no_redepill": "Nesse caso, vira trava obrigatória da marca Ela na Onda 0.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "clube-desconto",
+    "termo": "Clube de Desconto Farmácia",
+    "formas": [
+      "Clube de Desconto Farmácia sem rebate",
+      "Clube de Desconto Farmácia"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Benefício futuro que daria ao assinante desconto em farmácias, sem que a empresa ganhe comissão sobre as compras.",
+    "exemplo": "Se o assinante compra um remédio de R$ 100 com 15% de desconto, paga R$ 85, e a empresa não recebe nada da farmácia.",
+    "no_redepill": "Só na Fase 2. Serve para o assinante ficar mais tempo, e não para dar lucro.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "instagram-insights",
+    "termo": "Instagram Insights",
+    "formas": [
+      "Instagram Insights"
+    ],
+    "tipo": "ingles",
+    "nome": "Instagram Insights (estatísticas do Instagram)",
+    "o_que_e": "Painel do Instagram que mostra quem segue um perfil: idade, sexo e cidade dos seguidores.",
+    "exemplo": "No RedePill, uma imagem desse painel do perfil do Renato vai mostrar quantos por cento são mulheres de 35 a 55 anos.",
+    "no_redepill": "Se der menos de 25% de mulheres com 35 anos ou mais, a marca Ela precisa de um segundo rosto, feminino.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "celulas-variantes",
+    "termo": "Células e variantes de teste",
+    "formas": [
+      "pulverização em 6 células",
+      "Variante vencedora",
+      "células"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Cada versão diferente de uma oferta posta à prova num teste. Compara-se o resultado para ver qual vence.",
+    "exemplo": "Se uma página mostra o plano a R$ 99,90 e outra a R$ 149,90, são duas versões em teste.",
+    "no_redepill": "No Sprint, em vez de dividir as visitas em 6 versões, haverá 1 página por marca, com pelo menos 400 visitas cada.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "proposta-valor",
+    "termo": "Proposta de valor",
+    "formas": [
+      "proposta de valor"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "O motivo principal, dito em poucas palavras, pelo qual o cliente deveria escolher o serviço.",
+    "exemplo": "No RedePill: acompanhamento médico contínuo e independente, sem venda de remédio e sem pegadinha na cobrança.",
+    "no_redepill": "Se mais de 80% fugirem do plano de R$ 149,90 no teste, ela é revista antes da Onda 0.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "compliance",
+    "termo": "Compliance",
+    "formas": [
+      "Base Factual & Compliance",
+      "Alerta de Compliance",
+      "Compliance"
+    ],
+    "tipo": "ingles",
+    "nome": "Compliance (conformidade com as regras)",
+    "o_que_e": "Cuidado de fazer tudo dentro das leis e das normas que valem para o negócio.",
+    "exemplo": "No RedePill, cada resposta da matriz de objeções traz ao lado a regra que a sustenta.",
+    "no_redepill": "A matriz foi conferida contra normas do CFM, o Código de Ética Médica, a LGPD, o CDC e as leis de propaganda e de planos de saúde.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "parecer",
+    "termo": "Parecer jurídico",
+    "formas": [
+      "parecer escrito favorável",
+      "parecer jurídico",
+      "parecer"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Opinião formal e por escrito de um advogado sobre o que a lei permite num caso.",
+    "exemplo": "No RedePill, a redação final da regra de cancelamento dos planos longos depende da pergunta nº 8 desse parecer.",
+    "no_redepill": "Sem parecer escrito favorável, é proibida qualquer comissão por aluno para academias.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "minuta",
+    "termo": "Minuta contratual",
+    "formas": [
+      "minuta contratual"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Rascunho de um contrato, ainda aberto a ajustes antes da assinatura.",
+    "exemplo": "No RedePill, o próximo passo com a academia é os advogados dos dois lados revisarem o rascunho do contrato do teste.",
+    "no_redepill": "",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "exercicio-ilegal",
+    "termo": "Exercício ilegal da profissão",
+    "formas": [
+      "exercício ilegal"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Fazer um trabalho que a lei reserva a outra profissão registrada.",
+    "exemplo": "No RedePill, é proibido dizer 'o médico já passa sua dieta e seu treino', porque isso cabe ao nutricionista e ao profissional de educação física.",
+    "no_redepill": "Nutricionista e treino só entram na Fase 2, com os profissionais certos.",
+    "onde": "MATRIZ_OBJECOES.md"
+  },
+  {
+    "k": "pre-autorizacao",
+    "termo": "Pré-autorização",
+    "formas": [
+      "pré-autorização"
+    ],
+    "tipo": "jargao",
+    "nome": "Pré-autorização no cartão",
+    "o_que_e": "Reserva de um valor no cartão do cliente, sem cobrar de fato, até a compra ser confirmada.",
+    "exemplo": "Se o cartão for reservado antes do questionário de saúde e a pessoa for reprovada, ela recebe 100% de volta.",
+    "no_redepill": "Quem é reprovado na pré-triagem é bloqueado antes de pagar ou recebe 100% de volta.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "checkbox",
+    "termo": "Checkbox",
+    "formas": [
+      "checkbox explícito",
+      "checkbox"
+    ],
+    "tipo": "ingles",
+    "nome": "Checkbox (caixa de marcar)",
+    "o_que_e": "Quadradinho na tela que a pessoa marca para confirmar que leu e concorda com algo.",
+    "exemplo": "No RedePill, antes do botão 'Pagar', o cliente marca que entendeu que, depois da consulta, não há devolução ligada à receita.",
+    "no_redepill": "",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "ia",
+    "termo": "IA",
+    "formas": [
+      "IA diagnóstica",
+      "copiloto",
+      "IA"
+    ],
+    "tipo": "sigla",
+    "nome": "Inteligência Artificial",
+    "o_que_e": "Programa de computador que imita o raciocínio humano para responder ou decidir.",
+    "exemplo": "No RedePill, é proibido mostrar na demonstração um computador 'dando diagnóstico' ou chamar o formulário de 'copiloto'.",
+    "no_redepill": "A pré-triagem usa regras fixas, e quem decide o tratamento é sempre o médico.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "resgate-cancelamento",
+    "termo": "Resgate de Cancelamento",
+    "formas": [
+      "Resgate Ético de Cancelamento",
+      "Resgate de Cancelamento"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Contato feito com quem cancelou ou vai cancelar, para entender o motivo e oferecer ajuda.",
+    "exemplo": "No RedePill, se o motivo foi o convênio recusar um exame, o atendente oferece a lista de laboratórios com preços acessíveis.",
+    "no_redepill": "É opcional e vem depois: no plano mensal, o cancelamento em 1 clique vale na hora, sem exigir conversa.",
+    "onde": "SCRIPTS_COMERCIAIS.md"
+  },
+  {
+    "k": "trava-vinculante",
+    "termo": "Trava Vinculante",
+    "formas": [
+      "Trava Vinculante",
+      "Trava Absoluta",
+      "Vinculante"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Regra obrigatória do projeto, que ninguém pode contornar.",
+    "exemplo": "No RedePill: é proibido fechar a tabela final de preços antes do Sprint de 14 dias.",
+    "no_redepill": "Outras: nenhuma cobrança real durante o Sprint e teto de R$ 65 a R$ 120 para conquistar cada assinante.",
+    "onde": "ESTRATEGIA_MONETIZACAO.md"
+  },
+  {
+    "k": "higiene-sono",
+    "termo": "Higiene do sono",
+    "formas": [
+      "higiene do sono"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Conjunto de hábitos que ajudam a dormir melhor, como horário fixo para deitar e menos tela à noite.",
+    "exemplo": "Se a pessoa passa a deitar sempre no mesmo horário e desliga o celular uma hora antes, está cuidando disso.",
+    "no_redepill": "É o caminho do tema Sono, Estresse e Hábitos na V1, que não usa remédios controlados.",
+    "onde": "MATRIZ_OBJECOES.md"
+  }
+]

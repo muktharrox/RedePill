@@ -1,0 +1,203 @@
+{
+  "explicar": [
+    {
+      "k": "teste-de-estresse",
+      "termo": "Cenário de estresse",
+      "formas": ["cenário de estresse"],
+      "nome": "Cenário de estresse (stress test, ou teste de estresse)",
+      "o_que_e": "Refazer as contas imaginando que algo sai pior do que o previsto, para ver se o negócio aguenta.",
+      "exemplo": "Com a médica da marca Ela contratada e só 250 assinantes ativos no mês 12, o capital necessário sobe para R$ 260 mil a R$ 300 mil.",
+      "no_redepill": "No cenário de referência, o capital para a preparação e os seis primeiros meses é de R$ 160 mil a R$ 220 mil."
+    },
+    {
+      "k": "protocolo-clinico",
+      "termo": "Protocolos clínicos",
+      "formas": ["protocolos clínicos"],
+      "nome": "Protocolos clínicos (regras de atendimento médico)",
+      "o_que_e": "Regras escritas que dizem aos médicos como avaliar e tratar cada problema com segurança, e em quais casos não atender.",
+      "exemplo": "O protocolo de queda de cabelo bloqueia certos remédios para gestantes e para quem tenta engravidar.",
+      "no_redepill": "A primeira versão exige seis protocolos, todos assinados pelo Diretor Técnico antes de atender o primeiro paciente pagante."
+    },
+    {
+      "k": "alcance",
+      "termo": "Alcance de 90 dias",
+      "formas": ["alcance de 90 dias"],
+      "nome": "Alcance (pessoas diferentes que viram as publicações)",
+      "o_que_e": "Quantas pessoas diferentes viram as publicações de um perfil num período. Aqui, nos últimos 90 dias.",
+      "exemplo": "Se os vídeos de um perfil aparecem para 200.000 pessoas diferentes em três meses, o alcance de 90 dias é 200.000.",
+      "no_redepill": "É um dos dados do retrato do público do Renato no Instagram, levantado nos dias 1 e 2 do teste de 14 dias."
+    },
+    {
+      "k": "manipulado",
+      "termo": "Manipulado",
+      "formas": ["manipulado", "kit manipulado", "kits manipulados", "remédio manipulado"],
+      "nome": "Remédio manipulado (feito sob encomenda)",
+      "o_que_e": "Remédio preparado sob encomenda por uma farmácia de manipulação, em vez de comprado pronto de fábrica.",
+      "exemplo": "Há concorrentes que vendem um kit manipulado próprio junto com a consulta, com renovação automática.",
+      "no_redepill": "A primeira versão não vende remédio nem kit. A receita é aberta e o paciente compra onde quiser."
+    },
+    {
+      "k": "terapia-hormonal",
+      "termo": "Modulação hormonal",
+      "formas": ["modulação hormonal"],
+      "nome": "Modulação hormonal (nome comercial para a venda de hormônios)",
+      "o_que_e": "Nome de vitrine usado para oferecer hormônios a quem busca estética, disposição ou rejuvenescimento, sem doença comprovada.",
+      "exemplo": "Se uma clínica anuncia \"modulação hormonal para ganhar disposição\", está oferecendo hormônio sem indicação médica clara.",
+      "no_redepill": "Expressão proibida na comunicação das duas marcas. O conselho de medicina proíbe receitar hormônio para estética ou desempenho esportivo."
+    },
+    {
+      "k": "venda-casada",
+      "termo": "Venda casada",
+      "formas": ["venda casada"],
+      "nome": "Venda casada (compra obrigatória de um item para levar outro)",
+      "o_que_e": "Obrigar o cliente a comprar um produto para poder levar outro. O Código de Defesa do Consumidor proíbe.",
+      "exemplo": "Se uma clínica só atende quem compra o remédio na farmácia indicada por ela, isso é venda casada.",
+      "no_redepill": "As marcas prometem zero venda casada: a receita vale em qualquer farmácia e não existe kit obrigatório."
+    },
+    {
+      "k": "ambulatorial",
+      "termo": "Ambulatorial",
+      "formas": ["ambulatorial"],
+      "nome": "Atendimento ambulatorial (de consultório)",
+      "o_que_e": "Atendimento com hora marcada, como o de consultório, para casos que não são emergência nem exigem internação.",
+      "exemplo": "Se a consulta é agendada para avaliar insônia, é ambulatorial. Se há dor forte no peito, é caso de pronto-socorro.",
+      "no_redepill": "O serviço se apresenta como \"programa de acompanhamento médico ambulatorial digital\", nunca como plano de saúde ou pronto-socorro."
+    },
+    {
+      "k": "cem",
+      "termo": "Código de Ética Médica",
+      "formas": ["Código de Ética Médica"],
+      "nome": "Código de Ética Médica (Resolução CFM 2.217/2018), também chamado de CEM",
+      "o_que_e": "Conjunto de deveres e proibições que todo médico precisa seguir. Um deles é não ganhar comissão por indicar paciente ou farmácia.",
+      "exemplo": "Por causa dele, não existe \"indique um amigo e ganhe 20%\" nem desconto em farmácia parceira.",
+      "no_redepill": "É a base do veto 8 da Lista Vermelha: zero comissão por paciente, por aluno ou por farmácia. Também impede prometer \"receita garantida\"."
+    },
+    {
+      "k": "cvv-samu",
+      "termo": "CVV 188 e SAMU 192",
+      "formas": ["CVV 188", "SAMU 192"],
+      "nome": "Centro de Valorização da Vida (telefone 188) e Serviço de Atendimento Móvel de Urgência (telefone 192)",
+      "o_que_e": "Dois telefones gratuitos de emergência. O 188 dá apoio emocional a quem está em crise. O 192 envia ambulância.",
+      "exemplo": "Quem relata um sinal grave no questionário de saúde recebe esses números e a orientação de buscar atendimento presencial.",
+      "no_redepill": "O serviço não é pronto-socorro. A comunicação e a pré-triagem apontam o SAMU 192 e o CVV 188 para emergências."
+    },
+    {
+      "k": "afiliados",
+      "termo": "Afiliados",
+      "formas": ["afiliados"],
+      "nome": "Afiliados (divulgadores pagos por comissão)",
+      "o_que_e": "Pessoas ou sites que divulgam um serviço e ganham comissão por cada cliente que trazem.",
+      "exemplo": "Se um influenciador recebesse R$ 30 por assinante que entra pelo link dele, seria um afiliado.",
+      "no_redepill": "Canal bloqueado na primeira versão. O Código de Ética Médica proíbe pagar comissão por paciente."
+    },
+    {
+      "k": "prontuario",
+      "termo": "Prontuário",
+      "formas": ["prontuário"],
+      "nome": "Prontuário médico (ficha do paciente)",
+      "o_que_e": "A ficha médica do paciente, com consultas, exames e receitas. A lei obriga a guardá-la em sigilo por muitos anos.",
+      "exemplo": "Toda dúvida respondida pela equipe clínica no WhatsApp fica anotada no prontuário do assinante.",
+      "no_redepill": "Prontuário eletrônico certificado, guardado por 20 anos. Nenhum rastreador de anúncio funciona nessa área."
+    },
+    {
+      "k": "regra-180-dias",
+      "termo": "Revisão presencial de 180 dias",
+      "formas": ["revisão presencial de 180 dias"],
+      "nome": "Regra dos 180 dias (Resolução CFM 2.314/2022)",
+      "o_que_e": "Norma do conselho de medicina: quem é acompanhado a distância por muito tempo deve passar por consulta presencial pelo menos a cada seis meses.",
+      "exemplo": "No mês 5, a assinante recebe um resumo em PDF para levar à consulta presencial do sexto mês.",
+      "no_redepill": "O Dossiê Clínico Portável existe para apoiar essa consulta. Se a empresa tiver de pagá-la, o plano Completo pode subir para R$ 169,90 a R$ 179,90 por mês."
+    },
+    {
+      "k": "reels-stories",
+      "termo": "Stories",
+      "formas": ["stories"],
+      "nome": "Stories (publicações que somem em 24 horas)",
+      "o_que_e": "Fotos e vídeos curtos do Instagram que ficam no ar por 24 horas e aceitam link para uma página.",
+      "exemplo": "Se o Renato publica um story com o link da página de teste, cada pessoa que toca no link conta como uma visita.",
+      "no_redepill": "No teste de 14 dias, as visitas às páginas de teste vêm dos stories do Renato, da Fit Feed e de grupos de mulheres de 35 a 55 anos."
+    },
+    {
+      "k": "tabela-popular",
+      "termo": "Tabela popular",
+      "formas": ["tabela popular"],
+      "nome": "Tabela popular (preço reduzido de exames)",
+      "o_que_e": "Lista de preços mais baixos que alguns laboratórios oferecem a quem paga o exame do próprio bolso.",
+      "exemplo": "Se o convênio recusar o pedido de exame, a assinante pode fazê-lo num desses laboratórios por um preço menor.",
+      "no_redepill": "O assinante recebe a lista desses laboratórios nos dias 1 a 3. A empresa não ganha comissão dos laboratórios."
+    },
+    {
+      "k": "homologacao",
+      "termo": "Homologado",
+      "formas": ["homologado"],
+      "nome": "Homologação (aprovação oficial)",
+      "o_que_e": "Aprovação formal de que um sistema passou nos testes e funciona como a regra exige.",
+      "exemplo": "Se o programa de receitas passa nos testes do órgão responsável, ele está homologado e pode ser usado.",
+      "no_redepill": "O sistema oficial de receitas controladas precisa estar homologado para o projeto passar do piloto para a escala."
+    },
+    {
+      "k": "disclaimer",
+      "termo": "Rodapé regulatório",
+      "formas": ["rodapé regulatório"],
+      "nome": "Rodapé regulatório (aviso legal obrigatório, ou disclaimer)",
+      "o_que_e": "Texto fixo no fim de toda página, com os dados da empresa e os avisos que as regras da medicina exigem.",
+      "exemplo": "\"Não é plano de saúde nem pronto-socorro. Exames e medicamentos não estão inclusos.\"",
+      "no_redepill": "Traz o nome oficial e o CNPJ da empresa, o registro no conselho de medicina e o nome do Diretor Técnico."
+    },
+    {
+      "k": "essencial-plus",
+      "termo": "Essencial e Completo",
+      "formas": ["Essencial a R$ 99,90"],
+      "nome": "Planos Essencial e Completo (o Completo também é chamado de Plus+)",
+      "o_que_e": "Nomes dos dois planos em estudo. O Essencial cobre um só tipo de cuidado. O Completo cobre a transição para a menopausa ou mais de um cuidado.",
+      "exemplo": "Se a pessoa quer tratar só queda de cabelo, o Essencial basta. Se quer cuidar de sono e cabelo juntos, é o Completo.",
+      "no_redepill": "Essencial: R$ 99,90 por mês, ou 3 vezes de R$ 89,91 no trimestral. Completo: R$ 149,90 por mês, ou 3 vezes de R$ 134,91. Preços em estudo, sem remédio e sem exame."
+    },
+    {
+      "k": "amostra-minima",
+      "termo": "Amostra mínima",
+      "formas": ["amostra mínima"],
+      "nome": "Amostra mínima (número mínimo de pessoas no teste)",
+      "o_que_e": "Número mínimo de pessoas que precisa passar por um teste para o resultado ser confiável, e não obra do acaso.",
+      "exemplo": "Se só 10 pessoas visitam a página, 2 cliques não provam nada. Com 300 visitantes, o número já diz alguma coisa.",
+      "no_redepill": "No teste de 14 dias: 300 visitantes por marca, ou 100 por modelo de preço."
+    }
+  ],
+  "apelidos": [
+    { "k": "razao-social-neutra", "de": "cnpj-neutro", "formas": ["razão social neutra"] },
+    { "k": "whatsapp-dual-lane", "de": "duas-filas", "formas": ["WhatsApp clínico", "fila administrativa"] },
+    { "k": "pre-onda", "de": "sprint-14d", "formas": ["Pré-Onda"] },
+    { "k": "cfm-2333", "de": "cfm", "formas": ["CFM 2.333"] }
+  ],
+  "ignorar": [
+    "lista-de-espera-educativa",
+    "dado-sensivel",
+    "longitudinal",
+    "glp-1",
+    "sintomas-vasomotores",
+    "red-pill",
+    "tcc-i",
+    "patrocinio-fixo",
+    "estradiol-progesterona",
+    "finasterida",
+    "medicina-baseada-em-evidencia",
+    "beneficio-corporativo",
+    "codigo",
+    "antiandrogenicos",
+    "minoxidil",
+    "tadalafila",
+    "wellness",
+    "descoberta",
+    "friccao-na-farmacia",
+    "mobile-first",
+    "analytics",
+    "comissao-por-vida",
+    "fee-fixo",
+    "estornos",
+    "regra-de-corte",
+    "plano-primeiros-15-dias",
+    "lote-fundador",
+    "tres-modelos-de-preco",
+    "de"
+  ]
+}

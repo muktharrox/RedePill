@@ -1,0 +1,111 @@
+<section class="cap" data-num="4" data-titulo="Como funciona por dentro" data-pergunta="Quais funções, regras e proteções de dados o produto precisa ter?">
+  <div class="resumo"><ul>
+    <li>O produto tem 31 funções descritas, em sete módulos. 29 são obrigatórias para lançar.</li>
+    <li>Oito exigências cuidam de privacidade, segurança, rapidez e disponibilidade.</li>
+    <li>Seis protocolos precisam da assinatura do médico responsável técnico antes do primeiro paciente.</li>
+    <li>Duas listas de conferência dizem quando começar a construir e quando liberar o primeiro paciente pagante.</li>
+  </ul></div>
+
+  <h2>As funções, em sete módulos</h2>
+  <p class="lead">O <span class="t" data-g="prd">PRD</span> lista 31 funções. Cada uma é um <span class="t" data-g="rf">RF</span>.</p>
+  <table class="tabela zebra">
+    <thead><tr><th>Módulo</th><th>O que faz</th><th>Funções</th></tr></thead>
+    <tbody>
+      <tr><th>Marcas e identidade</th><td>A mesma base mostra duas marcas. O rodapé traz o registro no <span class="t" data-g="crm-conselho">CRM</span> e o nome do <span class="t" data-g="diretor-tecnico">Diretor Técnico</span>, que aprova cada página antes de ir ao ar.</td><td class="num">3</td></tr>
+      <tr><th>Entrada e segurança</th><td>CPF, bloqueio de menor de 18 anos, documento com selfie e três aceites separados. A <span class="t" data-g="pre-triagem">pré-triagem</span> usa regras fixas, sem inteligência artificial, e nunca sugere remédio ou dose. O <span class="t" data-g="perfil-clinico-unico">perfil clínico único</span> vale para todos os <span class="t" data-g="pilar">pilares</span>.</td><td class="num">5</td></tr>
+      <tr><th>Pagamento e planos</th><td>Planos ajustáveis sem mexer no sistema, resumo claro antes de pagar, aviso 72 horas antes de cada cobrança, cancelamento em 1 clique e <span class="t" data-g="circuit-breaker">circuit breaker</span> de fila.</td><td class="num">5</td></tr>
+      <tr><th>Portal do paciente</th><td>Calendário de seis meses, diário de 30 segundos, envio de exames com lista de laboratórios de preço popular, receitas com guia de farmácia e dossiê no mês 5.</td><td class="num">5</td></tr>
+      <tr><th>Retaguarda clínica</th><td><span class="t" data-g="prontuario-ngs2">Prontuário NGS2</span>, sala de vídeo protegida, respostas originais do paciente na tela do médico, receita travada na lista de remédios permitidos e extrato de pagamento por atendimento, sem bônus por receita.</td><td class="num">7</td></tr>
+      <tr><th>WhatsApp</th><td>Números oficiais por marca, com reserva. Duas filas, detecção de crise 24 horas e toda conversa clínica copiada para o prontuário.</td><td class="num">4</td></tr>
+      <tr><th>Painel de auditoria</th><td>Revisão de 100% dos 50 primeiros atendimentos de cada pilar e médico, e de 10% ou mais depois. Alertas automáticos.</td><td class="num">2</td></tr>
+      <tr class="total"><th>Total</th><td>29 obrigatórias e 2 importantes.</td><td class="num">31</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Privacidade, segurança e qualidade</h2>
+  <p>As oito exigências abaixo são os <span class="t" data-g="rnf">RNF</span>. Metade delas vem da <span class="t" data-g="lgpd">LGPD</span>.</p>
+  <table class="tabela zebra">
+    <thead><tr><th>Tema</th><th>Exigência</th></tr></thead>
+    <tbody>
+      <tr><th>Zero rastreador</th><td>Nenhum <span class="t" data-g="pixel">pixel</span> nas páginas de avaliação, pagamento, portal e prontuário.</td></tr>
+      <tr><th>Governança de dados</th><td><span class="t" data-g="dpo">DPO</span> nomeado e publicado no site. <span class="t" data-g="ripd">RIPD</span> assinado antes do primeiro paciente real.</td></tr>
+      <tr><th>Dados fora do Brasil</th><td>Contrato de proteção de dados com cada fornecedor estrangeiro.</td></tr>
+      <tr><th>Academias e empresas</th><td>Relatórios só com números somados de 10 pessoas ou mais. Nunca diagnóstico, pilar ou receita.</td></tr>
+      <tr><th>Segurança</th><td>Dados codificados no envio e na guarda. Acesso em duas etapas para médicos e administradores. Atendente administrativo nunca vê prontuário.</td></tr>
+      <tr><th>Rapidez no celular</th><td>Questionário e diário abrem em menos de 2,5 segundos em 4G.</td></tr>
+      <tr><th>Disponibilidade</th><td>No ar 99,5% do tempo ou mais. Cópia de segurança diária. Em pane, volta em até 4 horas e perde no máximo 24 horas de dados.</td></tr>
+      <tr><th>Rastro de auditoria</th><td>Registros que não podem ser alterados de aceites, termos, vetos, receitas e conversas clínicas.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Sete regras de negócio</h2>
+  <table class="tabela zebra">
+    <thead><tr><th>Regra</th><th>O que determina</th></tr></thead>
+    <tbody>
+      <tr><th>1. Não é plano de saúde</th><td>O contrato descreve serviço médico digital prestado só pela equipe própria, com escopo e frequência definidos. Sem rede de terceiros, internação, exame ou remédio incluso.</td></tr>
+      <tr><th>2. Preço só com escopo médico</th><td>Nutrição e treino não entram na <span class="t" data-g="v1">V1</span>. Os planos se diferenciam por complexidade clínica, número de pilares e frequência de acompanhamento.</td></tr>
+      <tr><th>3. Reembolso ético</th><td>Devolução de 100% só para quem é barrado no questionário ou desiste em 7 dias, antes da consulta, como garante o <span class="t" data-g="cdc">CDC</span>. Nunca ligada à emissão de receita. <span class="ref">DEC-013</span></td></tr>
+      <tr><th>4. Planos longos</th><td>Trimestral e anual permitem cancelar depois de 7 dias, com devolução proporcional e sem multa abusiva.</td></tr>
+      <tr><th>5. Médico pago por atendimento</th><td>Tabela por complexidade, mais cobertura do acompanhamento de 30 dias. Sem hora fixa ociosa e sem comissão por receita. <span class="ref">DEC-012</span></td></tr>
+      <tr><th>6. Autonomia médica</th><td>Toda receita é <span class="t" data-g="receita-aberta">receita aberta</span>, sem comissão de farmácia. Proibidos meta de receita e tempo máximo punitivo de consulta.</td></tr>
+      <tr><th>7. Veto do Diretor Técnico</th><td>Protocolo, peça de marketing e mudança na lista de remédios permitidos exigem aprovação formal. Marketing em 24 a 48 horas. Segurança clínica na hora.</td></tr>
+    </tbody>
+  </table>
+  <aside class="nota decisao"><b>Depende dos advogados</b><p>A redação final das regras 1 e 4 sai das perguntas 1 e 8 do <span class="t" data-g="parecer-32">parecer das 32 perguntas</span>. O protocolo de saúde feminina, logo abaixo, só vale se a pergunta 4 do parecer confirmar o uso de hormônios convencionais na V1.</p></aside>
+
+  <h2>Seis protocolos clínicos mínimos</h2>
+  <p>Cada <span class="t" data-g="protocolo-clinico">protocolo clínico</span> abaixo é o mínimo que o Diretor Técnico assina. Nenhum pilar vai ao ar sem o seu.</p>
+  <div class="cards c2">
+    <article class="card ela"><span class="etiqueta">1 · Marca Ela</span><h4>Saúde feminina</h4><ul>
+      <li><strong>Permite:</strong> na <span class="t" data-g="perimenopausa">perimenopausa</span>, só estradiol e progesterona convencionais registrados na <span class="t" data-g="anvisa">Anvisa</span> e terapias não hormonais sem controle especial.</li>
+      <li><strong>Exige:</strong> vídeo com médico treinado e exames recentes avaliados antes.</li>
+      <li><strong>Bloqueia:</strong> histórico de câncer de mama ou de útero, trombose, AVC ou infarto, doença ativa do fígado, sangramento sem investigação e gravidez.</li>
+    </ul></article>
+    <article class="card"><span class="etiqueta">2 · Ele e Ela</span><h4>Queda capilar</h4><ul>
+      <li><strong>Exige:</strong> diferenciar os tipos de queda e pedir exames, sobretudo nas mulheres.</li>
+      <li><strong>Bloqueia:</strong> remédios com risco para o bebê em gestantes, lactantes e mulheres que tentam engravidar.</li>
+      <li><strong>Termos:</strong> <span class="t" data-g="tcle">TCLE</span> específico para esse risco e para uso <span class="t" data-g="off-label">off-label</span>.</li>
+    </ul></article>
+    <article class="card ele"><span class="etiqueta">3 · Marca Ele</span><h4>Saúde sexual masculina</h4><ul>
+      <li><strong>Exige:</strong> avaliação do coração e instrução escrita de quando procurar o pronto-socorro.</li>
+      <li><strong>Bloqueia:</strong> uso atual ou eventual de nitratos, um tipo de remédio para o coração.</li>
+      <li><strong>Alerta:</strong> combinação com remédios que também baixam a pressão.</li>
+    </ul></article>
+    <article class="card"><span class="etiqueta">4 · Ele e Ela</span><h4>Sono, estresse e hábitos</h4><ul>
+      <li><strong>Permite:</strong> rotina de sono, educação comportamental, investigação de apneia e opções sem controle especial.</li>
+      <li><strong>Proíbe:</strong> remédio de tarja preta para dormir e antidepressivo controlado.</li>
+      <li><strong>Exige:</strong> triagem de depressão, ansiedade e risco de suicídio. Qualquer sinal de pensamento suicida, de psicose ou de transtorno bipolar fora de controle interrompe o fluxo e aciona <span class="t" data-g="cvv">CVV 188</span>, SAMU 192 e a equipe clínica.</li>
+    </ul></article>
+    <article class="card alerta"><span class="etiqueta">5 · Marca Ele</span><h4>Quem usou anabolizante</h4><ul>
+      <li><strong>Pergunta sigilosa obrigatória:</strong> uso de testosterona, anabolizantes ou similares nos últimos 12 meses.</li>
+      <li><strong>Se a resposta for sim:</strong> o atendimento continua, mas exige vídeo, exames de segurança e medida de pressão antes de qualquer receita.</li>
+      <li><strong>Proíbe:</strong> receita com fim estético ligada a ciclo de anabolizante.</li>
+    </ul></article>
+    <article class="card suave"><span class="etiqueta">6 · Todos</span><h4>Identidade, reações e guarda</h4><ul>
+      <li>Bloqueio de menor de 18 anos e documento conferido antes da primeira consulta.</li>
+      <li>Reação adversa moderada ou grave vira ficha interna e notificação no <span class="t" data-g="notivisa">Notivisa</span>.</li>
+      <li>Seguro de responsabilidade civil contratado na <span class="t" data-g="onda-0">Onda 0</span>.</li>
+      <li>Conversas clínicas guardadas por 20 anos.</li>
+    </ul></article>
+  </div>
+
+  <h2>Quando construir e quando lançar</h2>
+  <p>Os <span class="t" data-g="criterio-aceite">critérios de aceite</span> finais estão em duas listas. A <span class="t" data-g="dor">DoR</span> libera o início da construção. A <span class="t" data-g="dod">DoD</span> libera o primeiro paciente pagante.</p>
+  <div class="duas">
+    <div><h3>Para começar a construir</h3><ul class="check">
+      <li><span class="t" data-g="sprint-14d">Sprint de Evidência de 14 dias</span> concluído, com preço e ordem das marcas definidos.</li>
+      <li>Acordo de sócios assinado e orçamento aprovado.</li>
+      <li>Parecer das 32 perguntas entregue e aprovado pelos sócios.</li>
+      <li><span class="t" data-g="cnpj-neutro">CNPJ neutro</span> aberto, Diretor Técnico contratado, pedido no CRM encaminhado e protocolos assinados.</li>
+    </ul></div>
+    <div><h3>Para liberar o primeiro pagante</h3><ul class="check">
+      <li>Registro da empresa no CRM aprovado, ou ponte com empresa parceira aprovada no parecer.</li>
+      <li>Zero rastreador comprovado, DPO nomeado e RIPD assinado.</li>
+      <li>Sete testes do caminho completo aprovados pelo <span class="t" data-g="po">PO</span> e pelo Diretor Técnico.</li>
+      <li>Seguro ativo, biblioteca de 20 a 30 roteiros de conteúdo de marketing aprovada pelo Diretor Técnico e 2 a 4 médicos treinados.</li>
+    </ul></div>
+  </div>
+  <aside class="nota exemplo"><b>Os sete testes</b><p>Menor de 18 anos barrado. Nitrato barrado. Gestante barrada. Crise desviada para CVV 188 e SAMU 192. Receita que recusa remédio controlado. Conversa clínica copiada para o prontuário. Aviso de 3 dias com cancelamento em 1 clique.</p></aside>
+
+  <p class="fontes">Fontes: produto/PRD_REDEPILL §4, §5, §6, §7 e §8.</p>
+</section>

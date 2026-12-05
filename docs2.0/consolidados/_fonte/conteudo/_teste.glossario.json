@@ -1,0 +1,7 @@
+[
+ {"k":"cac","termo":"CAC","nome":"Customer Acquisition Cost (custo de aquisição de cliente)","o_que_e":"Quanto gastamos, em média, em anúncios e vendas para conquistar um novo assinante.","exemplo":"Se gastarmos R$ 10.000 em anúncios num mês e entrarem 100 assinantes, o CAC é R$ 100.","no_redepill":"Teto da V1: de R$ 65 a R$ 120 por assinante."},
+ {"k":"churn","termo":"churn","nome":"taxa de cancelamento","o_que_e":"A parte dos assinantes que cancela em um período, normalmente um mês.","exemplo":"Se temos 200 assinantes e 10 cancelam no mês, o churn é de 5%.","no_redepill":""},
+ {"k":"hard-gate","termo":"hard gate","nome":"trava obrigatória","o_que_e":"Uma condição que precisa estar cumprida antes de a etapa seguinte começar. Sem ela, nada avança.","exemplo":"Sem o parecer jurídico assinado, nenhum anúncio vai ao ar.","no_redepill":"Há três travas antes da primeira venda."},
+ {"k":"sla","termo":"SLA","nome":"Service Level Agreement (acordo de nível de serviço)","o_que_e":"Um prazo combinado entre áreas para responder ou entregar algo.","exemplo":"O consultor responde o contato novo em até 15 minutos no horário comercial.","no_redepill":""},
+ {"k":"payback","termo":"payback","nome":"tempo de retorno","o_que_e":"Em quantos meses a mensalidade paga de volta o que gastamos para trazer o cliente.","exemplo":"Se o cliente custou R$ 120 e deixa R$ 40 de sobra por mês, o payback é de 3 meses.","no_redepill":"Meta: até 3 meses."}
+]

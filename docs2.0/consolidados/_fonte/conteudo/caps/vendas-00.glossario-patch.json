@@ -1,0 +1,58 @@
+[
+ {
+  "k": "break-even",
+  "termo": "Ponto de equilíbrio",
+  "nome": "Break-even (ponto de equilíbrio)",
+  "o_que_e": "Momento em que o que entra no mês paga todos os custos do mês. Dali em diante a operação para de gastar mais do que recebe.",
+  "exemplo": "Com custo fixo de R$ 16 mil por mês e sobra de R$ 47,22 por assinante, são necessários cerca de 340 assinantes para empatar (16.000 dividido por 47,22).",
+  "no_redepill": "De 340 a 466 assinantes na estrutura enxuta. De 614 a 845 com médica contratada como rosto da marca Ela."
+ },
+ {
+  "k": "concierge",
+  "termo": "Concierge",
+  "nome": "Concierge (consultor de atendimento)",
+  "o_que_e": "O atendente que acompanha o cliente de perto, tira dúvidas e ajuda a concluir a compra, sem pressionar.",
+  "exemplo": "Se a pessoa para na tela de pagamento, o concierge manda uma mensagem perguntando se houve dificuldade.",
+  "no_redepill": "Atende só assuntos administrativos, em até 2 horas úteis. Nunca interpreta exame, indica remédio nem opina sobre sintoma."
+ },
+ {
+  "k": "fase-1b",
+  "termo": "Fase 1B",
+  "nome": "",
+  "o_que_e": "A etapa que vem depois da primeira versão do serviço (V1). Acrescenta tratamentos que exigem receita controlada e o piloto com academias.",
+  "exemplo": "A reposição de testosterona com indicação clínica só entra na Fase 1B, nunca na V1.",
+  "no_redepill": "Data-alvo proposta: junho a agosto de 2027. Depende do parecer jurídico e da permanência dos assinantes da V1."
+ },
+ {
+  "k": "glp-1",
+  "termo": "GLP-1",
+  "nome": "Glucagon-Like Peptide-1 (peptídeo semelhante ao glucagon tipo 1)",
+  "o_que_e": "Remédios injetáveis usados para emagrecimento, conhecidos como canetas emagrecedoras. O nome vem do hormônio do corpo que eles imitam.",
+  "exemplo": "Se um cliente pergunta por caneta emagrecedora, o consultor explica que o serviço não atua com emagrecimento neste momento.",
+  "no_redepill": "Fora da V1. Previsto só para a Fase 2. Vendas não pode prometer nem sugerir."
+ },
+ {
+  "k": "payback",
+  "termo": "Payback",
+  "nome": "Payback (prazo de retorno)",
+  "o_que_e": "Quantos meses um assinante leva para devolver, em sobra de mensalidade, o que foi gasto para conquistá-lo.",
+  "exemplo": "Se custou R$ 108 trazer o assinante e ele deixa R$ 43,35 de sobra por mês, o gasto volta em 2,5 meses.",
+  "no_redepill": "Limite de 3 meses. Acima disso, os anúncios pagos não podem crescer. Os 2,5 meses do cenário base são uma média. No Plus+, com a primeira consulta paga inteira no mês 1, o retorno real leva cerca de 3,7 meses."
+ },
+ {
+  "k": "runway",
+  "termo": "Runway",
+  "nome": "Runway (fôlego de caixa)",
+  "o_que_e": "O dinheiro reservado para pagar as contas enquanto a operação ainda não se sustenta sozinha. Também se mede pelo tempo que esse dinheiro dura.",
+  "exemplo": "Se a empresa gasta R$ 20 mil por mês a mais do que recebe e tem R$ 120 mil guardados, o fôlego é de 6 meses.",
+  "no_redepill": "Recomendado: R$ 160 mil a R$ 220 mil para a Onda 0 e os seis primeiros meses. No cenário de estresse: R$ 260 mil a R$ 300 mil."
+ },
+ {
+  "k": "teste-fumaca",
+  "termo": "Teste de fumaça",
+  "nome": "Smoke test ou fake door (teste de fumaça ou porta falsa)",
+  "o_que_e": "Página que apresenta uma oferta que ainda não existe, só para medir quantas pessoas clicam. Ninguém é cobrado.",
+  "exemplo": "A pessoa clica em \"quero esse plano\" e lê que a clínica está finalizando o lançamento e que pode deixar o contato para a lista prioritária.",
+  "no_redepill": "Critério do Sprint: de 8% a 12% de clique no plano vencedor. O aviso de que o serviço ainda não foi lançado aparece no clique final."
+ }
+]

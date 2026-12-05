@@ -1,0 +1,2298 @@
+[
+  {
+    "k": "cac",
+    "termo": "CAC",
+    "formas": [
+      "CAC",
+      "teto de CAC",
+      "Teto CAC",
+      "Teto de CAC",
+      "Teto canônico de CAC",
+      "Teto vinculante de CAC"
+    ],
+    "tipo": "sigla",
+    "nome": "Customer Acquisition Cost (custo de aquisição de cliente)",
+    "o_que_e": "Quanto gastamos, em média, em anúncios e vendas para conquistar um novo assinante.",
+    "exemplo": "Se gastarmos R$ 10.000 em anúncios num mês e entrarem 100 assinantes, o CAC é R$ 100.",
+    "no_redepill": "Teto de R$ 74 no cenário conservador e R$ 108 no cenário base. Regra geral: de R$ 65 a R$ 120; anúncio que passar de R$ 120 por assinante é pausado.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "ltv",
+    "termo": "LTV",
+    "formas": [
+      "LTV",
+      "LTV de Contribuição Unitária",
+      "LTV/CAC"
+    ],
+    "tipo": "sigla",
+    "nome": "Lifetime Value (valor do cliente ao longo do tempo)",
+    "o_que_e": "Quanto um assinante deixa de ganho para a empresa durante todo o tempo em que fica pagando.",
+    "exemplo": "Um assinante que deixa R$ 43,35 por mês e fica 7,5 meses vale R$ 325,13.",
+    "no_redepill": "R$ 222,95 no cenário conservador e R$ 325,13 no base. A regra é valer pelo menos 3 vezes o custo de conquistar o assinante (LTV/CAC ≥ 3:1). São hipóteses a provar com os primeiros pacientes.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "payback",
+    "termo": "Payback",
+    "formas": [
+      "Payback",
+      "payback",
+      "pós-payback",
+      "Payback real por coorte",
+      "payback real"
+    ],
+    "tipo": "ingles",
+    "nome": "Payback (tempo de retorno do investimento)",
+    "o_que_e": "Quantos meses um assinante leva para devolver, com suas mensalidades, o dinheiro gasto para conquistá-lo.",
+    "exemplo": "Se conquistar um assinante custa R$ 108 e ele deixa R$ 43 por mês, o gasto volta em cerca de 2,5 meses.",
+    "no_redepill": "Regra: no máximo 3 meses. Na conta média dá 2,2 a 2,5 meses; na conta real do plano Plus+, com a primeira consulta paga inteira no mês 1, dá cerca de 3,7 meses.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "mrr",
+    "termo": "MRR",
+    "formas": [
+      "MRR",
+      "MRR Líquido Mês 12"
+    ],
+    "tipo": "sigla",
+    "nome": "Monthly Recurring Revenue (receita recorrente mensal)",
+    "o_que_e": "Soma de todas as mensalidades que entram todo mês, de forma repetida.",
+    "exemplo": "Se 1.000 assinantes pagam R$ 100 cada um, o MRR é R$ 100.000.",
+    "no_redepill": "Projeção para o mês 12, já descontados impostos e taxas: R$ 44.850 (conservador), R$ 118.500 (base) ou R$ 246.875 (acelerado). São hipóteses.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "arr-run-rate",
+    "termo": "ARR Run-Rate",
+    "formas": [
+      "ARR Run-Rate Líquido",
+      "ARR Run-Rate",
+      "ARR",
+      "Run-Rate"
+    ],
+    "tipo": "sigla",
+    "nome": "Annual Recurring Revenue Run-Rate (receita recorrente anual projetada)",
+    "o_que_e": "Receita de um ano inteiro, calculada multiplicando por 12 a receita do mês atual, como se nada mudasse.",
+    "exemplo": "Receita mensal de R$ 118.500 no mês 12, vezes 12, dá R$ 1.422.000 por ano.",
+    "no_redepill": "Projeção: R$ 538.200 (conservador), R$ 1.422.000 (base) ou R$ 2.962.500 (acelerado). São hipóteses.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "arpu",
+    "termo": "ARPU",
+    "formas": [
+      "ARPU",
+      "ARPU Líquido",
+      "ARPU líquido",
+      "ARPU Líquido Real",
+      "Deduções",
+      "deduções diretas",
+      "Preço Bruto Mensal"
+    ],
+    "tipo": "sigla",
+    "nome": "Average Revenue Per User (receita média por assinante)",
+    "o_que_e": "Quanto cada assinante paga por mês, em média. O líquido é o que sobra depois de impostos e taxas de cobrança.",
+    "exemplo": "Preço médio de R$ 129,90 menos 21% de impostos, taxas e devoluções dá R$ 102,62 por assinante.",
+    "no_redepill": "Desconto de 21%: 14% de impostos, 4% de taxa de cobrança e 3% de devoluções. Líquido de R$ 78,92 no Essencial e R$ 118,42 no Plus+. São premissas.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "margem",
+    "termo": "Margem de Contribuição",
+    "formas": [
+      "Margem de Contribuição",
+      "margem unitária",
+      "Margem Unitária",
+      "margem unitária média",
+      "Margem %",
+      "margem"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "O que sobra de cada mensalidade depois de pagar os custos diretos daquele assinante (impostos, médico, atendimento e sistemas).",
+    "exemplo": "No Plus+ de R$ 149,90: sobram R$ 118,42 líquidos; tirando R$ 43 de médico e R$ 20 de atendimento e sistemas, ficam R$ 55,42.",
+    "no_redepill": "De R$ 38 a R$ 47 por assinante por mês (46,0% no cenário base e 42,7% no conservador). No pior caso testado, R$ 34,30.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "break-even",
+    "termo": "Break-even",
+    "formas": [
+      "break-even",
+      "Break-Even",
+      "Break-even operacional",
+      "Break-Even Operacional",
+      "break-even operacional",
+      "Ponto de Equilíbrio"
+    ],
+    "tipo": "ingles",
+    "nome": "Break-even (ponto de equilíbrio)",
+    "o_que_e": "Momento em que o que entra no mês paga todas as despesas do mês. Dali em diante, a operação deixa de dar prejuízo.",
+    "exemplo": "Com despesa fixa de R$ 16.000 por mês e sobra de R$ 47,22 por assinante, são precisos 340 assinantes.",
+    "no_redepill": "Tabela oficial: 340 a 466 assinantes (estrutura enxuta) ou 614 a 845 (com Co-Rosto Feminino). Atenção: outros trechos trazem 375 a 765, e a lista de pendências fala em 600 a 1.500.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "runway",
+    "termo": "Runway",
+    "formas": [
+      "Runway",
+      "runway",
+      "Runway 12 Meses",
+      "Orçamento/Runway",
+      "Capital / Runway",
+      "capital/runway"
+    ],
+    "tipo": "ingles",
+    "nome": "Runway (fôlego de caixa)",
+    "o_que_e": "Por quantos meses o dinheiro guardado aguenta pagar as contas enquanto a empresa ainda gasta mais do que ganha.",
+    "exemplo": "Se temos R$ 120.000 em caixa e gastamos R$ 20.000 por mês a mais do que entra, o fôlego é de 6 meses.",
+    "no_redepill": "Dinheiro recomendado para a preparação mais 6 meses: R$ 160 mil a R$ 220 mil. No cenário ruim, R$ 260 mil a R$ 300 mil. Outro trecho fala em R$ 140 mil a R$ 245 mil.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "capital-de-giro",
+    "termo": "capital de giro",
+    "formas": [
+      "capital de giro",
+      "capital de giro adicional",
+      "capital de giro 6 meses"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Dinheiro reservado para pagar as contas do dia a dia enquanto as mensalidades ainda não cobrem tudo.",
+    "exemplo": "A primeira consulta custa R$ 110 de uma vez, mas a mensalidade entra aos poucos. A diferença sai do capital de giro.",
+    "no_redepill": "Previsto para 6 meses, dentro dos R$ 160 mil a R$ 220 mil. Os meses 1 a 3 pedem reserva extra.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "unit-economics",
+    "termo": "Unit Economics",
+    "formas": [
+      "Unit Economics",
+      "Unit Economics Corrigido",
+      "Unit Economics Bottom-Up",
+      "Bottom-Up"
+    ],
+    "tipo": "ingles",
+    "nome": "Unit Economics Bottom-Up (conta por assinante, de baixo para cima)",
+    "o_que_e": "Conta de quanto um único assinante traz e quanto ele custa. 'Bottom-up' quer dizer partir desse caso individual para chegar ao total.",
+    "exemplo": "Um assinante paga R$ 129,90, sobram R$ 102,62 líquidos e, tirando médico, atendimento e sistemas, ficam R$ 47,22.",
+    "no_redepill": "A conta foi refeita depois das auditorias e do debate interno: o médico passou a ser pago só por atendimento feito.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "cohort",
+    "termo": "coorte",
+    "formas": [
+      "coorte",
+      "coorte mensal pura",
+      "Payback real por coorte"
+    ],
+    "tipo": "jargao",
+    "nome": "Cohort (coorte)",
+    "o_que_e": "Grupo de assinantes que entraram no mesmo período e são acompanhados juntos ao longo dos meses.",
+    "exemplo": "Se 100 pessoas assinam em março e 60 continuam em maio, a coorte de março manteve 60%.",
+    "no_redepill": "Hipótese: quem assina o plano mensal fica de 6,5 a 8 meses. A conta do retorno foi feita por coorte, com a primeira consulta paga inteira no mês 1.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "retencao",
+    "termo": "Retenção",
+    "formas": [
+      "Retenção",
+      "retenção",
+      "Retenção D30",
+      "Retenção M2",
+      "gestão de retenção"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Parcela dos assinantes que continua pagando depois de certo tempo. É o contrário de cancelamento.",
+    "exemplo": "Se 100 pessoas assinam e 75 seguem pagando depois de 30 dias, a retenção de 30 dias é 75%.",
+    "no_redepill": "Metas: 75% aos 30 dias (condição para a Fase 1B), 75% no mês 2 e 60% no mês 3. A conta do retorno usa 75%, 67% e 60%.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "d30-m1",
+    "termo": "D30, D-3, M1, M2 e M3",
+    "formas": [
+      "D30",
+      "D-3",
+      "aviso D-3",
+      "M1",
+      "M2",
+      "M3",
+      "M1–M3"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Forma curta de contar tempo. D é dia e M é mês: D30 é o dia 30 após a entrada, D-3 é três dias antes, M1 é o primeiro mês.",
+    "exemplo": "Aviso D-3: o assinante recebe um lembrete três dias antes de a cobrança ser renovada.",
+    "no_redepill": "Manter 75% dos assinantes no D30 é uma das condições da Fase 1B. O aviso D-3 faz parte do Selo de Transparência Radical. O acompanhamento vai de M1 a M3.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "mix",
+    "termo": "mix",
+    "formas": [
+      "mix",
+      "mix base",
+      "Mix Consolidado Base V1",
+      "Mix Conservador V1",
+      "margem/mix"
+    ],
+    "tipo": "jargao",
+    "nome": "Mix de planos (proporção de vendas entre os planos)",
+    "o_que_e": "Divisão dos assinantes entre os planos. Como cada plano tem um preço, essa divisão define o valor médio recebido por assinante.",
+    "exemplo": "Com 40% no plano de R$ 99,90 e 60% no de R$ 149,90, o preço médio fica em R$ 129,90.",
+    "no_redepill": "Cenário base: 40% Essencial e 60% Plus+ (média de R$ 129,90). Conservador: 60% Essencial e 40% Plus+ trimestral (média de R$ 113,90).",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "ativos",
+    "termo": "ativos",
+    "formas": [
+      "ativos",
+      "ativo",
+      "/ativo",
+      "por ativo"
+    ],
+    "tipo": "jargao",
+    "nome": "Assinantes ativos",
+    "o_que_e": "Assinantes que estão pagando naquele momento. Não tem relação com bens ou patrimônio da empresa.",
+    "exemplo": "Se 500 pessoas assinaram e 100 já cancelaram, há 400 ativos.",
+    "no_redepill": "Projeção para o mês 12: 500 (conservador), 1.200 (base) ou 2.500 (acelerado). O assistente de inteligência artificial próprio só é considerado a partir de 300 ativos.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "custo-fixo-variavel",
+    "termo": "custo fixo e custo variável",
+    "formas": [
+      "Custo Fixo",
+      "Custo Variável",
+      "Custo Fixo Mensal",
+      "Fixos mensais",
+      "Variáveis por ativo",
+      "custos fixos",
+      "100% variável",
+      "Rubrica Fixa Mensal"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Custo fixo é a despesa que existe todo mês, com ou sem clientes. Custo variável só aparece quando há atendimento e cresce junto com o número de assinantes.",
+    "exemplo": "Os R$ 5.000 mensais do Diretor Técnico são fixos. Os R$ 55 de uma primeira consulta só existem se a consulta acontecer.",
+    "no_redepill": "Fixo de R$ 16.000 por mês na estrutura enxuta ou R$ 29.000 com Co-Rosto Feminino. Variável de cerca de R$ 55 por assinante por mês no cenário base. São premissas.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "custo-diluido",
+    "termo": "custo diluído",
+    "formas": [
+      "Diluído 6m",
+      "Custo Variável Médico Diluído 6m",
+      "custo médico diluído",
+      "média diluída"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Custo pago de uma vez, mas repartido na conta pelos meses em que o assinante fica, para comparar com a mensalidade.",
+    "exemplo": "Uma primeira consulta de R$ 110, repartida por 6 meses, pesa cerca de R$ 18 por mês.",
+    "no_redepill": "O custo do médico foi repartido por 6 meses: R$ 26 por mês no Essencial e R$ 43 no Plus+. Na prática, a primeira consulta é paga inteira no mês 1.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "teste-de-estresse",
+    "termo": "Testes de Estresse",
+    "formas": [
+      "Testes de Estresse",
+      "Cenário de Estresse",
+      "Sensibilidade",
+      "estresse",
+      "Estresse 1",
+      "Estresse 2",
+      "Estresse 3",
+      "Estresse 4",
+      "piso estresse"
+    ],
+    "tipo": "jargao",
+    "nome": "Stress test (teste de estresse ou de sensibilidade)",
+    "o_que_e": "Refazer as contas imaginando que algo sai pior do que o previsto, para ver se o negócio aguenta.",
+    "exemplo": "Se a empresa tiver de pagar a visita presencial a cada 180 dias, a sobra cai de R$ 25 a R$ 35 por assinante por mês.",
+    "no_redepill": "Quatro testes: visita presencial paga pela empresa, médico mais caro que R$ 130, paciente que cancela no mês 1 e imposto menor. Cada um tem uma reação já definida.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "pp",
+    "termo": "p.p.",
+    "formas": [
+      "p.p."
+    ],
+    "tipo": "sigla",
+    "nome": "Pontos percentuais",
+    "o_que_e": "Diferença simples entre duas porcentagens.",
+    "exemplo": "Se a sobra passa de 46% para 50%, subiu 4 p.p.",
+    "no_redepill": "Se o imposto cair de 14% para 8% a 10%, a sobra por assinante sobe de 4 a 6 p.p.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "premissa-hipotese",
+    "termo": "[PREMISSA] e [HIPÓTESE]",
+    "formas": [
+      "[PREMISSA]",
+      "[HIPÓTESE]",
+      "HIPÓTESE"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Etiquetas que marcam números ainda não comprovados: são estimativas usadas para fazer as contas, e não fatos medidos.",
+    "exemplo": "O tempo médio de 6,5 a 8 meses de assinatura vem marcado como hipótese, a provar com os primeiros pacientes.",
+    "no_redepill": "Todo custo, imposto e taxa sem fonte conferida leva uma dessas etiquetas.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "tabela-canonica",
+    "termo": "Tabela Canônica",
+    "formas": [
+      "Tabela Canônica Única de Números-Mestre",
+      "Tabela Canônica",
+      "Preços canônicos",
+      "Teto canônico",
+      "canônico",
+      "canônicos"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "Tabela Canônica Única de Números-Mestre",
+    "o_que_e": "Lista oficial dos números do projeto. Se dois documentos trouxerem valores diferentes, vale o que está nela.",
+    "exemplo": "Se um texto disser que o plano Plus+ custa R$ 139 e a tabela disser R$ 149,90, vale R$ 149,90.",
+    "no_redepill": "Fica na seção 2.1B do modelo de negócio e reúne preços, teto de custo por assinante, tempo de retorno, ponto de equilíbrio e dinheiro necessário.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "funil",
+    "termo": "funil",
+    "formas": [
+      "funil",
+      "Atenção ao funil"
+    ],
+    "tipo": "jargao",
+    "nome": "Funil de vendas",
+    "o_que_e": "Caminho do interessado até virar assinante. Em cada etapa uma parte das pessoas desiste, por isso a figura de um funil.",
+    "exemplo": "Se 1.000 pessoas visitam a página, 100 deixam contato e 20 assinam, o funil começou com 1.000 e terminou com 20.",
+    "no_redepill": "Se só 40% dos interessados puderem ser atendidos, cada assinante custa 2,5 vezes o custo de um interessado apto.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "lead",
+    "termo": "lead",
+    "formas": [
+      "lead",
+      "lead elegível",
+      "custo por lead elegível"
+    ],
+    "tipo": "ingles",
+    "nome": "Lead (contato interessado)",
+    "o_que_e": "Pessoa que demonstrou interesse e deixou um contato, mas ainda não assinou.",
+    "exemplo": "Se 100 pessoas preenchem o formulário da página, são 100 leads.",
+    "no_redepill": "A conta do custo por assinante considera só o lead elegível, isto é, quem as perguntas iniciais de saúde mostram que pode ser atendido.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "elegibilidade",
+    "termo": "elegibilidade",
+    "formas": [
+      "elegibilidade",
+      "elegível"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Condição de quem pode ser atendido pelo serviço, depois de responder às perguntas de saúde iniciais.",
+    "exemplo": "Se de cada 10 interessados só 4 puderem ser atendidos, a elegibilidade é de 40%.",
+    "no_redepill": "Com elegibilidade de 40%, cada assinante custa 2,5 vezes o custo de um interessado apto.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "landing-page",
+    "termo": "LP",
+    "formas": [
+      "LP",
+      "LPs",
+      "1 LP/marca",
+      "landing page",
+      "landing page de intenção"
+    ],
+    "tipo": "sigla",
+    "nome": "Landing Page (página de entrada)",
+    "o_que_e": "Página simples na internet, feita para uma única oferta, onde o interessado lê a proposta e deixa seu contato.",
+    "exemplo": "Se 400 pessoas visitam a página e 40 clicam em 'quero assinar', sabemos que 10% têm interesse.",
+    "no_redepill": "No Sprint de 14 dias: uma página por marca, com pelo menos 400 visitas, sem cobrança e sem pedir dados de saúde, testando 3 formas de preço.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "teste-de-fumaca",
+    "termo": "teste de fumaça",
+    "formas": [
+      "teste de fumaça"
+    ],
+    "tipo": "jargao",
+    "nome": "Smoke test (teste de fumaça)",
+    "o_que_e": "Teste rápido e barato: oferecer algo que ainda não existe para medir quantas pessoas demonstram interesse.",
+    "exemplo": "Se a página mostra três preços e a maioria clica no de R$ 149,90, já temos uma pista antes de construir o serviço.",
+    "no_redepill": "Página de intenção sem cobrança, testando 3 formas de preço: avaliação mais plano leve, trimestral e 3 níveis (R$ 99,90, R$ 149,90 e R$ 199,90).",
+    "onde": "04_PENDENCIAS_VALIDACAO.md"
+  },
+  {
+    "k": "tiers",
+    "termo": "tiers",
+    "formas": [
+      "tiers",
+      "3 tiers"
+    ],
+    "tipo": "ingles",
+    "nome": "Tiers (níveis de plano)",
+    "o_que_e": "Níveis de um mesmo serviço, cada um com preço e conteúdo diferentes.",
+    "exemplo": "Se há um plano básico, um intermediário e um completo, são 3 tiers.",
+    "no_redepill": "Em teste: 3 níveis a R$ 99,90, R$ 149,90 e R$ 199,90. Falta o Renato confirmar o que entra em cada um.",
+    "onde": "04_PENDENCIAS_VALIDACAO.md"
+  },
+  {
+    "k": "taxa-de-conversao",
+    "termo": "taxas de conversão",
+    "formas": [
+      "taxas de conversão"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "De cada 100 pessoas que chegam a uma etapa, quantas passam para a seguinte, por exemplo de visitante a assinante.",
+    "exemplo": "Se 400 pessoas visitam a página e 20 assinam, a taxa de conversão é de 5%.",
+    "no_redepill": "As taxas usadas nas contas ainda não têm fonte conferida e estão marcadas como premissa ou hipótese.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "midia-paga",
+    "termo": "mídia paga",
+    "formas": [
+      "mídia paga",
+      "mídia",
+      "Mídia",
+      "campanha de mídia paga",
+      "Google Search"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Anúncios pagos na internet, como os que aparecem no Instagram ou no alto da busca do Google.",
+    "exemplo": "Se pagamos R$ 2.000 ao Google para aparecer quando alguém busca 'queda de cabelo', isso é mídia paga.",
+    "no_redepill": "Nenhum anúncio pago antes de fechar as pendências obrigatórias. Depois, campanha que custar mais de R$ 120 por assinante é pausada. Anúncio na busca do Google só após provar o retorno.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "seo",
+    "termo": "SEO",
+    "formas": [
+      "SEO",
+      "SEO/YouTube de sintomas"
+    ],
+    "tipo": "sigla",
+    "nome": "Search Engine Optimization (otimização para buscadores)",
+    "o_que_e": "Trabalho de escrever e organizar textos e vídeos para aparecerem no Google sem pagar anúncio.",
+    "exemplo": "Se alguém busca 'insônia na menopausa' e encontra nosso artigo entre os primeiros resultados, isso é SEO funcionando.",
+    "no_redepill": "Um dos caminhos da estreia: textos e vídeos no YouTube sobre sintomas.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "founder-led-growth",
+    "termo": "Founder-Led Growth",
+    "formas": [
+      "Founder-Led Growth",
+      "Founder-Led Growth 100% humano"
+    ],
+    "tipo": "ingles",
+    "nome": "Founder-Led Growth (crescimento puxado pelo fundador)",
+    "o_que_e": "Estratégia em que o próprio fundador aparece, grava conteúdo e usa seus seguidores para trazer os primeiros clientes.",
+    "exemplo": "Se o Renato grava um vídeo sobre queda de cabelo para seus seguidores e 50 pessoas pedem informação, é isso.",
+    "no_redepill": "Caminho principal da estreia, sempre com gente de verdade: Renato na Marca Ele e uma médica como rosto da Marca Ela.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "micro-criadoras",
+    "termo": "micro-criadoras",
+    "formas": [
+      "micro-criadoras",
+      "micro-criadoras 40+",
+      "fee fixo"
+    ],
+    "tipo": "jargao",
+    "nome": "Micro-criadoras de conteúdo com fee fixo (pagamento fixo)",
+    "o_que_e": "Mulheres com poucos seguidores, mas próximos e fiéis, pagas com valor fixo combinado para falar da marca.",
+    "exemplo": "Se uma criadora de 45 anos com 8 mil seguidores recebe R$ 500 por um vídeo, o valor não muda com as vendas.",
+    "no_redepill": "Na Marca Ela, criadoras com mais de 40 anos, pagas com valor fixo. Custo previsto junto com a médica educadora: R$ 4.000 por mês.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "audiencia",
+    "termo": "audiência",
+    "formas": [
+      "audiência",
+      "audiência do Renato",
+      "marcas/canais/audiência"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Conjunto de pessoas que seguem e acompanham alguém ou uma marca nas redes sociais.",
+    "exemplo": "Se um perfil tem 200 mil seguidores, essa é a audiência dele.",
+    "no_redepill": "A audiência do Renato é um dos principais recursos do projeto. O Acordo de Sócios deve dizer de quem ela é.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "canais",
+    "termo": "canais",
+    "formas": [
+      "Canais",
+      "canais",
+      "marcas/canais"
+    ],
+    "tipo": "jargao",
+    "nome": "Canais de aquisição e de comunicação",
+    "o_que_e": "Meios pelos quais a empresa chega ao cliente: perfis em redes sociais, YouTube, busca do Google, WhatsApp e parcerias.",
+    "exemplo": "Se metade dos assinantes vem do Instagram e metade do YouTube, esses são os dois canais.",
+    "no_redepill": "Na estreia: conteúdo do fundador, textos e vídeos sobre sintomas e atendimento por WhatsApp. O Acordo de Sócios deve definir de quem são os perfis.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "posicionamento",
+    "termo": "posicionamento",
+    "formas": [
+      "posicionamento",
+      "janela clara de posicionamento"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Lugar que a marca escolhe ocupar na cabeça do cliente, em comparação com as outras opções.",
+    "exemplo": "Se a concorrente cobra R$ 249 e nós R$ 149,90 com médico de verdade, o lugar escolhido é o de cuidado sério a preço acessível.",
+    "no_redepill": "A Marca Ela entra a R$ 149,90 por mês, cerca de 40% abaixo da concorrente mais próxima.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "proposta-de-valor",
+    "termo": "Proposta de Valor",
+    "formas": [
+      "Proposta de Valor"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Resumo do benefício que o cliente recebe e do motivo para escolher este serviço em vez de outro.",
+    "exemplo": "Se uma consulta particular custa R$ 800 e nós oferecemos acompanhamento médico o mês inteiro por R$ 149,90, essa é a proposta.",
+    "no_redepill": "Acompanhamento médico contínuo, acessível e sem julgamentos, por cerca de 1/5 a 1/8 do preço de uma consulta particular, sem vender remédio.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "oceano-azul",
+    "termo": "Oceano Azul",
+    "formas": [
+      "Oceano Azul"
+    ],
+    "tipo": "metodo",
+    "nome": "Estratégia do Oceano Azul",
+    "o_que_e": "Mercado ainda pouco disputado, onde há clientes sem atendimento e poucos concorrentes.",
+    "exemplo": "Se dez empresas brigam pelo público masculino e quase nenhuma atende a mulher na menopausa, este segundo mercado é o oceano azul.",
+    "no_redepill": "É como o documento classifica a Marca Ela: mulheres de 35 a 55 anos em perimenopausa ou menopausa, com insônia ou queda de cabelo.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "business-model-canvas",
+    "termo": "Business Model Canvas",
+    "formas": [
+      "Business Model Canvas",
+      "BMC",
+      "Bloco BMC"
+    ],
+    "tipo": "metodo",
+    "nome": "Business Model Canvas (quadro do modelo de negócio)",
+    "o_que_e": "Quadro de uma página com 9 blocos que resume como a empresa funciona: quem é o cliente, o que se oferece, como se ganha e quanto custa.",
+    "exemplo": "Se alguém pergunta de onde vem o dinheiro, a resposta está no bloco Fontes de Receita.",
+    "no_redepill": "Os 9 blocos estão preenchidos na seção 1 do modelo de negócio, já com as decisões tomadas no debate interno.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "players",
+    "termo": "players",
+    "formas": [
+      "players"
+    ],
+    "tipo": "ingles",
+    "nome": "Players (empresas que atuam no mercado)",
+    "o_que_e": "Empresas que já vendem um serviço parecido no mesmo mercado.",
+    "exemplo": "Se três empresas já atendem mulheres na menopausa pela internet, são três players.",
+    "no_redepill": "Já há empresas brasileiras cobrando R$ 249 por mês, R$ 750 por consulta e R$ 297 por trimestre, o que prova que existe procura.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "comoditizada",
+    "termo": "comoditizada",
+    "formas": [
+      "comoditizada",
+      "V1 comoditizada sem diferenciação"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Oferta igual à de todo mundo, que o cliente escolhe só pelo menor preço.",
+    "exemplo": "Se cinco empresas oferecem o mesmo tratamento para queda de cabelo, ganha a mais barata.",
+    "no_redepill": "É o risco de estrear sem nada que diferencie o serviço. Por isso a perimenopausa entra na primeira versão.",
+    "onde": "04_PENDENCIAS_VALIDACAO.md"
+  },
+  {
+    "k": "naming",
+    "termo": "naming",
+    "formas": [
+      "naming",
+      "Naming",
+      "Naming Final",
+      "Design/Naming",
+      "Identidade Visual"
+    ],
+    "tipo": "ingles",
+    "nome": "Naming e identidade visual (criação do nome e da aparência da marca)",
+    "o_que_e": "Naming é o trabalho de criar o nome da marca. Identidade visual é a aparência dela: logotipo, cores e letras.",
+    "exemplo": "Se a marca feminina ainda não tem nome, o naming é a etapa que vai propor e testar opções.",
+    "no_redepill": "Nome e aparência das 2 marcas, com registro: R$ 10.000 a R$ 20.000. A empresa deve ser aberta com nome neutro, sem esperar essa etapa.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "instagram-insights",
+    "termo": "Instagram Insights",
+    "formas": [
+      "Instagram Insights",
+      "print do Instagram Insights"
+    ],
+    "tipo": "ingles",
+    "nome": "Instagram Insights (estatísticas do Instagram)",
+    "o_que_e": "Painel do próprio Instagram que mostra quem são os seguidores de um perfil: idade, sexo, cidade e alcance das publicações.",
+    "exemplo": "Se o painel mostrar que 70% dos seguidores são homens de 25 a 44 anos, sabemos qual marca tem mais público pronto.",
+    "no_redepill": "Primeira tarefa do Sprint de 14 dias: o Renato enviar a captura de tela desse painel. Leva 2 minutos.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "pixel",
+    "termo": "pixel",
+    "formas": [
+      "pixel",
+      "zero pixel em dados de saúde"
+    ],
+    "tipo": "ingles",
+    "nome": "Pixel de rastreamento",
+    "o_que_e": "Código invisível colocado numa página que avisa a empresas de anúncio, como o Instagram, o que o visitante fez ali.",
+    "exemplo": "Se a página do questionário de saúde tivesse esse código, a rede social poderia saber que a pessoa respondeu sobre menopausa.",
+    "no_redepill": "Regra: nenhum código de rastreamento em páginas com dados de saúde. Faz parte do Selo de Transparência Radical.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "crm",
+    "termo": "CRM (sistema de clientes)",
+    "formas": [
+      "CRM",
+      "Sem CRM",
+      "CRM Admin"
+    ],
+    "tipo": "sigla",
+    "nome": "Customer Relationship Management (gestão do relacionamento com o cliente)",
+    "o_que_e": "Programa que guarda os contatos e o histórico de conversas com interessados e clientes. A mesma sigla também indica o conselho de medicina.",
+    "exemplo": "Se a atendente quer saber quem pediu informação ontem e ainda não assinou, ela consulta esse programa.",
+    "no_redepill": "O Sprint de 14 dias é feito sem esse programa. Ele entra na montagem técnica da preparação, com o nome 'CRM Admin'.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "b2b2c",
+    "termo": "B2B2C",
+    "formas": [
+      "B2B2C",
+      "Piloto B2B2C",
+      "piloto B2B2C",
+      "contratos corporativos B2B2C"
+    ],
+    "tipo": "sigla",
+    "nome": "Business to Business to Consumer (de empresa para empresa para o consumidor)",
+    "o_que_e": "Venda feita por meio de outra empresa: fechamos com uma academia ou um empregador, que oferece o serviço aos seus alunos ou funcionários.",
+    "exemplo": "Se uma rede de academias oferece nossa assinatura a seus 5.000 alunos, chegamos a eles por meio dela.",
+    "no_redepill": "Fica para a Fase 1B e a Fase 2, começando por um teste com a Cellfit.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "upgrade",
+    "termo": "Upgrade",
+    "formas": [
+      "Upgrade",
+      "Upgrade multidisciplinar"
+    ],
+    "tipo": "ingles",
+    "nome": "Upgrade (mudança para um plano mais completo)",
+    "o_que_e": "Passagem do assinante para um plano mais caro e mais completo.",
+    "exemplo": "Se quem paga R$ 149,90 passa a pagar R$ 229 para ter também nutricionista, fez um upgrade.",
+    "no_redepill": "Fase 2: plano com nutricionista e profissional de educação física, de R$ 229 a R$ 249. É hipótese.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "toggle-trimestral",
+    "termo": "Toggle Trimestral",
+    "formas": [
+      "Toggle Trimestral",
+      "Toggle Trimestral 3x sem juros",
+      "Ciclo Trimestral 3x sem juros",
+      "3x sem juros"
+    ],
+    "tipo": "ingles",
+    "nome": "Toggle (botão de alternar)",
+    "o_que_e": "Botão na página de compra que permite trocar o plano mensal pelo de três meses, com desconto e parcelado.",
+    "exemplo": "O Plus+ de R$ 149,90 por mês passa a 3 parcelas de R$ 134,91 no plano de três meses.",
+    "no_redepill": "Desconto de 10% a 12%, em 3 vezes sem juros. Serve para segurar o paciente além do primeiro mês.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "stage-gate",
+    "termo": "stage-gate",
+    "formas": [
+      "stage-gate"
+    ],
+    "tipo": "ingles",
+    "nome": "Stage-gate (liberação por etapas)",
+    "o_que_e": "Regra de só liberar o próximo gasto depois que a etapa anterior provar resultado.",
+    "exemplo": "Se os primeiros assinantes devolverem o que custaram em até 3 meses, o anúncio na busca do Google é liberado.",
+    "no_redepill": "O anúncio na busca do Google só começa depois de comprovado o tempo de retorno do investimento.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "gatilho",
+    "termo": "gatilho",
+    "formas": [
+      "gatilho",
+      "Gatilho Automático de Reação"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Condição combinada de antemão: se ela acontecer, uma ação já definida é tomada sem nova discussão.",
+    "exemplo": "Se a médica cobrar mais de R$ 130 pela primeira consulta, o Plus+ sobe para R$ 169,90 a R$ 179,90.",
+    "no_redepill": "Cada teste de cenário ruim tem o seu gatilho, e o preço do Plus+ também.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "piloto",
+    "termo": "piloto",
+    "formas": [
+      "piloto",
+      "Piloto",
+      "piloto enxuto manual",
+      "piloto Cellfit",
+      "Piloto via Parceira Regulada"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Primeira rodada pequena e controlada do serviço, com poucos pacientes, para aprender antes de crescer.",
+    "exemplo": "Se atendermos os 50 primeiros pacientes com processos feitos à mão, veremos o que falha antes de gastar com sistemas.",
+    "no_redepill": "Piloto enxuto e manual com os primeiros 50 pacientes. Mais adiante, um piloto com a academia Cellfit.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "go-live",
+    "termo": "Go-Live",
+    "formas": [
+      "Go-Live",
+      "Pré-Go-Live",
+      "Pré-Lançamento",
+      "GO a R$ 149,90"
+    ],
+    "tipo": "ingles",
+    "nome": "Go-live (entrada em operação)",
+    "o_que_e": "Dia em que o serviço começa a funcionar de verdade para o público. 'GO', sozinho, quer dizer sinal verde para seguir.",
+    "exemplo": "Se a médica cobrar até R$ 115 por atendimento, é 'GO': o Plus+ estreia a R$ 149,90.",
+    "no_redepill": "Estreia: otimista em fevereiro de 2027; base em março ou abril de 2027. A meta de dezembro de 2026 foi descartada.",
+    "onde": "04_PENDENCIAS_VALIDACAO.md"
+  },
+  {
+    "k": "dados-primarios",
+    "termo": "dados primários",
+    "formas": [
+      "dados primários",
+      "dados primários reais",
+      "fonte primária auditada",
+      "validação primária de demanda"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Informação colhida diretamente por nós, com pessoas reais, em vez de tirada de relatórios ou estimativas de terceiros.",
+    "exemplo": "Se entrevistamos 15 pacientes e 10 dizem que pagariam R$ 149,90, isso é dado primário.",
+    "no_redepill": "Os auditores disseram que a nota do plano só passa de 85 em 100 com dados reais do Sprint de 14 dias, e não com mais texto.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "concierge",
+    "termo": "Concierge Consultivo",
+    "formas": [
+      "Concierge Consultivo WhatsApp Admin",
+      "Concierge WhatsApp Admin",
+      "Concierge Consultivo",
+      "Concierge"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "Concierge (atendente pessoal)",
+    "o_que_e": "Atendente humano que conversa pelo WhatsApp, tira dúvidas sobre planos e pagamento e ajuda a pessoa a assinar. Não trata de assunto médico.",
+    "exemplo": "Se alguém pergunta qual plano serve e como pagar, quem responde é esse atendente.",
+    "no_redepill": "Uma pessoa dedicada, a R$ 3.500 por mês na estrutura enxuta ou R$ 5.000 na completa. Resposta em até 2 horas úteis.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "saas",
+    "termo": "SaaS",
+    "formas": [
+      "SaaS",
+      "Fornecedores SaaS",
+      "Ferramentas SaaS"
+    ],
+    "tipo": "sigla",
+    "nome": "Software as a Service (programa como serviço)",
+    "o_que_e": "Programa de computador usado pela internet e pago por mensalidade, em vez de comprado ou construído por nós.",
+    "exemplo": "Se pagamos R$ 300 por mês para usar um sistema de prontuário pronto, isso é SaaS.",
+    "no_redepill": "Prontuário, receita digital, Doctor Wise, WhatsApp e demais sistemas: R$ 2.500 por mês na estrutura enxuta ou R$ 4.000 na completa.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "llm",
+    "termo": "copiloto LLM",
+    "formas": [
+      "copiloto LLM",
+      "copiloto LLM próprio",
+      "LLM"
+    ],
+    "tipo": "sigla",
+    "nome": "Large Language Model (modelo de linguagem de grande porte)",
+    "o_que_e": "Programa de inteligência artificial que lê e escreve textos, como o ChatGPT. 'Copiloto' é quando ele ajuda o médico, sem decidir por ele.",
+    "exemplo": "Se o programa resume as respostas do paciente antes da consulta, ele está agindo como copiloto.",
+    "no_redepill": "Construir um assistente próprio fica adiado até haver pelo menos 300 assinantes, para não cair nas regras da Anvisa para programas de uso médico.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "samd",
+    "termo": "SaMD",
+    "formas": [
+      "SaMD",
+      "risco SaMD/Anvisa"
+    ],
+    "tipo": "sigla",
+    "nome": "Software as a Medical Device (programa de computador como dispositivo médico)",
+    "o_que_e": "Programa que ajuda a diagnosticar ou a decidir tratamento. Por isso é tratado como aparelho médico e precisa de registro na Anvisa.",
+    "exemplo": "Se um aplicativo sugere sozinho qual remédio receitar, ele entra nessa categoria.",
+    "no_redepill": "Para zerar esse risco, a primeira versão usa questionário de saúde e uma ferramenta de terceiros, sem inteligência artificial própria.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "pep",
+    "termo": "PEP NGS2",
+    "formas": [
+      "PEP NGS2",
+      "PEP",
+      "NGS2",
+      "prontuário NGS2",
+      "prontuário"
+    ],
+    "tipo": "sigla",
+    "nome": "Prontuário Eletrônico do Paciente com Nível de Garantia de Segurança 2",
+    "o_que_e": "Sistema onde o médico registra o histórico do paciente. NGS2 é o nível de segurança que permite guardar tudo só em formato digital, com assinatura eletrônica.",
+    "exemplo": "Se o paciente troca de médico, o novo profissional lê ali as consultas, os exames e as receitas anteriores.",
+    "no_redepill": "Os registros ficam guardados por 20 anos. As conversas clínicas pelo WhatsApp também são anotadas nele.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "icp-brasil",
+    "termo": "ICP-Brasil",
+    "formas": [
+      "ICP-Brasil",
+      "receita aberta ICP-Brasil",
+      "receita digital aberta ICP-Brasil"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Infraestrutura de Chaves Públicas Brasileira",
+    "o_que_e": "Sistema oficial do governo que dá valor legal à assinatura digital, como se fosse uma assinatura reconhecida em cartório.",
+    "exemplo": "Se a médica assina a receita com esse certificado, qualquer farmácia pode conferir na hora que ela é verdadeira.",
+    "no_redepill": "Toda receita da primeira versão é digital e assinada com esse certificado.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "prescritor",
+    "termo": "prescritor",
+    "formas": [
+      "prescritor",
+      "Prescritor ICP-Brasil",
+      "prescritor ICP-Brasil"
+    ],
+    "tipo": "jargao",
+    "nome": "Sistema prescritor (programa de receita digital)",
+    "o_que_e": "Programa que o médico usa para escrever, assinar e enviar a receita digital ao paciente.",
+    "exemplo": "Se a consulta termina às 10h, às 10h05 o paciente já recebe a receita no celular.",
+    "no_redepill": "Será contratado de um fornecedor. Na Fase 1B, precisa também estar ligado ao sistema nacional de receitas controladas.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "waba",
+    "termo": "WABA",
+    "formas": [
+      "WABA"
+    ],
+    "tipo": "sigla",
+    "nome": "WhatsApp Business Account (conta empresarial oficial do WhatsApp)",
+    "o_que_e": "Conta de WhatsApp para empresas, que permite vários atendentes no mesmo número e ligação com outros sistemas.",
+    "exemplo": "Se três atendentes respondem pacientes ao mesmo tempo pelo mesmo número, é porque a empresa usa essa conta.",
+    "no_redepill": "Faz parte da montagem técnica da preparação (R$ 6.000 a R$ 12.000 no total) e das ferramentas mensais.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "setup",
+    "termo": "setup",
+    "formas": [
+      "setup",
+      "Setup Tecnológico"
+    ],
+    "tipo": "ingles",
+    "nome": "Setup (montagem inicial)",
+    "o_que_e": "Trabalho de instalar e deixar pronto para uso, feito uma única vez no começo.",
+    "exemplo": "Se contratamos um sistema de prontuário, o setup é configurar contas, modelos e acessos antes do primeiro paciente.",
+    "no_redepill": "Montagem técnica da preparação: R$ 6.000 a R$ 12.000, a cargo do Hélio.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "backup-tecnico",
+    "termo": "backup técnico",
+    "formas": [
+      "backup técnico",
+      "nomeação de backup técnico"
+    ],
+    "tipo": "ingles",
+    "nome": "Backup (reserva)",
+    "o_que_e": "Segunda pessoa capaz de assumir a parte técnica se o responsável principal não puder.",
+    "exemplo": "Se o Hélio ficar doente na semana da estreia, o reserva mantém os sistemas funcionando.",
+    "no_redepill": "O cronograma pede a nomeação de um reserva técnico para o Hélio.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "gateway",
+    "termo": "gateway",
+    "formas": [
+      "gateway",
+      "gateway/antecipação",
+      "gateway/parcelamento",
+      "antecipação"
+    ],
+    "tipo": "ingles",
+    "nome": "Gateway de pagamento e antecipação de recebíveis",
+    "o_que_e": "Gateway é a empresa que processa o cartão ou o Pix do cliente. Antecipação é pagar uma taxa para receber antes o dinheiro das parcelas.",
+    "exemplo": "Se o cliente paga R$ 100 no cartão e a taxa é de 4%, chegam R$ 96 à empresa.",
+    "no_redepill": "Premissa de cerca de 4% sobre cada mensalidade, somando cobrança, parcelamento e antecipação.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "estornos",
+    "termo": "estornos",
+    "formas": [
+      "estornos",
+      "estornos/CDC 7d"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Dinheiro devolvido ao cliente, porque ele desistiu da compra ou contestou a cobrança no cartão.",
+    "exemplo": "Se 100 pessoas pagam e 3 pedem o dinheiro de volta, os estornos são de 3%.",
+    "no_redepill": "Premissa de cerca de 3% da receita, incluindo quem desiste nos 7 dias que a lei garante.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "doctor-wise",
+    "termo": "Doctor Wise",
+    "formas": [
+      "Doctor Wise"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Programa de um fornecedor externo, pago por mensalidade, que o projeto usa no atendimento clínico em vez de criar um assistente de inteligência artificial próprio.",
+    "exemplo": "Se usamos uma ferramenta pronta, não precisamos registrar na Anvisa um programa médico feito por nós.",
+    "no_redepill": "Entra na primeira versão junto com o questionário de saúde. O assistente próprio fica adiado até haver pelo menos 300 assinantes.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "perimenopausa",
+    "termo": "Perimenopausa",
+    "formas": [
+      "Perimenopausa",
+      "perimenopausa",
+      "perimenopausa/menopausa",
+      "Perimenopausa convencional",
+      "Perimenopausa Convencional",
+      "climatério"
+    ],
+    "tipo": "jargao",
+    "nome": "Perimenopausa e climatério",
+    "o_que_e": "Anos de transição antes da última menstruação, em que os hormônios da mulher oscilam e surgem calor, insônia e mudança de humor. Climatério é o nome médico dessa fase.",
+    "exemplo": "Se uma mulher de 47 anos ainda menstrua, mas dorme mal e sente ondas de calor, ela pode estar nessa fase.",
+    "no_redepill": "Entra já na primeira versão, na Marca Ela, a R$ 149,90 por mês, só com hormônios comuns de farmácia, registrados na Anvisa.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "estradiol-progesterona",
+    "termo": "Estradiol e progesterona",
+    "formas": [
+      "Estradiol e progesterona convencionais",
+      "Estradiol e progesterona",
+      "convencionais"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Hormônios femininos usados para aliviar os sintomas da menopausa. 'Convencionais' são os remédios prontos, de fábrica, registrados na Anvisa.",
+    "exemplo": "Se a médica receita um gel de estradiol vendido em qualquer farmácia, é um hormônio convencional.",
+    "no_redepill": "Não estão na lista de remédios controlados (Portaria 344/98) e não exigem o sistema nacional de receitas controladas. Por isso podem entrar na primeira versão.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "trt",
+    "termo": "TRT",
+    "formas": [
+      "TRT",
+      "TRT Clínica Legal",
+      "TRT Clínica legalizada",
+      "TRT clínica legalizada",
+      "TRT Legal"
+    ],
+    "tipo": "sigla",
+    "nome": "Terapia de Reposição de Testosterona",
+    "o_que_e": "Tratamento que repõe o hormônio masculino em homens com falta comprovada por exame de sangue.",
+    "exemplo": "Se o exame mostra testosterona abaixo do normal e há sintomas, o médico pode indicar a reposição.",
+    "no_redepill": "Fica fora da primeira versão. Entra na Fase 1B, prevista para junho a agosto de 2027, só para quem tem falta comprovada em exame.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "anamnese",
+    "termo": "anamnese estruturada",
+    "formas": [
+      "anamnese estruturada",
+      "anamnese"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Entrevista de saúde que o médico faz antes de tratar. 'Estruturada' quer dizer feita com um roteiro fixo de perguntas.",
+    "exemplo": "Se o paciente responde a 20 perguntas sobre sintomas, remédios e doenças antes da consulta, isso é a anamnese.",
+    "no_redepill": "Na primeira versão, o questionário com roteiro fixo substitui o assistente de inteligência artificial próprio.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "pre-triagem",
+    "termo": "pré-triagem",
+    "formas": [
+      "pré-triagem",
+      "Pré-triagem",
+      "pré-triagem antes de pagar",
+      "Pré-triagem clínica segura"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Perguntas rápidas de saúde feitas antes da compra, para saber se a pessoa pode ser atendida pelo serviço.",
+    "exemplo": "Se a pessoa informa um problema que exige atendimento presencial, é avisada antes de pagar.",
+    "no_redepill": "É feita antes do pagamento e faz parte do Selo de Transparência Radical.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "teleconsulta",
+    "termo": "teleconsultas",
+    "formas": [
+      "teleconsultas",
+      "teleconsultas em vídeo",
+      "assíncrono"
+    ],
+    "tipo": "jargao",
+    "nome": "Teleconsulta (consulta médica a distância)",
+    "o_que_e": "Consulta médica feita pela internet. Em vídeo, médico e paciente falam ao vivo; no modo assíncrono, o paciente envia respostas e o médico analisa depois.",
+    "exemplo": "Se o paciente agenda hoje, a consulta em vídeo acontece em 48 a 72 horas úteis.",
+    "no_redepill": "As consultas são em vídeo. O atendimento sem conversa ao vivo é uma das perguntas enviadas aos advogados.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "receita-aberta",
+    "termo": "receita aberta",
+    "formas": [
+      "receita aberta",
+      "receita digital aberta",
+      "receita aberta ICP-Brasil"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Receita que o paciente pode usar em qualquer farmácia, sem ser empurrado para uma loja parceira.",
+    "exemplo": "Se o paciente recebe a receita no celular, ele compra onde achar mais barato.",
+    "no_redepill": "Regra da primeira versão: a empresa ganha só com a assinatura e não recebe nada de farmácia.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "rebate",
+    "termo": "rebate",
+    "formas": [
+      "rebate",
+      "rebate de farmácia",
+      "sem rebate",
+      "comissão de farmácia"
+    ],
+    "tipo": "ingles",
+    "nome": "Rebate (comissão devolvida por um parceiro)",
+    "o_que_e": "Dinheiro que uma farmácia ou um laboratório paga a quem lhe manda clientes.",
+    "exemplo": "Se a farmácia devolvesse 10% de cada remédio vendido a um paciente nosso, isso seria um rebate.",
+    "no_redepill": "Zero na primeira versão: nenhuma comissão de farmácia nem de laboratório.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "glosa",
+    "termo": "glosa",
+    "formas": [
+      "glosa",
+      "teste de glosa"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Quando o plano de saúde se recusa a pagar um exame ou procedimento pedido pelo médico.",
+    "exemplo": "Se nosso médico pede cinco exames e o convênio do paciente só autoriza três, dois foram glosados.",
+    "no_redepill": "No Sprint de 14 dias: testar com pedidos reais de sócios e familiares se os convênios aceitam os exames.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "coparticipacao",
+    "termo": "coparticipação",
+    "formas": [
+      "coparticipação",
+      "coparticipação transparente"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Parte do custo de um atendimento que o próprio paciente paga, além da mensalidade.",
+    "exemplo": "Se a visita presencial custa R$ 200 e o paciente paga R$ 100, essa é a coparticipação.",
+    "no_redepill": "Saída possível se a visita presencial a cada 180 dias tiver de ser bancada pela empresa: dividir o custo às claras ou subir a assinatura para pelo menos R$ 149,90.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "remuneracao-por-ato",
+    "termo": "Remuneração por Ato",
+    "formas": [
+      "Remuneração por Ato",
+      "por ato realizado",
+      "/ato",
+      "Honorário médico",
+      "honorário"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "O médico recebe um valor por consulta ou atendimento feito, em vez de salário ou hora fixa.",
+    "exemplo": "Se a médica faz 10 primeiras consultas a R$ 110 cada, recebe R$ 1.100. Se não atende ninguém, não recebe.",
+    "no_redepill": "Regra do projeto: pagamento 100% por atendimento. Acaba com o prejuízo de R$ 10 a R$ 90 por assinante da hora fixa parada e reduz o risco de ação trabalhista.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "consulta-integrativa",
+    "termo": "consulta particular integrativa",
+    "formas": [
+      "consulta particular integrativa",
+      "integrativa"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Consulta paga do bolso, longa, em que o médico olha a pessoa por inteiro: sono, alimentação, hormônios e hábitos.",
+    "exemplo": "Uma consulta desse tipo custa de R$ 800 a R$ 1.500.",
+    "no_redepill": "A assinatura custa cerca de 1/5 a 1/8 desse valor.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "b1-c1",
+    "termo": "B1/C1",
+    "formas": [
+      "B1/C1",
+      "sem B1/C1"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Listas B1 e C1 da Portaria 344/98",
+    "o_que_e": "Grupos de remédios controlados, como calmantes, remédios para dormir e antidepressivos, que exigem receita especial retida na farmácia.",
+    "exemplo": "Se o paciente com insônia precisar de um remédio de tarja preta, a primeira versão do serviço não o receita.",
+    "no_redepill": "O cuidado com sono e hábitos estreia sem remédios dessas listas.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "regra-180-dias",
+    "termo": "presencial 180d",
+    "formas": [
+      "180 dias",
+      "180d",
+      "presencial 180d",
+      "Presencial 180d",
+      "visita presencial semestral"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Regra da consulta presencial a cada 180 dias",
+    "o_que_e": "Regra do conselho de medicina que pede consulta presencial em intervalos de até 180 dias em tratamentos longos feitos a distância.",
+    "exemplo": "Se o paciente começou em janeiro, precisa passar por um médico pessoalmente até julho.",
+    "no_redepill": "Dúvida enviada aos advogados: quem paga essa visita. Se for a empresa, custa de R$ 25 a R$ 35 por assinante por mês.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "anvisa",
+    "termo": "Anvisa",
+    "formas": [
+      "Anvisa",
+      "registrados na Anvisa"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Agência Nacional de Vigilância Sanitária",
+    "o_que_e": "Órgão federal que autoriza e fiscaliza remédios, produtos de saúde e a propaganda deles.",
+    "exemplo": "Se um remédio não tem registro na Anvisa, ele não pode ser vendido em farmácia no Brasil.",
+    "no_redepill": "Uma advogada especialista em Anvisa participa da consulta jurídica. O risco apontado, se o tema for ignorado, é o fechamento do serviço.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "cfm",
+    "termo": "CFM",
+    "formas": [
+      "CFM"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Conselho Federal de Medicina",
+    "o_que_e": "Órgão que cria as regras da profissão médica no Brasil, inclusive para consulta a distância e propaganda.",
+    "exemplo": "Se o CFM diz que certo tratamento não pode ser receitado para fins estéticos, o médico que desobedece pode ser punido.",
+    "no_redepill": "As normas 2.314, 2.333 e 2.454 do CFM estão entre os temas da consulta aos advogados.",
+    "onde": "04_PENDENCIAS_VALIDACAO.md"
+  },
+  {
+    "k": "crm-conselho",
+    "termo": "CRM (conselho de medicina)",
+    "formas": [
+      "CRM",
+      "Registro CRM PJ",
+      "registro CRM",
+      "cassação CRM",
+      "deferido no CRM",
+      "Diretor Técnico (CRM)"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Conselho Regional de Medicina",
+    "o_que_e": "Órgão de cada estado que registra e fiscaliza médicos e empresas médicas. A mesma sigla também é usada para um programa de gestão de clientes.",
+    "exemplo": "Se uma clínica atende sem registro no CRM do seu estado, pode ser fechada.",
+    "no_redepill": "A empresa precisa ter o registro aprovado no CRM antes de atender. Esperar o nome final das marcas atrasaria esse registro em 4 a 6 semanas.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "ans",
+    "termo": "ANS",
+    "formas": [
+      "ANS",
+      "anti-ANS",
+      "Lei 9.656/98",
+      "ANS Lei 9.656/98",
+      "autuação ANS",
+      "Serviço Clínico Próprio"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Agência Nacional de Saúde Suplementar e Lei dos Planos de Saúde (Lei 9.656/98)",
+    "o_que_e": "Órgão federal que regula os planos de saúde, com base na Lei 9.656/98. Quem vende plano de saúde sem autorização pode ser multado.",
+    "exemplo": "Se a assinatura prometesse cobrir consultas e exames à vontade, poderia ser vista como plano de saúde irregular.",
+    "no_redepill": "A assinatura é de serviço clínico próprio, desenhada para não parecer plano de saúde. É a primeira pergunta da consulta aos advogados.",
+    "onde": "04_PENDENCIAS_VALIDACAO.md"
+  },
+  {
+    "k": "portaria-344",
+    "termo": "Portaria 344/98",
+    "formas": [
+      "Portaria 344/98",
+      "Portaria 344",
+      "Zero Portaria 344"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Portaria nº 344, de 1998, do Ministério da Saúde",
+    "o_que_e": "Norma que lista os remédios controlados no Brasil e define o tipo de receita especial que cada um exige.",
+    "exemplo": "Se um remédio está nessa lista, a farmácia só o vende com receita especial, que fica retida.",
+    "no_redepill": "A primeira versão não receita nenhum remédio dessa lista. A testosterona fica para a Fase 1B.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "sncr",
+    "termo": "SNCR",
+    "formas": [
+      "SNCR",
+      "SNCR na 1B"
+    ],
+    "tipo": "sigla",
+    "nome": "Sistema Nacional de Controle de Receituários",
+    "o_que_e": "Sistema da Anvisa que numera e acompanha as receitas de remédios controlados, para evitar falsificação e uso indevido.",
+    "exemplo": "Se o médico emite uma receita controlada digital, ela recebe um número conferido pela farmácia nesse sistema.",
+    "no_redepill": "Não é necessário na primeira versão. Estar ligado a ele é uma das 4 condições para abrir a Fase 1B.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "cfm-2314",
+    "termo": "CFM 2.314",
+    "formas": [
+      "CFM 2.314"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Resolução CFM nº 2.314, de 2022",
+    "o_que_e": "Norma do conselho de medicina que define as regras da consulta a distância no Brasil.",
+    "exemplo": "Se o tratamento é longo, essa norma pede uma consulta presencial em intervalos de até 180 dias.",
+    "no_redepill": "A consulta aos advogados deve esclarecer dois pontos dela: a visita presencial a cada 180 dias e o atendimento sem conversa ao vivo.",
+    "onde": "04_PENDENCIAS_VALIDACAO.md"
+  },
+  {
+    "k": "cfm-2333",
+    "termo": "CFM 2.333",
+    "formas": [
+      "CFM 2.333"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Resolução CFM nº 2.333, de 2023",
+    "o_que_e": "Norma do conselho de medicina que proíbe receitar testosterona e outros hormônios para estética, ganho de músculo ou desempenho esportivo.",
+    "exemplo": "Se um homem com exames normais pede testosterona só para ganhar músculo, o médico não pode receitar.",
+    "no_redepill": "A reposição de testosterona só entra na Fase 1B e dentro dessa norma: apenas com falta comprovada em exame.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "cfm-2454",
+    "termo": "CFM 2.454",
+    "formas": [
+      "CFM 2.454",
+      "CFM 2.454 (IA)"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Resolução CFM nº 2.454",
+    "o_que_e": "Norma do conselho de medicina sobre o uso de inteligência artificial no atendimento médico.",
+    "exemplo": "Se um programa de inteligência artificial ajudar na consulta, é essa norma que diz o que ele pode e o que não pode fazer.",
+    "no_redepill": "É um dos temas da consulta de 32 perguntas aos advogados.",
+    "onde": "04_PENDENCIAS_VALIDACAO.md"
+  },
+  {
+    "k": "rdc-657",
+    "termo": "RDC 657",
+    "formas": [
+      "RDC 657"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Resolução da Diretoria Colegiada nº 657, de 2022, da Anvisa",
+    "o_que_e": "Norma da Anvisa que define quando um programa de computador passa a ser tratado como aparelho médico e precisa de registro.",
+    "exemplo": "Se nosso sistema sugerisse sozinho um diagnóstico, poderia cair nessa norma.",
+    "no_redepill": "É um dos temas da consulta aos advogados. Para evitar o risco, a primeira versão não usa inteligência artificial própria.",
+    "onde": "04_PENDENCIAS_VALIDACAO.md"
+  },
+  {
+    "k": "cem",
+    "termo": "CEM",
+    "formas": [
+      "CEM"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Código de Ética Médica",
+    "o_que_e": "Conjunto de regras de conduta que todo médico deve seguir, inclusive sobre propaganda e sobre como conseguir e cobrar pacientes.",
+    "exemplo": "Se um médico paga comissão a quem lhe indica pacientes, ele fere esse código.",
+    "no_redepill": "A consulta aos advogados deve dizer se o modelo de assinatura e a parceria com a academia respeitam o código.",
+    "onde": "04_PENDENCIAS_VALIDACAO.md"
+  },
+  {
+    "k": "capitacao",
+    "termo": "capitação",
+    "formas": [
+      "capitação"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Na saúde, é pagar um valor fixo por pessoa inscrita, e não por atendimento feito.",
+    "exemplo": "Se uma academia pagasse R$ 30 por aluno por mês, usando ou não o serviço, seria pagamento por capitação.",
+    "no_redepill": "Aparece entre os temas da consulta aos advogados, ligado ao Código de Ética Médica e à parceria com a Cellfit. Vale confirmar com o autor se a palavra é esta ou 'captação' de clientes.",
+    "onde": "04_PENDENCIAS_VALIDACAO.md"
+  },
+  {
+    "k": "cdc",
+    "termo": "CDC",
+    "formas": [
+      "CDC",
+      "CDC Art. 14/49",
+      "CDC 7d"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Código de Defesa do Consumidor",
+    "o_que_e": "Lei que protege quem compra. Dá 7 dias para desistir de compra feita pela internet e responsabiliza a empresa por falha no serviço.",
+    "exemplo": "Se o cliente assina na segunda-feira e desiste na quinta, tem direito a receber o dinheiro de volta.",
+    "no_redepill": "As contas já reservam cerca de 3% da receita para devoluções. Os artigos 14 e 49 estão entre os temas da consulta aos advogados.",
+    "onde": "04_PENDENCIAS_VALIDACAO.md"
+  },
+  {
+    "k": "lei-9294",
+    "termo": "Lei 9.294/96",
+    "formas": [
+      "Lei 9.294/96"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Lei nº 9.294, de 1996",
+    "o_que_e": "Lei que limita a propaganda de remédios, tratamentos, cigarro e bebida alcoólica.",
+    "exemplo": "Se um anúncio para o público mostra um remédio que só é vendido com receita, ele fere essa lei.",
+    "no_redepill": "É um dos temas da consulta aos advogados. Também está prevista uma conversa de 1 hora sobre os limites legais da comunicação.",
+    "onde": "04_PENDENCIAS_VALIDACAO.md"
+  },
+  {
+    "k": "lgpd",
+    "termo": "LGPD",
+    "formas": [
+      "LGPD",
+      "RIPD LGPD"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Lei Geral de Proteção de Dados",
+    "o_que_e": "Lei que define como empresas podem coletar, guardar e usar dados das pessoas. Dados de saúde têm proteção reforçada.",
+    "exemplo": "Se a empresa repassa a uma rede social que alguém respondeu a perguntas sobre menopausa, pode ser multada.",
+    "no_redepill": "Por isso há a regra de nenhum código de rastreamento em páginas de saúde e a contratação de um responsável pelos dados.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "ripd",
+    "termo": "RIPD",
+    "formas": [
+      "RIPD",
+      "RIPD LGPD"
+    ],
+    "tipo": "sigla",
+    "nome": "Relatório de Impacto à Proteção de Dados Pessoais",
+    "o_que_e": "Documento que descreve quais dados a empresa coleta, quais riscos isso traz para as pessoas e como ela os reduz.",
+    "exemplo": "Se guardamos respostas de saúde de 1.000 pacientes, o relatório explica onde ficam e quem pode vê-las.",
+    "no_redepill": "Faz parte do pacote de R$ 8.000 a R$ 15.000 da preparação, junto com o responsável pelos dados e o seguro.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "dpo",
+    "termo": "DPO",
+    "formas": [
+      "DPO",
+      "DPO externo",
+      "Jurídico/DPO",
+      "jurídico/contabilidade/DPO"
+    ],
+    "tipo": "sigla",
+    "nome": "Data Protection Officer (encarregado de proteção de dados)",
+    "o_que_e": "Pessoa ou empresa responsável por cuidar para que os dados dos clientes sejam tratados conforme a lei.",
+    "exemplo": "Se um paciente pede para apagar seus dados, é esse responsável quem recebe e resolve o pedido.",
+    "no_redepill": "Será contratado de fora. Entra na preparação e depois nas despesas fixas mensais, junto com contabilidade e advogados.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "febrasgo",
+    "termo": "FEBRASGO",
+    "formas": [
+      "FEBRASGO",
+      "Médicos FEBRASGO",
+      "honorário FEBRASGO",
+      "cotação FEBRASGO"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Federação Brasileira das Associações de Ginecologia e Obstetrícia",
+    "o_que_e": "Entidade que reúne os médicos ginecologistas do país e concede o título de especialista. No texto, indica ginecologistas com esse título.",
+    "exemplo": "Se a médica com esse título cobra R$ 110 pela primeira consulta, o Plus+ fica em R$ 149,90.",
+    "no_redepill": "Até R$ 115 por atendimento: mantém R$ 149,90. De R$ 116 a R$ 130: ajustar as contas. Acima de R$ 130: o Plus+ sobe para R$ 169,90 a R$ 179,90.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "cfn-confef",
+    "termo": "CFN e CONFEF",
+    "formas": [
+      "CFN",
+      "CONFEF",
+      "Nutri CFN",
+      "Treino CONFEF"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Conselho Federal de Nutrição e Conselho Federal de Educação Física",
+    "o_que_e": "Órgãos que registram e fiscalizam nutricionistas e profissionais de educação física.",
+    "exemplo": "Se o plano incluir dieta e treino, quem orienta precisa ter registro em um desses conselhos.",
+    "no_redepill": "Fase 2: plano com nutricionista e treino, de R$ 229 a R$ 249. É hipótese.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "inpi",
+    "termo": "INPI",
+    "formas": [
+      "INPI",
+      "Registro INPI"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Instituto Nacional da Propriedade Industrial",
+    "o_que_e": "Órgão federal onde se registra uma marca, para que só o dono possa usá-la.",
+    "exemplo": "Se registrarmos o nome da marca feminina, nenhuma outra empresa de saúde poderá usar o mesmo nome.",
+    "no_redepill": "Registro das 2 marcas, dentro dos R$ 10.000 a R$ 20.000 previstos para nome e aparência.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "vigitel",
+    "termo": "Vigitel",
+    "formas": [
+      "Vigitel",
+      "Vigitel 2025"
+    ],
+    "tipo": "sigla",
+    "nome": "Vigilância de Fatores de Risco e Proteção para Doenças Crônicas por Inquérito Telefônico",
+    "o_que_e": "Pesquisa anual do Ministério da Saúde, feita por telefone, sobre hábitos e problemas de saúde dos brasileiros.",
+    "exemplo": "A edição de 2025 é a fonte do número de 31,7% ligado à insônia.",
+    "no_redepill": "Usada para mostrar o tamanho do público da Marca Ela com problema de sono.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "stf-tema-1389",
+    "termo": "STF Tema 1.389",
+    "formas": [
+      "STF Tema 1.389"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Tema 1.389 do Supremo Tribunal Federal",
+    "o_que_e": "Julgamento do Supremo que trata de quando é válido contratar um profissional como empresa ou autônomo, sem carteira assinada.",
+    "exemplo": "Se um médico contratado como empresa cumpre horário fixo todo dia, pode pedir na Justiça os direitos de empregado.",
+    "no_redepill": "Pagar o médico por atendimento feito, e não por hora fixa, reduz esse risco.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "vinculo-trabalhista",
+    "termo": "vínculo trabalhista",
+    "formas": [
+      "vínculo trabalhista"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Quando a Justiça entende que um prestador de serviço era, na prática, empregado, e manda pagar férias, 13º e demais direitos.",
+    "exemplo": "Se a médica recebe valor fixo por mês e cumpre horário, pode ser vista como empregada.",
+    "no_redepill": "O pagamento 100% por atendimento feito foi escolhido também para reduzir esse risco.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "parecer-juridico",
+    "termo": "Parecer Jurídico",
+    "formas": [
+      "Parecer Jurídico",
+      "parecer jurídico",
+      "Parecer",
+      "Parecer Jurídico Formal",
+      "Parecer Jurídico Especialista",
+      "parecer jurídico especialista",
+      "parecer tributário",
+      "sujeito a parecer",
+      "Parecer #2"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Resposta por escrito de um advogado especialista dizendo o que a lei permite ou proíbe num caso concreto.",
+    "exemplo": "Se perguntamos quem paga a visita presencial a cada 180 dias, o advogado responde por escrito e assina.",
+    "no_redepill": "32 perguntas a especialistas em direito médico, Anvisa e planos de saúde. Custo: R$ 12.000 a R$ 25.000. É a primeira pendência obrigatória.",
+    "onde": "04_PENDENCIAS_VALIDACAO.md"
+  },
+  {
+    "k": "parecer-fase-1-expresso",
+    "termo": "Parecer Fase 1 Expresso",
+    "formas": [
+      "Parecer Fase 1 Expresso",
+      "Parecer Jurídico em 2 Fases",
+      "Fase 1 Jurídica",
+      "Fase 1 (10 perguntas, ~10 dias)"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Primeira parte da consulta aos advogados: as 10 perguntas mais urgentes, respondidas em cerca de 10 dias.",
+    "exemplo": "Se as 10 respostas chegam em 10 dias, o projeto anda sem esperar as outras 22.",
+    "no_redepill": "Conduzido pelo Ederson. Começa por plano de saúde, visita presencial a cada 180 dias e perimenopausa. Roda junto com o Sprint de 14 dias.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "acordo-de-socios",
+    "termo": "Acordo de Sócios",
+    "formas": [
+      "Acordo de Sócios",
+      "Acordo de Sócios 50/50",
+      "cláusula de desempate",
+      "desempate",
+      "conflito de interesse"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Contrato entre os sócios que define a parte de cada um, como se decide em caso de empate e o que acontece se alguém sair.",
+    "exemplo": "Se a votação empata em 50 a 50, a regra de desempate do contrato diz quem decide.",
+    "no_redepill": "Divisão 50/50. Deve tratar de desempate, dono das marcas e dos perfis, veto do Diretor Técnico e da empresa importadora do Renato. Rascunho em 15 dias.",
+    "onde": "04_PENDENCIAS_VALIDACAO.md"
+  },
+  {
+    "k": "vesting",
+    "termo": "vesting",
+    "formas": [
+      "vesting"
+    ],
+    "tipo": "ingles",
+    "nome": "Vesting (direito adquirido aos poucos)",
+    "o_que_e": "Regra pela qual o sócio só se torna dono definitivo da sua parte aos poucos, conforme permanece e trabalha na empresa.",
+    "exemplo": "Se o combinado é ganhar a parte ao longo de 4 anos e o sócio sai depois de 1, ele fica só com um quarto.",
+    "no_redepill": "Deve constar do Acordo de Sócios.",
+    "onde": "04_PENDENCIAS_VALIDACAO.md"
+  },
+  {
+    "k": "aportes-diluicao",
+    "termo": "aportes e diluição",
+    "formas": [
+      "aportes/diluição",
+      "aportar capital",
+      "aporte/esforço em espécie",
+      "aporte"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Aporte é o dinheiro que o sócio coloca na empresa. Diluição é a redução da fatia de quem não acompanha um novo aporte.",
+    "exemplo": "Se dois sócios têm 50% cada e só um coloca mais dinheiro, a fatia do outro pode cair para 40%.",
+    "no_redepill": "Preparação dividida em 50% Renato e 50% Ederson e Hélio. Os R$ 4.500 por mês que o Renato paga à equipe de conteúdo contam à parte, como contribuição dele.",
+    "onde": "04_PENDENCIAS_VALIDACAO.md"
+  },
+  {
+    "k": "compliance",
+    "termo": "compliance",
+    "formas": [
+      "compliance",
+      "veto de compliance",
+      "compliance contínuo",
+      "veto inegociável de compliance"
+    ],
+    "tipo": "ingles",
+    "nome": "Compliance (conformidade com as regras)",
+    "o_que_e": "Cuidado permanente para que a empresa cumpra as leis e as normas do seu setor.",
+    "exemplo": "Se um anúncio promete resultado garantido, o que as regras médicas proíbem, ele é barrado antes de ir ao ar.",
+    "no_redepill": "O Diretor Técnico tem poder de veto que não se negocia. A conferência é contínua e cobre conselho de medicina, Anvisa, planos de saúde e proteção de dados.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "governanca",
+    "termo": "Governança",
+    "formas": [
+      "Governança",
+      "Recomendação Crítica de Governança"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Regras sobre quem decide o quê na empresa e como as decisões são registradas e conferidas.",
+    "exemplo": "Se os sócios aprovam o orçamento em reunião e registram em ata, isso é governança.",
+    "no_redepill": "Recomendação: não pular a consulta aos advogados, rodar o Sprint de 14 dias e assinar o Acordo de Sócios.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "cnpj-neutro",
+    "termo": "CNPJ Neutro",
+    "formas": [
+      "CNPJ Neutro",
+      "CNPJ neutro",
+      "CNPJ com razão social neutra",
+      "razão social neutra",
+      "CNPJ"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "Cadastro Nacional da Pessoa Jurídica com razão social neutra",
+    "o_que_e": "Uma única empresa, com nome oficial genérico que não cita nenhuma das marcas, para servir às duas.",
+    "exemplo": "Se o nome oficial for algo como 'clínica de saúde', a mesma empresa pode operar a marca masculina e a feminina.",
+    "no_redepill": "Abrir já, sem esperar o nome final das marcas, para não atrasar o registro no conselho de medicina. O nome 'RedePill' deixa de ser usado comercialmente.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "pj",
+    "termo": "PJ",
+    "formas": [
+      "PJ",
+      "CRM PJ",
+      "Registro CRM PJ"
+    ],
+    "tipo": "sigla",
+    "nome": "Pessoa Jurídica",
+    "o_que_e": "Empresa, isto é, um negócio com CNPJ, em oposição à pessoa física, que é o indivíduo com CPF.",
+    "exemplo": "Se a empresa precisa de registro no conselho de medicina, esse é o registro PJ, diferente do registro pessoal de cada médico.",
+    "no_redepill": "Abertura da empresa, registro no conselho de medicina, taxas e Acordo de Sócios: R$ 6.000 a R$ 12.000.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "holding",
+    "termo": "holding",
+    "formas": [
+      "holding",
+      "holding/clínica de saúde"
+    ],
+    "tipo": "ingles",
+    "nome": "Holding (empresa controladora)",
+    "o_que_e": "Empresa criada para ser dona de outras empresas ou de marcas, sem aparecer para o público.",
+    "exemplo": "Se uma empresa de nome genérico é dona das marcas Ele e Ela, o público só vê as marcas.",
+    "no_redepill": "É um dos exemplos de nome neutro sugeridos para abrir a empresa.",
+    "onde": "04_PENDENCIAS_VALIDACAO.md"
+  },
+  {
+    "k": "responsabilidade-civil-objetiva",
+    "termo": "responsabilidade civil objetiva",
+    "formas": [
+      "responsabilidade civil objetiva"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Dever de indenizar o cliente por um dano mesmo sem culpa provada: basta mostrar que o serviço falhou e causou o prejuízo.",
+    "exemplo": "Se um paciente é prejudicado por falha no atendimento, a empresa paga a indenização mesmo sem ter agido de má-fé.",
+    "no_redepill": "É um dos riscos apontados para quem pular a consulta aos advogados.",
+    "onde": "04_PENDENCIAS_VALIDACAO.md"
+  },
+  {
+    "k": "interdicao-autuacao-cassacao",
+    "termo": "interdição, autuação e cassação",
+    "formas": [
+      "interdição",
+      "autuação",
+      "cassação",
+      "Existencial"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Três punições: interdição é o fechamento do serviço; autuação é a multa formal; cassação é a perda do registro para atuar.",
+    "exemplo": "Se a fiscalização encontra propaganda irregular de remédio, pode multar e até suspender a operação.",
+    "no_redepill": "O documento chama esse risco de 'existencial', porque pode acabar com o negócio: fechamento pela Anvisa, multa da agência dos planos de saúde e perda do registro médico.",
+    "onde": "04_PENDENCIAS_VALIDACAO.md"
+  },
+  {
+    "k": "seguro-rc",
+    "termo": "seguro RC",
+    "formas": [
+      "seguro RC",
+      "Seguro RC",
+      "Seguro RC Inicial",
+      "Seguro RC rateado"
+    ],
+    "tipo": "sigla",
+    "nome": "Seguro de Responsabilidade Civil",
+    "o_que_e": "Seguro que paga indenizações se um paciente processar a empresa ou o médico por um dano.",
+    "exemplo": "Se um paciente ganha na Justiça uma indenização de R$ 50.000, o seguro cobre até o valor contratado.",
+    "no_redepill": "Contratado por ano. Entra no pacote de R$ 8.000 a R$ 15.000 da preparação e depois é dividido nas despesas mensais.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "regime-tributario",
+    "termo": "Regime Tributário",
+    "formas": [
+      "Regime Tributário",
+      "enquadramento lícito",
+      "alíquota",
+      "alíquota líquida real",
+      "Benefício Tributário"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Forma escolhida para calcular os impostos da empresa. Alíquota é a porcentagem de imposto cobrada sobre o que a empresa recebe.",
+    "exemplo": "Se a alíquota cai de 14% para 8%, sobram de R$ 5 a R$ 8 a mais por assinante por mês.",
+    "no_redepill": "As contas usam 14%. Falta a contabilidade confirmar se dá para pagar de 8% a 10% dentro da lei.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "lucro-presumido",
+    "termo": "Lucro Presumido",
+    "formas": [
+      "Lucro Presumido"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Forma de pagar imposto em que o governo supõe uma porcentagem fixa de lucro sobre o que a empresa recebe e cobra sobre ela.",
+    "exemplo": "Se a empresa recebe R$ 100.000 no mês, paga cerca de R$ 14.000 de impostos, com lucro ou sem.",
+    "no_redepill": "É a base das contas: cerca de 14% sobre a receita. É premissa a validar com a contabilidade.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "simples-fator-r",
+    "termo": "Simples/Fator R",
+    "formas": [
+      "Simples/Fator R",
+      "Fator R"
+    ],
+    "tipo": "jargao",
+    "nome": "Simples Nacional e Fator R",
+    "o_que_e": "Simples é a forma de imposto reduzido para empresas menores. Fator R é a conta que compara folha de pagamento e receita para definir se o imposto é o menor.",
+    "exemplo": "Se a folha de pagamento somar pelo menos 28% da receita, a empresa de serviços paga a faixa mais baixa.",
+    "no_redepill": "Se a contabilidade confirmar esse caminho, o imposto pode cair de 14% para cerca de 8% a 11%.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "iss-ibs",
+    "termo": "ISS e IBS",
+    "formas": [
+      "ISS",
+      "IBS",
+      "IBS 2027",
+      "ISS, IBS 2027"
+    ],
+    "tipo": "sigla",
+    "nome": "Imposto Sobre Serviços e Imposto sobre Bens e Serviços",
+    "o_que_e": "ISS é o imposto que a prefeitura cobra sobre serviços. IBS é o imposto novo da reforma tributária, que vai substituí-lo aos poucos.",
+    "exemplo": "Se a cidade cobra 5% de ISS, uma mensalidade de R$ 100 paga R$ 5 só desse imposto.",
+    "no_redepill": "A consulta à contabilidade deve cobrir o ISS e o efeito do IBS a partir de 2027.",
+    "onde": "04_PENDENCIAS_VALIDACAO.md"
+  },
+  {
+    "k": "sla",
+    "termo": "SLA",
+    "formas": [
+      "SLA",
+      "SLA 24–48h"
+    ],
+    "tipo": "sigla",
+    "nome": "Service Level Agreement (prazo de atendimento combinado)",
+    "o_que_e": "Prazo máximo prometido para responder ou entregar algo.",
+    "exemplo": "Se o paciente escreve às 9h e o prazo é de 2 horas úteis, a resposta deve chegar até as 11h.",
+    "no_redepill": "Diretor Técnico revisa conteúdo em 24 a 48 horas. WhatsApp: até 2 horas úteis para assuntos administrativos e até 8 horas úteis para assuntos clínicos.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "v1",
+    "termo": "V1",
+    "formas": [
+      "V1",
+      "estreia (V1)",
+      "Escopo da V1"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "Versão 1",
+    "o_que_e": "Primeira versão do serviço, a que vai ao ar na estreia.",
+    "exemplo": "Se o paciente assinar no dia da estreia, encontra só o que está na V1.",
+    "no_redepill": "Inclui perimenopausa com hormônios comuns, queda de cabelo, saúde sexual e sono e hábitos. Não receita remédio controlado. Estreia prevista entre fevereiro e abril de 2027.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "v1a-v1b",
+    "termo": "V1A e V1B",
+    "formas": [
+      "V1A",
+      "V1B",
+      "V1A → V1B +45d",
+      "V1A/V1B",
+      "Estreia Sequenciada"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "Estreia Sequenciada",
+    "o_que_e": "Estreia em duas etapas: primeiro uma marca (V1A) e, 45 dias depois, a outra (V1B).",
+    "exemplo": "Se a primeira marca estreia em 1º de março, a segunda entra por volta de 15 de abril.",
+    "no_redepill": "A marca que sai primeiro será escolhida pelos dados do dia 14 do Sprint.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "opcao-a-limpa",
+    "termo": "V1 Limpa (Opção A)",
+    "formas": [
+      "V1 Limpa",
+      "Opção A",
+      "Zero Portaria 344",
+      "V1 Limpa (Zero Portaria 344)"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Decisão de estrear sem nenhum remédio controlado, para evitar as exigências mais pesadas da lei no começo.",
+    "exemplo": "Se um paciente pedir testosterona na estreia, a resposta é que esse tratamento ainda não é oferecido.",
+    "no_redepill": "Estreia com perimenopausa (hormônios comuns), queda de cabelo, saúde sexual e sono e hábitos, com receita aberta. A testosterona fica para a Fase 1B.",
+    "onde": "04_PENDENCIAS_VALIDACAO.md"
+  },
+  {
+    "k": "fase-1b",
+    "termo": "Fase 1B",
+    "formas": [
+      "Fase 1B",
+      "Fase 1B/2",
+      "V1→1B",
+      "SNCR na 1B",
+      "Data-alvo Fase 1B"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Segunda etapa do serviço, em que entra a reposição de testosterona feita dentro das regras.",
+    "exemplo": "Se as 4 condições forem cumpridas até maio de 2027, a etapa pode abrir em junho.",
+    "no_redepill": "Data-alvo: junho a agosto de 2027. Condições: resposta dos advogados, sistema nacional de receitas controladas, 75% dos assinantes mantidos aos 30 dias e lista de espera.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "fase-2",
+    "termo": "Fase 2",
+    "formas": [
+      "Fase 2",
+      "Fase 1B/2"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Etapa futura, depois da Fase 1B, em que entram novos serviços e a venda para empresas.",
+    "exemplo": "Se o assinante quiser também nutricionista e treino, isso só existe na Fase 2.",
+    "no_redepill": "Plano com nutricionista e treino de R$ 229 a R$ 249 (hipótese) e contratos fixos com academias e empresas.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "onda-0",
+    "termo": "Onda 0",
+    "formas": [
+      "Onda 0",
+      "ONDA 0"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Etapa de preparação antes da estreia: advogados, abertura da empresa, marcas, seguros e sistemas.",
+    "exemplo": "Se a empresa ainda não tem registro no conselho de medicina, estamos na Onda 0.",
+    "no_redepill": "Custo único de R$ 42.000 a R$ 84.000, dividido em 50% Renato e 50% Ederson e Hélio. Nenhum gasto com programação ou anúncio antes de fechar as pendências dessa etapa.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "sprint-14d",
+    "termo": "Sprint de Evidência de 14 dias",
+    "formas": [
+      "Sprint de Evidência de 14 dias",
+      "Sprint de Evidência de 14 Dias",
+      "Sprint de Evidência",
+      "Sprint 14d",
+      "Sprint",
+      "Dia 14"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "Sprint (corrida curta de trabalho)",
+    "o_que_e": "Duas semanas de testes baratos para colher provas reais de que existe procura, antes de gastar com sistema ou anúncio.",
+    "exemplo": "Se em 14 dias a página tiver 400 visitas e as entrevistas confirmarem o preço, os sócios decidem com dados.",
+    "no_redepill": "Custo perto de zero: estatísticas do Instagram do Renato, 15 a 20 entrevistas com pacientes, 10 cotações de médicos, uma página por marca e teste com convênios.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "hard-gate",
+    "termo": "gates",
+    "formas": [
+      "gates",
+      "4 gates"
+    ],
+    "tipo": "ingles",
+    "nome": "Gates (portões, isto é, condições obrigatórias)",
+    "o_que_e": "Condições que precisam estar todas cumpridas para o projeto passar à etapa seguinte. Se faltar uma, não passa.",
+    "exemplo": "Se três condições estão prontas e a quarta não, a Fase 1B não abre.",
+    "no_redepill": "A Fase 1B tem 4: resposta dos advogados, sistema nacional de receitas controladas, 75% dos assinantes mantidos aos 30 dias e lista de espera.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "hard-stop",
+    "termo": "Hard Stops",
+    "formas": [
+      "Hard Stops",
+      "Hard Stops Obrigatórios"
+    ],
+    "tipo": "ingles",
+    "nome": "Hard stops (paradas obrigatórias)",
+    "o_que_e": "Pontos em que o projeto tem de parar até que uma decisão seja tomada. Sem ela, não se gasta nada adiante.",
+    "exemplo": "Se o Acordo de Sócios não estiver assinado, não se contrata programação nem anúncio.",
+    "no_redepill": "São 7 pendências: advogados, Acordo de Sócios, orçamento, marcas e empresa, o que entra na estreia, Sprint de 14 dias e áudios mais consulta sobre impostos.",
+    "onde": "04_PENDENCIAS_VALIDACAO.md"
+  },
+  {
+    "k": "war-room",
+    "termo": "War Room",
+    "formas": [
+      "War Room",
+      "War Room de 4 rodadas",
+      "Pós-War Room"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "War room (sala de guerra)",
+    "o_que_e": "Rodada intensa de debate em que as divergências do plano foram discutidas uma a uma até sair uma decisão.",
+    "exemplo": "Se dois pontos de vista discordavam sobre o preço, o debate fechou uma regra única.",
+    "no_redepill": "Teve 4 rodadas. Dela saíram decisões como subir o Plus+ para R$ 169,90 a R$ 179,90 se o médico ficar mais caro.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "chassi-unico",
+    "termo": "Chassi Único",
+    "formas": [
+      "Chassi Único",
+      "chassi técnico",
+      "mesmo chassi técnico",
+      "chassi técnico/clínico"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Uma só estrutura por trás das duas marcas: a mesma empresa, os mesmos sistemas e a mesma equipe médica.",
+    "exemplo": "Se a marca feminina e a masculina usam o mesmo prontuário e o mesmo atendimento, paga-se uma estrutura só.",
+    "no_redepill": "Duas marcas separadas na frente, uma única empresa de nome neutro por trás.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "marcas-ele-ela",
+    "termo": "Marca Ela e Marca Ele",
+    "formas": [
+      "Marca Ela",
+      "Marca Ele",
+      "Ele & Ela",
+      "Ele/Ela",
+      "Ele vs. Ela",
+      "2 Marcas Separadas",
+      "Arquitetura de Marcas Separadas",
+      "marcas separadas"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "As duas marcas do projeto: uma para mulheres e outra para homens, cada uma com nome, aparência e comunicação próprios.",
+    "exemplo": "Se uma mulher de 45 anos procura ajuda para a menopausa, ela encontra a Marca Ela, e não um nome com cara masculina.",
+    "no_redepill": "Marca Ela: mulheres de 35 a 55 anos. Marca Ele: homens de 28 a 50 anos. Consenso de 04/12 entre Ederson, Renato e Hélio. Os nomes finais ainda serão criados.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "diretor-tecnico",
+    "termo": "Diretor Técnico (DT)",
+    "formas": [
+      "DT",
+      "Diretor Técnico",
+      "Diretor Técnico Médico",
+      "Diretor Técnico (CRM)",
+      "futuro DT"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "Diretor Técnico Médico",
+    "o_que_e": "Médico que responde pela empresa perante o conselho de medicina. Toda clínica é obrigada a ter um.",
+    "exemplo": "Se um vídeo promete resultado que a medicina não garante, ele barra a publicação.",
+    "no_redepill": "Custa R$ 5.000 por mês (estrutura enxuta) ou R$ 8.000 (completa). Revisa conteúdo em 24 a 48 horas e tem veto que não se negocia.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "co-rosto",
+    "termo": "Co-Rosto Feminino",
+    "formas": [
+      "Co-Rosto Feminino",
+      "Co-Rosto Clínico Feminino",
+      "Co-Rosto",
+      "Médica Educadora"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Médica que aparece nos vídeos e textos como o rosto da marca feminina, assim como o Renato é o rosto da masculina.",
+    "exemplo": "Se uma ginecologista grava vídeos explicando a menopausa em nome da marca, ela é o co-rosto.",
+    "no_redepill": "Custo de R$ 2.500 a R$ 4.500 por mês. Com ela, a despesa fixa sobe de R$ 16.000 para R$ 29.000 por mês e o ponto de equilíbrio vai para 614 a 845 assinantes.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "selo-transparencia",
+    "termo": "Selo de Transparência Radical",
+    "formas": [
+      "Selo de Transparência Radical"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Conjunto de promessas públicas ao cliente, para mostrar que não há pegadinha na assinatura.",
+    "exemplo": "Se a renovação vence no dia 10, o assinante é avisado no dia 7 e pode cancelar com um clique.",
+    "no_redepill": "Quatro promessas: perguntas de saúde antes de pagar, nenhum rastreamento em dados de saúde, aviso 3 dias antes da cobrança e cancelamento em 1 clique no plano mensal.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "dual-lane-whatsapp",
+    "termo": "Dual-Lane WhatsApp",
+    "formas": [
+      "Dual-Lane WhatsApp",
+      "Fila Admin",
+      "Fila Clínica",
+      "WhatsApp Clínico",
+      "WhatsApp Admin",
+      "WhatsApp clín."
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "Dual-lane (duas faixas)",
+    "o_que_e": "Atendimento por WhatsApp separado em duas filas: uma para assuntos de plano e pagamento, outra para assuntos de saúde.",
+    "exemplo": "Se o paciente pergunta sobre o boleto, vai para uma fila. Se pergunta sobre um efeito do remédio, vai para a outra.",
+    "no_redepill": "Fila administrativa: resposta em até 2 horas úteis. Fila clínica: até 8 horas úteis, com registro no prontuário.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "diario-30s",
+    "termo": "Diário 30s",
+    "formas": [
+      "Diário 30s",
+      "Diário de Sintomas 30s"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "Diário de Sintomas de 30 segundos",
+    "o_que_e": "Registro rápido que o paciente faz de como está se sentindo, em cerca de 30 segundos.",
+    "exemplo": "Se a paciente marca todo dia como dormiu, em um mês o médico vê se o tratamento está funcionando.",
+    "no_redepill": "Uma das ferramentas para manter o assinante além do primeiro mês.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "plano-15-dias",
+    "termo": "Plano dos Primeiros 15 Dias",
+    "formas": [
+      "Plano dos Primeiros 15 Dias"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Roteiro de acompanhamento das duas primeiras semanas do assinante, para ele sentir o cuidado logo no início.",
+    "exemplo": "Se o paciente recebe orientações e contatos programados nos primeiros 15 dias, tende a não cancelar no primeiro mês.",
+    "no_redepill": "Usado junto com o plano trimestral e o diário de sintomas para manter 75% dos assinantes no mês 2 e 60% no mês 3.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "dossie-clinico",
+    "termo": "Dossiê Clínico Portável",
+    "formas": [
+      "Dossiê Clínico Portável"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Resumo organizado do histórico de saúde do paciente, que ele pode levar para qualquer outro médico.",
+    "exemplo": "Se o assinante for a uma consulta presencial, leva o resumo com exames, tratamentos e evolução.",
+    "no_redepill": "Entregue quando o assinante completa 180 dias.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "hibrido-a-c",
+    "termo": "Híbrido A+C",
+    "formas": [
+      "Híbrido A+C"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Nome interno do desenho de preços em estudo, que junta duas das opções avaliadas, a A e a C.",
+    "exemplo": "Se o teste confirmar, haverá dois planos mensais e a opção de pagar três meses com desconto.",
+    "no_redepill": "Essencial a cerca de R$ 99,90 e Plus+ a cerca de R$ 149,90 por mês, com opção trimestral em 3 vezes sem juros. A validar no Sprint de 14 dias.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "essencial-plus",
+    "termo": "Essencial e Plus+",
+    "formas": [
+      "Essencial",
+      "Plus+",
+      "Essencial Mensal",
+      "Plus+ Mensal",
+      "Plus+ Trimestral"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Nomes dos dois planos em estudo: o Essencial, mais simples e barato, e o Plus+, mais completo.",
+    "exemplo": "Se a pessoa quer tratar só queda de cabelo, o Essencial basta. Para perimenopausa, é o Plus+.",
+    "no_redepill": "Essencial: R$ 99,90 por mês (cabelo, saúde sexual ou sono). Plus+: R$ 149,90 por mês (perimenopausa ou mais de um cuidado). Preços sem remédio e sem exame.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "pilar",
+    "termo": "pilares",
+    "formas": [
+      "pilares simples",
+      "multipilar",
+      "Multipilar"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Cada área de cuidado oferecida: cabelo, saúde sexual, sono ou perimenopausa. 'Multipilar' é o plano que cobre mais de uma.",
+    "exemplo": "Se o assinante trata queda de cabelo e insônia ao mesmo tempo, precisa de um plano multipilar.",
+    "no_redepill": "Uma área simples fica no Essencial. Perimenopausa ou mais de uma área ficam no Plus+.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "turismo-primeira-consulta",
+    "termo": "Turismo de 1ª Consulta",
+    "formas": [
+      "Turismo de 1ª Consulta",
+      "turista"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Paciente que assina, faz a primeira consulta, que é a parte mais cara, e cancela logo depois.",
+    "exemplo": "A consulta custa de R$ 55 a R$ 110 e a mensalidade líquida rende de R$ 79 a R$ 118: cada caso deixa de R$ 15 de perda a R$ 4 de ganho.",
+    "no_redepill": "Reação definida: incentivar o plano trimestral em 3 vezes sem juros, o plano dos primeiros 15 dias e o diário de sintomas.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "regra-de-ouro",
+    "termo": "Regra de Ouro Comercial",
+    "formas": [
+      "Regra de Ouro Comercial"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Limite obrigatório de quanto se pode gastar para conquistar cada assinante e em quanto tempo esse gasto tem de voltar.",
+    "exemplo": "Se uma campanha estiver custando R$ 130 por assinante, ela é pausada na hora.",
+    "no_redepill": "Gasto máximo de R$ 65 a R$ 120 por assinante, com retorno em até 3 meses.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "parceira-regulada",
+    "termo": "Parceira Regulada",
+    "formas": [
+      "Parceira Regulada",
+      "Piloto via Parceira Regulada",
+      "ponte Onda 0"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Empresa de consulta a distância já autorizada a funcionar, que poderia atender os primeiros pacientes enquanto a nossa estrutura não fica pronta.",
+    "exemplo": "Se o registro da empresa atrasar, os primeiros atendimentos poderiam acontecer pela parceira.",
+    "no_redepill": "Alternativa para a estreia, citando a Rapidoc como exemplo. Depende da resposta dos advogados.",
+    "onde": "04_PENDENCIAS_VALIDACAO.md"
+  },
+  {
+    "k": "diretorio-labs",
+    "termo": "Diretório de Labs Populares",
+    "formas": [
+      "Diretório de Labs Populares"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Lista de laboratórios de preço acessível indicada ao paciente que precisa fazer exames.",
+    "exemplo": "Se o convênio do paciente não cobrir um exame, ele consulta a lista e escolhe um laboratório barato perto de casa.",
+    "no_redepill": "A empresa não recebe comissão desses laboratórios.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "fases-auditoria",
+    "termo": "Fase 3, Fase 6 e Fase 7",
+    "formas": [
+      "Fase 3",
+      "Fase 6",
+      "Fase 7",
+      "Fase 3 (v1.0)",
+      "Ciclo de Refinamento #1"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Etapas numeradas do trabalho de montar e revisar estes documentos. Não são fases do serviço nem do lançamento.",
+    "exemplo": "Na Fase 3, a primeira versão do plano recebeu notas 48,0 e 34,0. Na Fase 7, já corrigido, recebeu 67,9 e 63,9.",
+    "no_redepill": "No Ciclo de Refinamento #1 foram aplicados os ajustes de texto pedidos pelos dois auditores.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "opus-fable",
+    "termo": "Claude Opus e Claude Fable",
+    "formas": [
+      "Claude Opus",
+      "Claude Fable",
+      "Opus",
+      "Fable",
+      "auditorias independentes",
+      "Auditorias Independentes"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Dois programas de inteligência artificial usados como auditores independentes: leram o plano, apontaram falhas e deram nota de 0 a 100.",
+    "exemplo": "Na última rodada, um deu nota 67,9 e o outro 63,9.",
+    "no_redepill": "Os dois aprovaram apresentar o plano aos sócios e rodar o Sprint de 14 dias e a primeira fase da consulta aos advogados.",
+    "onde": "00_RESUMO_EXECUTIVO.md"
+  },
+  {
+    "k": "pro-labore",
+    "termo": "Pró-Labore",
+    "formas": [
+      "Pró-Labore",
+      "Sem Pró-Labore dos Sócios"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Pagamento mensal ao sócio que trabalha na empresa. É diferente da divisão de lucros.",
+    "exemplo": "Se um sócio recebesse R$ 5.000 por mês pelo trabalho, isso entraria nas despesas fixas.",
+    "no_redepill": "Nos meses 1 a 6, os sócios não recebem pró-labore.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  },
+  {
+    "k": "part-time-escalavel",
+    "termo": "part-time escalável",
+    "formas": [
+      "part-time escalável",
+      "part-time"
+    ],
+    "tipo": "ingles",
+    "nome": "Part-time (meio período)",
+    "o_que_e": "Pessoa contratada por meio período, com horas que podem aumentar conforme cresce o número de assinantes.",
+    "exemplo": "Se o atendimento começa com 4 horas por dia e os pacientes dobram, passa-se a 8 horas.",
+    "no_redepill": "Vale para o atendimento administrativo pelo WhatsApp.",
+    "onde": "06_MODELO_NEGOCIO.md"
+  }
+]

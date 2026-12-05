@@ -1,0 +1,10 @@
+[
+ {
+  "k": "conduta",
+  "termo": "conduta",
+  "nome": "Conduta médica (a decisão do médico sobre o que fazer)",
+  "o_que_e": "O que o médico decide depois de avaliar o paciente: tratar, pedir mais exames, só acompanhar ou encaminhar a outro profissional.",
+  "exemplo": "Se a paciente faz o exame no dia 10 e o médico define o tratamento no dia 20, a primeira conduta saiu em 20 dias.",
+  "no_redepill": "Meta da V1 para perimenopausa e queda capilar feminina: 75% ou mais com exame feito e primeira conduta em até 30 dias."
+ }
+]

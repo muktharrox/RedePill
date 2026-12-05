@@ -1,0 +1,2644 @@
+[
+  {
+    "k": "cac",
+    "termo": "CAC",
+    "formas": [
+      "CAC",
+      "CAC Blended",
+      "CAC Esperado",
+      "CAC por canal",
+      "Disciplina de CAC",
+      "custo real de aquisição"
+    ],
+    "tipo": "sigla",
+    "nome": "Customer Acquisition Cost (custo de aquisição de cliente)",
+    "o_que_e": "Quanto gastamos, em média, para conquistar um novo assinante pagante, somando anúncios, produção de vídeos e criadores de conteúdo.",
+    "exemplo": "Se gastarmos R$ 9.000 num mês e entrarem 100 novos pagantes, o CAC é R$ 90.",
+    "no_redepill": "Teto da V1: de R$ 65 a R$ 120 por novo pagante. Acima de R$ 120 por 2 semanas, a mídia paga é congelada.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "payback",
+    "termo": "Payback",
+    "formas": [
+      "Payback",
+      "payback",
+      "CAC Payback"
+    ],
+    "tipo": "ingles",
+    "nome": "Payback (tempo de retorno)",
+    "o_que_e": "Em quantos meses o dinheiro gasto para conquistar um assinante volta para o caixa, pelo que sobra da mensalidade dele.",
+    "exemplo": "Se o gasto para conquistar um assinante for R$ 114 e a sobra for de cerca de R$ 38 por mês, o dinheiro volta em 3 meses.",
+    "no_redepill": "Meta: até 3 meses. Acima de 3,5 meses, a liberação de mais mídia paga é bloqueada.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "arpu",
+    "termo": "ARPU",
+    "formas": [
+      "ARPU",
+      "ARPU Líquido",
+      "ARPU Líquido Real"
+    ],
+    "tipo": "sigla",
+    "nome": "Average Revenue Per User (receita média por usuário)",
+    "o_que_e": "Quanto cada assinante rende de receita por mês, em média. \"Líquido\" quer dizer o que sobra depois dos abatimentos.",
+    "exemplo": "No RedePill, a conta dá cerca de R$ 89,70 por assinante por mês.",
+    "no_redepill": "ARPU Líquido Real de aproximadamente R$ 89,70.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "margem",
+    "termo": "Margem de contribuição",
+    "formas": [
+      "margem de contribuição",
+      "margem de contribuição unitária",
+      "Margem de Contribuição",
+      "Margem Contribuição Mensal"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "O que sobra da mensalidade de um assinante depois de pagar os custos diretos de atendê-lo.",
+    "exemplo": "No RedePill, sobram de R$ 31,70 a R$ 45,37 por assinante por mês, cerca de R$ 38.",
+    "no_redepill": "De R$ 31,70 a R$ 45,37 por assinante por mês. É essa sobra que paga o gasto de conquistar o cliente.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "runway",
+    "termo": "Runway",
+    "formas": [
+      "Runway",
+      "runway",
+      "Caixa & Runway"
+    ],
+    "tipo": "ingles",
+    "nome": "Runway (fôlego de caixa)",
+    "o_que_e": "O dinheiro reservado para o projeto e por quanto tempo ele aguenta pagar as contas antes de acabar.",
+    "exemplo": "Se há R$ 120.000 em caixa e o gasto é de R$ 20.000 por mês, o fôlego é de 6 meses.",
+    "no_redepill": "Orçamento de R$ 120 mil a R$ 220 mil, que precisa estar aprovado antes de cobrar pacientes ou escalar mídia paga.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "ctr",
+    "termo": "CTR",
+    "formas": [
+      "CTR"
+    ],
+    "tipo": "sigla",
+    "nome": "Click-Through Rate (taxa de cliques)",
+    "o_que_e": "De cada 100 pessoas que veem um anúncio ou uma publicação, quantas clicam.",
+    "exemplo": "Se 1.000 pessoas veem o anúncio e 20 clicam, o CTR é 2%.",
+    "no_redepill": "Toda projeção de CTR é tratada como hipótese até o fim do Sprint de Evidência de 14 dias.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "icp",
+    "termo": "ICP",
+    "formas": [
+      "ICP",
+      "Ideal Customer Profile",
+      "ICP Primário",
+      "ICP Secundário",
+      "ICP Secundário Ético"
+    ],
+    "tipo": "sigla",
+    "nome": "Ideal Customer Profile (perfil de cliente ideal)",
+    "o_que_e": "O retrato do cliente que mais queremos atrair: idade, renda, problema que sente e o que o faz decidir pela compra. Não confundir com ICP-Brasil.",
+    "exemplo": "Na Marca Ela, é a \"Carla\": mulher de 35 a 55 anos com sintomas de perimenopausa.",
+    "no_redepill": "Ela: \"Carla\" (35 a 55 anos). Ele: \"Marcos\" (28 a 50+ anos). Foco nas classes B e C alta.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "anti-icp",
+    "termo": "Anti-ICP",
+    "formas": [
+      "Anti-ICP",
+      "anti-ICP"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "O tipo de pessoa que a divulgação deve afastar, porque o serviço não pode ou não deve atendê-la.",
+    "exemplo": "Quem procura anabolizante, receita rápida de tarja preta ou \"plano de saúde barato\".",
+    "no_redepill": "Cinco perfis a repelir antes do clique, incluindo menores de 18 anos e quem quer \"receita garantida sem falar com médico\".",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "gtm",
+    "termo": "GTM",
+    "formas": [
+      "GTM",
+      "Go-to-Market",
+      "Plano Go-to-Market"
+    ],
+    "tipo": "sigla",
+    "nome": "Go-to-Market (ida ao mercado)",
+    "o_que_e": "O plano de como levar o serviço ao público: por onde divulgar, em que ordem e com qual mensagem.",
+    "exemplo": "No RedePill, a ordem é: Sprint de 14 dias, Onda 0, V1 e depois Fases 1B e 2.",
+    "no_redepill": "O plano de marketing está subordinado ao Contrato Produto → GTM, que fixa 7 critérios obrigatórios.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "sla",
+    "termo": "SLA",
+    "formas": [
+      "SLA",
+      "SLAs",
+      "SLA Bilateral"
+    ],
+    "tipo": "sigla",
+    "nome": "Service Level Agreement (acordo de nível de serviço)",
+    "o_que_e": "O prazo máximo combinado para atender ou responder alguém.",
+    "exemplo": "O WhatsApp administrativo responde em até 2 horas úteis; o clínico, em até 8 horas úteis.",
+    "no_redepill": "1ª teleconsulta em 48 a 72 horas úteis; revisão de textos pelo Diretor Técnico em 24 a 48 horas úteis.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "lead",
+    "termo": "Lead",
+    "formas": [
+      "Lead Educativo",
+      "leads",
+      "leads brutos"
+    ],
+    "tipo": "ingles",
+    "nome": "Lead (contato interessado)",
+    "o_que_e": "Pessoa que demonstrou interesse e deixou um contato, mas ainda não comprou.",
+    "exemplo": "Quem entra na lista de espera ou baixa um guia educativo de sintomas é um Lead Educativo.",
+    "no_redepill": "O marketing não é medido por leads brutos, e sim por pagantes que podem ser atendidos e que permanecem.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "mql",
+    "termo": "MQL",
+    "formas": [
+      "MQL",
+      "MQL Administrativo",
+      "MQL/SQL",
+      "MQL / SQL"
+    ],
+    "tipo": "sigla",
+    "nome": "Marketing Qualified Lead (contato qualificado pelo marketing)",
+    "o_que_e": "Interessado que deu um sinal claro de que quer comprar e por isso é passado para o atendimento.",
+    "exemplo": "Visitante que chama o WhatsApp administrativo perguntando preço ou prazo de agendamento.",
+    "no_redepill": "Resposta em até 2 horas úteis. É proibido coletar ou opinar sobre sintomas e doses nesse atendimento.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "sql",
+    "termo": "SQL",
+    "formas": [
+      "SQL",
+      "Critério SQL"
+    ],
+    "tipo": "sigla",
+    "nome": "Sales Qualified Lead (contato qualificado para venda)",
+    "o_que_e": "Interessado que cumpre os requisitos mínimos para virar uma negociação de verdade.",
+    "exemplo": "Uma academia com 500 ou mais alunos ativos que aceita as regras éticas do programa.",
+    "no_redepill": "Critério: 500 ou mais alunos ou colaboradores, perfil classe B/C alta e aceite de zero comissão por paciente. Passagem a Vendas em até 24 horas úteis.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "b2c",
+    "termo": "B2C",
+    "formas": [
+      "B2C"
+    ],
+    "tipo": "sigla",
+    "nome": "Business to Consumer (empresa para consumidor)",
+    "o_que_e": "Venda direta da empresa para a pessoa, sem intermediário.",
+    "exemplo": "A paciente entra no site da Marca Ela, faz a pré-triagem e assina sozinha.",
+    "no_redepill": "É o modelo principal: a pessoa contrata sozinha pelo site da marca.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "b2b2c",
+    "termo": "B2B2C",
+    "formas": [
+      "B2B2C",
+      "B2B2C Ético",
+      "B2B2C ético"
+    ],
+    "tipo": "sigla",
+    "nome": "Business to Business to Consumer (empresa para empresa para consumidor)",
+    "o_que_e": "Chegar ao consumidor por meio de outra empresa, que oferece o serviço ao próprio público.",
+    "exemplo": "A rede de academias Cellfit oferece o programa aos alunos como benefício.",
+    "no_redepill": "Só com patrocínio ou benefício de valor fixo. Proibidos a comissão por aluno e o repasse de dado clínico à academia.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "funil",
+    "termo": "Funil",
+    "formas": [
+      "funil",
+      "Funil",
+      "TOPO DE FUNIL",
+      "MEIO DE FUNIL"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "O caminho da pessoa desde conhecer a marca até virar assinante. Em cada etapa uma parte desiste, por isso a imagem de um funil.",
+    "exemplo": "De cada 100 visitantes da página da Marca Ela, a meta é que de 12 a 20 comecem a pré-triagem e de 1 a 3 virem pagantes.",
+    "no_redepill": "Etapas: divulgação, página da marca, pré-triagem, pagamento, primeira consulta, permanência e recomendação. Os rastreadores de anúncio são cortados a partir da pré-triagem.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "landing-page",
+    "termo": "Landing Page (LP)",
+    "formas": [
+      "LP",
+      "Landing Pages",
+      "LP Institucional",
+      "LP de Intenção",
+      "LP pública"
+    ],
+    "tipo": "ingles",
+    "nome": "Landing Page (página de entrada)",
+    "o_que_e": "Página do site feita para apresentar o serviço a quem chega por um anúncio ou link e levá-lo a dar o próximo passo.",
+    "exemplo": "A página da Marca Ela, com o botão \"Iniciar Avaliação\".",
+    "no_redepill": "Uma página por marca, mais uma página de teste sem cobrança no Sprint de 14 dias. Todas com o rodapé de identificação exigido pelo CFM.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "taxa-de-conversao",
+    "termo": "Taxa de conversão",
+    "formas": [
+      "taxa de conversão",
+      "Conversão Ponta a Ponta",
+      "Taxas de Passagem"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "De cada 100 pessoas que estão numa etapa, quantas passam para a etapa seguinte.",
+    "exemplo": "Se 1.000 pessoas visitam a página e 20 viram pagantes, a taxa de conversão é 2%.",
+    "no_redepill": "Meta inicial de visitante a pagante: 0,8% a 3,0% na Marca Ela e 0,5% a 2,1% na Marca Ele. São hipóteses a validar.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "cohort",
+    "termo": "Coorte",
+    "formas": [
+      "Coorte",
+      "coorte mensal",
+      "Coorte Mensal",
+      "Coorte Mensal Pura"
+    ],
+    "tipo": "jargao",
+    "nome": "Cohort (coorte, turma de entrada)",
+    "o_que_e": "Grupo de assinantes que entraram no mesmo período e que é acompanhado junto ao longo do tempo.",
+    "exemplo": "Se 100 pessoas assinaram em março e 70 seguem ativas em junho, essa turma manteve 70%.",
+    "no_redepill": "A permanência é medida por turma mensal, no terceiro mês: meta de 70% na Marca Ela e 60% na Marca Ele.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "retencao",
+    "termo": "Retenção",
+    "formas": [
+      "retenção",
+      "Retenção M3",
+      "retenção M3",
+      "RETENÇÃO LONGITUDINAL"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Quantos assinantes continuam pagando e usando o serviço depois de um certo tempo.",
+    "exemplo": "Se de 100 assinantes 60 continuam ativos no terceiro mês, a retenção do mês 3 é 60%.",
+    "no_redepill": "Meta no terceiro mês: 70% ou mais na Marca Ela e 60% ou mais na Marca Ele. Canal de divulgação com menos de 45% é cortado, mesmo que traga clientes baratos.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "m1-m3-d30",
+    "termo": "M1, M3, D30, D90",
+    "formas": [
+      "M1",
+      "M3",
+      "M1-M6",
+      "M1–M6",
+      "M3–M6",
+      "D30",
+      "D90"
+    ],
+    "tipo": "jargao",
+    "nome": "Mês 1, Mês 3, Dia 30, Dia 90",
+    "o_que_e": "Forma curta de contar o tempo desde que a pessoa assinou: M é mês e D é dia.",
+    "exemplo": "M3 é o terceiro mês do assinante; D90 é o nonagésimo dia dele no programa.",
+    "no_redepill": "A permanência é medida no M3 (D90) e o acompanhamento planejado vai do M1 ao M6.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "north-star",
+    "termo": "North Star",
+    "formas": [
+      "North Star",
+      "NSM"
+    ],
+    "tipo": "metodo",
+    "nome": "North Star Metric (métrica estrela-guia)",
+    "o_que_e": "O número único que melhor mostra se o negócio entrega valor de verdade ao cliente e que orienta as decisões.",
+    "exemplo": "No RedePill, é a parcela dos assinantes de cada mês que continua ativa aos 90 dias e teve um atendimento clínico.",
+    "no_redepill": "Permanência no terceiro mês por turma mensal: 70% ou mais na Marca Ela e 60% ou mais na Marca Ele (hipótese a validar).",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "guardrail",
+    "termo": "Guardrails",
+    "formas": [
+      "Guardrails"
+    ],
+    "tipo": "ingles",
+    "nome": "Guardrails (grades de proteção)",
+    "o_que_e": "Limites combinados de antemão que, quando ultrapassados, obrigam a parar ou corrigir o rumo.",
+    "exemplo": "Se menos de 40% dos que fazem a pré-triagem puderem ser atendidos, o anúncio que os trouxe é pausado na hora.",
+    "no_redepill": "O painel de marketing tem 7 indicadores, cada um com gatilho de alerta e ação obrigatória.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "circuit-breaker",
+    "termo": "Circuit Breaker",
+    "formas": [
+      "Circuit Breaker"
+    ],
+    "tipo": "ingles",
+    "nome": "Circuit Breaker (disjuntor)",
+    "o_que_e": "Trava automática que desliga os anúncios pagos quando o atendimento não dá conta da procura.",
+    "exemplo": "Se a espera pela 1ª teleconsulta passar de 72 horas úteis, a mídia paga para e a página mostra uma lista de espera.",
+    "no_redepill": "Gatilho: fila acima de 72 horas úteis. Capacidade do piloto: 50 a 150 novos pacientes por mês.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "stage-gate",
+    "termo": "Stage-gate",
+    "formas": [
+      "stage-gate",
+      "stage-gates",
+      "Stage-Gate",
+      "Stage-Gates"
+    ],
+    "tipo": "ingles",
+    "nome": "Stage-gate (liberação por etapas)",
+    "o_que_e": "Liberar um gasto aos poucos, em etapas, e só passar para a próxima se a anterior bater a meta.",
+    "exemplo": "Os anúncios pagos começam em zero no primeiro mês e só aumentam se o gasto por cliente voltar em até 3 meses.",
+    "no_redepill": "Mídia paga: 0% no primeiro mês; depois, no máximo 15% a 25% do volume, com pausa se o gasto por cliente passar de R$ 120.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "teste-de-fumaca",
+    "termo": "Teste de fumaça",
+    "formas": [
+      "teste de fumaça"
+    ],
+    "tipo": "jargao",
+    "nome": "Smoke test (teste de fumaça)",
+    "o_que_e": "Teste rápido e barato para ver se existe interesse real antes de construir o serviço completo.",
+    "exemplo": "Mostrar três formas de preço em páginas de teste, sem cobrar ninguém, e ver qual atrai mais interessados.",
+    "no_redepill": "No Sprint de 14 dias serão testados 3 modelos de preço: Ancoragem Clínica, Entrada+Leve e Ciclo Trimestral.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "ancoragem",
+    "termo": "Ancoragem",
+    "formas": [
+      "Ancoragem Clínica",
+      "ancoragem clínica",
+      "âncora"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Mostrar primeiro um valor de referência, para que o preço do serviço pareça justo na comparação.",
+    "exemplo": "Se a página lembra que a consulta particular custa de R$ 800 a R$ 1.500, uma mensalidade de até R$ 150 parece leve.",
+    "no_redepill": "\"Ancoragem Clínica\" é um dos 3 modelos de preço testados no Sprint de 14 dias.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "tres-modelos-de-preco",
+    "termo": "3 modelos de preço",
+    "formas": [
+      "3 modelos de preço",
+      "Entrada+Leve",
+      "Ciclo Trimestral"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "As três formas de cobrar que serão comparadas antes do lançamento, para descobrir qual o público aceita melhor.",
+    "exemplo": "Se a página do Ciclo Trimestral atrair mais interessados que as outras duas, ela vira a candidata a preço da V1.",
+    "no_redepill": "Ancoragem Clínica, Entrada+Leve e Ciclo Trimestral, comparados no Sprint de 14 dias.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "checkout",
+    "termo": "Checkout",
+    "formas": [
+      "Checkout",
+      "checkout",
+      "CHECKOUT TRANSPARENTE CDC",
+      "Checkout Abandonado",
+      "checkout transparente",
+      "pós-checkout",
+      "Pré-Checkout"
+    ],
+    "tipo": "ingles",
+    "nome": "Checkout (tela de pagamento)",
+    "o_que_e": "A etapa em que a pessoa confere o que está comprando e paga.",
+    "exemplo": "Antes de pagar, a tela avisa: remédio e exame são à parte e não há garantia de receita.",
+    "no_redepill": "Aparece só depois da pré-triagem. O lembrete a quem desistiu nessa tela nunca pode citar sintoma nem condição de saúde.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "pre-triagem",
+    "termo": "Pré-triagem",
+    "formas": [
+      "pré-triagem",
+      "Pré-triagem",
+      "Pré-Triagem",
+      "PRÉ-TRIAGEM DETERMINÍSTICA",
+      "quiz"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Questionário de saúde respondido no site antes de pagar. Segue regras fixas (por isso \"determinística\") para dizer se a pessoa pode ser atendida pelo programa.",
+    "exemplo": "Quem relata um sinal grave é orientado a procurar atendimento presencial ou de urgência e não é cobrado.",
+    "no_redepill": "Leva de 3 a 5 minutos, exige 18 anos ou mais e, desde a primeira tela, não tem nenhum rastreador de anúncio.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "cfm",
+    "termo": "CFM",
+    "formas": [
+      "CFM"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Conselho Federal de Medicina",
+    "o_que_e": "Órgão que fiscaliza a profissão médica no Brasil e dita as regras que médicos e clínicas devem seguir, inclusive na divulgação.",
+    "exemplo": "É o CFM que proíbe anunciar \"1ª consulta grátis\" ou mostrar fotos de antes e depois.",
+    "no_redepill": "As resoluções 2.333, 2.336 e 2.454 do CFM definem boa parte do que as marcas podem ou não dizer.",
+    "onde": "MATRIZ_MENSAGENS.md"
+  },
+  {
+    "k": "cfm-2333",
+    "termo": "CFM 2.333",
+    "formas": [
+      "CFM 2.333",
+      "CFM 2.333/2023"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Resolução CFM nº 2.333/2023",
+    "o_que_e": "Regra do CFM que proíbe médicos de receitar hormônios e anabolizantes para estética, ganho de músculo ou desempenho esportivo.",
+    "exemplo": "Por causa dela, as marcas não podem usar palavras como \"bomba\", \"shape\" ou \"viril\".",
+    "no_redepill": "Base do Veto nº 1 da Lista Vermelha e do reposicionamento da Marca Ele para longe da imagem de academia.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "cfm-2336",
+    "termo": "CFM 2.336",
+    "formas": [
+      "CFM 2.336",
+      "CFM 2.336/2023",
+      "Res. CFM 2.336/2023"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Resolução CFM nº 2.336/2023",
+    "o_que_e": "Regra do CFM sobre publicidade médica: o que clínicas e médicos podem ou não anunciar e como devem se identificar.",
+    "exemplo": "Ela proíbe \"1ª consulta grátis\", \"50% OFF na consulta\" e fotos de antes e depois.",
+    "no_redepill": "Base dos Vetos nº 5 e nº 9: todo site e perfil precisa de rodapé com razão social, CNPJ, registro no CRM e nome do Diretor Técnico.",
+    "onde": "MATRIZ_MENSAGENS.md"
+  },
+  {
+    "k": "cfm-2454",
+    "termo": "CFM 2.454",
+    "formas": [
+      "CFM 2.454",
+      "Res. CFM 2.454/2026"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Resolução CFM nº 2.454/2026",
+    "o_que_e": "Regra do CFM citada no projeto para o uso de inteligência artificial na medicina e na comunicação com pacientes.",
+    "exemplo": "Com base nela, as marcas não usam \"médico IA\" nem robô fingindo ser atendente humano.",
+    "no_redepill": "Sustenta, junto com a decisão interna de produções 100% humanas, o Veto nº 6 da Lista Vermelha.",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "cem",
+    "termo": "CEM",
+    "formas": [
+      "CEM",
+      "CEM Art. 59",
+      "CEM Arts. 58/59/68/69"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Código de Ética Médica",
+    "o_que_e": "Conjunto de deveres e proibições que todo médico precisa seguir, como não ganhar comissão por indicar paciente ou farmácia.",
+    "exemplo": "Por causa dele, não existe \"indique um amigo e ganhe 20% da mensalidade dele\".",
+    "no_redepill": "Os artigos 58, 59, 68 e 69 sustentam o Veto nº 8: zero comissão por paciente, aluno ou farmácia. Também proíbe prometer \"receita garantida\".",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "crm-medico",
+    "termo": "CRM",
+    "formas": [
+      "CRM",
+      "CRM ativo",
+      "CRM/RQE",
+      "CRM/Anvisa"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Conselho Regional de Medicina",
+    "o_que_e": "Aqui, CRM é o conselho de medicina de cada estado, que registra médicos e clínicas, e também o número de registro do médico. Não é o cadastro de clientes.",
+    "exemplo": "Todo atendimento é feito por médicos com CRM ativo, e o número aparece no rodapé do site.",
+    "no_redepill": "A empresa precisa de registro próprio no CRM antes de atender, e todo conteúdo é revisado por médico com CRM.",
+    "onde": "MATRIZ_MENSAGENS.md"
+  },
+  {
+    "k": "pj",
+    "termo": "CRM PJ",
+    "formas": [
+      "PJ",
+      "CRM PJ",
+      "registro CRM PJ",
+      "Registro CRM-PJ",
+      "registro PJ no CRM"
+    ],
+    "tipo": "sigla",
+    "nome": "Pessoa Jurídica (registro da empresa no Conselho Regional de Medicina)",
+    "o_que_e": "PJ é a empresa, em oposição à pessoa. CRM PJ é o registro obrigatório da empresa médica no conselho de medicina.",
+    "exemplo": "Sem o CRM PJ, a empresa não pode cobrar pacientes nem anunciar em escala.",
+    "no_redepill": "É um dos Hard Gates, junto com a nomeação do Diretor Técnico. O número do registro aparece no rodapé de todo site e perfil.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "rqe",
+    "termo": "RQE",
+    "formas": [
+      "RQE",
+      "CRM/RQE"
+    ],
+    "tipo": "sigla",
+    "nome": "Registro de Qualificação de Especialista",
+    "o_que_e": "Número que comprova, no conselho de medicina, que o médico é especialista em determinada área.",
+    "exemplo": "Se a diretora técnica for ginecologista, o rodapé mostra o nome dela com o número do CRM e o do RQE.",
+    "no_redepill": "O rodapé obrigatório exibe o nome do Diretor Técnico com CRM e RQE.",
+    "onde": "MATRIZ_MENSAGENS.md"
+  },
+  {
+    "k": "anvisa",
+    "termo": "Anvisa",
+    "formas": [
+      "Anvisa"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Agência Nacional de Vigilância Sanitária",
+    "o_que_e": "Órgão federal que autoriza e fiscaliza remédios, farmácias e a propaganda de medicamentos.",
+    "exemplo": "A Anvisa suspendeu por 40 dias a operação de uma concorrente.",
+    "no_redepill": "Na V1 só entram medicamentos convencionais registrados na Anvisa, e nomes de remédios de tarja nunca aparecem em anúncios.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "ans",
+    "termo": "ANS",
+    "formas": [
+      "ANS",
+      "ANS Lei 9.656/98",
+      "Lei 9.656/98",
+      "Anti-ANS",
+      "Risco ANS"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Agência Nacional de Saúde Suplementar",
+    "o_que_e": "Órgão federal que regula os planos de saúde. Quem se apresenta como plano de saúde sem autorização infringe a lei dos planos (Lei 9.656/98).",
+    "exemplo": "Por isso é proibido dizer \"plano de saúde acessível\" ou \"substitui seu convênio\".",
+    "no_redepill": "Veto nº 4: o serviço é um programa de acompanhamento médico complementar ao plano, nunca um plano de saúde nem pronto-socorro.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "lgpd",
+    "termo": "LGPD",
+    "formas": [
+      "LGPD",
+      "LGPD Art. 11",
+      "LGPD Art. 11 §4",
+      "Fronteira LGPD",
+      "FRONTEIRA LGPD"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Lei Geral de Proteção de Dados",
+    "o_que_e": "Lei brasileira que define como empresas podem coletar e usar dados das pessoas. Dados de saúde têm proteção reforçada (artigo 11).",
+    "exemplo": "É proibido deixar o Instagram saber que alguém respondeu perguntas sobre disfunção erétil.",
+    "no_redepill": "\"Fronteira LGPD\": da primeira tela da pré-triagem em diante, nenhum rastreador de anúncio. Nenhum dado clínico vai para academias parceiras.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "dado-sensivel",
+    "termo": "Dados sensíveis",
+    "formas": [
+      "dados sensíveis de saúde",
+      "dado sensível",
+      "dados de saúde"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Informações que a lei protege com mais rigor porque podem expor ou prejudicar a pessoa, como tudo o que se refere à saúde.",
+    "exemplo": "Sintomas informados na pré-triagem, resultados de exames e o motivo da consulta.",
+    "no_redepill": "Não podem ser usados para anúncios nem citados em lembretes por e-mail ou WhatsApp.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "cdc",
+    "termo": "CDC",
+    "formas": [
+      "CDC",
+      "CDC 7 dias",
+      "7d CDC"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Código de Defesa do Consumidor",
+    "o_que_e": "Lei que protege quem compra. Dá, por exemplo, 7 dias para desistir de uma compra feita pela internet.",
+    "exemplo": "Quem assinou e se arrependeu em até 7 dias, antes da consulta, recebe o dinheiro de volta.",
+    "no_redepill": "Reembolso integral só em dois casos: pessoa não aprovada na pré-triagem ou arrependimento em 7 dias antes da consulta.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "lei-9294",
+    "termo": "Lei 9.294/96",
+    "formas": [
+      "Lei 9.294/96"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Lei nº 9.294, de 1996",
+    "o_que_e": "Lei federal que restringe a propaganda de certos produtos, entre eles os remédios que só podem ser vendidos com receita.",
+    "exemplo": "Por causa dela, nenhum anúncio ou vídeo das marcas cita o nome de um remédio de tarja.",
+    "no_redepill": "Base, junto com a RDC 96/2008, do Veto nº 2: fala-se da dor e da avaliação médica, nunca do remédio.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "rdc-96",
+    "termo": "RDC 96/2008",
+    "formas": [
+      "RDC 96/2008"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Resolução da Diretoria Colegiada nº 96/2008, da Anvisa",
+    "o_que_e": "Regra da Anvisa sobre propaganda de medicamentos. Remédio vendido só com receita não pode ser anunciado ao público.",
+    "exemplo": "Um vídeo sobre queda de cabelo não pode dizer \"finasterida\" nem \"minoxidil oral\".",
+    "no_redepill": "Base, junto com a Lei 9.294/96, do Veto nº 2 da Lista Vermelha.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "portaria-344",
+    "termo": "Portaria 344/98",
+    "formas": [
+      "Portaria 344/98"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Portaria nº 344, de 1998, do Ministério da Saúde",
+    "o_que_e": "Norma federal que lista os remédios de controle especial, aqueles que a farmácia só vende com receita retida ou em formulário próprio.",
+    "exemplo": "Remédios de tarja preta para dormir e a testosterona estão nas listas dessa portaria.",
+    "no_redepill": "A V1 tem \"zero Portaria 344/98\": nenhum remédio dessas listas é receitado nem divulgado.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "controlados",
+    "termo": "Controlados (listas B1, C1 e C5)",
+    "formas": [
+      "controlados",
+      "Controlados B1/C1",
+      "B1/C1",
+      "C5",
+      "Lista C5",
+      "TRT/C5",
+      "medicações de controle especial",
+      "não controladas"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Remédios de controle especial, que a farmácia só vende com receita retida. As letras indicam a lista oficial: B1 e C1 para os que agem na mente, C5 para anabolizantes.",
+    "exemplo": "Remédio de tarja preta para dormir está na lista B1; a testosterona está na lista C5.",
+    "no_redepill": "Nenhum deles entra na V1. A lista C5 (testosterona) fica para a Fase 1B, com exames e controle rigoroso.",
+    "onde": "MATRIZ_MENSAGENS.md"
+  },
+  {
+    "k": "tarjado",
+    "termo": "Tarjado (tarja vermelha ou preta)",
+    "formas": [
+      "tarjado",
+      "tarjados",
+      "medicamentos tarjados",
+      "fármacos tarjados",
+      "Fármacos Tarjados",
+      "tarja preta"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Remédio com faixa vermelha ou preta na caixa, que só pode ser vendido com receita médica. A tarja preta indica controle mais rígido.",
+    "exemplo": "Os remédios para dormir de tarja preta, que o guia das marcas proíbe citar.",
+    "no_redepill": "Nomes de remédios tarjados nunca aparecem em anúncios, vídeos, respostas ou comentários das marcas (Veto nº 2).",
+    "onde": "MATRIZ_MENSAGENS.md"
+  },
+  {
+    "k": "psicotropicos",
+    "termo": "Psicotrópicos",
+    "formas": [
+      "psicotrópicos"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Remédios que agem no cérebro e mudam o humor, o sono ou a ansiedade. São de venda controlada.",
+    "exemplo": "Calmantes e remédios para dormir de tarja preta.",
+    "no_redepill": "Ficam fora da V1: nenhuma promessa de receita de psicotrópicos.",
+    "onde": "MATRIZ_MENSAGENS.md"
+  },
+  {
+    "k": "manipulado",
+    "termo": "Manipulado",
+    "formas": [
+      "manipulado",
+      "kit manipulado",
+      "kit/manipulado",
+      "medicamento manipulado",
+      "remédio manipulado"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Remédio preparado sob encomenda por uma farmácia de manipulação, em vez de comprado pronto de fábrica.",
+    "exemplo": "Há concorrentes que vendem um kit manipulado próprio junto com a consulta, com renovação automática.",
+    "no_redepill": "A V1 não vende manipulado: a receita é aberta e o paciente compra onde quiser.",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "cfn-confef",
+    "termo": "CFN e CONFEF",
+    "formas": [
+      "CFN",
+      "CONFEF"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Conselho Federal de Nutricionistas e Conselho Federal de Educação Física",
+    "o_que_e": "Os conselhos que regulam, respectivamente, a profissão de nutricionista e a de profissional de educação física.",
+    "exemplo": "Se o serviço oferecesse plano alimentar ou planilha de treino, precisaria de profissionais registrados nesses conselhos.",
+    "no_redepill": "Nutrição e treino estão fora do escopo da V1 e não podem ser prometidos na divulgação.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "ftc",
+    "termo": "FTC",
+    "formas": [
+      "FTC"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Federal Trade Commission (Comissão Federal de Comércio dos Estados Unidos)",
+    "o_que_e": "Órgão do governo americano que protege o consumidor contra práticas comerciais enganosas.",
+    "exemplo": "Em 29/07/2026, a FTC processou uma grande concorrente americana por práticas de assinatura e privacidade.",
+    "no_redepill": "O caso serve de alerta: cobrança limpa e privacidade são tratadas como diferencial das marcas.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "inpi",
+    "termo": "INPI",
+    "formas": [
+      "INPI"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Instituto Nacional da Propriedade Industrial",
+    "o_que_e": "Órgão federal onde se registram marcas. O registro é feito por classe de atividade e garante o uso exclusivo do nome.",
+    "exemplo": "Antes de escolher o nome de uma marca, verifica-se no INPI se já existe outro igual ou parecido.",
+    "no_redepill": "Os nomes das marcas precisam estar livres nas classes 44 (serviços médicos) e 42 (software e plataforma).",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "icp-brasil",
+    "termo": "ICP-Brasil",
+    "formas": [
+      "ICP-Brasil",
+      "receita aberta ICP-Brasil",
+      "Receita aberta ICP-Brasil",
+      "receita digital aberta ICP-Brasil"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Infraestrutura de Chaves Públicas Brasileira",
+    "o_que_e": "Sistema oficial de assinatura digital do Brasil. Uma receita assinada assim vale como a de papel em qualquer farmácia. Não tem relação com ICP, o perfil de cliente ideal.",
+    "exemplo": "O médico assina a receita no computador e o paciente apresenta o arquivo na farmácia que escolher.",
+    "no_redepill": "Toda receita da V1 é digital, assinada nesse padrão e aceita em qualquer farmácia do Brasil.",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "receita-aberta",
+    "termo": "Receita aberta",
+    "formas": [
+      "receita aberta",
+      "receita digital aberta",
+      "Receita digital aberta",
+      "Receita 100% Aberta",
+      "Receita 100% sua"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Receita que pertence ao paciente e pode ser usada em qualquer farmácia, sem obrigação de comprar de quem o atendeu.",
+    "exemplo": "Com a receita em mãos, a pessoa compra o remédio na farmácia do bairro, se preferir.",
+    "no_redepill": "É o primeiro pilar do Selo de Transparência Radical: receita 100% aberta, zero comissão de farmácia.",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "sncr",
+    "termo": "SNCR",
+    "formas": [
+      "SNCR"
+    ],
+    "tipo": "sigla",
+    "nome": "Sistema Nacional de Controle de Receituários",
+    "o_que_e": "Sistema da Anvisa que numera e rastreia as receitas de remédios controlados.",
+    "exemplo": "Se a testosterona entrar na oferta, cada receita dela terá de passar por esse sistema.",
+    "no_redepill": "Exigido para a lista C5, que só entra na Fase 1B.",
+    "onde": "MATRIZ_MENSAGENS.md"
+  },
+  {
+    "k": "samd",
+    "termo": "SaMD",
+    "formas": [
+      "SaMD"
+    ],
+    "tipo": "sigla",
+    "nome": "Software as a Medical Device (programa de computador tratado como produto médico)",
+    "o_que_e": "Programa que faz papel de produto médico, por exemplo sugerindo diagnóstico, e por isso precisa de autorização do órgão sanitário.",
+    "exemplo": "Se um aplicativo lê exames e diz o que a pessoa tem, ele pode ser enquadrado assim.",
+    "no_redepill": "As marcas evitam esse risco: medicina feita por médicos em vídeo, sem \"médico IA\".",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "cvv-samu",
+    "termo": "CVV 188 e SAMU 192",
+    "formas": [
+      "CVV 188",
+      "SAMU 192"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Centro de Valorização da Vida (188) e Serviço de Atendimento Móvel de Urgência (192)",
+    "o_que_e": "Dois telefones gratuitos de emergência: o 188 dá apoio emocional em momentos de crise e o 192 envia ambulância.",
+    "exemplo": "Quem relata um sinal grave na pré-triagem recebe esses números e a orientação de buscar atendimento presencial.",
+    "no_redepill": "O serviço não é pronto-socorro; toda comunicação aponta SAMU 192 e CVV 188 para emergências.",
+    "onde": "MATRIZ_MENSAGENS.md"
+  },
+  {
+    "k": "v1",
+    "termo": "V1",
+    "formas": [
+      "V1",
+      "Escopo V1",
+      "V1A",
+      "V1B"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "Versão 1",
+    "o_que_e": "A primeira versão do serviço que vai ao público, com escopo reduzido de propósito para ser segura e viável.",
+    "exemplo": "Na V1 há 4 frentes de cuidado; emagrecimento e reposição de testosterona ficam para depois.",
+    "no_redepill": "Piloto de 50 a 150 novos pacientes por mês. O marketing propõe lançar uma marca primeiro (V1A) e a outra 45 dias depois (V1B).",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "pilares-v1",
+    "termo": "4 Pilares V1",
+    "formas": [
+      "4 Pilares V1",
+      "4 pilares V1",
+      "Pilares V1",
+      "Pilar",
+      "pilar"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "As quatro frentes de cuidado que a primeira versão do serviço atende e pode divulgar.",
+    "exemplo": "Perimenopausa e saúde feminina; queda capilar; saúde sexual; sono, estresse e hábitos.",
+    "no_redepill": "A divulgação fica restrita a esses 4 temas, todos sem remédios de controle especial.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "opcao-a-limpa",
+    "termo": "Opção A Limpa",
+    "formas": [
+      "Opção A Limpa"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Decisão de lançar a primeira versão só com tratamentos que não exigem remédios de controle especial.",
+    "exemplo": "No cuidado do sono entram avaliação médica e mudança de hábitos; remédio de tarja preta fica fora.",
+    "no_redepill": "V1 com \"zero Portaria 344/98\": sem testosterona, sem remédios que agem na mente e sem remédios para emagrecer.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "marca-ele-ela",
+    "termo": "Marca Ele e Marca Ela",
+    "formas": [
+      "Marca Ele",
+      "Marca Ela",
+      "MARCA ELE",
+      "MARCA ELA",
+      "Ele & Ela"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Nomes provisórios das duas marcas voltadas ao público: uma para homens e outra para mulheres. Os nomes definitivos ainda serão escolhidos.",
+    "exemplo": "Uma mulher de 44 anos vê só a Marca Ela; nada a leva ao site da Marca Ele.",
+    "no_redepill": "Cada marca tem site, redes sociais e WhatsApp próprios. \"RedePill\" é só o nome interno do projeto e nunca aparece ao público.",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "hard-gate",
+    "termo": "Hard Gates",
+    "formas": [
+      "Hard Gates"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "Hard Gates (travas obrigatórias)",
+    "o_que_e": "Condições que precisam estar cumpridas antes de cobrar o primeiro paciente ou investir em anúncios em escala. Sem elas, nada avança.",
+    "exemplo": "Sem o acordo de sócios assinado, nenhum real vai para mídia paga em escala.",
+    "no_redepill": "São 5: acordo de sócios 50/50, parecer jurídico das 32 perguntas, orçamento de R$ 120 mil a R$ 220 mil, registro no CRM com Diretor Técnico e biblioteca de 20 a 30 roteiros aprovados.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "sprint-14d",
+    "termo": "Sprint de Evidência de 14 dias",
+    "formas": [
+      "Sprint de Evidência de 14 dias",
+      "Sprint de Evidência",
+      "Sprint 14d",
+      "SPRINT 14D"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Período de 14 dias de testes rápidos para trocar suposições por dados reais antes de investir no lançamento.",
+    "exemplo": "Em duas semanas, testar três formas de preço e medir quantas pessoas clicam em \"Iniciar Avaliação\".",
+    "no_redepill": "Até ele terminar, toda taxa, volume e custo do plano de marketing é rotulado como hipótese. Prevê 3 experimentos.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "onda-0",
+    "termo": "Onda 0",
+    "formas": [
+      "Onda 0",
+      "Ondas"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Etapa de preparação que vem depois do Sprint de Evidência e antes do lançamento da V1.",
+    "exemplo": "Na Onda 0 são definidos os nomes das marcas, aberta a empresa e escolhida a médica que dará rosto à Marca Ela.",
+    "no_redepill": "Sequência do plano: Sprint de 14 dias, Onda 0, V1 e depois Fases 1B e 2.",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "fase-1b-2",
+    "termo": "Fase 1B e Fase 2",
+    "formas": [
+      "Fase 1B",
+      "Fase 2",
+      "Fase 1B/2",
+      "Fase 1B/2/3"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Etapas de expansão que vêm depois da V1, quando entram novos tratamentos e parcerias maiores.",
+    "exemplo": "A reposição de testosterona só pode entrar na Fase 1B; a parceria com academias ganha escala na Fase 2.",
+    "no_redepill": "Temas previstos para o futuro: saúde mental, metabólico e nutrição. Nada disso pode ser prometido na V1.",
+    "onde": "MATRIZ_MENSAGENS.md"
+  },
+  {
+    "k": "gate-1",
+    "termo": "Gate 1",
+    "formas": [
+      "Gate 1",
+      "pós-Gate 1"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "Gate 1 (primeiro portão de decisão)",
+    "o_que_e": "O primeiro ponto de decisão do projeto. A Onda 0 só começa depois dele.",
+    "exemplo": "A criação dos nomes das marcas com a designer acontece na Onda 0, depois do Gate 1.",
+    "no_redepill": "O trabalho de nomes e identidade com a Malu roda na Onda 0, pós-Gate 1, com prazo sugerido de 2 a 3 semanas.",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "lista-vermelha",
+    "termo": "Lista Vermelha (9 Vetos)",
+    "formas": [
+      "Lista Vermelha",
+      "9 Vetos",
+      "9 vetos",
+      "VETO #7",
+      "VETO #8",
+      "Veto #1",
+      "Veto #9"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "A lista de 9 proibições que nenhuma peça de divulgação pode violar, cada uma apoiada numa lei ou norma.",
+    "exemplo": "Veto nº 5: nunca anunciar \"1ª consulta grátis\" nem fotos de antes e depois.",
+    "no_redepill": "Meta de zero incidentes. Um único caso obriga a tirar a peça do ar em menos de 1 hora e abrir auditoria.",
+    "onde": "MATRIZ_MENSAGENS.md"
+  },
+  {
+    "k": "selo-transparencia",
+    "termo": "Selo de Transparência Radical",
+    "formas": [
+      "Selo de Transparência Radical"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Conjunto de 4 compromissos públicos que diferenciam as marcas dos concorrentes e que o paciente consegue conferir.",
+    "exemplo": "\"Aviso 3 dias antes de cobrar e cancelamento em 1 clique.\"",
+    "no_redepill": "Os 4: receita aberta sem comissão de farmácia; zero rastreador nos dados de saúde; cobrança limpa; acompanhamento contínuo com dossiê para o médico presencial.",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "chassi-unico",
+    "termo": "Chassi Único",
+    "formas": [
+      "Chassi Único",
+      "Chassi Tecnológico-Clínico",
+      "chassi"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "A estrutura comum (sistema, médicos, processos e empresa) que fica por trás das duas marcas e é compartilhada por elas.",
+    "exemplo": "Marca Ele e Marca Ela têm sites e visuais diferentes, mas usam o mesmo sistema e a mesma equipe médica.",
+    "no_redepill": "A empresa por trás só aparece no rodapé legal, nos termos de uso, na nota fiscal e na fatura do cartão.",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "diretor-tecnico",
+    "termo": "Diretor Técnico (DT)",
+    "formas": [
+      "Diretor Técnico",
+      "DT",
+      "Diretora Técnica",
+      "Diretor Técnico Médico",
+      "Diretor(a) Técnico(a) Médico(a)",
+      "Direção Técnica"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "O médico que responde pela empresa perante o conselho de medicina. No projeto, é quem aprova todo texto e vídeo antes da publicação.",
+    "exemplo": "Um roteiro novo de vídeo só vai ao ar depois da revisão do DT, que leva de 24 a 48 horas úteis.",
+    "no_redepill": "Meta: 85% das peças aprovadas na primeira revisão. Custo estimado de R$ 5 mil a R$ 8 mil por mês. Nome e CRM aparecem no rodapé.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "co-rosto",
+    "termo": "Co-Rosto Clínico Feminino",
+    "formas": [
+      "Co-Rosto Clínico Feminino",
+      "Co-Rosto Feminino",
+      "Co-Rosto"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Uma médica que dá rosto e voz à Marca Ela nos vídeos, já que o público do sócio Renato é principalmente masculino.",
+    "exemplo": "A médica grava de 8 a 12 vídeos por mês explicando sintomas como ondas de calor e insônia.",
+    "no_redepill": "Pode ser a própria Diretora Técnica ou uma médica embaixadora, paga com valor fixo por conteúdo educativo, nunca por paciente.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "war-room",
+    "termo": "War Room",
+    "formas": [
+      "War Room",
+      "Rodada 2"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "War Room (sala de guerra)",
+    "o_que_e": "Rodadas de discussão em que as áreas do projeto questionam os planos umas das outras antes da decisão final.",
+    "exemplo": "Na Rodada 2, o marketing leva 5 pontos de desafio ao responsável pelo produto.",
+    "no_redepill": "Entre os 5 pontos: mostrar o preço já na página pública e lançar as duas marcas em sequência, não juntas.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "po",
+    "termo": "PO",
+    "formas": [
+      "PO"
+    ],
+    "tipo": "sigla",
+    "nome": "Product Owner (dono do produto)",
+    "o_que_e": "A pessoa ou função que decide o que o serviço vai ter e em que ordem será construído.",
+    "exemplo": "É o PO quem define se a tabela de preços aparece antes ou depois da pré-triagem.",
+    "no_redepill": "No projeto, é o Agente 1. Participa da auditoria quando há violação da Lista Vermelha.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "prd",
+    "termo": "PRD",
+    "formas": [
+      "PRD"
+    ],
+    "tipo": "sigla",
+    "nome": "Product Requirements Document (documento de requisitos do produto)",
+    "o_que_e": "O documento que descreve, em detalhe, o que o serviço deve fazer e como cada tela e etapa funciona.",
+    "exemplo": "No PRD, os planos e o pagamento aparecem depois da pré-triagem.",
+    "no_redepill": "O marketing contesta esse ponto e propõe mostrar a faixa de preço já na página pública.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "squad-agentes",
+    "termo": "Squad (Agente 1, 2 e 3)",
+    "formas": [
+      "Squad",
+      "Agente 1",
+      "Agente 2",
+      "Agente 3"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "Squad (esquadrão, equipe de trabalho)",
+    "o_que_e": "A equipe do projeto, dividida em papéis numerados: cada \"Agente\" cuida de uma área.",
+    "exemplo": "O Agente 2 escreve o plano de marketing e o Agente 3 cuida de vendas.",
+    "no_redepill": "Agente 1: produto (PO). Agente 2: marketing, marca e crescimento. Agente 3: vendas e comercial.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "head",
+    "termo": "Head of Marketing",
+    "formas": [
+      "Head of Marketing"
+    ],
+    "tipo": "ingles",
+    "nome": "Head of Marketing (chefe de marketing)",
+    "o_que_e": "O responsável principal pela área de marketing: divulgação, marca e crescimento.",
+    "exemplo": "Se um anúncio viola uma regra, é o Head of Marketing que responde por ele e manda tirar do ar.",
+    "no_redepill": "No projeto, é o papel do Agente 2, autor dos três documentos de marketing.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "contrato-produto-gtm",
+    "termo": "Contrato Produto → GTM",
+    "formas": [
+      "Contrato Produto → GTM",
+      "Contrato Vinculante Produto → GTM",
+      "Contrato §6",
+      "Seção 7 do Contrato"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Documento interno com as regras que o plano de divulgação é obrigado a seguir, definidas pela área de produto.",
+    "exemplo": "O contrato fixa que a promessa máxima é a 1ª teleconsulta em 48 a 72 horas úteis.",
+    "no_redepill": "São 7 critérios obrigatórios: escopo da V1, duas marcas, Lista Vermelha, economia honesta, reembolso ético, prazos de atendimento e Hard Gates.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "parecer-juridico",
+    "termo": "Parecer Jurídico das 32 perguntas",
+    "formas": [
+      "Parecer Jurídico das 32 perguntas",
+      "parecer jurídico",
+      "Pergunta #9",
+      "Pergunta #10",
+      "Pergunta #12"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Opinião formal, por escrito, de um advogado sobre 32 dúvidas legais do projeto. Precisa chegar antes do lançamento.",
+    "exemplo": "A Pergunta #10 decide se alguma forma de programa de indicação ou de parceria com academias pode existir.",
+    "no_redepill": "É um dos Hard Gates. Também são citadas a Pergunta #9 (testosterona) e a Pergunta #12 (medir resultados sem rastreador).",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "rotulos-epistemicos",
+    "termo": "[FATO], [HIPÓTESE] e [PREMISSA]",
+    "formas": [
+      "[FATO]",
+      "[HIPÓTESE]",
+      "[HIPÓTESE / META A VALIDAR]",
+      "[PREMISSA]",
+      "Regra Epistêmica Obrigatória"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Etiquetas que avisam o quanto se pode confiar em cada número: fato comprovado, suposição ainda não testada ou ponto de partida adotado.",
+    "exemplo": "\"Meta de 12% a 20% [HIPÓTESE]\" quer dizer que o número ainda não foi medido na prática.",
+    "no_redepill": "Regra do documento: toda projeção de conversão, volume, custo ou permanência é hipótese até o fim do Sprint de 14 dias.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "guia-pode-nao-pode",
+    "termo": "Guia PODE / NÃO PODE",
+    "formas": [
+      "PODE / NÃO PODE",
+      "Pode/Não Pode"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Quadro de consulta obrigatória que mostra, para cada proibição, a frase que nunca se usa e a frase aprovada para pôr no lugar.",
+    "exemplo": "Em vez de \"plano de saúde acessível\", diz-se \"programa de acompanhamento médico complementar ao seu plano de saúde\".",
+    "no_redepill": "Vale para redatores, videomaker, Renato, a médica da Marca Ela, criadoras e equipe comercial. Se menos de 70% das peças passam na primeira revisão, o time refaz o treinamento.",
+    "onde": "MATRIZ_MENSAGENS.md"
+  },
+  {
+    "k": "rodape-regulatorio",
+    "termo": "Rodapé regulatório",
+    "formas": [
+      "rodapé regulatório",
+      "Rodapé CFM 2.336",
+      "rodapé CFM 2.336",
+      "rodapé legal",
+      "Rodapé fixo"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Faixa fixa no fim de todo site e perfil com os dados que a norma médica obriga a mostrar.",
+    "exemplo": "Razão social, CNPJ, registro da empresa no CRM e nome do Diretor Técnico com CRM e RQE.",
+    "no_redepill": "Obrigatório em toda superfície pública (Veto nº 9). É o único lugar onde a ligação entre as duas marcas aparece.",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "cnpj-neutro",
+    "termo": "CNPJ Neutro (Holding)",
+    "formas": [
+      "CNPJ Neutro",
+      "Holding",
+      "Razão Social Neutra",
+      "razão social neutra",
+      "nome institucional neutro"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "Holding (empresa-mãe)",
+    "o_que_e": "A empresa-mãe, dona das duas marcas, registrada com um nome discreto que não lembra remédio nem \"RedePill\".",
+    "exemplo": "Se a empresa se chamar \"Nexo Care Serviços Médicos Ltda.\", é esse nome que aparece na nota fiscal.",
+    "no_redepill": "Aberta na Onda 0. As marcas Ele e Ela ficam como nomes fantasia ligados a ela no contrato social e no CRM.",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "pops",
+    "termo": "POPs",
+    "formas": [
+      "POPs"
+    ],
+    "tipo": "sigla",
+    "nome": "Procedimentos Operacionais Padrão",
+    "o_que_e": "Passo a passo escrito de como cada tarefa deve ser feita, para que todos façam do mesmo jeito.",
+    "exemplo": "Se chega uma pergunta sobre remédio no Instagram, o procedimento manda usar a resposta-padrão aprovada.",
+    "no_redepill": "A biblioteca de 20 a 30 roteiros e os POPs assinados pelo Diretor Técnico formam um dos Hard Gates.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "turismo-de-consulta",
+    "termo": "Turismo de consulta",
+    "formas": [
+      "turismo de consulta"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Quando a pessoa assina só para fazer uma consulta ou pegar uma receita e cancela logo em seguida.",
+    "exemplo": "Se um canal de divulgação traz muita gente que sai antes do terceiro mês, ele é cortado, mesmo sendo barato.",
+    "no_redepill": "Canal com permanência abaixo de 45% no terceiro mês é cortado. A pré-triagem antes do pagamento ajuda a evitar o problema.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "abismo-do-exame",
+    "termo": "Abismo do Exame",
+    "formas": [
+      "Abismo do Exame",
+      "Anti-Abismo de Exames",
+      "Abismo do Mês 1"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "O risco de a pessoa pagar, fazer a consulta e desanimar enquanto espera os exames, sem sentir que recebeu algo.",
+    "exemplo": "A paciente paga R$ 149,90, faz o vídeo e espera de 15 a 20 dias pelos exames do convênio.",
+    "no_redepill": "Resposta proposta: entregar no primeiro dia um plano de ação de 15 dias, o diário de sintomas e um guia de exames com laboratório popular.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "pixel",
+    "termo": "Pixel",
+    "formas": [
+      "pixel",
+      "pixels",
+      "Pixel",
+      "Meta Pixel",
+      "Google Tag",
+      "TikTok Pixel",
+      "pixels ad-tech",
+      "rastreador de anúncio",
+      "rastreadores publicitários"
+    ],
+    "tipo": "jargao",
+    "nome": "Pixel (código rastreador de anúncios)",
+    "o_que_e": "Pequeno código colocado no site que avisa o Instagram, o Google ou o TikTok do que cada visitante fez, para direcionar anúncios.",
+    "exemplo": "Se o pixel estivesse ligado na pré-triagem, quem respondesse perguntas sobre ereção poderia passar a ver anúncios sobre o tema.",
+    "no_redepill": "Proibido a partir da primeira tela da pré-triagem, no pagamento e na área do paciente (Veto nº 7). Permitido só nas páginas institucionais públicas.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "capi",
+    "termo": "CAPI",
+    "formas": [
+      "CAPI",
+      "CAPI Institucional",
+      "analytics/CAPI"
+    ],
+    "tipo": "sigla",
+    "nome": "Conversions API (canal de envio de resultados às plataformas de anúncio)",
+    "o_que_e": "Forma de avisar a plataforma de anúncios de que houve uma venda, enviando a informação do nosso sistema e não do navegador da pessoa.",
+    "exemplo": "O sistema informa apenas \"houve uma compra\", sem dizer quem comprou nem por qual problema de saúde.",
+    "no_redepill": "Só no modo estritamente institucional: zero dado de pilar, sexo ou condição clínica. Depende de aval jurídico (Pergunta #12).",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "evento-server-side",
+    "termo": "Evento server-side",
+    "formas": [
+      "evento server-side",
+      "Purchase_Confirmed",
+      "evento booleano"
+    ],
+    "tipo": "ingles",
+    "nome": "Server-side event (aviso enviado pelo servidor)",
+    "o_que_e": "Um aviso que o nosso próprio sistema manda à plataforma de anúncios, em vez de um código no navegador do visitante.",
+    "exemplo": "O aviso \"Purchase_Confirmed\" diz só que uma compra aconteceu, como um sim ou não.",
+    "no_redepill": "Proposta: 1 único aviso, com valor genérico ou sim/não, sem nenhum dado de saúde.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "click-id",
+    "termo": "click_id",
+    "formas": [
+      "click_id"
+    ],
+    "tipo": "ingles",
+    "nome": "Click ID (identificador do clique)",
+    "o_que_e": "Código que a plataforma de anúncios cola no link quando alguém clica, para saber depois qual anúncio gerou a venda.",
+    "exemplo": "Se a pessoa clica num anúncio e depois assina, o código liga a assinatura àquele anúncio.",
+    "no_redepill": "Só pode ser usado em domínio institucional e sem nenhum dado de pilar, sexo ou condição clínica.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "atribuicao",
+    "termo": "Atribuição",
+    "formas": [
+      "Atribuição",
+      "Atribuição Pós-Quiz sem Pixel",
+      "atribuição sem pixel"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Descobrir de qual canal ou anúncio veio cada novo cliente, para saber onde vale a pena investir.",
+    "exemplo": "Depois de pagar, a pessoa responde em 1 clique: \"Como você conheceu a gente?\".",
+    "no_redepill": "Sem rastreador depois da pré-triagem, a origem é medida pela pergunta feita após o pagamento e por um aviso genérico de compra.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "analytics",
+    "termo": "Analytics",
+    "formas": [
+      "analytics",
+      "IG Insights",
+      "Hotjar",
+      "Clarity",
+      "Hotjar/Clarity"
+    ],
+    "tipo": "ingles",
+    "nome": "Analytics (ferramentas de medição de audiência)",
+    "o_que_e": "Programas que contam quantas pessoas visitaram uma página ou perfil e o que fizeram ali.",
+    "exemplo": "O IG Insights mostra idade e sexo de quem segue um perfil do Instagram; Hotjar e Clarity gravam como a pessoa navega no site.",
+    "no_redepill": "Permitidos só nas páginas institucionais. Hotjar e Clarity são proibidos da pré-triagem em diante. O IG Insights do Renato será auditado no Sprint de 14 dias.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "csp",
+    "termo": "CSP",
+    "formas": [
+      "CSP"
+    ],
+    "tipo": "sigla",
+    "nome": "Content Security Policy (política de segurança de conteúdo)",
+    "o_que_e": "Regra técnica do site que impede o navegador de carregar códigos de terceiros não autorizados.",
+    "exemplo": "Se alguém colar um rastreador de anúncio na tela da pré-triagem, o navegador se recusa a carregá-lo.",
+    "no_redepill": "É o \"corte técnico rígido\" aplicado a partir da Tela 1 da pré-triagem.",
+    "onde": "MATRIZ_MENSAGENS.md"
+  },
+  {
+    "k": "seo",
+    "termo": "SEO",
+    "formas": [
+      "SEO",
+      "SEO de Sintomas",
+      "SEO Editorial de Sintomas"
+    ],
+    "tipo": "sigla",
+    "nome": "Search Engine Optimization (otimização para buscadores)",
+    "o_que_e": "Escrever e organizar conteúdo para o site aparecer bem no Google sem pagar anúncio.",
+    "exemplo": "Um artigo que responde a quem busca \"suor noturno 45 anos\" ou \"acordar 3h da manhã\".",
+    "no_redepill": "De 5% a 15% dos pacientes na V1 e mais de 30% no Ano 2. Custo esperado de R$ 25 a R$ 60 por pagante. Conteúdo assinado por médico.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "cauda-longa",
+    "termo": "Cauda Longa",
+    "formas": [
+      "Cauda Longa"
+    ],
+    "tipo": "jargao",
+    "nome": "Long tail (cauda longa)",
+    "o_que_e": "Buscas muito específicas, feitas por pouca gente cada uma, mas que somadas trazem muitos visitantes e têm pouca concorrência.",
+    "exemplo": "\"Suor noturno 45 anos\" é cauda longa; \"menopausa\" é busca genérica e disputada.",
+    "no_redepill": "É o foco do conteúdo de busca e do YouTube educativo, com resultado esperado entre o 3º e o 6º mês.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "waba",
+    "termo": "WABA",
+    "formas": [
+      "WABA",
+      "WABAs"
+    ],
+    "tipo": "sigla",
+    "nome": "WhatsApp Business Account (conta comercial do WhatsApp)",
+    "o_que_e": "A conta oficial de empresa no WhatsApp, com número próprio, usada para atender clientes em escala.",
+    "exemplo": "A Marca Ela tem um número de WhatsApp e a Marca Ele tem outro, sem mistura.",
+    "no_redepill": "Uma WABA por marca; nenhuma redireciona para a outra.",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "trafego-pago",
+    "termo": "Mídia paga (tráfego pago)",
+    "formas": [
+      "mídia paga",
+      "Mídia Paga",
+      "MÍDIA PAGA",
+      "tráfego pago",
+      "marketing pago",
+      "Meta Ads",
+      "Google Search",
+      "Mídia de Performance Agressiva"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Visitantes que chegam porque pagamos anúncios no Google, no Instagram ou no Facebook.",
+    "exemplo": "Anúncio no Google para quem busca um sintoma, com custo esperado de R$ 95 a R$ 160 por pagante.",
+    "no_redepill": "Zero no primeiro mês; depois, no máximo 15% a 25% do volume. Pausa automática se o custo por cliente passar de R$ 120 ou a fila passar de 72 horas úteis.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "organico",
+    "termo": "Orgânico",
+    "formas": [
+      "orgânico",
+      "Orgânico Humano",
+      "Distribuição Orgânica",
+      "tráfego orgânico"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Público que chega sem anúncio pago: por vídeos, redes sociais, busca no Google ou indicação.",
+    "exemplo": "Quem conhece a Marca Ele por um vídeo do Renato e entra no site por conta própria.",
+    "no_redepill": "É a prioridade da V1: os dois motores orgânicos devem trazer de 65% a 85% dos primeiros pacientes.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "trafego-frio",
+    "termo": "Tráfego frio e orgânico quente",
+    "formas": [
+      "tráfego frio",
+      "tráfego pago frio",
+      "Orgânico quente"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Frio é o visitante que nunca ouviu falar da marca; quente é quem já a conhece e confia em quem a indicou.",
+    "exemplo": "Quem acompanha o Renato há anos chega \"quente\"; quem vê um anúncio pela primeira vez chega \"frio\".",
+    "no_redepill": "Hipótese: o público quente vira pagante de 3 a 5 vezes mais que o frio. Com tráfego frio, o custo por cliente chegaria a R$ 150 a R$ 350.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "founder-led-growth",
+    "termo": "Founder-Led Growth",
+    "formas": [
+      "Founder-Led Growth",
+      "FLG",
+      "Founder"
+    ],
+    "tipo": "metodo",
+    "nome": "Founder-Led Growth (crescimento puxado pelo fundador)",
+    "o_que_e": "Crescer usando a imagem e o público do próprio sócio fundador, em vez de depender de anúncios.",
+    "exemplo": "Os vídeos do Renato Curia para a comunidade Fit Feed apresentam a Marca Ele.",
+    "no_redepill": "Motor 1: de 35% a 45% dos primeiros pacientes, a um custo de R$ 15 a R$ 45 cada. Todo conteúdo é revisado pelo Diretor Técnico.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "afiliados",
+    "termo": "Afiliados e indicação paga",
+    "formas": [
+      "Afiliados",
+      "Programa de Indicação Pago",
+      "rebate"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Modelo em que alguém ganha comissão ou desconto por cada cliente que traz. \"Rebate\" é o dinheiro devolvido a quem indicou.",
+    "exemplo": "\"Indique um amigo e ganhe 20% da mensalidade dele\" é o tipo de oferta vetada.",
+    "no_redepill": "Bloqueado na V1 (Veto nº 8), porque o Código de Ética Médica proíbe comissão por paciente.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "criadoras",
+    "termo": "Criadoras de conteúdo",
+    "formas": [
+      "criadoras",
+      "Criadoras 40+",
+      "Criadoras Reais 40+",
+      "criadoras reais 40+",
+      "Criadores"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Pessoas com público nas redes sociais, contratadas para falar do tema com a própria voz.",
+    "exemplo": "Mulheres reais de mais de 40 anos falando de ondas de calor, insônia e queda de cabelo.",
+    "no_redepill": "Pagas com valor fixo por conteúdo educativo, nunca por paciente. Custo esperado de R$ 35 a R$ 85 por pagante; de 30% a 40% dos primeiros pacientes.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "growth",
+    "termo": "Growth",
+    "formas": [
+      "Growth"
+    ],
+    "tipo": "ingles",
+    "nome": "Growth (crescimento)",
+    "o_que_e": "A área que cuida de fazer o número de clientes crescer, testando canais de divulgação e medindo resultados.",
+    "exemplo": "Se o custo por cliente de um canal dobra, é a área de Growth que decide cortá-lo.",
+    "no_redepill": "O \"Motor de Growth\" da V1 se apoia em três vantagens: público feminino pouco atendido, divulgação humana sem anúncio e o Selo de Transparência Radical.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "copy",
+    "termo": "Copy",
+    "formas": [
+      "copy",
+      "Copy"
+    ],
+    "tipo": "ingles",
+    "nome": "Copy (texto de divulgação)",
+    "o_que_e": "O texto escrito para convencer: o que vai no anúncio, no site, no vídeo ou na resposta ao cliente.",
+    "exemplo": "\"Acordar às 3h da manhã suando não é frescura nem 'só estresse'.\"",
+    "no_redepill": "Toda copy passa pelo Diretor Técnico antes de ir ao ar e segue o guia do que pode e não pode ser dito.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "criativo",
+    "termo": "Criativo (peça)",
+    "formas": [
+      "criativo",
+      "criativos",
+      "peça",
+      "peças"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Cada anúncio, vídeo ou imagem produzido para divulgação.",
+    "exemplo": "Um vídeo vertical de 30 segundos gravado com uma mulher real de 45 anos.",
+    "no_redepill": "Todos 100% humanos, sem vídeo feito por IA. Um dia de gravação rende de 8 a 12 peças. Peça que atrai o público errado é pausada.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "cta",
+    "termo": "CTA",
+    "formas": [
+      "CTA",
+      "CTA Compliant"
+    ],
+    "tipo": "sigla",
+    "nome": "Call to Action (chamada para ação)",
+    "o_que_e": "A frase ou o botão que diz ao visitante qual é o próximo passo.",
+    "exemplo": "\"Iniciar minha pré-triagem de saúde\".",
+    "no_redepill": "Os botões aprovados evitam até a palavra \"gratuita\", para ficar dentro da norma de publicidade médica.",
+    "onde": "MATRIZ_MENSAGENS.md"
+  },
+  {
+    "k": "elevator-pitch",
+    "termo": "Elevator pitch",
+    "formas": [
+      "Elevator Pitches",
+      "elevator pitches",
+      "Pitch"
+    ],
+    "tipo": "ingles",
+    "nome": "Elevator pitch (apresentação de elevador)",
+    "o_que_e": "Apresentação muito curta do negócio, que cabe no tempo de uma subida de elevador.",
+    "exemplo": "A versão de 15 segundos da Marca Ele começa com \"Saúde masculina sem tabu e sem venda casada\".",
+    "no_redepill": "Há versões aprovadas de 15, 30 e 60 segundos para cada marca e uma de 30 segundos para academias.",
+    "onde": "MATRIZ_MENSAGENS.md"
+  },
+  {
+    "k": "hook",
+    "termo": "Hook",
+    "formas": [
+      "Hook"
+    ],
+    "tipo": "ingles",
+    "nome": "Hook (gancho)",
+    "o_que_e": "A primeira frase de um vídeo ou texto, feita para prender a atenção nos primeiros segundos.",
+    "exemplo": "A versão de 15 segundos da apresentação serve de gancho e de texto do perfil no Instagram.",
+    "no_redepill": "Cada marca tem um gancho aprovado de 15 segundos.",
+    "onde": "MATRIZ_MENSAGENS.md"
+  },
+  {
+    "k": "puv",
+    "termo": "PUV",
+    "formas": [
+      "PUV",
+      "Proposta Única de Valor"
+    ],
+    "tipo": "sigla",
+    "nome": "Proposta Única de Valor",
+    "o_que_e": "A frase que resume o que a marca entrega de diferente e por que escolher essa marca e não outra.",
+    "exemplo": "Marca Ele: \"Saúde masculina sem tabu, sem atalho perigoso e sem venda casada\".",
+    "no_redepill": "Cada marca tem a sua. A da Marca Ela fala de acompanhamento contínuo \"para o que o convênio não tem tempo de escutar\".",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "naming",
+    "termo": "Naming",
+    "formas": [
+      "Naming",
+      "naming"
+    ],
+    "tipo": "ingles",
+    "nome": "Naming (criação de nome de marca)",
+    "o_que_e": "O trabalho de criar e escolher o nome de uma marca, verificando se está livre para registro.",
+    "exemplo": "Entre as direções sugeridas para a Marca Ela estão \"Lúmea\" e \"Nora Saúde\".",
+    "no_redepill": "Os nomes passam por um filtro de 6 travas, como estar livre no INPI e não lembrar \"red pill\" nem remédio. São sugestões, não decisão final.",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "briefing",
+    "termo": "Briefing",
+    "formas": [
+      "Briefing",
+      "briefing"
+    ],
+    "tipo": "ingles",
+    "nome": "Briefing (resumo de orientações)",
+    "o_que_e": "Documento curto que explica a quem vai executar um trabalho o que se espera, para quem e com quais limites.",
+    "exemplo": "O briefing para a designer Malu lista os critérios dos nomes e o que ela deve entregar.",
+    "no_redepill": "O briefing de nomes e identidade pede 4 entregas em 2 a 3 semanas, na Onda 0.",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "branding",
+    "termo": "Branding",
+    "formas": [
+      "branding",
+      "Branding",
+      "Brand"
+    ],
+    "tipo": "ingles",
+    "nome": "Branding (construção de marca)",
+    "o_que_e": "O trabalho de dar a uma marca nome, visual e jeito de falar, para que seja reconhecida e lembrada.",
+    "exemplo": "Definir que a Marca Ela usa tons quentes e a Marca Ele usa tons sóbrios.",
+    "no_redepill": "Feito com a designer Malu e decidido em conjunto pelos sócios.",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "tom-de-voz",
+    "termo": "Tom de voz",
+    "formas": [
+      "Tom de Voz",
+      "tom de voz",
+      "Sistema Verbal",
+      "Atributo de Voz"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "O jeito de falar da marca: as palavras que usa, as que evita e a postura diante do cliente.",
+    "exemplo": "A Marca Ela nunca diz \"guerreira\" ou \"menina\"; a Marca Ele nunca diz \"macho alfa\" ou \"shape\".",
+    "no_redepill": "Ela: especialista acolhedora, clara e respeitosa. Ele: médico parceiro, direto e sem rodeios.",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "arquetipo",
+    "termo": "Arquétipo",
+    "formas": [
+      "Arquétipo"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Um personagem-modelo que resume a personalidade da marca e ajuda todos a escrever no mesmo tom.",
+    "exemplo": "Marca Ela: \"A Especialista Acolhedora\". Marca Ele: \"O Médico Parceiro Direto\".",
+    "no_redepill": "",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "territorio-de-marca",
+    "termo": "Território (de marca)",
+    "formas": [
+      "Território",
+      "territórios",
+      "Territórios de Naming",
+      "Território Estético"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "O universo de ideias, sensações e imagens que a marca escolhe ocupar na cabeça do público.",
+    "exemplo": "Para a Marca Ela, um território sugerido é \"Ciclo, Ritmo & Clareza\".",
+    "no_redepill": "Há 3 territórios de nome sugeridos para cada marca, como ponto de partida para o trabalho com a designer.",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "house-of-brands",
+    "termo": "House of Brands",
+    "formas": [
+      "House of Brands",
+      "Arquitetura Multimarca",
+      "Arquitetura de Marca",
+      "Endosso Regulatório Neutro"
+    ],
+    "tipo": "metodo",
+    "nome": "House of Brands (casa de marcas)",
+    "o_que_e": "Modelo em que uma empresa é dona de várias marcas independentes, cada uma com nome e visual próprios, sem mostrar a dona.",
+    "exemplo": "A paciente conhece só a Marca Ela e não vê ligação com a Marca Ele.",
+    "no_redepill": "Duas marcas sobre a mesma estrutura. A ligação entre elas aparece só no rodapé legal exigido pelo CFM.",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "oceano-azul",
+    "termo": "Oceano Azul",
+    "formas": [
+      "Oceano Azul"
+    ],
+    "tipo": "metodo",
+    "nome": "Blue Ocean (oceano azul)",
+    "o_que_e": "Um mercado ainda sem concorrentes fortes, onde se pode crescer sem brigar por preço.",
+    "exemplo": "No Brasil, o cuidado digital da perimenopausa ainda não tem uma marca de referência.",
+    "no_redepill": "A Marca Ela, para mulheres de 35 a 55 anos, é tratada como o oceano azul da V1.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "femtech",
+    "termo": "FemTech",
+    "formas": [
+      "FemTech"
+    ],
+    "tipo": "ingles",
+    "nome": "FemTech (tecnologia para a saúde da mulher)",
+    "o_que_e": "Empresas e serviços digitais dedicados à saúde feminina.",
+    "exemplo": "Aplicativos de ciclo menstrual e clínicas digitais de menopausa, como as usadas de referência para a Marca Ela.",
+    "no_redepill": "É o posicionamento da Marca Ela e um dos temas previstos para fases futuras.",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "persona",
+    "termo": "Persona",
+    "formas": [
+      "Persona"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Um cliente inventado, com nome e história, que representa um grupo real de clientes e ajuda a escrever para ele.",
+    "exemplo": "\"Carla\" acorda de madrugada com calor e ouviu no convênio que \"é normal da idade\".",
+    "no_redepill": "Ela: Carla (35 a 55 anos) e Renata/Sofia (25 a 39). Ele: Marcos (28 a 50+) e Bruno (28 a 48).",
+    "onde": "MATRIZ_MENSAGENS.md"
+  },
+  {
+    "k": "objecao",
+    "termo": "Objeção",
+    "formas": [
+      "Objeção Crítica",
+      "objeções"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "A dúvida ou o receio que faz a pessoa hesitar antes de comprar.",
+    "exemplo": "\"Se eu quiser cancelar vai ser um inferno?\"",
+    "no_redepill": "Vendas devolve ao marketing, toda semana, as 5 objeções mais ouvidas, sem dados de saúde.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "compliance",
+    "termo": "Compliance",
+    "formas": [
+      "compliance",
+      "Compliance",
+      "Compliant",
+      "100% Compliant"
+    ],
+    "tipo": "ingles",
+    "nome": "Compliance (conformidade com as regras)",
+    "o_que_e": "Estar de acordo com as leis e normas que valem para o negócio. \"Compliant\" quer dizer \"dentro das regras\".",
+    "exemplo": "Um botão marcado como \"CTA Compliant\" tem um texto que já foi conferido contra as normas médicas.",
+    "no_redepill": "Toda peça segue os 9 Vetos da Lista Vermelha e é aprovada pelo Diretor Técnico.",
+    "onde": "MATRIZ_MENSAGENS.md"
+  },
+  {
+    "k": "telemedicina",
+    "termo": "Telemedicina",
+    "formas": [
+      "Telemedicina",
+      "telemedicina"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Atendimento médico feito a distância, por vídeo ou mensagem, sem a pessoa ir ao consultório.",
+    "exemplo": "A paciente fala com a médica por vídeo, de casa, e recebe a receita no celular.",
+    "no_redepill": "É a atividade da empresa: a razão social sugerida termina em \"Serviços Médicos e Telemedicina Ltda.\".",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "teleconsulta",
+    "termo": "Teleconsulta",
+    "formas": [
+      "teleconsulta",
+      "Teleconsulta",
+      "teleconsulta por vídeo",
+      "teleconsulta em vídeo",
+      "teleconsulta relâmpago"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "A consulta médica feita por vídeo.",
+    "exemplo": "A primeira teleconsulta é marcada para 48 a 72 horas úteis depois do pagamento.",
+    "no_redepill": "A 1ª consulta é sempre por vídeo. Se a espera passar de 72 horas úteis, os anúncios pagos param.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "whatsapp-dual-lane",
+    "termo": "WhatsApp Dual-Lane",
+    "formas": [
+      "WhatsApp Dual-Lane",
+      "WhatsApp Admin",
+      "WhatsApp Administrativo",
+      "WhatsApp Clínico",
+      "WhatsApp clínico",
+      "Fila Administrativa",
+      "Fila Admin"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "Dual-lane (duas pistas)",
+    "o_que_e": "Atendimento por WhatsApp em duas filas separadas: uma para dúvidas administrativas e outra para assuntos de saúde.",
+    "exemplo": "Pergunta sobre cobrança vai para a fila administrativa; dúvida sobre o tratamento vai para a fila clínica.",
+    "no_redepill": "Administrativo responde em até 2 horas úteis; clínico, em até 8 horas úteis. A fila administrativa não pode opinar sobre sintomas.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "master-medical-profile",
+    "termo": "Master Medical Profile",
+    "formas": [
+      "Master Medical Profile"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "Master Medical Profile (ficha médica principal)",
+    "o_que_e": "A ficha de saúde que a pessoa preenche na pré-triagem, antes de pagar.",
+    "exemplo": "A pessoa preenche no celular, em etapas curtas, em 3 a 5 minutos.",
+    "no_redepill": "Meta: de 50% a 70% dos que começam terminam de preencher.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "red-flags",
+    "termo": "Red flags",
+    "formas": [
+      "red flags",
+      "red flag",
+      "sinais de alerta"
+    ],
+    "tipo": "ingles",
+    "nome": "Red flags (sinais de alerta)",
+    "o_que_e": "Respostas que indicam risco grave e fazem o sistema parar o cadastro e mandar a pessoa para atendimento presencial ou de urgência.",
+    "exemplo": "Se a pessoa relata um sinal grave, recebe os telefones 188 e 192 e não é cobrada.",
+    "no_redepill": "Quem cai num alerta grave não paga nada e é encaminhado para CVV 188, SAMU 192 ou atendimento presencial.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "elegibilidade",
+    "termo": "Elegibilidade",
+    "formas": [
+      "Elegibilidade",
+      "elegibilidade",
+      "Elegível",
+      "elegível",
+      "elegíveis",
+      "inelegibilidade",
+      "inelegível"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Se a pessoa pode ou não ser atendida pelo programa, conforme as respostas da pré-triagem.",
+    "exemplo": "Se de 100 pessoas que concluem a pré-triagem 60 podem ser atendidas, a taxa de elegibilidade é 60%.",
+    "no_redepill": "Meta de 55% a 75%. Abaixo de 40% num anúncio ou canal, a peça é pausada, pois está atraindo o público errado.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "dossie-clinico",
+    "termo": "Dossiê Clínico Portável",
+    "formas": [
+      "Dossiê Clínico Portável",
+      "Dossiê PDF"
+    ],
+    "tipo": "rotulo-interno",
+    "nome": "",
+    "o_que_e": "Um documento em PDF com o resumo do acompanhamento, que o paciente pode levar ao seu médico presencial.",
+    "exemplo": "No quinto mês, a paciente recebe o arquivo e o entrega ao ginecologista dela.",
+    "no_redepill": "Entregue no Mês 5. Faz parte do quarto pilar do Selo de Transparência Radical.",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "nps",
+    "termo": "NPS",
+    "formas": [
+      "NPS"
+    ],
+    "tipo": "sigla",
+    "nome": "Net Promoter Score (índice de recomendação)",
+    "o_que_e": "Pesquisa de uma pergunta só: de 0 a 10, quanto você recomendaria o serviço a um amigo?",
+    "exemplo": "Se a maioria responde 9 ou 10, o índice é alto e há gente disposta a recomendar.",
+    "no_redepill": "Aplicada depois do segundo mês. Quem está satisfeito é convidado a avaliar espontaneamente, sem dinheiro nem desconto em troca.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "ativacao",
+    "termo": "Ativação clínica",
+    "formas": [
+      "ATIVAÇÃO CLÍNICA"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "O momento em que o novo assinante usa o serviço de verdade pela primeira vez e percebe valor.",
+    "exemplo": "Fazer a primeira teleconsulta por vídeo e receber o plano de ação do primeiro dia.",
+    "no_redepill": "Meta: 75% ou mais (Ela) e 80% ou mais (Ele) dos pagantes com vídeo e exames ou conduta concluídos em 30 dias.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "advocacia",
+    "termo": "Advocacia orgânica",
+    "formas": [
+      "ADVOCACIA ORGÂNICA ÉTICA"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Quando clientes satisfeitos recomendam o serviço por vontade própria, sem ganhar nada por isso.",
+    "exemplo": "Uma paciente compartilha um conteúdo educativo da marca com uma amiga.",
+    "no_redepill": "Sem dinheiro nem desconto por paciente indicado, por causa do Código de Ética Médica.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "self-service",
+    "termo": "Self-service",
+    "formas": [
+      "self-service",
+      "self-service digital"
+    ],
+    "tipo": "ingles",
+    "nome": "Self-service (autoatendimento)",
+    "o_que_e": "Quando o cliente faz tudo sozinho pelo site, sem precisar falar com um vendedor.",
+    "exemplo": "A pessoa entra no site, responde a pré-triagem, paga e agenda a consulta sem ajuda.",
+    "no_redepill": "É o modo principal de venda; o WhatsApp administrativo só tira dúvidas.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "handoff",
+    "termo": "Handoff",
+    "formas": [
+      "Handoff"
+    ],
+    "tipo": "ingles",
+    "nome": "Handoff (passagem de bastão)",
+    "o_que_e": "A passagem de um contato ou tarefa de uma equipe para outra.",
+    "exemplo": "Uma academia interessada é passada do marketing para vendas em até 24 horas úteis.",
+    "no_redepill": "Dúvida de preço vai para a fila administrativa em até 2 horas úteis; academia interessada vai para vendas em até 24 horas úteis.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "deck-one-pager",
+    "termo": "Deck e one-pager",
+    "formas": [
+      "deck",
+      "one-pager",
+      "deck + one-pager"
+    ],
+    "tipo": "ingles",
+    "nome": "Deck (apresentação em slides) e one-pager (resumo de uma página)",
+    "o_que_e": "Dois materiais de venda: uma apresentação em slides e um resumo de uma página só.",
+    "exemplo": "Se há reunião com uma academia, o vendedor mostra os slides e deixa o resumo de uma página com o dono.",
+    "no_redepill": "Fazem parte do kit institucional que o marketing entrega a vendas para as parcerias com academias.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "dm",
+    "termo": "DM",
+    "formas": [
+      "DM",
+      "DMs"
+    ],
+    "tipo": "sigla",
+    "nome": "Direct Message (mensagem direta)",
+    "o_que_e": "Mensagem privada enviada dentro de uma rede social, como o Instagram.",
+    "exemplo": "Uma seguidora escreve em privado: \"Tenho 47 anos, sinto muito calor à noite. Vocês atendem isso?\".",
+    "no_redepill": "Há 7 respostas-padrão aprovadas. Nunca se dá orientação médica, se avalia exame ou se cita remédio por DM.",
+    "onde": "MATRIZ_MENSAGENS.md"
+  },
+  {
+    "k": "chargeback",
+    "termo": "Chargeback",
+    "formas": [
+      "chargebacks"
+    ],
+    "tipo": "ingles",
+    "nome": "Chargeback (contestação de compra no cartão)",
+    "o_que_e": "Quando o cliente pede ao banco para desfazer uma cobrança no cartão que diz não reconhecer.",
+    "exemplo": "Se a pessoa vê um nome estranho na fatura e não lembra do que é, ela contesta a cobrança.",
+    "no_redepill": "Por isso a fatura mostra o nome da marca escolhida ou um nome neutro informado na hora do pagamento.",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "pro-rata",
+    "termo": "Pró-rata",
+    "formas": [
+      "pró-rata"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Cobrança ou devolução proporcional ao tempo usado.",
+    "exemplo": "Se a pessoa pagou 3 meses e cancela depois de 1, a conta é feita na proporção do que usou.",
+    "no_redepill": "Planos longos têm cálculo proporcional transparente; o plano mensal é cancelado em 1 clique.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "venda-casada",
+    "termo": "Venda casada",
+    "formas": [
+      "venda casada"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Obrigar o cliente a comprar um produto para poder levar outro. É proibida pelo Código de Defesa do Consumidor.",
+    "exemplo": "Se uma clínica só atende quem compra o remédio na farmácia indicada por ela, isso é venda casada.",
+    "no_redepill": "As marcas prometem \"zero venda casada\": a receita vale em qualquer farmácia.",
+    "onde": "MATRIZ_MENSAGENS.md"
+  },
+  {
+    "k": "fee",
+    "termo": "Fee",
+    "formas": [
+      "fee"
+    ],
+    "tipo": "ingles",
+    "nome": "Fee (valor fixo de remuneração)",
+    "o_que_e": "Pagamento de valor fixo combinado por um serviço, que não muda conforme o resultado.",
+    "exemplo": "Se uma médica recebe um valor mensal fixo para gravar vídeos educativos, isso é um fee.",
+    "no_redepill": "Criadoras e a médica da Marca Ela recebem valor fixo por conteúdo educativo, nunca comissão por paciente.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "multi-tenant",
+    "termo": "Multi-tenant",
+    "formas": [
+      "multi-tenant"
+    ],
+    "tipo": "ingles",
+    "nome": "Multi-tenant (um sistema, vários inquilinos)",
+    "o_que_e": "Um único sistema que atende várias marcas ao mesmo tempo, cada uma com sua aparência e seus dados separados.",
+    "exemplo": "O mesmo sistema mostra a cara da Marca Ela num endereço e a da Marca Ele em outro.",
+    "no_redepill": "É a forma técnica do Chassi Único: o manual visual inclui os componentes de tela das duas marcas.",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "ux-ui",
+    "termo": "UX e UI",
+    "formas": [
+      "UX",
+      "UI"
+    ],
+    "tipo": "sigla",
+    "nome": "User Experience (experiência de uso) e User Interface (telas e botões)",
+    "o_que_e": "UX é a facilidade de usar o site ou aplicativo; UI é a aparência das telas, dos botões e dos textos.",
+    "exemplo": "Um questionário em etapas curtas, com barra de progresso, é um cuidado de UX.",
+    "no_redepill": "A pré-triagem deve ser limpa no celular, em etapas curtas, de 3 a 5 minutos no total.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "saas",
+    "termo": "SaaS",
+    "formas": [
+      "SaaS"
+    ],
+    "tipo": "sigla",
+    "nome": "Software as a Service (programa oferecido como serviço pela internet)",
+    "o_que_e": "Programa usado pela internet, sem instalar nada, normalmente pago por assinatura.",
+    "exemplo": "Se uma plataforma de agendamento é acessada pelo navegador e paga por mês, ela é SaaS.",
+    "no_redepill": "A classe 42 do INPI, uma das duas em que os nomes serão registrados, cobre esse tipo de plataforma.",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "backlog",
+    "termo": "Backlog",
+    "formas": [
+      "Backlog",
+      "backlog"
+    ],
+    "tipo": "ingles",
+    "nome": "Backlog (fila de pendências)",
+    "o_que_e": "Lista organizada, por ordem de prioridade, do que ainda falta fazer ou testar.",
+    "exemplo": "A lista de 12 experimentos de marketing que serão feitos um depois do outro.",
+    "no_redepill": "O backlog de marketing tem 12 experimentos, ordenados pelas notas ICE/PIE.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "ice-pie",
+    "termo": "ICE/PIE",
+    "formas": [
+      "ICE/PIE"
+    ],
+    "tipo": "metodo",
+    "nome": "ICE: Impact, Confidence, Ease (impacto, confiança, facilidade). PIE: Potential, Importance, Ease (potencial, importância, facilidade)",
+    "o_que_e": "Dois jeitos de dar nota a cada ideia de teste para decidir qual fazer primeiro: quanto pode render, quão segura é a aposta e quão fácil é executar.",
+    "exemplo": "Se uma ideia tira 8 em impacto, 6 em confiança e 9 em facilidade, ela passa na frente de outra com notas menores.",
+    "no_redepill": "Usados para ordenar os 12 experimentos da lista de marketing.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "sprint",
+    "termo": "Sprint",
+    "formas": [
+      "sprint",
+      "Sprint"
+    ],
+    "tipo": "ingles",
+    "nome": "Sprint (corrida curta)",
+    "o_que_e": "Período curto e com prazo fechado, de dias ou poucas semanas, dedicado a concluir um trabalho específico.",
+    "exemplo": "O sprint com a designer Malu tem de 2 a 3 semanas para definir nomes e identidade visual.",
+    "no_redepill": "Há dois citados: o Sprint de Evidência de 14 dias e o sprint de nomes e marca na Onda 0.",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "wearables",
+    "termo": "Wearables",
+    "formas": [
+      "wearables",
+      "wearable"
+    ],
+    "tipo": "ingles",
+    "nome": "Wearables (aparelhos de vestir)",
+    "o_que_e": "Aparelhos usados no corpo, como relógios e pulseiras, que medem sono, batimentos e passos.",
+    "exemplo": "Se a pessoa usa um relógio inteligente que registra quantas horas dormiu, esse relógio é um wearable.",
+    "no_redepill": "Fora da V1: o serviço não exige nem promete nenhum aparelho.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "soft-launch",
+    "termo": "Soft launch",
+    "formas": [
+      "Soft launch"
+    ],
+    "tipo": "ingles",
+    "nome": "Soft launch (lançamento discreto)",
+    "o_que_e": "Lançamento feito sem alarde, para poucas pessoas, para testar antes de divulgar para todos.",
+    "exemplo": "Um concorrente citado está nessa fase, com o serviço aberto a um público pequeno.",
+    "no_redepill": "",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "handle",
+    "termo": "Handle",
+    "formas": [
+      "handle",
+      "handles"
+    ],
+    "tipo": "ingles",
+    "nome": "Handle (nome de usuário com @)",
+    "o_que_e": "O nome de usuário de um perfil em rede social, aquele que começa com @.",
+    "exemplo": "Se a marca se chamar \"Nora Saúde\", é preciso que @norasaude esteja livre no Instagram.",
+    "no_redepill": "Um nome de marca só é aprovado se o registro no INPI, o endereço .com.br e o @ estiverem disponíveis.",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "red-pill",
+    "termo": "Red Pill",
+    "formas": [
+      "Red Pill",
+      "red pill",
+      "manosphere"
+    ],
+    "tipo": "jargao",
+    "nome": "Red Pill (pílula vermelha)",
+    "o_que_e": "Movimento da internet associado, na imprensa brasileira, a hostilidade contra mulheres. \"Manosphere\" é o conjunto de comunidades on-line onde ele circula.",
+    "exemplo": "Uma mulher de 44 anos que visse \"RedePill\" na fatura do cartão pensaria nesse movimento.",
+    "no_redepill": "Por causa da semelhança de som, \"RedePill\" fica só como nome interno e nunca aparece ao público.",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "wellness",
+    "termo": "Wellness",
+    "formas": [
+      "wellness"
+    ],
+    "tipo": "ingles",
+    "nome": "Wellness (bem-estar)",
+    "o_que_e": "O mercado de bem-estar: spas, suplementos, estética e práticas de qualidade de vida.",
+    "exemplo": "Os nomes \"eldoc wellness\" e \"ladoc wellness\" surgiram numa primeira conversa entre os sócios.",
+    "no_redepill": "Avaliação do marketing: a palavra dilui a seriedade médica e aproxima a marca de estética e spa.",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "p0-p1-p2",
+    "termo": "P0, P1 e P2",
+    "formas": [
+      "P0",
+      "P1",
+      "P2"
+    ],
+    "tipo": "jargao",
+    "nome": "Prioridade 0, 1 e 2",
+    "o_que_e": "Escala de prioridade: P0 é o que vem primeiro e não pode faltar; P1 vem em seguida; P2 só depois, se houver condição.",
+    "exemplo": "Os vídeos do Renato são P0; anúncios pagos no Google são P2.",
+    "no_redepill": "P0: fundador e médica com criadoras. P1: academias e conteúdo de busca. P2: anúncios pagos, liberados por etapas.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "incumbentes",
+    "termo": "Incumbentes",
+    "formas": [
+      "incumbentes"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "As empresas que já estão estabelecidas no mercado e são as líderes atuais.",
+    "exemplo": "As clínicas digitais que já vendem assinatura com kit de remédio manipulado.",
+    "no_redepill": "A aposta é em vantagens que elas não conseguem copiar rápido, por dependerem de anúncio pago e da venda de manipulados.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "comoditizado",
+    "termo": "Comoditizado",
+    "formas": [
+      "comoditizados"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Algo que todos oferecem do mesmo jeito, sem diferença entre um fornecedor e outro, e que por isso se disputa só no preço.",
+    "exemplo": "As buscas por tratamento de queda de cabelo, em que várias empresas disputam o mesmo espaço de anúncio.",
+    "no_redepill": "Concorrentes brigam em leilões caros de anúncio por esses termos; a V1 evita essa disputa.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "glosa",
+    "termo": "Glosa",
+    "formas": [
+      "glosa"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Quando o plano de saúde se recusa a cobrir ou pagar um exame ou procedimento pedido.",
+    "exemplo": "Se a paciente leva o pedido de exame ao laboratório e o convênio nega a cobertura, houve glosa.",
+    "no_redepill": "É um receio da cliente da Marca Ela: pagar a assinatura e travar na recusa dos exames pelo convênio.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "ia",
+    "termo": "IA",
+    "formas": [
+      "IA",
+      "100% IA",
+      "médico IA"
+    ],
+    "tipo": "sigla",
+    "nome": "Inteligência Artificial",
+    "o_que_e": "Programas de computador que escrevem textos, criam imagens e vídeos ou respondem perguntas imitando uma pessoa.",
+    "exemplo": "Um vídeo com apresentador criado por computador, que não existe de verdade.",
+    "no_redepill": "Veto nº 6: nada de vídeo ou avatar 100% IA, \"médico IA\" ou robô fingindo ser humano.",
+    "onde": "MATRIZ_MENSAGENS.md"
+  },
+  {
+    "k": "faq",
+    "termo": "FAQ",
+    "formas": [
+      "FAQ"
+    ],
+    "tipo": "sigla",
+    "nome": "Frequently Asked Questions (perguntas frequentes)",
+    "o_que_e": "A seção do site com as perguntas que os clientes mais fazem e as respostas.",
+    "exemplo": "\"Os remédios e exames estão inclusos na mensalidade?\"",
+    "no_redepill": "As páginas das duas marcas têm FAQ, tabela comparativa e rodapé legal.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "classe-b-c",
+    "termo": "Classes B e C alta",
+    "formas": [
+      "classes C alta e B",
+      "Classe B / C alta",
+      "Classe B e C alta",
+      "Classe B/C alta",
+      "classe C alta/B",
+      "Classe C alta"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Faixas de renda da população: aqui, famílias de renda média e média alta, que têm plano de saúde mas sentem o peso de consultas particulares.",
+    "exemplo": "Famílias com renda de R$ 6 mil a R$ 18 mil por mês.",
+    "no_redepill": "É onde a divulgação se concentra. A faixa de preço testada é de até R$ 150 por mês.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "entregaveis",
+    "termo": "Entregáveis",
+    "formas": [
+      "Entregáveis"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Os documentos ou materiais concretos que um trabalho deve produzir e entregar ao final.",
+    "exemplo": "O trabalho com a designer deve entregar 4 itens, entre eles o manual visual e o desenho das duas páginas.",
+    "no_redepill": "O marketing tem 5 documentos de entrega, do posicionamento de marca aos textos das páginas.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "trt",
+    "termo": "TRT",
+    "formas": [
+      "TRT",
+      "reposição de testosterona"
+    ],
+    "tipo": "sigla",
+    "nome": "Terapia de Reposição de Testosterona",
+    "o_que_e": "Tratamento médico que repõe o hormônio masculino em homens com falta comprovada em exames.",
+    "exemplo": "Se um homem tem sintomas e exames que mostram falta do hormônio, o médico pode indicar a reposição.",
+    "no_redepill": "Fora da V1. Só entra na Fase 1B, com exames e controle rigoroso. É proibido prometer ou abrir lista de espera antes do aval jurídico.",
+    "onde": "MATRIZ_MENSAGENS.md"
+  },
+  {
+    "k": "glp-1",
+    "termo": "GLP-1",
+    "formas": [
+      "GLP-1",
+      "GLP-1/emagrecimento",
+      "canetas emagrecedoras",
+      "caneta emagrecedora",
+      "semaglutida",
+      "tirzepatida"
+    ],
+    "tipo": "sigla",
+    "nome": "Glucagon-Like Peptide-1 (classe de remédios injetáveis para diabetes e emagrecimento)",
+    "o_que_e": "Família de remédios injetáveis, as chamadas canetas emagrecedoras, usados para diabetes e perda de peso.",
+    "exemplo": "Semaglutida e tirzepatida são dessa família, e as marcas não podem citar esses nomes.",
+    "no_redepill": "Fora da V1: nenhuma promessa de emagrecimento com remédio. Quem busca isso é público a afastar.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "anabolizantes",
+    "termo": "Anabolizantes (\"bomba\", \"ciclo\")",
+    "formas": [
+      "anabolizantes",
+      "anabolizante",
+      "esteroides",
+      "oxandrolona",
+      "bomba",
+      "ciclo"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Hormônios usados para ganhar músculo. \"Bomba\" é o apelido popular e \"ciclo\" é o período de uso. Receitar com fim estético é proibido.",
+    "exemplo": "A pergunta \"vocês passam oxandrolona para dar um up no treino?\" recebe um não, com resposta-padrão.",
+    "no_redepill": "Zero oferta na V1 e zero dessas palavras na divulgação (Veto nº 1). Quem busca isso é afastado já no texto do anúncio.",
+    "onde": "MATRIZ_MENSAGENS.md"
+  },
+  {
+    "k": "modulacao-hormonal",
+    "termo": "Modulação hormonal",
+    "formas": [
+      "modulação hormonal",
+      "equilíbrio hormonal",
+      "equilíbrio/modulação hormonal",
+      "bioidêntico"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Expressão de venda para tratamentos com hormônios que prometem rejuvenescer ou dar mais disposição. \"Bioidêntico\" é palavra do mesmo universo.",
+    "exemplo": "\"Faça sua modulação hormonal e volte a ter 25 anos\" é exemplo de frase banida.",
+    "no_redepill": "Expressões proibidas em qualquer peça (Veto nº 1), junto com \"equilíbrio hormonal\" e \"antienvelhecimento\".",
+    "onde": "MATRIZ_MENSAGENS.md"
+  },
+  {
+    "k": "perimenopausa",
+    "termo": "Perimenopausa",
+    "formas": [
+      "Perimenopausa",
+      "perimenopausa",
+      "climatério",
+      "fogachos",
+      "ondas de calor"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Os anos antes da última menstruação, em que os hormônios oscilam e surgem sintomas. \"Climatério\" é a fase toda; \"fogachos\" são as ondas de calor.",
+    "exemplo": "Uma mulher de 44 anos que acorda às 3h da manhã suando e dorme mal.",
+    "no_redepill": "É o pilar principal da Marca Ela, para mulheres de 35 a 55 anos.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "de",
+    "termo": "DE",
+    "formas": [
+      "alopecia/DE",
+      "DE / ejaculação precoce",
+      "DE/cabelo",
+      "cabelo/DE",
+      "disfunção erétil",
+      "ejaculação precoce"
+    ],
+    "tipo": "sigla",
+    "nome": "Disfunção Erétil",
+    "o_que_e": "Dificuldade de ter ou manter a ereção. \"Ejaculação precoce\" é chegar ao fim da relação antes do desejado.",
+    "exemplo": "Homens que têm vergonha de falar do assunto num consultório presencial.",
+    "no_redepill": "Faz parte do pilar de Saúde Sexual da Marca Ele, com checagem do coração antes de qualquer tratamento. Lembretes nunca citam o tema.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "alopecia",
+    "termo": "Alopecia e eflúvio",
+    "formas": [
+      "alopecia",
+      "eflúvio",
+      "eflúvio/alopecia"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Alopecia é o nome médico da queda de cabelo que leva à calvície. Eflúvio é uma queda forte e temporária dos fios.",
+    "exemplo": "Entradas aumentando no homem; muitos fios no travesseiro e no banho na mulher.",
+    "no_redepill": "Queda capilar é um dos 4 pilares da V1, nas duas marcas.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "ferritina-tsh",
+    "termo": "Ferritina e TSH",
+    "formas": [
+      "ferritina/TSH",
+      "ferritina",
+      "ferro/ferritina",
+      "TSH"
+    ],
+    "tipo": "jargao",
+    "nome": "TSH: Thyroid-Stimulating Hormone (hormônio que comanda a tireoide)",
+    "o_que_e": "Dois exames de sangue: a ferritina mostra a reserva de ferro do corpo e o TSH mostra como a tireoide está funcionando.",
+    "exemplo": "Na mulher com queda de cabelo, o médico pode pedir esses dois exames antes de indicar tratamento.",
+    "no_redepill": "Exemplo de investigação da causa antes de qualquer tratamento, com exames feitos pelo convênio da paciente.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "tcc-i",
+    "termo": "TCC-I",
+    "formas": [
+      "TCC-I",
+      "terapia cognitivo-comportamental para insônia"
+    ],
+    "tipo": "sigla",
+    "nome": "Terapia Cognitivo-Comportamental para Insônia",
+    "o_que_e": "Método sem remédio para tratar insônia, que muda hábitos e pensamentos que atrapalham o sono.",
+    "exemplo": "Se a pessoa passa a acordar sempre no mesmo horário e a ir para a cama só com sono, está aplicando técnicas desse método.",
+    "no_redepill": "Base das ferramentas educativas do pilar de sono, que não usa remédio controlado.",
+    "onde": "MATRIZ_MENSAGENS.md"
+  },
+  {
+    "k": "higiene-do-sono",
+    "termo": "Higiene do sono",
+    "formas": [
+      "higiene do sono"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Conjunto de hábitos simples que ajudam a dormir melhor.",
+    "exemplo": "Se a pessoa evita celular e café à noite e mantém horário regular para dormir, está praticando higiene do sono.",
+    "no_redepill": "Faz parte do plano prático do pilar de sono e do plano de ação proposto para os primeiros 15 dias.",
+    "onde": "MATRIZ_MENSAGENS.md"
+  },
+  {
+    "k": "reducao-de-danos",
+    "termo": "Redução de danos",
+    "formas": [
+      "redução de danos"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Abordagem de saúde que, em vez de julgar quem já usa algo arriscado, procura diminuir os prejuízos e orientar com segurança.",
+    "exemplo": "Se um homem conta que já usou anabolizante por conta própria, o médico o acolhe em sigilo e avalia a saúde dele, sem estimular o uso.",
+    "no_redepill": "Regra da Marca Ele: quem vem do uso clandestino recebe acolhimento sigiloso e redução de danos, nunca estímulo.",
+    "onde": "02_MARKETING.md"
+  },
+  {
+    "k": "generico-referencia",
+    "termo": "Genérico ou referência",
+    "formas": [
+      "genérico ou referência"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Dois tipos de remédio de farmácia: o de referência é o da marca original e o genérico é a cópia aprovada, mais barata, com o mesmo efeito.",
+    "exemplo": "Se o médico receita um remédio, o paciente pode levar o de marca ou o genérico, na farmácia que preferir.",
+    "no_redepill": "A receita aberta deixa o paciente escolher entre os dois em qualquer farmácia do Brasil.",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "longitudinal",
+    "termo": "Cuidado longitudinal",
+    "formas": [
+      "longitudinal",
+      "Longitudinal",
+      "longitudinais",
+      "cuidado longitudinal",
+      "Programa longitudinal"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Acompanhamento médico contínuo, ao longo de meses, em vez de uma consulta única e isolada.",
+    "exemplo": "A paciente registra sintomas toda semana pelo WhatsApp e o médico ajusta o cuidado ao longo dos meses.",
+    "no_redepill": "É o centro da proposta: diário de sintomas de 30 segundos, revisão de exames, WhatsApp clínico e dossiê no Mês 5.",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "ambulatorial",
+    "termo": "Ambulatorial",
+    "formas": [
+      "ambulatorial"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Atendimento de consultório, com hora marcada, para casos que não são emergência nem exigem internação.",
+    "exemplo": "Se a consulta é agendada para avaliar insônia, é ambulatorial; se há dor forte no peito, é caso de pronto-socorro.",
+    "no_redepill": "O serviço se define como \"programa de acompanhamento médico ambulatorial digital\", nunca como plano de saúde ou pronto-socorro.",
+    "onde": "MATRIZ_MENSAGENS.md"
+  },
+  {
+    "k": "conduta",
+    "termo": "Conduta (médica)",
+    "formas": [
+      "conduta",
+      "Conduta"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "A decisão do médico sobre o que fazer no caso: pedir exames, orientar hábitos, receitar ou encaminhar.",
+    "exemplo": "Se, depois dos exames, a médica decide receitar um tratamento, essa é a conduta dela.",
+    "no_redepill": "Nenhuma conduta é automática nem garantida: depende só da avaliação individual do médico (Veto nº 3).",
+    "onde": "MATRIZ_MENSAGENS.md"
+  },
+  {
+    "k": "biomarcadores",
+    "termo": "Biomarcadores",
+    "formas": [
+      "biomarcadores"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Medidas do corpo, obtidas em exames, que mostram como a saúde está.",
+    "exemplo": "Se o exame de sangue mede a glicose ou o colesterol, esses resultados são biomarcadores.",
+    "no_redepill": "Uma pesquisa citada indica que mais da metade de quem já faz esses exames pretende gastar mais com acompanhamento de saúde.",
+    "onde": "MATRIZ_MENSAGENS.md"
+  },
+  {
+    "k": "vigitel",
+    "termo": "Vigitel",
+    "formas": [
+      "Vigitel",
+      "Vigitel 2025"
+    ],
+    "tipo": "orgao-lei",
+    "nome": "Vigilância de Fatores de Risco e Proteção para Doenças Crônicas por Inquérito Telefônico",
+    "o_que_e": "Pesquisa anual do Ministério da Saúde, feita por telefone, sobre hábitos e doenças dos adultos brasileiros.",
+    "exemplo": "Segundo o Vigitel 2025, 31,7% dos adultos têm sintomas de insônia e 20,2% dormem menos de 6 horas por noite.",
+    "no_redepill": "É uma das poucas fontes de números que podem ser citadas em conteúdo público, sempre com a fonte e sem promessa de cura.",
+    "onde": "MATRIZ_MENSAGENS.md"
+  },
+  {
+    "k": "dominio",
+    "termo": "Domínio",
+    "formas": [
+      "domínio",
+      "domínios",
+      "Domínios",
+      "Domínio próprio",
+      ".com.br"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "O endereço do site na internet, aquele que a pessoa digita no navegador.",
+    "exemplo": "Se a marca se chamar \"Nora Saúde\", o domínio poderia ser norasaude.com.br.",
+    "no_redepill": "Cada marca tem domínio próprio .com.br, e nenhuma redireciona para a outra.",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "tipografia-serifa",
+    "termo": "Serifa, sans-serif e grotesca",
+    "formas": [
+      "serifa",
+      "sans-serif",
+      "grotesca"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Estilos de letra. Com serifa: letras com pequenos traços nas pontas. Sans-serif ou grotesca: letras lisas, sem esses traços.",
+    "exemplo": "Se o título usa letra de jornal impresso, ela tem serifa; se usa letra lisa como a de aplicativo, é sans-serif.",
+    "no_redepill": "Marca Ela: serifa moderna com sans-serif legível. Marca Ele: letra geométrica ou grotesca, firme e de leitura rápida.",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  },
+  {
+    "k": "layout-alta-fidelidade",
+    "termo": "Layout de alta fidelidade",
+    "formas": [
+      "Layout de alta fidelidade"
+    ],
+    "tipo": "jargao",
+    "nome": "",
+    "o_que_e": "Desenho da página já com cores, letras, fotos e textos finais, como ela vai aparecer de verdade.",
+    "exemplo": "Se a designer entrega a imagem da página pronta para aprovação antes de ser programada, é um layout de alta fidelidade.",
+    "no_redepill": "É a quarta entrega do trabalho com a Malu: as 2 páginas das marcas, já com o rodapé legal.",
+    "onde": "POSICIONAMENTO_MARCA.md"
+  }
+]

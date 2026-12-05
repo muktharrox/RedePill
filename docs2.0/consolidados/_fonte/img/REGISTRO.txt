@@ -1,0 +1,31 @@
+Imagens dos consolidados (Vendas, Marketing, Produto), 05/12/2026.
+Todas geradas pelo Codex (modelo gpt-6.2-sol, ferramenta de imagem), uma por chamada, com a referência layout/site-conceito/escolhidas/r-capsula-escuro.jpg.
+Tamanho nativo, SEM ampliação. O PDF usa a versão .jpg (qualidade 90) desta pasta; o original .png, o pedido (.prompt.json) e o registro (.log) ficam em bruta/.
+Conferência visual feita em 05/12/2026: nenhuma tem texto, letra, logotipo, remédio nem rosto realista.
+
+m-00-capa.jpg    1024x1536  THREE capsules side by side on the same line: a tall one in the centre and two shorter ones at its sides. Cent
+m-01.jpg         1536x1024  a miniature circular garden laid out like a compass rose seen at three-quarter view, with flower beds as its p
+m-02.jpg         1536x1024  a miniature neighbourhood of many small white houses with dark roofs and warm lit windows on a gentle hill, wh
+m-03.jpg         1536x1024  a miniature street corner with a charming small shopfront whose large signboard above the door is completely b
+m-04.jpg         1536x1024  a miniature meadow of wildflowers with one large vintage brass megaphone resting on a small wooden stand, and 
+m-05.jpg         1536x1024  a miniature green mountain with five small streams running down different slopes and joining into one calm riv
+m-06.jpg         1536x1024  a miniature sandy beach with four clear successive waves rolling toward the shore, each wave a little bigger t
+m-07.jpg         1536x1024  a miniature glass greenhouse and garden laboratory: rows of seedling trays where some sprouts are small and a 
+m-08.jpg         1536x1024  a miniature green hilltop with a small weather station: a wind vane, a spinning anemometer, a rain gauge and a
+p-00-capa.jpg    1024x1536  THREE capsules side by side on the same line: a tall one in the centre and two shorter ones at its sides. Cent
+p-01.jpg         1536x1024  a miniature architect's desk on a small grassy hill: a tiny white scale model of a city block, blank rolled bl
+p-02.jpg         1536x1024  a miniature landscape with a long winding footpath that crosses a stream on stepping stones and a small wooden
+p-03.jpg         1536x1024  a miniature hill with one single strong tree whose trunk splits into two large branches: one branch is covered
+p-04.jpg         1536x1024  a miniature hill shown in cutaway cross-section: on top, a calm green garden with a small house; underground, 
+p-05.jpg         1536x1024  a miniature building yard with colourful wooden blocks sorted in neat rows from largest to smallest, and a sma
+p-06.jpg         1536x1024  a miniature road winding up a green hill toward a sunrise, with four plain coloured flags as milestones along 
+p-07.jpg         1536x1024  a miniature hilltop at night with a small brass compass on a stone pedestal and ONE single bright glowing star
+p-08.jpg         1536x1024  a miniature landscape split by weather: on one side a small dark storm cloud with tiny lightning and rain over
+v-00-capa.jpg    1024x1536  THREE capsules side by side on the same line: a tall one in the centre and two shorter ones at its sides. Cent
+v-01.jpg         1536x1024  a miniature green mountain with a winding trail that passes through three small wooden gates on the way up, an
+v-02.jpg         1536x1024  TWO capsules of the same size side by side. Left capsule: a cool-toned miniature world with blue pine trees, a
+v-03.jpg         1536x1024  a miniature terraced hillside with five terraces, each terrace narrower than the one above, connected by small
+v-04.jpg         1536x1024  a miniature scene under a big leafy tree: a small round table with two tiny chairs facing each other, two cups
+v-05.jpg         1536x1024  a miniature grassy hill with an elegant old brass balance scale: one pan holds a small glowing glass heart, th
+v-06.jpg         1536x1024  a miniature rocky hill with a small white lighthouse whose warm beam of light sweeps across the inside of the 
+v-07.jpg         1536x1024  a miniature mountain road winding along a cliff, protected by bright lime-green guardrails all along the edge,

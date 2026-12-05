@@ -1,0 +1,1209 @@
+[
+ {
+  "k": "lista-de-espera-educativa",
+  "termo": "lista de espera educativa",
+  "nome": "",
+  "o_que_e": "Cadastro de interessados que recebem conteúdo informativo enquanto o serviço ainda não pode atendê-los.",
+  "exemplo": "Se alguém procura testosterona na V1, pode entrar na lista e receber informação até a Fase 1B.",
+  "no_redepill": "Só depois da resposta à pergunta nº 9 do parecer jurídico, e nunca com discurso de estética.",
+  "tipo": "rotulo-interno",
+  "formas": [
+   "Lista de Espera",
+   "Lista de espera educativa",
+   "lista de espera educativa"
+  ],
+  "capitulos": [
+   1,
+   4,
+   6,
+   7,
+   8
+  ],
+  "trechos": [
+   "Nomes das marcas, médica da marca Ela, 20 a 30 roteiros aprovados e lista de espera.",
+   ", falar em \"ciclo\" ou \"shape\" e abrir lista de espera antes da liberação no parecer jurídico."
+  ]
+ },
+ {
+  "k": "dado-sensivel",
+  "termo": "Dados sensíveis",
+  "nome": "",
+  "o_que_e": "Informações que a lei protege com mais rigor porque podem expor ou prejudicar a pessoa, como tudo o que se refere à saúde.",
+  "exemplo": "Sintomas informados na pré-triagem, resultados de exames e o motivo da consulta.",
+  "no_redepill": "Não podem ser usados para anúncios nem citados em lembretes por e-mail ou WhatsApp.",
+  "tipo": "jargao",
+  "formas": [
+   "Dado Sensível de Saúde",
+   "Dado sensível",
+   "Dados sensíveis",
+   "Sem_Dados_Sensiveis",
+   "dado clínico",
+   "dado sensível",
+   "dado sensível de saúde",
+   "dados clínicos",
+   "dados de saúde",
+   "dados sensíveis",
+   "dados sensíveis de saúde",
+   "sensíveis pela LGPD"
+  ],
+  "capitulos": [
+   1,
+   2,
+   5,
+   8
+  ],
+  "trechos": [
+   "nos dados de saúde, aviso 3 dias antes de cobrar e cancelamento em 1 clique no plano mensal.",
+   "\"Vão empurrar remédio manipulado caro?\" \"Se eu quiser cancelar vai ser um inferno?\" \"Meus dados de saúde vão vazar em anúncio no Instagram?\""
+  ]
+ },
+ {
+  "k": "teste-de-estresse",
+  "termo": "Testes de Estresse",
+  "nome": "Stress test (teste de estresse ou de sensibilidade)",
+  "o_que_e": "Refazer as contas imaginando que algo sai pior do que o previsto, para ver se o negócio aguenta.",
+  "exemplo": "Se a empresa tiver de pagar a visita presencial a cada 180 dias, a sobra cai de R$ 25 a R$ 35 por assinante por mês.",
+  "no_redepill": "Quatro testes: visita presencial paga pela empresa, médico mais caro que R$ 130, paciente que cancela no mês 1 e imposto menor. Cada um tem uma reação já definida.",
+  "tipo": "jargao",
+  "formas": [
+   "Cenário de Estresse",
+   "Estresse 1",
+   "Estresse 2",
+   "Estresse 3",
+   "Estresse 4",
+   "Sensibilidade",
+   "Testes de Estresse",
+   "estresse",
+   "piso estresse"
+  ],
+  "capitulos": [
+   1,
+   2,
+   3,
+   4,
+   7
+  ],
+  "trechos": [
+   "A referência é de R$ 160 mil a R$ 220 mil para a preparação e os seis primeiros meses. No cenário de estresse, com a médica da marca Ela e só 250 assinantes ativos no mês 12, sobe para R$ 260 mil a R",
+   "Queda de cabelo, com necessidade de investigar ferro e tireoide. Sono ruim e estresse."
+  ]
+ },
+ {
+  "k": "protocolo-clinico",
+  "termo": "Protocolos Clínicos",
+  "nome": "",
+  "o_que_e": "Regras escritas que dizem aos médicos como avaliar e tratar cada problema com segurança.",
+  "exemplo": "O roteiro de saúde sexual manda checar o coração e proíbe atender quem usa nitrato.",
+  "no_redepill": "Seis roteiros mínimos na V1, todos assinados pelo médico responsável.",
+  "tipo": "jargao",
+  "formas": [
+   "PROTOCOLOS CLÍNICOS",
+   "Protocolos Clínicos",
+   "protocolo clínico",
+   "protocolos clínicos"
+  ],
+  "capitulos": [
+   1,
+   6
+  ],
+  "trechos": [
+   "De 20 a 30 roteiros e os protocolos clínicos assinados pelo Diretor Técnico.",
+   "ativo, protocolos clínicos e 6 procedimentos padrão assinados, seguro, proteção de dados em ordem, bloqueio de rastr"
+  ]
+ },
+ {
+  "k": "alcance",
+  "termo": "alcance",
+  "nome": "",
+  "o_que_e": "Quantas pessoas diferentes viram uma publicação.",
+  "exemplo": "Se um vídeo aparece para 10.000 pessoas diferentes, o alcance é 10.000.",
+  "no_redepill": "No teste de mensagens, salvamentos e compartilhamentos são medidos em relação ao alcance.",
+  "tipo": "jargao",
+  "formas": [
+   "Alcance",
+   "alcance"
+  ],
+  "capitulos": [
+   1,
+   3,
+   6
+  ],
+  "trechos": [
+   "Mulheres de 35 a 55 anos com sintomas da transição para a menopausa. A Flo Clinic, de alcance global, estreia em 2027 só nos Estados Unidos. A marca Ela está em estudo a R$ 149,90 por",
+   "Preço fora do alcance da classe C alta."
+  ]
+ },
+ {
+  "k": "longitudinal",
+  "termo": "Cuidado longitudinal",
+  "nome": "",
+  "o_que_e": "Acompanhamento médico contínuo, ao longo de meses, em vez de uma consulta única e isolada.",
+  "exemplo": "A paciente registra sintomas toda semana pelo WhatsApp e o médico ajusta o cuidado ao longo dos meses.",
+  "no_redepill": "É o centro da proposta: diário de sintomas de 30 segundos, revisão de exames, WhatsApp clínico e dossiê no Mês 5.",
+  "tipo": "jargao",
+  "formas": [
+   "Acompanhamento Contínuo",
+   "Acompanhamento longitudinal",
+   "Cuidado longitudinal",
+   "Longitudinal",
+   "Programa longitudinal",
+   "acompanhamento contínuo",
+   "acompanhamento longitudinal",
+   "avaliação médica longitudinal",
+   "cuidado longitudinal",
+   "longitudinais",
+   "longitudinal"
+  ],
+  "capitulos": [
+   2,
+   3
+  ],
+  "trechos": [
+   "Escuta de médica mulher, visual limpo e adulto, clareza sobre exames pelo convênio e acompanhamento contínuo com diário rápido de sintomas.",
+   "escuta médica real, investigação séria e acompanhamento contínuo, sem pressa de 10 minutos e sem consulta de R$ 1.200."
+  ]
+ },
+ {
+  "k": "manipulado",
+  "termo": "Manipulado",
+  "nome": "",
+  "o_que_e": "Remédio preparado sob encomenda por uma farmácia de manipulação, em vez de comprado pronto de fábrica.",
+  "exemplo": "Há concorrentes que vendem um kit manipulado próprio junto com a consulta, com renovação automática.",
+  "no_redepill": "A V1 não vende manipulado: a receita é aberta e o paciente compra onde quiser.",
+  "tipo": "jargao",
+  "formas": [
+   "Manipulado",
+   "Manipulados",
+   "bioidênticos",
+   "hormônios manipulados",
+   "kit manipulado",
+   "kit/manipulado",
+   "kits manipulados",
+   "manipulada",
+   "manipulado",
+   "manipuladoras",
+   "manipulados",
+   "medicamento manipulado",
+   "remédio manipulado"
+  ],
+  "capitulos": [
+   2,
+   3,
+   7
+  ],
+  "trechos": [
+   "Desconfiança de \"consulta relâmpago\" por vídeo. Receio de receita cara de manipulado presa à plataforma. Medo de efeito colateral sem suporte.",
+   "Manual (marca de saúde masculina que vende kit manipulado com renovação recorrente)"
+  ]
+ },
+ {
+  "k": "glp-1",
+  "termo": "GLP-1",
+  "nome": "Glucagon-Like Peptide-1 (classe de remédios injetáveis para diabetes e emagrecimento)",
+  "o_que_e": "Família de remédios injetáveis, as chamadas canetas emagrecedoras, usados para diabetes e perda de peso.",
+  "exemplo": "Semaglutida e tirzepatida são dessa família, e as marcas não podem citar esses nomes.",
+  "no_redepill": "Fora da V1: nenhuma promessa de emagrecimento com remédio. Quem busca isso é público a afastar.",
+  "tipo": "sigla",
+  "formas": [
+   "Canetas GLP-1",
+   "GLP-1",
+   "GLP-1/caneta",
+   "GLP-1/emagrecimento",
+   "Metabólico/GLP-1",
+   "Tirzepatida",
+   "caneta emagrecedora",
+   "canetas",
+   "canetas emagrecedoras",
+   "semaglutida",
+   "tirzepatida"
+  ],
+  "capitulos": [
+   2,
+   4
+  ],
+  "trechos": [
+   "Quem quer receita rápida de tarja preta ou caneta emagrecedora",
+   ", como finasterida, tadalafila, estradiol, zolpidem ou semaglutida."
+  ]
+ },
+ {
+  "k": "sintomas-vasomotores",
+  "termo": "sintomas vasomotores",
+  "nome": "",
+  "o_que_e": "Os calorões e suores repentinos típicos da menopausa. Fogacho é o nome popular.",
+  "exemplo": "Se a paciente acorda no meio da noite suando, com uma onda de calor no rosto e no peito, esse é um sintoma vasomotor.",
+  "no_redepill": "São anotados toda semana no diário de 30 segundos.",
+  "tipo": "jargao",
+  "formas": [
+   "fogachos",
+   "ondas de calor",
+   "sintomas vasomotores"
+  ],
+  "capitulos": [
+   2
+  ],
+  "trechos": [
+   ": ondas de calor à noite, insônia, névoa mental, oscilação de humor, queda de libido e cansaço."
+  ]
+ },
+ {
+  "k": "terapia-hormonal",
+  "termo": "terapia hormonal",
+  "nome": "",
+  "o_que_e": "Tratamento com hormônios receitado pelo médico. 'Modulação hormonal' é um nome de vitrine usado para vender hormônio sem necessidade comprovada.",
+  "exemplo": "Se uma mulher tem ondas de calor fortes, o médico pode indicar terapia hormonal depois da consulta e dos exames.",
+  "no_redepill": "Nunca é prometida antes da consulta. A expressão 'modulação hormonal' é proibida na comunicação da Marca Ela.",
+  "tipo": "jargao",
+  "formas": [
+   "TH",
+   "modulação hormonal",
+   "prescrição hormonal",
+   "terapia hormonal"
+  ],
+  "capitulos": [
+   2,
+   3,
+   4
+  ],
+  "trechos": [
+   "proíbe prescrição hormonal para estética e desempenho esportivo.",
+   "\"Guerreira\", \"menina\", \"linda\", \"rejuvenescer\", \"modulação hormonal\"."
+  ]
+ },
+ {
+  "k": "red-pill",
+  "termo": "Red Pill",
+  "nome": "Red Pill (pílula vermelha)",
+  "o_que_e": "Movimento da internet associado, na imprensa brasileira, a hostilidade contra mulheres. \"Manosphere\" é o conjunto de comunidades on-line onde ele circula.",
+  "exemplo": "Uma mulher de 44 anos que visse \"RedePill\" na fatura do cartão pensaria nesse movimento.",
+  "no_redepill": "Por causa da semelhança de som, \"RedePill\" fica só como nome interno e nunca aparece ao público.",
+  "tipo": "jargao",
+  "formas": [
+   "Red Pill",
+   "manosphere",
+   "red pill",
+   "redpill"
+  ],
+  "capitulos": [
+   2,
+   3
+  ],
+  "trechos": [
+   "Visual masculino ou de academia. Qualquer lembrança de \"red pill\", movimento associado a misoginia. Medo de hormônio sem controle, de",
+   "\"RedePill\" é só o nome interno do projeto. Não vai para o cliente porque soa como \"red pill\", movimento associado a misoginia."
+  ]
+ },
+ {
+  "k": "razao-social-neutra",
+  "termo": "Razão social neutra",
+  "nome": "",
+  "o_que_e": "Razão social é o nome oficial da empresa. Neutra quer dizer que esse nome não revela que o serviço é de saúde.",
+  "exemplo": "Se a fatura do cartão mostrasse 'Clínica de Saúde Sexual', qualquer pessoa saberia do tratamento; com um nome neutro, não.",
+  "no_redepill": "A cobrança aparece na fatura com nome neutro, sem expor o motivo do atendimento.",
+  "tipo": "jargao",
+  "formas": [
+   "Razão Social Neutro LTDA",
+   "Razão social neutra",
+   "razão social neutra"
+  ],
+  "capitulos": [
+   3
+  ],
+  "trechos": [
+   "Razão social neutra de serviços médicos e"
+  ]
+ },
+ {
+  "k": "venda-casada",
+  "termo": "Venda casada",
+  "nome": "",
+  "o_que_e": "Obrigar o cliente a comprar um produto para poder levar outro. É proibida pelo Código de Defesa do Consumidor.",
+  "exemplo": "Se uma clínica só atende quem compra o remédio na farmácia indicada por ela, isso é venda casada.",
+  "no_redepill": "As marcas prometem \"zero venda casada\": a receita vale em qualquer farmácia.",
+  "tipo": "jargao",
+  "formas": [
+   "Venda Casada",
+   "Venda casada",
+   "kit obrigatório",
+   "venda casada"
+  ],
+  "capitulos": [
+   3,
+   4,
+   7
+  ],
+  "trechos": [
+   "\"Saúde masculina sem tabu, sem atalho perigoso e sem venda casada: avaliação médica em vídeo com discrição total, receita digital aberta para você comprar",
+   "\"Saúde masculina sem tabu e sem venda casada: acompanhamento médico digital contínuo para queda capilar, saúde sexual e sono, com sigi"
+  ]
+ },
+ {
+  "k": "tcc-i",
+  "termo": "TCC-I",
+  "nome": "Terapia Cognitivo-Comportamental para Insônia",
+  "o_que_e": "Método sem remédio para tratar insônia, que muda hábitos e pensamentos que atrapalham o sono.",
+  "exemplo": "Se a pessoa passa a acordar sempre no mesmo horário e a ir para a cama só com sono, está aplicando técnicas desse método.",
+  "no_redepill": "Base das ferramentas educativas do pilar de sono, que não usa remédio controlado.",
+  "tipo": "sigla",
+  "formas": [
+   "TCC-I",
+   "TCC-I educacional",
+   "higiene do sono",
+   "terapia cognitivo-comportamental para insônia"
+  ],
+  "capitulos": [
+   4
+  ],
+  "trechos": [
+   "Argumentos: avaliação da rotina, plano de higiene do sono (hábitos que ajudam a dormir melhor) e nenhum uso de"
+  ]
+ },
+ {
+  "k": "patrocinio-fixo",
+  "termo": "patrocínio fixo",
+  "nome": "",
+  "o_que_e": "Parceria com valor fixo combinado, que não muda conforme o número de pacientes indicados.",
+  "exemplo": "Se a parceria vale R$ 5.000 por mês, o valor é o mesmo com 10 ou com 100 alunos atendidos.",
+  "no_redepill": "Único formato permitido com a rede de academias. Sem repasse de dados de saúde.",
+  "tipo": "rotulo-interno",
+  "formas": [
+   "Benefício corporativo",
+   "Patrocínio / Benefício Corporativo Fixo",
+   "Patrocínio/Benefício Corporativo Fixo",
+   "Patrocínio/Benefício Fixo",
+   "benefício corporativo",
+   "benefício institucional fixo",
+   "benefício/patrocínio institucional fixo",
+   "patrocínio / taxa institucional fixa mensal",
+   "patrocínio fixo",
+   "patrocínio institucional fixo",
+   "taxa fixa de acesso",
+   "taxa institucional fixa mensal"
+  ],
+  "capitulos": [
+   4
+  ],
+  "trechos": [
+   "Ele e Ela oferecem um programa institucional de cuidado médico ambulatorial digital como benefício corporativo de valor agregado para sua base, com estrutura 100% ética, sem comissão por aluno, sem co"
+  ]
+ },
+ {
+  "k": "ambulatorial",
+  "termo": "Ambulatorial",
+  "nome": "",
+  "o_que_e": "Atendimento de consultório, com hora marcada, para casos que não são emergência nem exigem internação.",
+  "exemplo": "Se a consulta é agendada para avaliar insônia, é ambulatorial; se há dor forte no peito, é caso de pronto-socorro.",
+  "no_redepill": "O serviço se define como \"programa de acompanhamento médico ambulatorial digital\", nunca como plano de saúde ou pronto-socorro.",
+  "tipo": "jargao",
+  "formas": [
+   "Acompanhamento médico ambulatorial digital",
+   "Ambulatorial",
+   "acompanhamento ambulatorial digital",
+   "acompanhamento médico ambulatorial digital",
+   "acompanhamento médico digital ambulatorial",
+   "ambulatoriais",
+   "ambulatorial",
+   "cobertura ambulatorial"
+  ],
+  "capitulos": [
+   4
+  ],
+  "trechos": [
+   "nsistência dele. As marcas Ele e Ela oferecem um programa institucional de cuidado médico ambulatorial digital como benefício corporativo de valor agregado para sua base, com estrutura 100% ét"
+  ]
+ },
+ {
+  "k": "estradiol-progesterona",
+  "termo": "Estradiol e progesterona",
+  "nome": "",
+  "o_que_e": "Hormônios femininos usados para aliviar os sintomas da menopausa. 'Convencionais' são os remédios prontos, de fábrica, registrados na Anvisa.",
+  "exemplo": "Se a médica receita um gel de estradiol vendido em qualquer farmácia, é um hormônio convencional.",
+  "no_redepill": "Não estão na lista de remédios controlados (Portaria 344/98) e não exigem o sistema nacional de receitas controladas. Por isso podem entrar na primeira versão.",
+  "tipo": "jargao",
+  "formas": [
+   "Estradiol e progesterona",
+   "Estradiol e progesterona convencionais",
+   "Estradiol/Prog.",
+   "convencionais",
+   "estradiol",
+   "estradiol e progesterona",
+   "estradiol/progesterona",
+   "estrogênio",
+   "progesterona"
+  ],
+  "capitulos": [
+   4
+  ],
+  "trechos": [
+   "Estradiol, progesterona, testosterona, bioidêntico, modulação hormonal, equilíbrio hormonal, rejuve"
+  ]
+ },
+ {
+  "k": "finasterida",
+  "termo": "inibidores de 5-alfa-redutase",
+  "nome": "",
+  "o_que_e": "Remédios de calvície que bloqueiam o hormônio ligado à queda. São perigosos na gravidez.",
+  "exemplo": "Uma mulher que tenta engravidar tem esses remédios bloqueados automaticamente.",
+  "no_redepill": "Bloqueio automático para gestantes, para quem amamenta e para quem tenta engravidar.",
+  "tipo": "jargao",
+  "formas": [
+   "finasterida",
+   "finasterida/dutasterida",
+   "inibidores de 5-alfa-redutase"
+  ],
+  "capitulos": [
+   4
+  ],
+  "trechos": [
+   "Finasterida, dutasterida, minoxidil, espironolactona, foto de antes e depois, \"cabelo de volta em 90"
+  ]
+ },
+ {
+  "k": "medicina-baseada-em-evidencia",
+  "termo": "medicina baseada em evidência",
+  "nome": "",
+  "o_que_e": "Medicina que só usa tratamentos com resultado comprovado em estudos científicos sérios.",
+  "exemplo": "Se um tratamento da moda não tem estudo que comprove resultado, o médico não o indica.",
+  "no_redepill": "É a base do discurso das duas marcas, no lugar de promessas de estética ou rejuvenescimento.",
+  "tipo": "jargao",
+  "formas": [
+   "Baseada em Evidência",
+   "baseado em evidências",
+   "medicina baseada em evidência"
+  ],
+  "capitulos": [
+   4
+  ],
+  "trechos": [
+   "\"Avaliação médica de sintomas persistentes\" e \"acompanhamento clínico baseado em evidências\"."
+  ]
+ },
+ {
+  "k": "beneficio-corporativo",
+  "termo": "Benefício Corporativo Fixo",
+  "nome": "",
+  "o_que_e": "Parceria em que uma empresa ou academia oferece o serviço como vantagem a alunos ou funcionários, por valor fixo e sem comissão.",
+  "exemplo": "Se a academia divulga o serviço na recepção e recebe palestras sobre sono, ela não ganha nada por aluno que assina.",
+  "no_redepill": "Formato previsto para a Cellfit: zero comissão por matrícula ou consulta e zero repasse de dados de saúde dos alunos.",
+  "tipo": "jargao",
+  "formas": [
+   "Benefício Corporativo Fixo",
+   "Parceria Institucional",
+   "Patrocínio institucional",
+   "Piloto Institucional",
+   "benefício corporativo fixo",
+   "patrocínio institucional"
+  ],
+  "capitulos": [
+   4
+  ],
+  "trechos": [
+   "\"Receita aberta para comprar onde preferir\" e \"parceria institucional com benefício fixo\"."
+  ]
+ },
+ {
+  "k": "cfm-2333",
+  "termo": "CFM 2.333",
+  "nome": "Resolução CFM nº 2.333/2023",
+  "o_que_e": "Regra do CFM que proíbe médicos de receitar hormônios e anabolizantes para estética, ganho de músculo ou desempenho esportivo.",
+  "exemplo": "Por causa dela, as marcas não podem usar palavras como \"bomba\", \"shape\" ou \"viril\".",
+  "no_redepill": "Base do Veto nº 1 da Lista Vermelha e do reposicionamento da Marca Ele para longe da imagem de academia.",
+  "tipo": "orgao-lei",
+  "formas": [
+   "2.333/2023",
+   "CFM 2.333",
+   "CFM 2.333/2023",
+   "Estética Hormonal",
+   "Res. CFM 2.333/2023",
+   "Resolução CFM 2.333/2023",
+   "TRT estética",
+   "estética anabólica",
+   "estética hormonal"
+  ],
+  "capitulos": [
+   4
+  ],
+  "trechos": [
+   "1. Estética hormonal"
+  ]
+ },
+ {
+  "k": "cem",
+  "termo": "CEM",
+  "nome": "Código de Ética Médica",
+  "o_que_e": "Conjunto de deveres e proibições que todo médico precisa seguir, como não ganhar comissão por indicar paciente ou farmácia.",
+  "exemplo": "Por causa dele, não existe \"indique um amigo e ganhe 20% da mensalidade dele\".",
+  "no_redepill": "Os artigos 58, 59, 68 e 69 sustentam o Veto nº 8: zero comissão por paciente, aluno ou farmácia. Também proíbe prometer \"receita garantida\".",
+  "tipo": "orgao-lei",
+  "formas": [
+   "CEM",
+   "CEM Art. 59",
+   "CEM Arts. 58/59",
+   "CEM Arts. 58/59/68/69",
+   "CEM Arts. 58/68/69",
+   "Código de Ética Médica",
+   "Res. 2.217/2018"
+  ],
+  "capitulos": [
+   4,
+   5
+  ],
+  "trechos": [
+   ", do Código de Ética Médica, da LGPD e das leis de propaganda de remédios e de planos de saúde.",
+   "Bloqueado na primeira versão pelo Código de Ética Médica."
+  ]
+ },
+ {
+  "k": "cvv-samu",
+  "termo": "CVV 188 e SAMU 192",
+  "nome": "Centro de Valorização da Vida (188) e Serviço de Atendimento Móvel de Urgência (192)",
+  "o_que_e": "Dois telefones gratuitos de emergência: o 188 dá apoio emocional em momentos de crise e o 192 envia ambulância.",
+  "exemplo": "Quem relata um sinal grave na pré-triagem recebe esses números e a orientação de buscar atendimento presencial.",
+  "no_redepill": "O serviço não é pronto-socorro; toda comunicação aponta SAMU 192 e CVV 188 para emergências.",
+  "tipo": "orgao-lei",
+  "formas": [
+   "CVV",
+   "CVV 188",
+   "CVV 188 / SAMU 192",
+   "CVV 188 e SAMU 192",
+   "CVV/SAMU",
+   "SAMU",
+   "SAMU 192"
+  ],
+  "capitulos": [
+   4,
+   5
+  ],
+  "trechos": [
+   "opo delimitado, complementar ao seu plano de saúde. Não somos pronto-socorro (emergência: SAMU 192 / CVV 188).\"",
+   "nfirma a maioridade, colhe o histórico e bloqueia casos de risco, com encaminhamento para CVV 188, SAMU 192 ou atendimento presencial. Sem cobrança."
+  ]
+ },
+ {
+  "k": "codigo",
+  "termo": "código",
+  "nome": "",
+  "o_que_e": "As instruções escritas por programadores que fazem um sistema funcionar. 'Codar' é escrever essas instruções.",
+  "exemplo": "Se a pesquisa de 14 dias mostrar que ninguém quer o serviço, nada foi gasto com programadores.",
+  "no_redepill": "Zero programação pesada antes de os primeiros portões do plano serem cumpridos.",
+  "tipo": "jargao",
+  "formas": [
+   "Código",
+   "codar",
+   "código",
+   "código de produto",
+   "código pesado",
+   "código prescritivo"
+  ],
+  "capitulos": [
+   4,
+   5
+  ],
+  "trechos": [
+   ", do Código de Ética Médica, da LGPD e das leis de propaganda de remédios e de planos de saúde.",
+   "Bloqueado na primeira versão pelo Código de Ética Médica."
+  ]
+ },
+ {
+  "k": "antiandrogenicos",
+  "termo": "antiandrogênicos",
+  "nome": "",
+  "o_que_e": "Remédios que reduzem o efeito dos hormônios masculinos, usados em alguns casos de queda de cabelo em mulheres.",
+  "exemplo": "Uma mulher grávida, que amamenta ou que tenta engravidar tem esses remédios bloqueados.",
+  "no_redepill": "Bloqueio rigoroso para gestantes, para quem amamenta e para quem tenta engravidar.",
+  "tipo": "jargao",
+  "formas": [
+   "antiandrogênicos",
+   "espironolactona"
+  ],
+  "capitulos": [
+   4
+  ],
+  "trechos": [
+   "Finasterida, dutasterida, minoxidil, espironolactona, foto de antes e depois, \"cabelo de volta em 90 dias\"."
+  ]
+ },
+ {
+  "k": "minoxidil",
+  "termo": "minoxidil oral",
+  "nome": "",
+  "o_que_e": "Remédio em comprimido que dilata os vasos e que, em dose baixa, é usado contra a queda de cabelo.",
+  "exemplo": "Tomado junto com remédio para ereção, pode baixar demais a pressão.",
+  "no_redepill": "Uso fora da bula: exige medida de pressão, checagem do coração e termo assinado.",
+  "tipo": "jargao",
+  "formas": [
+   "Minoxidil Oral",
+   "Minoxidil oral",
+   "minoxidil",
+   "minoxidil oral"
+  ],
+  "capitulos": [
+   4
+  ],
+  "trechos": [
+   "Finasterida, dutasterida, minoxidil, espironolactona, foto de antes e depois, \"cabelo de volta em 90 dias\"."
+  ]
+ },
+ {
+  "k": "tadalafila",
+  "termo": "tadalafila",
+  "nome": "",
+  "o_que_e": "Remédio usado para tratar a dificuldade de ereção. Dilata os vasos e pode baixar a pressão.",
+  "exemplo": "Somada ao comprimido para cabelo, pode causar queda de pressão e desmaio.",
+  "no_redepill": "Só com checagem do coração e proibida para quem usa nitrato.",
+  "tipo": "jargao",
+  "formas": [
+   "tadalafila"
+  ],
+  "capitulos": [
+   4
+  ],
+  "trechos": [
+   "Tadalafila, sildenafila, Viagra, Cialis, testosterona, apelo erótico, \"ereção garantida em 30 minuto"
+  ]
+ },
+ {
+  "k": "wellness",
+  "termo": "Wellness",
+  "nome": "Wellness (bem-estar)",
+  "o_que_e": "O mercado de bem-estar: spas, suplementos, estética e práticas de qualidade de vida.",
+  "exemplo": "Os nomes \"eldoc wellness\" e \"ladoc wellness\" surgiram numa primeira conversa entre os sócios.",
+  "no_redepill": "Avaliação do marketing: a palavra dilui a seriedade médica e aproxima a marca de estética e spa.",
+  "tipo": "ingles",
+  "formas": [
+   "Wellness",
+   "wellness"
+  ],
+  "capitulos": [
+   4
+  ],
+  "trechos": [
+   "McKinsey, Future of Wellness 2027"
+  ]
+ },
+ {
+  "k": "afiliados",
+  "termo": "Afiliados e indicação paga",
+  "nome": "",
+  "o_que_e": "Modelo em que alguém ganha comissão ou desconto por cada cliente que traz. \"Rebate\" é o dinheiro devolvido a quem indicou.",
+  "exemplo": "\"Indique um amigo e ganhe 20% da mensalidade dele\" é o tipo de oferta vetada.",
+  "no_redepill": "Bloqueado na V1 (Veto nº 8), porque o Código de Ética Médica proíbe comissão por paciente.",
+  "tipo": "jargao",
+  "formas": [
+   "Afiliados",
+   "Afiliados e indicação paga",
+   "Programa de Indicação Pago",
+   "afiliados",
+   "comissão de afiliados/indicação",
+   "rebate"
+  ],
+  "capitulos": [
+   5
+  ],
+  "trechos": [
+   "Indicação paga, afiliados e mídia agressiva"
+  ]
+ },
+ {
+  "k": "descoberta",
+  "termo": "Reunião de Descoberta",
+  "nome": "",
+  "o_que_e": "Conversa feita para ouvir e entender o problema da outra parte, antes de oferecer qualquer coisa.",
+  "exemplo": "Em 30 minutos, o vendedor pergunta à academia quantos alunos saem por mês e por quê, sem apresentar preço.",
+  "no_redepill": "Na Pré-Onda: de 15 a 20 entrevistas com homens e mulheres. Com academias: reunião de 30 minutos.",
+  "tipo": "jargao",
+  "formas": [
+   "Descoberta",
+   "Reunião de Descoberta",
+   "entrevistas de descoberta"
+  ],
+  "capitulos": [
+   5
+  ],
+  "trechos": [
+   "Descoberta"
+  ]
+ },
+ {
+  "k": "friccao-na-farmacia",
+  "termo": "Fricção na Farmácia",
+  "nome": "",
+  "o_que_e": "A dificuldade que o cliente pode ter no balcão quando a farmácia não sabe conferir uma receita digital.",
+  "exemplo": "Se o balconista diz que não aceita receita no celular, o cliente volta para casa sem o remédio.",
+  "no_redepill": "A resposta é o Guia Prático de Farmácia, com o passo a passo para conferir o código da receita.",
+  "tipo": "rotulo-interno",
+  "formas": [
+   "Fricção na Farmácia",
+   "Guia Prático de Farmácia",
+   "Guia de Farmácia"
+  ],
+  "capitulos": [
+   5,
+   6
+  ],
+  "trechos": [
+   "meira consulta por vídeo em 48 a 72 horas úteis, plano de ação do dia 1, guia de exames e guia de farmácia.",
+   "Plano de ação imediato, lista de laboratórios com tabela popular e guia de farmácia."
+  ]
+ },
+ {
+  "k": "whatsapp-dual-lane",
+  "termo": "WhatsApp Dual-Lane",
+  "nome": "Dual-lane (duas pistas)",
+  "o_que_e": "Atendimento por WhatsApp em duas filas separadas: uma para dúvidas administrativas e outra para assuntos de saúde.",
+  "exemplo": "Pergunta sobre cobrança vai para a fila administrativa; dúvida sobre o tratamento vai para a fila clínica.",
+  "no_redepill": "Administrativo responde em até 2 horas úteis; clínico, em até 8 horas úteis. A fila administrativa não pode opinar sobre sintomas.",
+  "tipo": "rotulo-interno",
+  "formas": [
+   "Assíncrono",
+   "Dual-Lane",
+   "FILA ADMINISTRATIVA",
+   "FILA CLÍNICA",
+   "Fila Admin",
+   "Fila Administrativa",
+   "Fila Clínica",
+   "WhatsApp Admin",
+   "WhatsApp Administrativo",
+   "WhatsApp Clínico",
+   "WhatsApp Dual-Lane",
+   "WhatsApp clínico"
+  ],
+  "capitulos": [
+   5
+  ],
+  "trechos": [
+   "ção de tela, como Hotjar e Clarity. Vale também para pagamento, área logada, prontuário e WhatsApp clínico."
+  ]
+ },
+ {
+  "k": "mobile-first",
+  "termo": "Mobile-First",
+  "nome": "Mobile-first (celular em primeiro lugar)",
+  "o_que_e": "Jeito de construir o site pensando primeiro na tela do celular, e só depois na do computador.",
+  "exemplo": "O diário de sintomas abre com um toque num link do WhatsApp e cabe inteiro numa tela pequena.",
+  "no_redepill": "As páginas devem carregar em menos de 2,5 segundos no 4G e funcionar em telas a partir de 360 pontos de largura.",
+  "tipo": "ingles",
+  "formas": [
+   "Mobile-First",
+   "Portal",
+   "Portal Web",
+   "Portal Web Mobile-First",
+   "responsiva"
+  ],
+  "capitulos": [
+   5
+  ],
+  "trechos": [
+   "o limitado a registrar a visita a páginas de conteúdo genérico. Zona sensível (avaliação, portal e pagamento): bloqueio técnico de todos os endereços de publicidade."
+  ]
+ },
+ {
+  "k": "analytics",
+  "termo": "Analytics",
+  "nome": "Analytics (ferramentas de medição de audiência)",
+  "o_que_e": "Programas que contam quantas pessoas visitaram uma página ou perfil e o que fizeram ali.",
+  "exemplo": "O IG Insights mostra idade e sexo de quem segue um perfil do Instagram; Hotjar e Clarity gravam como a pessoa navega no site.",
+  "no_redepill": "Permitidos só nas páginas institucionais. Hotjar e Clarity são proibidos da pré-triagem em diante. O IG Insights do Renato será auditado no Sprint de 14 dias.",
+  "tipo": "ingles",
+  "formas": [
+   "Analytics",
+   "Clarity",
+   "Hotjar",
+   "Hotjar/Clarity",
+   "IG Insights",
+   "PageView",
+   "Plausible",
+   "analytics",
+   "analytics leve",
+   "analytics/mídia padrão"
+  ],
+  "capitulos": [
+   5
+  ],
+  "trechos": [
+   "am e do Facebook), do Google ou do TikTok e qualquer ferramenta de gravação de tela, como Hotjar e Clarity. Vale também para pagamento, área logada, prontuário e WhatsApp clínico."
+  ]
+ },
+ {
+  "k": "prontuario",
+  "termo": "prontuário",
+  "nome": "",
+  "o_que_e": "A ficha médica do paciente, com consultas, exames e receitas. A lei obriga a guardá-la por muitos anos, em sigilo.",
+  "exemplo": "Toda dúvida respondida pela equipe clínica no WhatsApp fica anotada no prontuário do cliente.",
+  "no_redepill": "Prontuário eletrônico certificado, guardado por 20 anos.",
+  "tipo": "jargao",
+  "formas": [
+   "Prontuário",
+   "guarda legal",
+   "prontuário",
+   "prontuário 20 anos",
+   "prontuário eletrônico"
+  ],
+  "capitulos": [
+   5
+  ],
+  "trechos": [
+   "enta de gravação de tela, como Hotjar e Clarity. Vale também para pagamento, área logada, prontuário e WhatsApp clínico."
+  ]
+ },
+ {
+  "k": "comissao-por-vida",
+  "termo": "comissão por vida",
+  "nome": "",
+  "o_que_e": "Pagamento a um parceiro por cada pessoa que ele traz. 'Vida' é como o setor de saúde chama cada pessoa atendida.",
+  "exemplo": "Se a academia ganhasse R$ 20 por aluno que virasse paciente, seria comissão por vida.",
+  "no_redepill": "Bloqueada. Proposta com comissão por paciente é sinal de alerta e viola a ética médica.",
+  "tipo": "jargao",
+  "formas": [
+   "Comissão por Paciente",
+   "comissão por paciente",
+   "comissão por vida"
+  ],
+  "capitulos": [
+   5
+  ],
+  "trechos": [
+   "Cachê fixo por conteúdo educativo. Nunca comissão por paciente."
+  ]
+ },
+ {
+  "k": "fee-fixo",
+  "termo": "fee fixo",
+  "nome": "Fee (valor cobrado por um serviço)",
+  "o_que_e": "Pagamento de valor combinado, igual todo mês ou por trabalho, que não muda conforme o número de clientes trazidos.",
+  "exemplo": "Se a criadora recebe R$ 1.000 pelo vídeo, ganha o mesmo trazendo 5 ou 50 clientes.",
+  "no_redepill": "A médica Co-Rosto e as criadoras recebem só valor fixo. Comissão por paciente é proibida pela ética médica.",
+  "tipo": "ingles",
+  "formas": [
+   "Fee Fixo",
+   "Fee Fixo Educativo",
+   "cachê fixo",
+   "fee fixo",
+   "fee mensal fixo"
+  ],
+  "capitulos": [
+   5,
+   6
+  ],
+  "trechos": [
+   "Cachê fixo por conteúdo educativo. Nunca comissão por paciente.",
+   "Médica de 35 a 52 anos e de 8 a 12 criadoras de 38 a 55 anos. Sempre cachê fixo."
+  ]
+ },
+ {
+  "k": "estornos",
+  "termo": "estornos",
+  "nome": "",
+  "o_que_e": "Dinheiro devolvido ao cliente, porque ele desistiu da compra ou contestou a cobrança no cartão.",
+  "exemplo": "Se 100 pessoas pagam e 3 pedem o dinheiro de volta, os estornos são de 3%.",
+  "no_redepill": "Premissa de cerca de 3% da receita, incluindo quem desiste nos 7 dias que a lei garante.",
+  "tipo": "jargao",
+  "formas": [
+   "estornos",
+   "estornos/CDC 7d"
+  ],
+  "capitulos": [
+   5
+  ],
+  "trechos": [
+   "Cenário base: preço médio de R$ 129,90 menos 21% de impostos, taxas e estornos."
+  ]
+ },
+ {
+  "k": "regra-180-dias",
+  "termo": "revisão presencial de 180 dias",
+  "nome": "",
+  "o_que_e": "Norma do conselho de medicina: quem é acompanhado à distância por muito tempo deve passar por consulta presencial a cada seis meses.",
+  "exemplo": "No quinto mês, o cliente recebe um resumo em PDF para levar ao médico presencial na revisão do sexto mês.",
+  "no_redepill": "O que seria um risco de perder o cliente vira vantagem: o Dossiê Clínico Portável é entregue no Mês 5.",
+  "tipo": "orgao-lei",
+  "formas": [
+   "180 dias",
+   "180 dias CFM 2.314",
+   "180d",
+   "CFM 2.314",
+   "Cláusula de Piso dos 180 Dias",
+   "Presencial 180d",
+   "Regra dos 180 Dias",
+   "Regra dos 180 dias",
+   "Res. CFM 2.314",
+   "Risco 180d",
+   "consulta presencial a cada 180 dias",
+   "presencial 180d",
+   "revisão de 180 dias",
+   "revisão presencial de 180 dias",
+   "revisão presencial periódica",
+   "revisão presencial semestral",
+   "visita presencial semestral"
+  ],
+  "capitulos": [
+   6
+  ],
+  "trechos": [
+   "Apoiar a revisão presencial de 180 dias."
+  ]
+ },
+ {
+  "k": "regra-de-corte",
+  "termo": "Regra de Corte",
+  "nome": "",
+  "o_que_e": "Número combinado antes do teste que decide, sozinho, qual caminho seguir.",
+  "exemplo": "Se menos de 25% da audiência do Renato forem mulheres de 35 anos ou mais, contrata-se a médica Co-Rosto.",
+  "no_redepill": "Aplicada nos dias 1 e 2 do Sprint sobre os dados do Instagram do Renato.",
+  "tipo": "jargao",
+  "formas": [
+   "Critério de Decisão Objetivo",
+   "Critério de Vitória",
+   "Regra de Corte",
+   "Sinal Verde de Demanda"
+  ],
+  "capitulos": [
+   6
+  ],
+  "trechos": [
+   "Regra de corte da audiência"
+  ]
+ },
+ {
+  "k": "plano-primeiros-15-dias",
+  "termo": "Plano dos Primeiros 15 Dias",
+  "nome": "",
+  "o_que_e": "Orientações práticas que o cliente recebe logo depois da primeira consulta, para começar a agir enquanto faz os exames.",
+  "exemplo": "Depois da consulta, a cliente recebe orientações de rotina e de sono para começar no mesmo dia.",
+  "no_redepill": "Entregue nos dias 1 a 3, em todos os planos. Meta (hipótese): reduzir o abandono do mês 1 em pelo menos 15 pontos percentuais.",
+  "tipo": "rotulo-interno",
+  "formas": [
+   "Entrega Tangível do Dia 1",
+   "Plano Primeiros 15 Dias",
+   "Plano de Ação Imediato",
+   "Plano dos Primeiros 15 Dias"
+  ],
+  "capitulos": [
+   6
+  ],
+  "trechos": [
+   "Plano de ação imediato, lista de laboratórios com tabela popular e guia de farmácia."
+  ]
+ },
+ {
+  "k": "reels-stories",
+  "termo": "Reels, Stories e Shorts",
+  "nome": "",
+  "o_que_e": "Formatos das redes sociais: Reels e Shorts são vídeos curtos em pé; Stories somem em 24 horas; live é transmissão ao vivo; carrossel é uma sequência de imagens.",
+  "exemplo": "O Renato publica 3 Reels por semana, 2 blocos de Stories por semana e 1 vídeo longo por mês.",
+  "no_redepill": "A médica Co-Rosto faz 3 vídeos curtos por semana e 1 live educativa a cada quinze dias.",
+  "tipo": "ingles",
+  "formas": [
+   "9:16",
+   "Carrossel",
+   "Live",
+   "Reels",
+   "Reels, Stories e Shorts",
+   "Reels/Shorts",
+   "Shorts",
+   "Stories",
+   "live"
+  ],
+  "capitulos": [
+   6
+  ],
+  "trechos": [
+   "Visitas vindas dos stories do Renato, da Fit Feed e de grupos de mulheres de 35 a 55 anos. De 15 a 20 entrevistas."
+  ]
+ },
+ {
+  "k": "tabela-popular",
+  "termo": "Tabela Popular",
+  "nome": "",
+  "o_que_e": "Lista de preços mais baixos que laboratórios oferecem a quem paga os exames do próprio bolso.",
+  "exemplo": "Se o convênio recusar o exame, a paciente pode fazê-lo num laboratório parceiro por um preço menor.",
+  "no_redepill": "O portal terá uma lista desses laboratórios, sem nenhuma comissão para o RedePill.",
+  "tipo": "jargao",
+  "formas": [
+   "Tabela Popular",
+   "guia popular",
+   "tabela popular"
+  ],
+  "capitulos": [
+   6
+  ],
+  "trechos": [
+   "Plano de ação imediato, lista de laboratórios com tabela popular e guia de farmácia."
+  ]
+ },
+ {
+  "k": "lote-fundador",
+  "termo": "Lote Fundador",
+  "nome": "",
+  "o_que_e": "O primeiro grupo de clientes aceito no piloto, vindo da lista de espera, com vagas limitadas por semana.",
+  "exemplo": "Nas semanas 1 e 2 do piloto são liberadas de 25 a 40 vagas por semana, só para a lista de espera.",
+  "no_redepill": "Meta do lote: validar todo o caminho do cliente com CAC abaixo de R$ 40 (hipótese).",
+  "tipo": "rotulo-interno",
+  "formas": [
+   "Lote Fundador",
+   "Lotes"
+  ],
+  "capitulos": [
+   6
+  ],
+  "trechos": [
+   "O piloto abre em lotes, começando pela lista de espera, com 25 a 40 vagas por semana."
+  ]
+ },
+ {
+  "k": "pre-onda",
+  "termo": "Pré-Onda",
+  "nome": "",
+  "o_que_e": "Etapa que vem antes de tudo: 14 dias de testes baratos para juntar provas antes de gastar com sistema ou anúncios.",
+  "exemplo": "Na Pré-Onda testam-se os preços dos planos e pedem-se cotações reais a 10 médicos.",
+  "no_redepill": "Sequência: Pré-Onda de 14 dias, Onda 0, V1, Fase 1B, Fase 2 e Fase 3.",
+  "tipo": "rotulo-interno",
+  "formas": [
+   "Onda 00",
+   "PRÉ-ONDA",
+   "Pré-Onda",
+   "Pré-Onda 14d"
+  ],
+  "capitulos": [
+   6
+  ],
+  "trechos": [
+   "Pré-Onda: teste"
+  ]
+ },
+ {
+  "k": "homologacao",
+  "termo": "homologação",
+  "nome": "",
+  "o_que_e": "Aprovação formal, depois de testes, de que um sistema funciona como exigido.",
+  "exemplo": "Se o programa de receitas passa nos testes do órgão responsável, ele está homologado.",
+  "no_redepill": "A aprovação no sistema de receitas controladas é condição da Fase 1B.",
+  "tipo": "jargao",
+  "formas": [
+   "Homologado",
+   "Homologação",
+   "homologado",
+   "homologar",
+   "homologação"
+  ],
+  "capitulos": [
+   6
+  ],
+  "trechos": [
+   "mesmo mês, 60 ou mais continuam ativas no 3º mês. Sistema oficial de receitas controladas homologado. Nenhuma falha grave apontada pelo Diretor Técnico."
+  ]
+ },
+ {
+  "k": "disclaimer",
+  "termo": "Disclaimer",
+  "nome": "Disclaimer (aviso legal)",
+  "o_que_e": "Aviso obrigatório que explica os limites do serviço, para ninguém ser enganado.",
+  "exemplo": "'Não somos plano de saúde nem pronto-socorro. Exames e medicamentos não estão inclusos.'",
+  "no_redepill": "Vai na legenda de todo vídeo e no rodapé de toda página, com nome da empresa, registro no conselho e nome do Diretor Técnico.",
+  "tipo": "ingles",
+  "formas": [
+   "Disclaimer",
+   "Disclaimer Obrigatório",
+   "Rodapé Regulatório",
+   "Rodapé Regulatório Obrigatório"
+  ],
+  "capitulos": [
+   7
+  ],
+  "trechos": [
+   "Dez respostas sobre plano de saúde, itens inclusos, receita e reembolso. Rodapé regulatório fixo."
+  ]
+ },
+ {
+  "k": "essencial-plus",
+  "termo": "Essencial e Plus+",
+  "nome": "",
+  "o_que_e": "Nomes dos dois planos em estudo: o Essencial, mais simples e barato, e o Plus+, mais completo.",
+  "exemplo": "Se a pessoa quer tratar só queda de cabelo, o Essencial basta. Para perimenopausa, é o Plus+.",
+  "no_redepill": "Essencial: R$ 99,90 por mês (cabelo, saúde sexual ou sono). Plus+: R$ 149,90 por mês (perimenopausa ou mais de um cuidado). Preços sem remédio e sem exame.",
+  "tipo": "rotulo-interno",
+  "formas": [
+   "Completo / Plus+",
+   "Completo/Plus+",
+   "Essencial",
+   "Essencial Mensal",
+   "Essencial e Plus+",
+   "Plano Completo / Plus+",
+   "Plano Essencial",
+   "Plus+",
+   "Plus+ Mensal",
+   "Plus+ Trimestral"
+  ],
+  "capitulos": [
+   7
+  ],
+  "trechos": [
+   "Essencial a R$ 99,90 por mês e Completo a R$ 149,90 por mês."
+  ]
+ },
+ {
+  "k": "tres-modelos-de-preco",
+  "termo": "3 modelos de preço",
+  "nome": "",
+  "o_que_e": "As três formas de cobrar que serão comparadas antes do lançamento, para descobrir qual o público aceita melhor.",
+  "exemplo": "Se a página do Ciclo Trimestral atrair mais interessados que as outras duas, ela vira a candidata a preço da V1.",
+  "no_redepill": "Ancoragem Clínica, Entrada+Leve e Ciclo Trimestral, comparados no Sprint de 14 dias.",
+  "tipo": "rotulo-interno",
+  "formas": [
+   "3 modelos de preço",
+   "Ciclo Trimestral",
+   "Entrada+Leve"
+  ],
+  "capitulos": [
+   7
+  ],
+  "trechos": [
+   "C. Ciclo trimestral"
+  ]
+ },
+ {
+  "k": "amostra-minima",
+  "termo": "amostra mínima",
+  "nome": "",
+  "o_que_e": "Número mínimo de pessoas que precisa passar pelo teste para o resultado ser confiável, e não obra do acaso.",
+  "exemplo": "Se só 10 pessoas visitam a página, 2 cliques não provam nada. Com 300 visitantes, o número já diz alguma coisa.",
+  "no_redepill": "Pelo menos 300 visitantes únicos por marca, ou 100 por versão de preço.",
+  "tipo": "jargao",
+  "formas": [
+   "Amostra mínima",
+   "amostra mínima",
+   "visitantes únicos"
+  ],
+  "capitulos": [
+   7
+  ],
+  "trechos": [
+   ". Amostra mínima desejada: 300 visitantes por marca, 100 por modelo. Sinal verde: pelo menos 8% a 12% clic"
+  ]
+ },
+ {
+  "k": "de",
+  "termo": "DE",
+  "nome": "Disfunção Erétil",
+  "o_que_e": "Dificuldade de ter ou manter a ereção. \"Ejaculação precoce\" é chegar ao fim da relação antes do desejado.",
+  "exemplo": "Homens que têm vergonha de falar do assunto num consultório presencial.",
+  "no_redepill": "Faz parte do pilar de Saúde Sexual da Marca Ele, com checagem do coração antes de qualquer tratamento. Lembretes nunca citam o tema.",
+  "tipo": "sigla",
+  "formas": [
+   "DE",
+   "DE / ejaculação precoce",
+   "DE/cabelo",
+   "Disfunção erétil",
+   "alopecia/DE",
+   "cabelo/DE",
+   "disfunção erétil",
+   "ejaculação precoce"
+  ],
+  "capitulos": [
+   8
+  ],
+  "trechos": [
+   "ndição clínica, frente de cuidado ou sintoma. Exemplo vetado: \"Finalize seu tratamento de disfunção erétil\"."
+  ]
+ }
+]

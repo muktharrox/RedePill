@@ -1,0 +1,130 @@
+[
+ {
+  "k": "anti-icp",
+  "termo": "Anti-ICP",
+  "nome": "Anti-ICP, o contrário do Ideal Customer Profile (perfil de cliente que não queremos atrair)",
+  "o_que_e": "O tipo de pessoa que o serviço não pode ou não deve atender, e que o anúncio precisa afastar antes do clique.",
+  "exemplo": "Quem procura anabolizante para ganhar massa muscular.",
+  "no_redepill": "São cinco perfis. Se menos de 40% das pessoas passam no questionário de saúde, o anúncio está atraindo esse público e é pausado."
+ },
+ {
+  "k": "arpu",
+  "termo": "ARPU",
+  "nome": "Average Revenue Per User (receita média por assinante)",
+  "o_que_e": "Quanto a empresa recebe de cada assinante por mês, em média. O valor líquido é o que sobra depois de impostos, taxas de cartão e estornos.",
+  "exemplo": "Preço médio de R$ 129,90 menos 21% de impostos, taxas de cartão e estornos dá R$ 102,62 líquidos por assinante.",
+  "no_redepill": "Cenário base: R$ 102,62. Cenário conservador: R$ 89,98 (premissa). Antes de tirar esses 21%, o mesmo valor se chama ticket médio."
+ },
+ {
+  "k": "cac-blended",
+  "termo": "CAC combinado",
+  "nome": "Blended CAC (custo de aquisição combinado)",
+  "o_que_e": "O custo médio para conquistar um assinante quando se somam todos os canais juntos, os pagos e os gratuitos, em vez de olhar um canal por vez.",
+  "exemplo": "Se anúncios, produção e criadores de conteúdo somam R$ 9.000 no mês e entram 100 pagantes, o CAC combinado é R$ 90.",
+  "no_redepill": "É a forma como o marketing mede o CAC. Meta de R$ 65 a R$ 120. Acima de R$ 120 por 2 semanas, o anúncio pago é congelado."
+ },
+ {
+  "k": "capi",
+  "termo": "CAPI",
+  "nome": "Conversions API (interface de conversões, ou seja, de aviso de vendas)",
+  "o_que_e": "Forma de avisar a plataforma de anúncio que uma venda aconteceu, a partir do sistema da empresa e sem rastreador no navegador do cliente.",
+  "exemplo": "O sistema avisa o Instagram que houve uma assinatura, sem dizer quem é a pessoa nem o que ela tem.",
+  "no_redepill": "Só pode levar um aviso genérico, sem frente de cuidado, sintoma ou sexo. Depende da pergunta 12 do parecer jurídico. Se for vetado, é desligado."
+ },
+ {
+  "k": "cdc",
+  "termo": "CDC",
+  "nome": "Código de Defesa do Consumidor (Lei 8.078/90)",
+  "o_que_e": "Lei que protege quem compra. Dá o direito de desistir de uma compra feita pela internet em até 7 dias.",
+  "exemplo": "Se alguém assina e desiste em 5 dias, antes da consulta, recebe o valor inteiro de volta.",
+  "no_redepill": "Reembolso integral só para quem não passa no questionário de saúde ou desiste em 7 dias antes da consulta. Depois da consulta, não há reembolso ligado a receita."
+ },
+ {
+  "k": "chargeback",
+  "termo": "Contestação de cobrança",
+  "nome": "Chargeback (contestação de cobrança no cartão)",
+  "o_que_e": "Quando o cliente não reconhece uma cobrança no cartão e pede ao banco para desfazê-la.",
+  "exemplo": "Se a pessoa vê na fatura um nome que não conhece, ela pode pedir ao banco para desfazer a cobrança.",
+  "no_redepill": "Por isso a fatura mostra o nome da marca escolhida. Meta de contestações abaixo de 1,5%."
+ },
+ {
+  "k": "cnpj-neutro",
+  "termo": "CNPJ neutro",
+  "nome": "CNPJ (Cadastro Nacional da Pessoa Jurídica) com razão social neutra",
+  "o_que_e": "Empresa aberta com um nome discreto, que não revela o tipo de tratamento e não usa o nome do projeto.",
+  "exemplo": "Uma razão social, que é o nome oficial da empresa, no formato \"Nome Neutro Serviços Médicos e Telemedicina Ltda.\".",
+  "no_redepill": "Pode ser aberto sem esperar os nomes das marcas. Aparece só no rodapé legal, nos termos de uso, na nota fiscal e na fatura."
+ },
+ {
+  "k": "cohort",
+  "termo": "Coorte",
+  "nome": "Cohort (coorte, ou grupo de entrada)",
+  "o_que_e": "Grupo de clientes que entrou no mesmo período e é acompanhado junto ao longo do tempo.",
+  "exemplo": "Se 100 pessoas assinam em março, elas formam uma coorte. Em junho, conta-se quantas delas continuam ativas.",
+  "no_redepill": "A permanência dos assinantes é medida por coorte mensal e por canal de origem."
+ },
+ {
+  "k": "controlados",
+  "termo": "Controlados",
+  "nome": "Medicamentos de controle especial (Portaria 344/98)",
+  "o_que_e": "Remédios com regras mais rígidas de venda, em que a farmácia retém a receita. Incluem os de tarja preta.",
+  "exemplo": "Remédios de tarja preta como zolpidem e clonazepam (Rivotril).",
+  "no_redepill": "A primeira versão não trabalha com nenhum deles."
+ },
+ {
+  "k": "dm",
+  "termo": "DM",
+  "nome": "Direct Message (mensagem direta)",
+  "o_que_e": "Mensagem privada enviada dentro de uma rede social, como o Instagram.",
+  "exemplo": "Se um seguidor escreve em particular ao Renato perguntando qual remédio a marca receita, essa mensagem é uma DM.",
+  "no_redepill": "Só se responde com as sete respostas aprovadas. Ninguém dá orientação médica nem avalia exame por DM."
+ },
+ {
+  "k": "fase-2",
+  "termo": "Fase 2",
+  "nome": "Fase 2 (expansão)",
+  "o_que_e": "A terceira etapa do serviço, depois da primeira versão e da primeira ampliação. Traz novos serviços e novos canais de venda.",
+  "exemplo": "Plano com médico, nutrição e treino, e parceria com 5 a 15 academias e empresas.",
+  "no_redepill": "Depende do piloto com a Cellfit e do parecer jurídico. Nada disso pode ser anunciado na primeira versão."
+ },
+ {
+  "k": "north-star",
+  "termo": "North Star",
+  "nome": "North Star Metric (métrica-guia)",
+  "o_que_e": "O número principal que mostra se o negócio está entregando valor ao cliente. Os outros números existem para protegê-lo.",
+  "exemplo": "Se 100 pessoas assinam em março e 70 continuam ativas e em acompanhamento em junho, a métrica-guia marca 70%.",
+  "no_redepill": "É a retenção no 3º mês: meta de 70% ou mais na marca Ela e de 60% ou mais na marca Ele (hipótese)."
+ },
+ {
+  "k": "nps",
+  "termo": "NPS",
+  "nome": "Net Promoter Score (índice de recomendação)",
+  "o_que_e": "Pesquisa de uma pergunta: de 0 a 10, quanto você recomendaria o serviço a um amigo. O resultado mostra se há mais clientes satisfeitos do que insatisfeitos.",
+  "exemplo": "Se de 100 clientes 60 dão nota 9 ou 10 (os promotores) e 15 dão nota de 0 a 6, o NPS é 45: 60 menos 15.",
+  "no_redepill": "Aplicada depois do mês 2. Promotores são convidados a compartilhar conteúdo ou avaliar o atendimento, sem bônus nem desconto."
+ },
+ {
+  "k": "perimenopausa",
+  "termo": "Perimenopausa",
+  "nome": "Perimenopausa (transição para a menopausa)",
+  "o_que_e": "Os anos antes da última menstruação, em que os hormônios oscilam e surgem sintomas como ondas de calor, insônia e alterações de humor.",
+  "exemplo": "Se uma mulher de 46 anos passa a acordar de madrugada suando e a ter dificuldade de concentração durante o dia, esses podem ser sinais dessa fase.",
+  "no_redepill": "É a frente principal da marca Ela, para mulheres de 35 a 55 anos."
+ },
+ {
+  "k": "ticket-medio",
+  "termo": "Ticket médio",
+  "nome": "Ticket médio (valor médio por cliente)",
+  "o_que_e": "O preço que cada assinante paga por mês, em média, antes de tirar impostos e taxas.",
+  "exemplo": "Se 40 assinantes pagam R$ 99,90 e 60 pagam R$ 149,90, o ticket médio é de R$ 129,90.",
+  "no_redepill": "R$ 129,90 é o preço médio do cenário base do modelo de negócio. A hipótese do teste de preço é de R$ 115 a R$ 135. Depois de tirar impostos e taxas, o valor passa a se chamar ARPU líquido."
+ },
+ {
+  "k": "vigitel",
+  "termo": "Vigitel",
+  "nome": "Vigitel (Vigilância de Fatores de Risco e Proteção para Doenças Crônicas por Inquérito Telefônico)",
+  "o_que_e": "Pesquisa oficial do Ministério da Saúde sobre hábitos e doenças dos adultos brasileiros.",
+  "exemplo": "A edição de 2025 mostra que 31,7% dos adultos têm sintomas de insônia e 20,2% dormem menos de 6 horas por noite.",
+  "no_redepill": "É o dado mais usado nos conteúdos educativos das duas marcas, sempre com a fonte citada."
+ }
+]

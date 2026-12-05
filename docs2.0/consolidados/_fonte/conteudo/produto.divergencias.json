@@ -1,0 +1,107 @@
+[
+  {
+    "tema": "Receita líquida por assinante",
+    "lado_a": "R$ 89,70 nos documentos de produto, partindo de um preço médio de R$ 113,50 (01_PRODUTO_PO §3 e CONTRATO_PRODUTO_GTM §4.1)",
+    "lado_b": "R$ 102,62 em 06_MODELO_NEGOCIO §2.1, partindo de um preço médio de R$ 129,90",
+    "adotado": "R$ 102,62, o valor do modelo de negócio",
+    "o_que_fazer": "Atualizar os documentos de produto para o valor do modelo de negócio."
+  },
+  {
+    "tema": "Margem por assinante, por mês",
+    "lado_a": "De R$ 31,70 a R$ 45,37 nos documentos de produto (01_PRODUTO_PO §3)",
+    "lado_b": "De R$ 38,38 no cenário conservador a R$ 47,22 no cenário base (06_MODELO_NEGOCIO §2.1)",
+    "adotado": "De R$ 38,38 a R$ 47,22, os valores do modelo de negócio",
+    "o_que_fazer": "Atualizar a meta de margem nos documentos de produto."
+  },
+  {
+    "tema": "Ponto de equilíbrio: quantos assinantes pagam o custo fixo",
+    "lado_a": "De 500 a 880 assinantes nos documentos de produto. De 600 a 1.500 na lista de pendências dos sócios. O próprio 06_MODELO_NEGOCIO ainda cita 375 a 420 e 675 a 765 na seção 3.2.",
+    "lado_b": "Tabela de números de 06_MODELO_NEGOCIO: de 340 a 466 na operação enxuta e de 614 a 845 com porta-voz clínica na marca Ela",
+    "adotado": "De 340 a 466 e de 614 a 845, os valores da tabela",
+    "o_que_fazer": "Corrigir os demais documentos, inclusive a condição de entrada da Fase 2, que ainda usa 500 a 880."
+  },
+  {
+    "tema": "Capital que os sócios precisam aportar",
+    "lado_a": "De R$ 120 mil a R$ 220 mil, para a fundação e 12 meses de operação, nos documentos de produto. O fim de 06_MODELO_NEGOCIO fala em R$ 140 mil a R$ 245 mil.",
+    "lado_b": "De R$ 160 mil a R$ 220 mil, para a fundação e os 6 primeiros meses, na tabela de números de 06_MODELO_NEGOCIO",
+    "adotado": "De R$ 160 mil a R$ 220 mil, o valor da tabela",
+    "o_que_fazer": "Aprovar em ata um valor único e dizer quantos meses ele cobre."
+  },
+  {
+    "tema": "Custo fixo mensal",
+    "lado_a": "De R$ 18 mil a R$ 28 mil por mês no contrato entre produto, marketing e vendas (CONTRATO_PRODUTO_GTM §4.1)",
+    "lado_b": "R$ 16 mil na operação enxuta e R$ 29 mil com porta-voz clínica na marca Ela (06_MODELO_NEGOCIO §2.1B e §3.2)",
+    "adotado": "R$ 16 mil e R$ 29 mil, os valores da tabela",
+    "o_que_fazer": "Atualizar o contrato de produto para os dois cenários da tabela."
+  },
+  {
+    "tema": "Tempo para recuperar o custo de conquistar um cliente (payback)",
+    "lado_a": "A regra é recuperar em até 3 meses. Acima de 3,5 meses, os anúncios pagos são congelados (01_PRODUTO_PO §3.2 e 06_MODELO_NEGOCIO §2.3).",
+    "lado_b": "A tabela de números de 06_MODELO_NEGOCIO calcula cerca de 3,7 meses no plano completo, com custo de R$ 108 por cliente.",
+    "adotado": "Os dois: a regra de até 3 meses e, como alerta, o cálculo de 3,7 meses",
+    "o_que_fazer": "Decidir se a regra muda ou se o custo máximo por cliente baixa até caber em 3 meses."
+  },
+  {
+    "tema": "Datas da estreia e da etapa dos remédios controlados (Fase 1B)",
+    "lado_a": "Roteiro do produto (ROADMAP §1 e §2): estreia em fevereiro ou março de 2027. Fase 1B por volta do 3º trimestre, com 300 assinantes e 60% de permanência no mês 3.",
+    "lado_b": "Resumo Executivo: estreia em fevereiro no cenário otimista e em março ou abril no cenário base. Fase 1B de junho a agosto, com 75% de permanência em 30 dias e lista de espera.",
+    "adotado": "Nenhum dos dois foi adotado. O consolidado mostra as duas versões.",
+    "o_que_fazer": "Aprovar em ata um calendário único e uma lista única de condições para a Fase 1B."
+  },
+  {
+    "tema": "Lista das 15 prioridades do produto",
+    "lado_a": "A lista detalhada dá nota 34,2 ao aviso de abandono de pagamento, 28,5 ao plano dos primeiros 15 dias e 19,0 à contratação do prontuário e do sistema de receitas (BACKLOG_PRIORIZADO §3).",
+    "lado_b": "O ranking das 15 maiores notas deixa os três de fora, mas inclui itens com nota menor, como 25,5 e 20,0 (BACKLOG_PRIORIZADO §4).",
+    "adotado": "O ranking como está na fonte. Os dois primeiros itens aparecem à parte no texto.",
+    "o_que_fazer": "Refazer o ranking com os três itens. Pelas notas, dois deles ficam entre os dez primeiros."
+  },
+  {
+    "tema": "Vida média do assinante",
+    "lado_a": "De 6 a 8 meses na tabela de metas do produto (01_PRODUTO_PO §3.2)",
+    "lado_b": "De 6,5 a 8 meses em 06_MODELO_NEGOCIO §2.3, que faz as contas com 6,5 e 7,5 meses",
+    "adotado": "De 6 a 8 meses, a meta de produto. A tabela de números não traz esse item.",
+    "o_que_fazer": "Alinhar a meta de produto com a faixa usada nas contas do modelo de negócio."
+  },
+  {
+    "tema": "Custo máximo para conquistar um cliente (CAC)",
+    "lado_a": "De R$ 65 a R$ 120 nos documentos de produto e em 06_MODELO_NEGOCIO §2.3",
+    "lado_b": "R$ 74 no cenário conservador e R$ 108 no cenário base, na tabela de números de 06_MODELO_NEGOCIO. Acima de R$ 120, o anúncio pago é pausado.",
+    "adotado": "R$ 74 e R$ 108 como teto oficial. A faixa de R$ 65 a R$ 120 aparece como meta de produto.",
+    "o_que_fazer": "Trocar a faixa antiga pelos dois tetos da tabela em todos os documentos."
+  },
+  {
+    "tema": "Estreia das duas marcas: juntas ou uma por vez",
+    "lado_a": "As marcas estreiam juntas ou uma depois da outra, com 30 a 45 dias de intervalo. O teste de 14 dias decide (ROADMAP §2 e CONTRATO_PRODUTO_GTM §2.1).",
+    "lado_b": "O Resumo Executivo já propõe aprovar a estreia de uma marca por vez, com 45 dias de intervalo (decisão 5).",
+    "adotado": "Nenhum dos dois foi adotado. O consolidado mostra as duas versões.",
+    "o_que_fazer": "Decidir em ata se estrear as duas marcas ao mesmo tempo ainda é uma opção."
+  },
+  {
+    "tema": "Idade do público de cada marca",
+    "lado_a": "Marca Ela para mulheres de 20 a 60 anos e marca Ele para homens de 28 a 50 anos ou mais (01_PRODUTO_PO §1.1)",
+    "lado_b": "Marca Ela para mulheres de 35 a 55 anos e marca Ele para homens de 28 a 50 anos (06_MODELO_NEGOCIO §1 e Resumo Executivo §1)",
+    "adotado": "Marca Ela de 20 a 60 anos, com foco em 35 a 55, como está no contrato de produto. A tabela de números não traz esse item.",
+    "o_que_fazer": "Escolher uma faixa de idade única por marca e repetir em todos os documentos."
+  },
+  {
+    "tema": "Quando a construção do sistema pode começar",
+    "lado_a": "Só depois do parecer jurídico completo, com as 32 perguntas respondidas e aprovadas pelos sócios, e dos protocolos médicos assinados pelo Diretor Técnico (PRD_REDEPILL §8, lista para iniciar a construção)",
+    "lado_b": "Durante a fundação da empresa, logo que o parecer responder bem sobre o risco de a assinatura ser vista como plano de saúde. O parecer completo e os protocolos assinados só são exigidos antes do primeiro cliente pagante (ROADMAP §2, Onda 0). O parecer em duas fases, com 10 perguntas urgentes primeiro, vai na mesma linha (governanca 05 e Resumo Executivo, decisão 1).",
+    "adotado": "Nenhum dos dois foi adotado. O consolidado mostra as duas regras.",
+    "o_que_fazer": "Decidir em ata se a construção começa com a primeira resposta do parecer ou só com o parecer completo."
+  },
+  {
+    "tema": "O que fazer quando as contestações de cobrança no cartão passam de 2,5%",
+    "lado_a": "Revisar o aviso enviado antes da cobrança e o texto da tela de pagamento, sem parar as vendas (01_PRODUTO_PO §3.2)",
+    "lado_b": "Pausar novos pagamentos, mandar os interessados para uma lista de espera e pausar os anúncios. Depois, achar a causa antes de reabrir (MATRIZ_RISCOS §3, roteiro de crise 5)",
+    "adotado": "A regra da matriz de riscos: pausar novos pagamentos e anúncios e revisar o aviso de cobrança",
+    "o_que_fazer": "Decidir se contestação acima de 2,5% para as vendas ou só pede revisão do aviso."
+  },
+  {
+    "tema": "Preço da consulta particular usado como comparação com a assinatura",
+    "lado_a": "De R$ 700 a R$ 2.000 por consulta avulsa na medicina particular especializada ou integrativa (01_PRODUTO_PO §1.1)",
+    "lado_b": "De R$ 800 a R$ 1.500 por consulta particular integrativa (06_MODELO_NEGOCIO §1, proposta de valor) e na clínica particular de menopausa (PRD_REDEPILL §2.1). O contrato de produto compara com R$ 800 (CONTRATO_PRODUTO_GTM §4.1).",
+    "adotado": "Os dois: R$ 700 a R$ 2.000 no capítulo 1 e R$ 800 a R$ 1.500 no perfil da cliente da marca Ela, no capítulo 2",
+    "o_que_fazer": "Escolher uma faixa única, com fonte, antes de usá-la em anúncio ou na página de vendas."
+  }
+]

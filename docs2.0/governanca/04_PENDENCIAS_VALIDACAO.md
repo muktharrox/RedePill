@@ -1,0 +1,18 @@
+# 04 — Pendências de Validação Humana e Decisões dos Sócios
+
+- **Última atualização:** 05/12/2026 (atualizado pós-exportação WhatsApp 16/11–04/12 e Auditorias Independentes Opus + Fable)
+- **Regra:** Nenhuma decisão em aberto abaixo é atribuída ao Renato ou aos sócios sem confirmação explícita.
+
+---
+
+## 1. Hard Stops Obrigatórios Antes de Qualquer Investimento em Código ou Mídia (Onda 0)
+
+| Código | Pendência / Decisão | Responsável Sugerido | Evidência / Origem | Impacto se Ignorada |
+|---|---|---|---|---|
+| `DEC-PEND-01` | **Parecer Jurídico Formal (32 Perguntas) — NÃO PULAR!** Contratar imediatamente **Leandro (Adv. Área Médica)** / **Marina de Andrade (LVS)** + **Fernanda Mattos (Anvisa)** cobrindo ANS (Lei 9.656/98), CFM 2.314 (180 dias + assíncrono), CFM 2.454 (IA), CFM 2.333, RDC 657 (SaMD/Voy), CEM (capitação/Cellfit/Manual), CDC Art. 14/49 e Lei 9.294/96 | João + Ederson + Renato | `WPP-054`, `WPP-059` (risco de João achar "desnecessário"), `OPUS-03`, `FABLE-09` | **Existencial:** risco de interdição Anvisa, autuação ANS, cassação CRM e responsabilidade civil objetiva |
+| `DEC-PEND-02` | **Acordo de Sócios 50/50 Assinado** (cláusula de desempate, vesting, regra de aportes/diluição, propriedade de marcas/canais/audiência, veto inegociável de compliance do Diretor Técnico, política de conflito de interesse da importadora do Renato) | Renato + Ederson + Hélio + Jurídico | `DEC-001`, `FABLE-03`, `OPUS-18` | **Existencial:** paralisia societária na transição V1→1B ou disputa de propriedade de canais |
+| `DEC-PEND-03` | **Aprovação de Orçamento Onda 0 + Runway 12 Meses** — Os sócios aceitam aportar capital inicial para cobrir custos fixos (DT, CRM, jurídico, software, contabilidade) e eventual déficit operacional até o break-even (600–1.500 ativos)? | Ederson + Renato + Hélio | `OPUS-07`, `REU-035` | Quebra de caixa no mês 3–6 por desalinhamento de expectativa ("lucrativo desde o dia 1") |
+| `DEC-PEND-04` | **Aprovação da Arquitetura de Marcas Separadas (Ele vs. Ela) + Naming Final + CNPJ Neutro** — Confirmar convergência de 04/12 (`WPP-060`) de marcas distintas sobre o mesmo chassi técnico/clínico, abrindo CNPJ com razão social neutra (ex.: holding/clínica de saúde) para não travar CRM esperando naming final | Renato + Ederson + Hélio + Malu | `WPP-060`, `FABLE-12`, `OPUS-15` | Perda de 4–6 semanas no registro CRM ou rejeição de público feminino sob nome "RedePill" |
+| `DEC-PEND-05` | **Escopo da V1 (Opção A: Zero Portaria 344 + Perimenopausa Convencional) e Meta Realista de Go-Live (Fev–Mar/2027 ou Piloto via Parceira Regulada tipo Rapidoc)** | Renato + Ederson + Hélio + DT | `OPUS-02`, `OPUS-04`, `OPUS-15`, `FABLE-11`, `REF-030` | V1 comoditizada sem diferenciação OU atraso sem plano de contingência |
+| `DEC-PEND-06` | **Sprint de Evidência de 14 Dias (Sem Código / Sem CRM)** — Renato compartilhar print do **Instagram Insights** + liberar teste de fumaça (landing page de intenção sem cobrança testando 3 estruturas de preço: avaliação+leve, trimestral, e 3 tiers R$ 99,90/149,90/199,90) + 15 entrevistas pacientes + 10 médicos | Renato + Hélio + Ederson | `FABLE-01`, `FABLE-05`, `OPUS-16`, `WPP-057` | Construir produto e preço no escuro sem validação primária de demanda |
+| `DEC-PEND-07` | **Envio dos Áudios Críticos do WhatsApp (`LAC-010`) + Consulta Tributária Capitol (`WPP-058`)** — Especialmente áudio `03/12 12:18` (escopo dos 3 planos) e `04/12 10:33` (resposta sobre advogados), mais parecer tributário Capitol (Lucro Presumido vs. Simples/Fator R, ISS, IBS 2027) | Renato + Capitol | `WPP-057`, `WPP-058`, `LAC-010` | Lacuna sobre escopo exato dos 3 tiers imaginados pelo Renato e alíquota líquida real |
