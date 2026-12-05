@@ -477,7 +477,7 @@
   "nome": "Payback (prazo de retorno)",
   "o_que_e": "Quantos meses um assinante leva para devolver, em sobra de mensalidade, o que foi gasto para conquistá-lo.",
   "exemplo": "Se custou R$ 108 trazer o assinante e ele deixa R$ 43,35 de sobra por mês, o gasto volta em 2,5 meses.",
-  "no_redepill": "Limite de 3 meses. Acima disso, os anúncios pagos não podem crescer. Os 2,5 meses do cenário base são uma média. No Plus+, com a primeira consulta paga inteira no mês 1, o retorno real leva cerca de 3,7 meses. Os sócios ainda decidem por qual das duas contas se mede a regra de 3 meses."
+  "no_redepill": "Limite de 3 meses. Acima disso, os anúncios pagos não podem crescer. Os 2,5 meses do cenário base são uma média. No Plus+, com a primeira consulta paga inteira no mês 1, o retorno real leva cerca de 3,7 meses."
  },
  {
   "k": "perimenopausa",
@@ -549,7 +549,7 @@
   "nome": "Runway (fôlego de caixa)",
   "o_que_e": "O dinheiro reservado para pagar as contas enquanto a operação ainda não se sustenta sozinha. Também se mede pelo tempo que esse dinheiro dura.",
   "exemplo": "Se a empresa gasta R$ 20 mil por mês a mais do que recebe e tem R$ 120 mil guardados, o fôlego é de 6 meses.",
-  "no_redepill": "Recomendado no cenário base: R$ 160 mil a R$ 220 mil para a Onda 0 e os seis primeiros meses. No cenário de estresse de caixa, com médica contratada como rosto da marca Ela e só 250 assinantes ativos no mês 12: R$ 260 mil a R$ 300 mil."
+  "no_redepill": "Recomendado: R$ 160 mil a R$ 220 mil para a Onda 0 e os seis primeiros meses. No cenário de estresse: R$ 260 mil a R$ 300 mil."
  },
  {
   "k": "selo-transparencia",
@@ -605,7 +605,7 @@
   "nome": "Smoke test ou fake door (teste de fumaça ou porta falsa)",
   "o_que_e": "Página que apresenta uma oferta que ainda não existe, só para medir quantas pessoas clicam. Ninguém é cobrado.",
   "exemplo": "A pessoa clica em \"quero esse plano\" e lê que a clínica está finalizando o lançamento e que pode deixar o contato para a lista prioritária.",
-  "no_redepill": "Critério do Sprint: de 8% a 12% de clique em \"quero esse plano\", com 40% ou mais dos cliques no Plus+ na marca Ela. O aviso de que o serviço ainda não foi lançado aparece no clique final."
+  "no_redepill": "Critério do Sprint: de 8% a 12% de clique no plano vencedor. O aviso de que o serviço ainda não foi lançado aparece no clique final."
  },
  {
   "k": "trt",
@@ -854,5 +854,45 @@
   "o_que_e": "Lei federal que limita a propaganda de cigarro, bebida alcoólica e remédios. Remédio vendido só com receita não pode ser anunciado ao público.",
   "exemplo": "Se um anúncio para o público citar o nome de um remédio vendido só com receita, ele fere essa lei.",
   "no_redepill": "Base do veto 2 da Lista Vermelha. O consultor nunca cita nome de remédio de receita em mensagem, anúncio ou proposta."
+ },
+ {
+  "k": "clube-desconto-puro",
+  "termo": "clube de desconto puro",
+  "nome": "Acordo de desconto em farmácia sem repasse à clínica",
+  "o_que_e": "Parceria com rede de farmácias em que o paciente paga mais barato no balcão, mas o RedePill não recebe nenhuma comissão pela venda do remédio.",
+  "exemplo": "O assinante mostra o cartão digital na farmácia parceira e ganha desconto no preço de balcão, sem o RedePill ganhar um centavo por isso.",
+  "no_redepill": "Previsto para a Fase 2, para reduzir o custo do tratamento respeitando o Código de Ética Médica."
+ },
+ {
+  "k": "gateway-pagamento",
+  "termo": "gateway de pagamento",
+  "nome": "Plataforma de cobrança e cartão",
+  "o_que_e": "O sistema que processa o pagamento do cliente no cartão ou Pix, controla assinaturas recorrentes e ajuda a evitar fraudes.",
+  "exemplo": "Quando o assinante parcela o plano trimestral em 3 vezes, o gateway faz a cobrança todo mês e avisa se o cartão venceu.",
+  "no_redepill": "Essencial desde a Onda 0 para manter o chargeback abaixo de 1,5% e avisar o cliente 3 dias antes de renovar."
+ },
+ {
+  "k": "sinistralidade",
+  "termo": "sinistralidade",
+  "nome": "Proporção de gastos médicos no plano de saúde",
+  "o_que_e": "A fatia do dinheiro pago ao plano de saúde que volta em forma de consultas, exames e internações dos funcionários.",
+  "exemplo": "Se uma empresa paga R$ 100.000 por mês ao plano e os funcionários usam R$ 90.000 em despesas médicas, a sinistralidade é de 90% e o reajuste tende a subir.",
+  "no_redepill": "Argumento central para parcerias com corretoras e empresas médias na Fase 2, posicionando o RedePill como cuidado contínuo complementar."
+ },
+ {
+  "k": "pme",
+  "termo": "PMEs",
+  "nome": "Pequenas e Médias Empresas",
+  "o_que_e": "Empresas de porte pequeno ou médio, geralmente com dezenas ou poucas centenas de funcionários, que decidem benefícios com mais agilidade que grandes corporações.",
+  "exemplo": "Uma empresa de tecnologia ou comércio com 120 pessoas que contrata um benefício de saúde para reter a equipe.",
+  "no_redepill": "Público-alvo prioritário para parcerias diretas com RHs e corretoras a partir da Fase 2."
+ },
+ {
+  "k": "relatorio-agregado",
+  "termo": "relatório agregado",
+  "nome": "Relatório coletivo sem nomes nem dados clínicos",
+  "o_que_e": "Um resumo de uso de um grupo inteiro, mostrando apenas quantas pessoas participaram, sem nunca revelar quem usou nem qual foi o problema de saúde.",
+  "exemplo": "Em vez de dizer que Maria consultou por insônia, o relatório diz apenas que 42% da empresa ativou o benefício no trimestre.",
+  "no_redepill": "Regra obrigatória da LGPD no B2B2C: só pode ser emitido quando o grupo tiver 10 ou mais vidas ativas."
  }
 ]

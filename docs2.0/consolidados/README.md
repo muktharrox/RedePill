@@ -4,9 +4,9 @@ Três PDFs irmãos, feitos em 05/12/2026 a partir dos documentos de estratégia 
 
 | Arquivo | O que responde |
 |---|---|
-| [RedePill-Consolidado-Vendas.pdf](RedePill-Consolidado-Vendas.pdf) | Como vender, o que dizer, quanto cobrar e que números acompanhar. 7 capítulos. |
-| [RedePill-Consolidado-Marketing.pdf](RedePill-Consolidado-Marketing.pdf) | Para quem falar, com qual marca e mensagem, por quais canais e em que ordem. 8 capítulos. |
-| [RedePill-Consolidado-Produto.pdf](RedePill-Consolidado-Produto.pdf) | O que construir, em que ordem, com quais regras e quais riscos. 8 capítulos. |
+| [RedePill-Consolidado-Vendas.pdf](RedePill-Consolidado-Vendas.pdf) | Como vender, o que dizer, quanto cobrar, que números acompanhar e quais parceiros diretos e indiretos fomentam vendas. 8 capítulos. |
+| [RedePill-Consolidado-Marketing.pdf](RedePill-Consolidado-Marketing.pdf) | Para quem falar, com qual marca e mensagem, por quais canais, em que ordem e quais parceiros diretos e indiretos ampliam marca e alcance. 9 capítulos. |
+| [RedePill-Consolidado-Produto.pdf](RedePill-Consolidado-Produto.pdf) | O que construir, em que ordem, com quais regras, quais riscos e quais parceiros diretos e indiretos sustentam o produto. 9 capítulos. |
 
 ## Como cada PDF é organizado
 
@@ -35,7 +35,7 @@ Nada foi acrescentado às fontes: números, regras e roteiros vêm delas.
 | `conteudo/<doc>.divergencias.json` | As divergências entre fontes, já conferidas. |
 | `conteudo/_inventario/` | Inventário de termos técnicos tirado das fontes, usado para conferir que nada ficou sem explicação. |
 | `base.css`, `base.js` | O layout (A4, fonte Archivo) e a montagem de capa, sumário, aberturas, caixas de termos e glossário. |
-| `img/` | As 26 imagens (3 capas e 23 aberturas), geradas pelo Codex. `img/REGISTRO.txt` lista cada uma; os pedidos estão em `img/bruta/*.prompt.json`. |
+| `img/` | As 29 imagens (3 capas e 26 aberturas). `img/REGISTRO.txt` lista as originais; `v-08`, `m-09` e `p-09` abrem os capítulos de parceiros diretos e indiretos. |
 | `tools/gerar-pdf.sh <doc>` | Gera o PDF (`vendas`, `marketing` ou `produto`). |
 | `tools/marcar-termos.py <doc> --conferir` | Lista termos que aparecem sem explicação. |
 | `tools/gerar-imagens.sh [ids]` | Gera de novo as imagens que faltam ou as pedidas. |

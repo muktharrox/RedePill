@@ -1,0 +1,42 @@
+[
+  {
+    "k": "clube-desconto-puro",
+    "termo": "clube de desconto puro",
+    "nome": "Acordo de desconto em farmácia sem repasse à clínica",
+    "o_que_e": "Parceria com rede de farmácias em que o paciente paga mais barato no balcão, mas o RedePill não recebe nenhuma comissão pela venda do remédio.",
+    "exemplo": "O assinante mostra o cartão digital na farmácia parceira e ganha desconto no preço de balcão, sem o RedePill ganhar um centavo por isso.",
+    "no_redepill": "Previsto para a Fase 2, para reduzir o custo do tratamento respeitando o Código de Ética Médica."
+  },
+  {
+    "k": "gateway-pagamento",
+    "termo": "gateway de pagamento",
+    "nome": "Plataforma de cobrança e cartão",
+    "o_que_e": "O sistema que processa o pagamento do cliente no cartão ou Pix, controla assinaturas recorrentes e ajuda a evitar fraudes.",
+    "exemplo": "Quando o assinante parcela o plano trimestral em 3 vezes, o gateway faz a cobrança todo mês e avisa se o cartão venceu.",
+    "no_redepill": "Essencial desde a Onda 0 para manter o chargeback abaixo de 1,5% e avisar o cliente 3 dias antes de renovar."
+  },
+  {
+    "k": "sinistralidade",
+    "termo": "sinistralidade",
+    "nome": "Proporção de gastos médicos no plano de saúde",
+    "o_que_e": "A fatia do dinheiro pago ao plano de saúde que volta em forma de consultas, exames e internações dos funcionários.",
+    "exemplo": "Se uma empresa paga R$ 100.000 por mês ao plano e os funcionários usam R$ 90.000 em despesas médicas, a sinistralidade é de 90% e o reajuste tende a subir.",
+    "no_redepill": "Argumento central para parcerias com corretoras e empresas médias na Fase 2, posicionando o RedePill como cuidado contínuo complementar."
+  },
+  {
+    "k": "pme",
+    "termo": "PMEs",
+    "nome": "Pequenas e Médias Empresas",
+    "o_que_e": "Empresas de porte pequeno ou médio, geralmente com dezenas ou poucas centenas de funcionários, que decidem benefícios com mais agilidade que grandes corporações.",
+    "exemplo": "Uma empresa de tecnologia ou comércio com 120 pessoas que contrata um benefício de saúde para reter a equipe.",
+    "no_redepill": "Público-alvo prioritário para parcerias diretas com RHs e corretoras a partir da Fase 2."
+  },
+  {
+    "k": "relatorio-agregado",
+    "termo": "relatório agregado",
+    "nome": "Relatório coletivo sem nomes nem dados clínicos",
+    "o_que_e": "Um resumo de uso de um grupo inteiro, mostrando apenas quantas pessoas participaram, sem nunca revelar quem usou nem qual foi o problema de saúde.",
+    "exemplo": "Em vez de dizer que Maria consultou por insônia, o relatório diz apenas que 42% da empresa ativou o benefício no trimestre.",
+    "no_redepill": "Regra obrigatória da LGPD no B2B2C: só pode ser emitido quando o grupo tiver 10 ou mais vidas ativas."
+  }
+]

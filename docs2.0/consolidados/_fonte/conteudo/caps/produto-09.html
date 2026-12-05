@@ -1,0 +1,173 @@
+<section class="cap" data-num="9" data-titulo="Parceiros diretos e indiretos" data-pergunta="Quais parceiros de tecnologia, clínica e regulação sustentam o produto da V1 à Fase 3 sem reinventar a roda?">
+  <div class="resumo"><ul>
+    <li>O produto da V1 segue uma regra clara: comprar e integrar o que já existe de forma certificada, construindo em casa apenas o que diferencia a jornada do paciente.</li>
+    <li>Parceiros diretos sustentam o coração clínico e técnico da operação: prontuário certificado, prescritor digital, base científica de apoio ao médico e rede de especialistas.</li>
+    <li>Parceiros indiretos blindam o negócio e abrem as fases seguintes: jurídico, DPO, seguro, infraestrutura oficial de WhatsApp, leitura de exames, relógios conectados e rede multidisciplinar.</li>
+    <li>Toda integração técnica precisa respeitar a separação de dados clínicos, evitar dependência de fornecedor único e não disparar exigência de registro de software médico antes da hora.</li>
+  </ul></div>
+
+  <h2>Comprar e integrar em vez de construir tudo</h2>
+  <p class="lead">Com orçamento enxuto e prazo curto até a <span class="t" data-g="v1">V1</span>, tentar programar prontuário eletrônico, assinatura digital ou inteligência artificial clínica do zero trava o lançamento e multiplica riscos na <span class="t" data-g="anvisa">Anvisa</span> e no conselho médico.</p>
+  <div class="kpis">
+    <div class="kpi"><b>Buy vs. Build</b><span>Foco no diferencial</span><small>Hélio constrói a pré-triagem, o portal simples e o diário de 30s. O resto vem de parceiros prontos.</small></div>
+    <div class="kpi"><b>Parceiro direto</b><span>Núcleo da entrega clínica</span><small>Sem eles a consulta não acontece, a receita não vale na farmácia ou o médico não tem suporte.</small></div>
+    <div class="kpi"><b>Parceiro indireto</b><span>Blindagem e evolução</span><small>Garante conformidade legal, separa dados sensíveis e prepara as Fases 2 e 3 sem inflar a V1.</small></div>
+  </div>
+  <p>A lógica de <span class="t" data-g="buy-vs-build">buy vs. build</span> mantém o <span class="t" data-g="chassi-unico">chassi único</span> leve, auditável e fácil de evoluir. Cada parceiro abaixo entra com um papel claro e um plano de saída caso precise ser trocado.</p>
+
+  <h2>Parceiros diretos e a tese de cada um</h2>
+  <p class="lead">Estes quatro blocos de parceiros operam diretamente dentro da entrega do produto clínico na V1 e na <span class="t" data-g="fase-1b">Fase 1B</span>.</p>
+
+  <div class="cards c2">
+    <article class="card ok">
+      <span class="etiqueta">Direto · Onda 0 · Essencial na V1</span>
+      <h4>Prontuário certificado e sala de teleconsulta</h4>
+      <p><strong>Exemplos:</strong> plataformas brasileiras prontas de <span class="t" data-g="prontuario-ngs2">prontuário NGS2</span> com sala de vídeo integrada e guarda legal de 20 anos.</p>
+      <p><strong>Por que é parceiro (tese):</strong> Desenvolver e certificar um prontuário próprio com segurança de nível hospitalar custaria meses de engenharia e auditoria. Contratar pronto permite lançar em semanas já cumprindo as exigências de guarda, trilha de auditoria e assinatura do CFM.</p>
+      <ul>
+        <li><strong>O que o parceiro ganha:</strong> receita recorrente por médico ativo e caso de uso moderno de clínica digital focada em acompanhamento contínuo.</li>
+        <li><strong>O que o RedePill ganha:</strong> segurança jurídica imediata e equipe de tecnologia livre para construir o que o paciente enxerga.</li>
+        <li><strong>Trava técnica:</strong> exigir exportação aberta de dados e prontuário em PDF para evitar <span class="t" data-g="vendor-lock-in">vendor lock-in</span>.</li>
+      </ul>
+    </article>
+
+    <article class="card ele">
+      <span class="etiqueta">Direto · Onda 0 e Fase 1B</span>
+      <h4>Prescritores digitais com ICP-Brasil e SNCR</h4>
+      <p><strong>Exemplos:</strong> emissores eletrônicos homologados (como Memed, Mevo ou plataforma oficial do CFM), cotando pelo menos dois fornecedores antes da Fase 1B.</p>
+      <p><strong>Por que é parceiro (tese):</strong> O modelo de <span class="t" data-g="receita-aberta">receita aberta</span> só funciona se qualquer farmácia do Brasil ler o QR Code sem travar. Além disso, a entrada de tratamentos controlados na Fase 1B exige emissão ligada ao <span class="t" data-g="sncr">SNCR</span> com assinatura <span class="t" data-g="icp-brasil">ICP-Brasil</span>.</p>
+      <ul>
+        <li><strong>O que o parceiro ganha:</strong> volume crescente de prescrições digitais e uso recorrente da sua <span class="t" data-g="api">API</span> médica.</li>
+        <li><strong>O que o RedePill ganha:</strong> aceitação nacional nas farmácias na V1 e caminho técnico pronto para controlados e futura <span class="t" data-g="trt">TRT</span> na Fase 1B.</li>
+        <li><strong>Trava técnica:</strong> testar leitura da receita em três redes de farmácias antes de abrir o piloto.</li>
+      </ul>
+    </article>
+  </div>
+
+  <div class="cards c2">
+    <article class="card ela">
+      <span class="etiqueta">Direto · Onda 0 · Evita risco Anvisa</span>
+      <h4>Apoio bibliográfico médico baseado em evidência</h4>
+      <p><strong>Exemplos:</strong> ferramentas prontas de consulta científica para médicos, como a Doctor Wise (busca em estudos médicos e bulas da Anvisa por mensalidade baixa por médico).</p>
+      <p><strong>Por que é parceiro (tese):</strong> Construir um <span class="t" data-g="copiloto-ia">copiloto de IA</span> clínico próprio antes de ter escala acionaria enquadramento de <span class="t" data-g="samd">SaMD</span> na Anvisa e exigiria validação clínica cara. Usar uma base científica pronta entrega apoio real ao médico por uma fração do custo e sem risco regulatório.</p>
+      <ul>
+        <li><strong>O que o parceiro ganha:</strong> assinaturas corporativas por médico e feedback qualificado de uso em telemedicina.</li>
+        <li><strong>O que o RedePill ganha:</strong> qualidade clínica padronizada na V1 sem desviar engenharia nem travar a operação na Anvisa.</li>
+        <li><strong>Trava ética:</strong> a ferramenta apoia a consulta bibliográfica, mas a decisão clínica continua 100% do médico.</li>
+      </ul>
+    </article>
+
+    <article class="card b2b">
+      <span class="etiqueta">Direto · Onda 0 e Onda 1 · Qualidade clínica</span>
+      <h4>Rede médica especializada e retaguarda tática</h4>
+      <p><strong>Exemplos:</strong> recrutamento de médicos com foco em climatério, sono, dermatologia e endocrinologia, além de avaliação tática de parceiro de telemedicina pronta (como a Rapidoc Brasil) apenas para <span class="t" data-g="retaguarda">retaguarda</span> de pronto atendimento ou ponte de piloto.</p>
+      <p><strong>Por que é parceiro (tese):</strong> A retenção da marca Ela em <span class="t" data-g="perimenopausa">perimenopausa</span> e a segurança futura da TRT dependem de médicos que dominam os protocolos, não de plantonistas genéricos. Já uma retaguarda parceira pode absorver demandas agudas fora do escopo sem distrair os especialistas.</p>
+      <ul>
+        <li><strong>O que o parceiro ganha:</strong> agenda organizada, pacientes pré-triados com histórico limpo e remuneração previsível por hora ou consulta.</li>
+        <li><strong>O que o RedePill ganha:</strong> entrega clínica superior na primeira consulta e proteção contra sobrecarga da fila.</li>
+        <li><strong>Trava jurídica:</strong> nunca terceirizar os protocolos centrais da marca, e confirmar o uso de ponte tática no <span class="t" data-g="parecer-32">parecer jurídico</span>.</li>
+      </ul>
+    </article>
+  </div>
+
+  <h2>Parceiros indiretos e a tese de cada um</h2>
+  <p class="lead">Parceiros indiretos protegem a operação contra multas e paradas na V1 e habilitam dados longitudinais e novas receitas nas <span class="t" data-g="fase-2">Fase 2</span> e <span class="t" data-g="fase-3">Fase 3</span>.</p>
+
+  <div class="cards c2">
+    <article class="card alerta">
+      <span class="etiqueta">Indireto · Onda 0 · Trava de abertura</span>
+      <h4>Jurídico, contabilidade, DPO e seguro civil</h4>
+      <p><strong>Exemplos:</strong> advogados de direito médico e regulatório Anvisa, contabilidade especializada (como a Capitol), <span class="t" data-g="dpo">DPO</span> externo para o <span class="t" data-g="ripd">RIPD</span> e seguradora de responsabilidade civil.</p>
+      <p><strong>Por que é parceiro (tese):</strong> Em saúde digital, um erro de contrato, enquadramento fiscal, publicidade ou vazamento de dado pode fechar a operação antes do mês 3. Esses parceiros não escrevem código, mas liberam cada <span class="t" data-g="hard-gate">hard gate</span> que permite operar sem susto.</p>
+      <ul>
+        <li><strong>O que o parceiro ganha:</strong> conta recorrente em um projeto estruturado desde o início com governança séria.</li>
+        <li><strong>O que o RedePill ganha:</strong> segurança para os sócios, <span class="t" data-g="seguro-rc">seguro de responsabilidade civil</span> ativo e respaldo para negociar com empresas maiores.</li>
+        <li><strong>Trava de produto:</strong> nenhuma tela de coleta de dado de saúde vai para o ar sem a revisão do DPO e do <span class="t" data-g="diretor-tecnico">Diretor Técnico</span>.</li>
+      </ul>
+    </article>
+
+    <article class="card suave">
+      <span class="etiqueta">Indireto · Onda 0 · Arquitetura Dual-Lane</span>
+      <h4>Provedor oficial de WhatsApp e CRM isolado</h4>
+      <p><strong>Exemplos:</strong> provedores oficiais de <span class="t" data-g="waba">WABA</span> (API oficial do WhatsApp) com dois números por marca e CRM administrativo totalmente desconectado do prontuário.</p>
+      <p><strong>Por que é parceiro (tese):</strong> O paciente brasileiro vive no WhatsApp, inclusive para responder ao <span class="t" data-g="diario-30s">diário de 30 segundos</span>. Mas misturar conversa comercial com dado clínico viola a <span class="t" data-g="lgpd">LGPD</span>, e usar número comum gera bloqueio súbito. O provedor oficial garante a arquitetura de <span class="t" data-g="whatsapp-dual-lane">WhatsApp em duas filas</span> com estabilidade.</p>
+      <ul>
+        <li><strong>O que o parceiro ganha:</strong> tráfego mensal constante de mensagens oficiais autenticadas por duas marcas.</li>
+        <li><strong>O que o RedePill ganha:</strong> comunicação rápida, número reserva pronto e zero vazamento de dado sensível para vendas.</li>
+        <li><strong>Trava técnica:</strong> mensagem clínica cai apenas na fila da equipe de saúde e grava histórico no prontuário.</li>
+      </ul>
+    </article>
+  </div>
+
+  <div class="cards c2">
+    <article class="card ele">
+      <span class="etiqueta">Indireto · Fase 2 · Dados sem estoque</span>
+      <h4>Integradores de laudos e conectores de relógios</h4>
+      <p><strong>Exemplos:</strong> leitores estruturados de exames laboratoriais em PDF e conectores para Apple Health, Android Health Connect e <span class="t" data-g="wearable">wearables</span> que o cliente já possui (relógios e anéis de sono).</p>
+      <p><strong>Por que é parceiro (tese):</strong> Fabricar ou importar relógio próprio exige capital parado, estoque e homologação técnica. Integrar os dados de sono e exames que o cliente já tem entrega prontuário vivo e aumenta a retenção já na Fase 2, sem risco de hardware.</p>
+      <ul>
+        <li><strong>O que o parceiro ganha:</strong> adoção de sua camada de dados em um caso real de acompanhamento médico contínuo.</li>
+        <li><strong>O que o RedePill ganha:</strong> consultas de retorno muito mais precisas e prova concreta se dados de relógio realmente reduzem cancelamento.</li>
+        <li><strong>Trava regulatória:</strong> dados de relógio entram só como apoio visual de rotina, nunca como diagnóstico automático.</li>
+      </ul>
+    </article>
+
+    <article class="card suave">
+      <span class="etiqueta">Indireto · Fases 2 e 3 · Expansão de LTV</span>
+      <h4>Rede multidisciplinar e hardware homologado</h4>
+      <p><strong>Exemplos:</strong> nutricionistas e educadores físicos para planos superiores na Fase 2, além de fabricantes de aparelhos de bem-estar regularizados na Anatel apenas na Fase 3.</p>
+      <p><strong>Por que é parceiro (tese):</strong> O paciente que estabiliza sono ou sintomas hormonais passa a querer evoluir alimentação e treino. Trazer profissionais parceiros e aparelhos só depois de provar retenção protege a margem da V1 e amplia o valor do cliente no longo prazo.</p>
+      <ul>
+        <li><strong>O que o parceiro ganha:</strong> demanda qualificada de clientes engajados em saúde preventiva, sem precisar gastar com anúncio.</li>
+        <li><strong>O que o RedePill ganha:</strong> planos mais completos e maior tempo médio de permanência sem inchar a folha fixa.</li>
+        <li><strong>Trava regulatória:</strong> proibido importar aparelho com promessa clínica sem registro prévio na Anvisa.</li>
+      </ul>
+    </article>
+  </div>
+
+  <h2>Mapa de decisão: comprar, integrar ou esperar</h2>
+  <p class="lead">Cada parceiro técnico ou clínico tem momento exato de entrada e um plano B para impedir que uma falha externa pare a operação.</p>
+
+  <table class="tabela zebra compacta">
+    <thead><tr><th>Parceiro</th><th>Tipo</th><th>Quando entra</th><th>Critério de escolha e plano B</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><th>Prontuário NGS2 + vídeo</th><td>Direto</td><td>Onda 0</td><td>Certificação válida e exportação livre de dados</td><td><span class="pill ok">Comprar V1</span></td></tr>
+      <tr><th>Prescritor ICP-Brasil / SNCR</th><td>Direto</td><td>Onda 0 / 1B</td><td>Cotar 2 fornecedores antes de ativar controlados</td><td><span class="pill ok">Integrar V1</span></td></tr>
+      <tr><th>Doctor Wise (apoio médico)</th><td>Direto</td><td>Onda 0</td><td>Custo baixo por médico e zero risco de SaMD</td><td><span class="pill ok">Assinar V1</span></td></tr>
+      <tr><th>Jurídico, DPO e seguro RC</th><td>Indireto</td><td>Onda 0</td><td>Hard gate obrigatório antes de cobrar o cliente 1</td><td><span class="pill pend">Crítico</span></td></tr>
+      <tr><th>WABA e CRM isolado</th><td>Indireto</td><td>Onda 0</td><td>API oficial com 2 números reserva por marca</td><td><span class="pill ok">Integrar V1</span></td></tr>
+      <tr><th>Especialistas / Rapidoc</th><td>Direto</td><td>Onda 0 / 1</td><td>Especialistas próprios no core e retaguarda opcional</td><td><span class="pill pend">Decisão</span></td></tr>
+      <tr><th>Laudos PDF e wearables</th><td>Indireto</td><td>Fase 2</td><td>Conectar aparelhos do cliente sem comprar estoque</td><td><span class="pill fase">Fase 2</span></td></tr>
+      <tr><th>Nutrição, treino e hardware</th><td>Indireto</td><td>Fases 2 e 3</td><td>Só abrir após provar retenção no mês 3</td><td><span class="pill fase">Fase 2/3</span></td></tr>
+    </tbody>
+  </table>
+
+  <h2>Travas técnicas e jurídicas em integrações</h2>
+  <p class="lead">Nenhuma parceria de produto pode quebrar o isolamento de dados sensíveis, a autonomia do médico ou a portabilidade do <span class="t" data-g="dossie-180d">dossiê dos 180 dias</span>.</p>
+
+  <div class="pode-nao">
+    <div class="pode">
+      <h4>Exigência em todo parceiro técnico</h4>
+      <ul>
+        <li>Contrato com cláusula clara de proteção de dados (LGPD) e direito de exportação integral do histórico.</li>
+        <li>Separação física ou lógica entre dados comerciais no CRM e dados clínicos no prontuário.</li>
+        <li>Apoio bibliográfico ao médico com fontes científicas verificáveis e decisão final sempre humana.</li>
+        <li>Cotação de dois fornecedores críticos antes da Fase 1B para reduzir risco de parada.</li>
+      </ul>
+    </div>
+    <div class="nao">
+      <h4>Nunca aceitar em parceria de produto</h4>
+      <ul>
+        <li>Fornecedor de prontuário que prende os dados dos pacientes ou cobra taxa abusiva para exportar.</li>
+        <li>Integração de IA que sugere dose ou diagnóstico direto ao paciente sem registro e validação regulatória.</li>
+        <li>Envio de sintoma, resposta da pré-triagem ou diagnóstico para ferramenta de anúncio ou CRM de vendas.</li>
+        <li>Terceirização da condução clínica de perimenopausa ou TRT para plantão genérico sem protocolo.</li>
+      </ul>
+    </div>
+  </div>
+
+  <aside class="nota veto"><b>Trava de software médico (Anvisa)</b><p>Enquanto o RedePill não tiver escala nem validação clínica formal, nenhuma parceria de IA pode gerar conduta automática. Ferramentas de apoio servem apenas para organizar rotina ou consultar literatura médica, sempre sob a <span class="t" data-g="lista-vermelha">Lista Vermelha</span>. <span class="ref">RSK-002</span></p></aside>
+  <aside class="nota decisao"><b>Decisões pendentes para fechar os parceiros da V1</b><p>Os sócios precisam homologar a escolha final do prontuário NGS2, cotar dois prescritores com suporte a SNCR e confirmar no parecer jurídico se uma estrutura pronta (como a Rapidoc) entra apenas como retaguarda ou ponte do piloto da Onda 0. <span class="ref">PC-14</span></p></aside>
+
+  <p class="fontes">Fontes: 01_PRODUTO_PO §4 e §6 · produto/PRD_REDEPILL §4 · produto/ROADMAP §2 e §3 · produto/MATRIZ_RISCOS §2 · governanca/04_PENDENCIAS_VALIDACAO · tese estratégica de parcerias de produto (revisão Neon).</p>
+</section>

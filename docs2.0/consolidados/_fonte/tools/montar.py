@@ -22,19 +22,19 @@ DOCS = {
     "vendas": dict(
         titulo="Vendas", n=1, prefixo="v",
         sub="Como o RedePill vende, o que o consultor diz, quanto cobra e que números acompanha.",
-        sobre="Este documento junta, num só lugar, tudo o que foi decidido para a área de vendas do RedePill: a oferta, o passo a passo da venda, os roteiros, o preço em teste, os indicadores e as regras que o consultor não pode quebrar.",
+        sobre="Este documento junta, num só lugar, tudo o que foi decidido para a área de vendas do RedePill: a oferta, o passo a passo da venda, os roteiros, o preço em teste, os indicadores, as regras que o consultor não pode quebrar e os parceiros diretos e indiretos para fomentar novos negócios.",
         origem="O conteúdo vem dos seis documentos de vendas da pasta docs2.0/estrategia (playbook, processo, roteiros, objeções, monetização e indicadores), na versão revisada depois das quatro auditorias, de 05/12/2026.",
     ),
     "marketing": dict(
         titulo="Marketing", n=2, prefixo="m",
         sub="Para quem o RedePill fala, com qual marca e mensagem, por quais canais e em que ordem.",
-        sobre="Este documento junta, num só lugar, tudo o que foi decidido para o marketing do RedePill: o cliente ideal, a marca, as mensagens permitidas, os canais, o plano de lançamento, as campanhas prontas e os números de controle.",
+        sobre="Este documento junta, num só lugar, tudo o que foi decidido para o marketing do RedePill: o cliente ideal, a marca, as mensagens permitidas, os canais, o plano de lançamento, as campanhas prontas, os números de controle e os parceiros diretos e indiretos de audiência e marca.",
         origem="O conteúdo vem dos seis documentos de marketing da pasta docs2.0/estrategia (estratégia, posicionamento, mensagens, plano de lançamento, campanhas e textos de página), na versão revisada depois das quatro auditorias, de 05/12/2026.",
     ),
     "produto": dict(
         titulo="Produto", n=3, prefixo="p",
         sub="O que o RedePill vai construir, em que ordem, com quais regras e quais riscos.",
-        sobre="Este documento junta, num só lugar, tudo o que foi decidido para o produto do RedePill: a visão, quem usa, o que entra na primeira versão, como funciona por dentro, a ordem de construção, o cronograma, as regras para marketing e vendas e os riscos.",
+        sobre="Este documento junta, num só lugar, tudo o que foi decidido para o produto do RedePill: a visão, quem usa, o que entra na primeira versão, como funciona por dentro, a ordem de construção, o cronograma, as regras para marketing e vendas, os riscos e os parceiros diretos e indiretos de tecnologia, clínica e regulação.",
         origem="O conteúdo vem dos seis documentos de produto da pasta docs2.0/estrategia (visão, requisitos, lista de prioridades, cronograma, riscos e contrato com marketing e vendas), na versão revisada depois das quatro auditorias, de 05/12/2026.",
     ),
 }

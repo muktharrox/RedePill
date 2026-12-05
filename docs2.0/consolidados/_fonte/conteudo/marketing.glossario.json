@@ -101,7 +101,7 @@
   "nome": "Blended CAC (custo de aquisição combinado)",
   "o_que_e": "O custo médio para conquistar um assinante quando se somam todos os canais juntos, os pagos e os gratuitos, em vez de olhar um canal por vez.",
   "exemplo": "Se anúncios, produção e criadores de conteúdo somam R$ 9.000 no mês e entram 100 pagantes, o CAC combinado é R$ 90.",
-  "no_redepill": "É a forma como o marketing mede o CAC. Meta de até R$ 74 no cenário conservador e até R$ 108 no base. Acima de R$ 120 por 2 semanas, todo o anúncio pago é congelado."
+  "no_redepill": "É a forma como o marketing mede o CAC. Meta de R$ 65 a R$ 120. Acima de R$ 120 por 2 semanas, o anúncio pago é congelado."
  },
  {
   "k": "capi",
@@ -117,7 +117,7 @@
   "nome": "Código de Defesa do Consumidor (Lei 8.078/90)",
   "o_que_e": "Lei que protege quem compra. Dá o direito de desistir de uma compra feita pela internet em até 7 dias.",
   "exemplo": "Se alguém assina e desiste em 5 dias, antes da consulta, recebe o valor inteiro de volta.",
-  "no_redepill": "Quem não passa no questionário de saúde não é cobrado, e o que já tiver pago volta inteiro. Fora isso, reembolso integral só para quem desiste em até 7 dias, antes da consulta. Depois da consulta, não há reembolso ligado a receita."
+  "no_redepill": "Reembolso integral só para quem não passa no questionário de saúde ou desiste em 7 dias antes da consulta. Depois da consulta, não há reembolso ligado a receita."
  },
  {
   "k": "cfm",
@@ -133,7 +133,7 @@
   "nome": "Chargeback (contestação de cobrança no cartão)",
   "o_que_e": "Quando o cliente não reconhece uma cobrança no cartão e pede ao banco para desfazê-la.",
   "exemplo": "Se a pessoa vê na fatura um nome que não conhece, ela pode pedir ao banco para desfazer a cobrança.",
-  "no_redepill": "Por isso a fatura mostra o nome da marca escolhida ou o nome neutro da empresa, avisado no pagamento. Meta de contestações abaixo de 1,5%."
+  "no_redepill": "Por isso a fatura mostra o nome da marca escolhida. Meta de contestações abaixo de 1,5%."
  },
  {
   "k": "chassi-unico",
@@ -461,7 +461,7 @@
   "nome": "Net Promoter Score (índice de recomendação)",
   "o_que_e": "Pesquisa de uma pergunta: de 0 a 10, quanto você recomendaria o serviço a um amigo. O resultado mostra se há mais clientes satisfeitos do que insatisfeitos.",
   "exemplo": "Se de 100 clientes 60 dão nota 9 ou 10 (os promotores) e 15 dão nota de 0 a 6, o NPS é 45: 60 menos 15.",
-  "no_redepill": "Aplicada depois do 2º mês de assinatura. Promotores são convidados a compartilhar conteúdo ou avaliar o atendimento, sem bônus nem desconto."
+  "no_redepill": "Aplicada depois do mês 2. Promotores são convidados a compartilhar conteúdo ou avaliar o atendimento, sem bônus nem desconto."
  },
  {
   "k": "onda-0",
@@ -862,5 +862,53 @@
   "o_que_e": "Número mínimo de pessoas que precisa passar por um teste para o resultado ser confiável, e não obra do acaso.",
   "exemplo": "Se só 10 pessoas visitam a página, 2 cliques não provam nada. Com 400 visitas, o número já diz alguma coisa.",
   "no_redepill": "No teste de 14 dias: 400 visitas por marca. O roteiro do experimento ainda traz 300, com 100 por modelo de preço, e precisa ser corrigido."
+ },
+ {
+  "k": "co-marketing",
+  "termo": "co-marketing",
+  "nome": "Ação conjunta de marketing entre duas marcas",
+  "o_que_e": "Quando duas marcas que atendem o mesmo público, mas não competem entre si, fazem um conteúdo, guia ou evento juntas para dividir alcance.",
+  "exemplo": "A marca Ela e uma marca de colchões criam juntas um guia educativo sobre higiene do sono e divulgam para as duas bases de clientes.",
+  "no_redepill": "Liberado na Fase 2 apenas com marcas sem remédio tarjado e sem venda casada."
+ },
+ {
+  "k": "cache-fixo",
+  "termo": "cachê fixo",
+  "nome": "Pagamento fixo por entrega de conteúdo",
+  "o_que_e": "Valor combinado antes para um criador, especialista ou evento produzir um conteúdo, independentemente de quantas pessoas comprem depois.",
+  "exemplo": "Pagar R$ 2.500 fixos para uma criadora gravar três vídeos educativos sobre rotina de sono, sem comissão por venda.",
+  "no_redepill": "Único modelo permitido para criadores e médicas parceiras, para respeitar o Código de Ética Médica."
+ },
+ {
+  "k": "ugc-humano",
+  "termo": "UGC humano",
+  "nome": "User-Generated Content (vídeo gravado por pessoas reais)",
+  "o_que_e": "Vídeos curtos com cara natural, gravados por pessoas comuns com o perfil do público, em vez de comercial de TV ou boneco artificial.",
+  "exemplo": "Uma mulher de 44 anos falando com naturalidade sobre a rotina cansativa de acordar várias vezes à noite.",
+  "no_redepill": "Prioridade da V1 após a decisão de vetar vídeos 100% gerados por inteligência artificial."
+ },
+ {
+  "k": "pr-organico",
+  "termo": "PR orgânico",
+  "nome": "Public Relations (espaço editorial espontâneo)",
+  "o_que_e": "Entrevistas, reportagens e participações em podcasts ou portais conquistadas pela relevância do assunto, sem pagar espaço de anúncio.",
+  "exemplo": "A médica parceira da marca Ela dar entrevista em um podcast de saúde feminina sobre os sinais da perimenopausa.",
+  "no_redepill": "Ajuda a construir autoridade e confiança antes de o cliente clicar em um anúncio."
+ },
+ {
+  "k": "reclame-aqui-ra1000",
+  "termo": "Selo RA1000",
+  "nome": "Selo de excelência no atendimento do Reclame Aqui",
+  "o_que_e": "A nota máxima de reputação dada pelo site Reclame Aqui para empresas que respondem rápido e resolvem quase todas as queixas.",
+  "exemplo": "Quando um cliente pesquisa a clínica antes de assinar e vê nota alta e selo verde de atendimento resolvido.",
+  "no_redepill": "Meta pública de confiança desde o Dia 1 para contrastar com as queixas de cobrança dos concorrentes."
+ },
+ {
+  "k": "busca-de-marca",
+  "termo": "busca de marca",
+  "nome": "Procura direta pelo nome da marca no Google",
+  "o_que_e": "Quando as pessoas digitam o próprio nome da marca no buscador porque já ouviram falar dela em vídeos, podcasts ou indicações.",
+  "exemplo": "Em vez de buscar só por queda de cabelo, a pessoa digita direto o nome da marca Ele no Google.",
+  "no_redepill": "Sinal de que o marketing de autoridade e as parcerias estão reduzindo a dependência de anúncios pagos."
  }
 ]

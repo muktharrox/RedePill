@@ -20,8 +20,8 @@
   "termo": "Opção A Limpa",
   "nome": "Nome interno do escopo escolhido para a primeira versão",
   "o_que_e": "A decisão de estrear sem nenhum remédio da lista de controle especial do governo. Assim, a estreia não depende da aprovação oficial do sistema de receitas controladas.",
-  "exemplo": "Na estreia não entram testosterona, remédio de tarja preta para dormir nem antidepressivo controlado. Entram queda capilar, saúde sexual, sono e, se o parecer jurídico confirmar, perimenopausa com hormônios convencionais.",
-  "no_redepill": "É a proposta do projeto. Ainda depende da aprovação formal dos sócios e da confirmação do parecer jurídico."
+  "exemplo": "Na estreia não entram testosterona, remédio de tarja preta para dormir nem antidepressivo controlado. Entram perimenopausa com hormônios convencionais, queda capilar, saúde sexual e sono.",
+  "no_redepill": "Decisão já tomada no projeto. Depende da confirmação do parecer jurídico."
  },
  {
   "k": "diretor-tecnico",
@@ -533,7 +533,7 @@
   "nome": "Assistente de inteligência artificial para o médico. As fontes dizem copiloto LLM: Large Language Model (modelo de linguagem de grande porte), o tipo de programa que lê e escreve texto",
   "o_que_e": "Um programa de inteligência artificial que lê as respostas do paciente e prepara um rascunho para o médico revisar. Não atende o paciente.",
   "exemplo": "Antes da consulta, o programa resume o questionário. O médico vê o resumo e as respostas originais lado a lado.",
-  "no_redepill": "Não existe na V1. Fica para a Fase 1B, só no bastidor e com direito do paciente de recusar. As condições para abrir essa etapa ainda vão ser aprovadas pelos sócios."
+  "no_redepill": "Não existe na V1. Fica para a Fase 1B, com 300 assinantes ou mais, só no bastidor e com direito do paciente de recusar."
  },
  {
   "k": "chargeback",
@@ -806,5 +806,53 @@
   "o_que_e": "Receitar hormônio para ganhar músculo, melhorar a aparência ou o desempenho, sem doença que justifique. O conselho de medicina proíbe.",
   "exemplo": "Se um homem com exame normal pede testosterona para crescer na academia, o médico não pode atender esse pedido.",
   "no_redepill": "É o veto número 1 da Lista Vermelha. Nenhuma peça pode falar em \"bomba\", \"ganho de massa\" ou \"equilíbrio hormonal\"."
+ },
+ {
+  "k": "buy-vs-build",
+  "termo": "buy vs. build",
+  "nome": "Comprar pronto ou construir em casa",
+  "o_que_e": "Decisão estratégica de tecnologia para escolher o que vale pagar pronto no mercado e o que precisa ser programado pela própria equipe.",
+  "exemplo": "Em vez de gastar seis meses programando um prontuário do zero, a empresa assina um prontuário certificado e foca o tempo na experiência do paciente.",
+  "no_redepill": "Regra central da V1: comprar prontuário, vídeo e receita prontos, construindo em casa a pré-triagem, o portal e o diário de 30s."
+ },
+ {
+  "k": "api",
+  "termo": "API",
+  "nome": "Application Programming Interface (ponte entre sistemas)",
+  "o_que_e": "Uma conexão padronizada que permite que dois programas conversem entre si e troquem informações automaticamente, com segurança.",
+  "exemplo": "Quando o médico emite a receita no sistema parceiro e ela aparece sozinha no portal do paciente sem ninguém precisar subir um arquivo à mão.",
+  "no_redepill": "Usada para ligar o portal do paciente ao prescritor digital, ao WhatsApp oficial e, na Fase 2, aos conectores de exames e relógios."
+ },
+ {
+  "k": "samd",
+  "termo": "SaMD",
+  "nome": "Software as a Medical Device (software regulado como dispositivo médico)",
+  "o_que_e": "Um programa ou inteligência artificial que ajuda a diagnosticar, prever risco ou indicar tratamento e, por isso, precisa de registro formal na Anvisa.",
+  "exemplo": "Um sistema de IA que lê o exame de sangue sozinho e sugere automaticamente a dose do hormônio.",
+  "no_redepill": "Evitado na V1 e Fase 1B usando ferramentas de apoio bibliográfico prontas (como Doctor Wise) e mantendo 100% da decisão com o médico."
+ },
+ {
+  "k": "vendor-lock-in",
+  "termo": "vendor lock-in",
+  "nome": "Dependência presa a um único fornecedor",
+  "o_que_e": "Situação em que fica tão caro ou difícil trocar de fornecedor de tecnologia que a empresa fica refém do preço e das falhas dele.",
+  "exemplo": "Guardar todo o histórico dos pacientes em um prontuário que não permite exportar os arquivos quando você quer mudar de sistema.",
+  "no_redepill": "Mitigado exigindo exportação aberta de dados em contrato e cotando dois fornecedores críticos antes da Fase 1B."
+ },
+ {
+  "k": "wearable",
+  "termo": "wearables",
+  "nome": "Dispositivos vestíveis conectados",
+  "o_que_e": "Relógios inteligentes, pulseiras ou anéis que medem sono, passos e batimentos durante o dia e enviam os dados para o celular.",
+  "exemplo": "O paciente já usa um Apple Watch ou Garmin e compartilha o gráfico de horas de sono para o médico acompanhar a evolução.",
+  "no_redepill": "Integração prevista apenas na Fase 2, usando os aparelhos que o cliente já tem, sem comprar estoque."
+ },
+ {
+  "k": "waba",
+  "termo": "WABA",
+  "nome": "WhatsApp Business API (conta oficial comercial do WhatsApp)",
+  "o_que_e": "Versão oficial e profissional do WhatsApp para empresas, que permite automação segura, vários atendentes e muito menos risco de bloqueio.",
+  "exemplo": "Enviar o lembrete do diário de 30 segundos por um canal oficial verificado, separado do número pessoal dos sócios.",
+  "no_redepill": "Obrigatório desde a Onda 0, com contas separadas por marca e números reserva para sustentar as duas filas."
  }
 ]
