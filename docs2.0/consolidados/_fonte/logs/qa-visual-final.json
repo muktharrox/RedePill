@@ -1,0 +1,450 @@
+[
+ {
+  "doc": "marketing",
+  "pagina": 1,
+  "tipo": "imagem",
+  "gravidade": "alta",
+  "onde": "borda direita e base da capa, abaixo de 'VENDAS / MARKETING / PRODUTO' e à direita de 'DOCUMENTO INTERNO · CONFIDENCIAL'",
+  "descricao": "O fundo escuro da capa não ocupa a página A4 inteira. Fica uma faixa branca de uns 5% da largura na direita e de uns 7% da altura embaixo, como se a página escura tivesse sido reduzida ou tivesse um tamanho menor que a folha."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 4,
+  "tipo": "imagem",
+  "gravidade": "alta",
+  "onde": "borda direita e base da abertura do capítulo 01, abaixo de 'FONTES DESTE CAPÍTULO'",
+  "descricao": "É o mesmo problema da capa: o fundo escuro da abertura não chega à borda direita nem à inferior e deixa uma faixa branca em L."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 8,
+  "tipo": "imagem",
+  "gravidade": "alta",
+  "onde": "borda direita e base da abertura do capítulo 02, abaixo de 'FONTES DESTE CAPÍTULO'",
+  "descricao": "O fundo escuro da abertura não preenche a página e deixa uma faixa branca na direita e embaixo."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 13,
+  "tipo": "imagem",
+  "gravidade": "alta",
+  "onde": "borda direita e base da abertura do capítulo 03, abaixo de 'FONTES DESTE CAPÍTULO'",
+  "descricao": "O fundo escuro da abertura não preenche a página e deixa uma faixa branca na direita e embaixo."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 17,
+  "tipo": "caixa-quebrada",
+  "gravidade": "baixa",
+  "onde": "meio da página, caixa abaixo dos quatro cartões do Selo ('Rastreador de anúncio. No glossário: Pixel')",
+  "descricao": "Na caixa 'EM PORTUGUÊS CLARO' de duas colunas, sobra um vão vazio na coluna esquerda, entre 'Rastreador de anúncio' e 'WhatsApp clínico', porque ela acompanha a altura de 'Diário de sintomas' na coluna direita."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 20,
+  "tipo": "imagem",
+  "gravidade": "alta",
+  "onde": "borda direita e base da página, abaixo de 'FONTES DESTE CAPÍTULO MATRIZ_MENSAGENS §1 a §5'",
+  "descricao": "A abertura escura do capítulo 04 não ocupa a página inteira. Sobra uma faixa branca na margem direita, com cerca de 40 px, e outra no pé da página, abaixo da linha 'FONTES DESTE CAPÍTULO', com cerca de 7% da altura. Parece que o fundo foi renderizado menor que"
+ },
+ {
+  "doc": "marketing",
+  "pagina": 25,
+  "tipo": "caixa-quebrada",
+  "gravidade": "media",
+  "onde": "base da página, balão 'SEGUIDOR: Vocês passam testosterona ou ciclo para dar um up no treino?'",
+  "descricao": "O balão 'SEGUIDOR' com a pergunta sobre testosterona fica sozinho no pé da página. A 'RESPOSTA APROVADA' só aparece no topo da página 26, então o par pergunta e resposta fica partido."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 25,
+  "tipo": "caixa-quebrada",
+  "gravidade": "baixa",
+  "onde": "topo-meio, caixa com 'Tarjado', 'Taxa de elegibilidade', 'CVV 188 e SAMU 192'",
+  "descricao": "Na caixa 'EM PORTUGUÊS CLARO' de duas colunas, a coluna esquerda tem vãos grandes entre 'Tarjado' e 'Taxa de elegibilidade' e entre 'Taxa de elegibilidade' e 'Rastreador de anúncio'. Os itens seguem a altura da linha da coluna direita, e a caixa fica com burac"
+ },
+ {
+  "doc": "marketing",
+  "pagina": 27,
+  "tipo": "outro",
+  "gravidade": "media",
+  "onde": "Margem direita e base da página, abaixo da linha 'FONTES DESTE CAPÍTULO 02_MARKETING §3 e §4...'",
+  "descricao": "O fundo escuro da abertura do capítulo 05 não cobre a página inteira. Sobra uma faixa branca na margem direita, de cerca de 5% da largura, e outra no pé, de cerca de 8% da altura. A página deveria ser inteira escura."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 30,
+  "tipo": "tabela-espremida",
+  "gravidade": "baixa",
+  "onde": "Meio da página, tabela '# CANAL MARCA CUSTO POR ASSINANTE (HIPÓTESE)...', linhas 1 a 5 ('Renato Curia e comunidade Fit F",
+  "descricao": "Na tabela de canais, a coluna CANAL é estreita: os nomes quebram em quatro ou cinco linhas e 'Co-Rosto' se parte no hífen. Enquanto isso, a coluna CUSTO POR ASSINANTE é larga e fica quase vazia. Continua legível, mas a distribuição das colunas está desequilibr"
+ },
+ {
+  "doc": "marketing",
+  "pagina": 34,
+  "tipo": "outro",
+  "gravidade": "media",
+  "onde": "Margem direita e base da página, abaixo de 'FONTES DESTE CAPÍTULO PLANO_GTM §1 a §6...'",
+  "descricao": "Mesmo problema da abertura do capítulo 05: o fundo escuro da abertura do capítulo 06 não chega à borda direita nem ao pé da página e deixa faixas brancas."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 40,
+  "tipo": "caixa-quebrada",
+  "gravidade": "baixa",
+  "onde": "meio da página, entre 'para levar ao médico presencial.' e 'NPS. Net Promoter Score'",
+  "descricao": "A caixa 'EM PORTUGUÊS CLARO' tem um vão grande na coluna esquerda, entre a explicação 'Dossiê Clínico Portável' e 'NPS', porque a altura da linha acompanha a explicação mais longa da coluna direita ('Revisão presencial de 180 dias')."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 41,
+  "tipo": "imagem",
+  "gravidade": "alta",
+  "onde": "borda direita e base da página, abaixo de 'FONTES DESTE CAPÍTULO CAMPANHAS_E_EXPERIMENTOS...'",
+  "descricao": "A abertura escura do capítulo 07 não ocupa a página inteira: o fundo preto para antes da borda e deixa uma faixa branca à direita (cerca de 5% da largura) e outra na base (cerca de 7% da altura). Parece que a página foi renderizada menor que o A4."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 48,
+  "tipo": "imagem",
+  "gravidade": "alta",
+  "onde": "borda direita e base, abaixo de 'FONTES DESTE CAPÍTULO 02_MARKETING §5, §6 e §7...'",
+  "descricao": "Na abertura do capítulo 08 se repete a mesma faixa branca à direita e na base. O fundo escuro não chega até a borda do papel."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 49,
+  "tipo": "tabela-espremida",
+  "gravidade": "media",
+  "onde": "meio para a base, tabela abaixo de 'Os sete indicadores e seus limites' (linhas CAC combinado, Payback do CAC, Taxa de e",
+  "descricao": "Na tabela dos sete indicadores, a coluna 'META DO PILOTO' é larga demais e alinhada à direita, enquanto 'O QUE MEDE' e 'SE O LIMITE ESTOURAR' ficam estreitas e quebram em 4 a 5 linhas curtas. Valores curtos, como 'Até 3 meses' e '55% a 75%', ficam colados na b"
+ },
+ {
+  "doc": "marketing",
+  "pagina": 50,
+  "tipo": "tabela-espremida",
+  "gravidade": "media",
+  "onde": "topo, linhas 'Aprovação na primeira revisão', 'Incidentes', 'Tempo para agendar a primeira consulta'",
+  "descricao": "A continuação da tabela de indicadores tem o mesmo problema: a coluna 'META DO PILOTO' é larga e alinhada à direita ('85% ou mais', 'Zero' encostados à direita), e as colunas 'O QUE MEDE' e 'SE O LIMITE ESTOURAR' ficam espremidas em muitas linhas curtas."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 50,
+  "tipo": "caixa-quebrada",
+  "gravidade": "baixa",
+  "onde": "meio da página, entre 'aquela pessoa.' e 'Diretor Técnico Médico, também chamado de DT.'",
+  "descricao": "Na caixa 'EM PORTUGUÊS CLARO' grande sobra um vão na coluna esquerda entre 'Pré-triagem de elegibilidade' e 'Diretor Técnico Médico', criado pelo alinhamento em grade com a coluna direita."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 52,
+  "tipo": "caixa-quebrada",
+  "gravidade": "baixa",
+  "onde": "topo, entre 'mas ainda não comprou.' e 'Fila administrativa. No glossário: WhatsApp em duas filas.'",
+  "descricao": "Na caixa 'EM PORTUGUÊS CLARO' do topo sobra um vão na coluna esquerda entre 'Lead' e 'Fila administrativa', porque a linha acompanha a altura da explicação de 'MQL' na coluna direita."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 66,
+  "tipo": "tabela-espremida",
+  "gravidade": "baixa",
+  "onde": "meio da página, linha 'Preços dos modelos B e C do teste de preço', colunas 'ESTE CONSOLIDADO USA' e 'O QUE FAZER'",
+  "descricao": "As duas últimas colunas da tabela de divergências são bem mais estreitas que 'OUTRO DIZ'. O texto cai para 2 ou 3 palavras por linha e a célula 'No modelo C, 3 vezes de R$ 89,91...' ocupa cerca de 16 linhas, enquanto a coluna larga ao lado fica com 4. O mesmo "
+ },
+ {
+  "doc": "produto",
+  "pagina": 5,
+  "tipo": "outro",
+  "gravidade": "baixa",
+  "onde": "topo, caixa \"EM 30 SEGUNDOS\" (também na página 10)",
+  "descricao": "A caixa de resumo EM 30 SEGUNDOS aparece com fundo azul-lavanda e título azul, não no tom cinza-esverdeado do padrão descrito. Se a cor nova não foi uma escolha de propósito, há uma diferença em relação ao padrão."
+ },
+ {
+  "doc": "produto",
+  "pagina": 8,
+  "tipo": "caixa-quebrada",
+  "gravidade": "baixa",
+  "onde": "topo, caixa EM PORTUGUÊS CLARO, coluna esquerda abaixo de \"parecer das 32 perguntas\" (antes de \"Código de programação\")",
+  "descricao": "Na grade de duas colunas, a explicação de \"parecer das 32 perguntas\" é mais curta que a de \"Sprint de Evidência de 14 dias\" ao lado. Isso deixa um vão de umas 4 linhas dentro da caixa, até \"Código de programação\" começar."
+ },
+ {
+  "doc": "produto",
+  "pagina": 13,
+  "tipo": "caixa-quebrada",
+  "gravidade": "baixa",
+  "onde": "meio, caixa EM PORTUGUÊS CLARO, coluna direita abaixo de \"pilar. Linha de cuidado\" (antes de \"receita aberta\")",
+  "descricao": "A explicação de \"pilar\" tem só 2 linhas, mas fica na mesma linha da grade que \"perfil clínico único\", que é mais longa. Isso deixa um vão de umas 4 linhas dentro da caixa, na coluna direita."
+ },
+ {
+  "doc": "produto",
+  "pagina": 18,
+  "tipo": "caixa-quebrada",
+  "gravidade": "baixa",
+  "onde": "base, caixa EM PORTUGUÊS CLARO depois da tabela, acima de 'WhatsApp de duas filas'",
+  "descricao": "Na coluna da esquerda da caixa, entre o fim de 'pixel. Rastreador de anúncio...' e 'WhatsApp de duas filas', sobra um vazio grande, de cerca de 4 linhas. A grade de duas colunas segue a altura do verbete 'CNPJ neutro', que é o mais longo."
+ },
+ {
+  "doc": "produto",
+  "pagina": 18,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "meio, cabeçalho preto da tabela, coluna 'AS MARCAS DIVIDEM?'",
+  "descricao": "A célula do meio do cabeçalho é mais alta, por causa das duas linhas de texto, e deixa um filete branco em cima, desencontrado das células vizinhas."
+ },
+ {
+  "doc": "produto",
+  "pagina": 19,
+  "tipo": "caixa-quebrada",
+  "gravidade": "baixa",
+  "onde": "meio, caixa EM PORTUGUÊS CLARO, entre 'V1. Versão 1...' e 'Portaria 344 de 1998'",
+  "descricao": "A coluna da esquerda tem um vazio de cerca de 2 a 3 linhas abaixo do verbete V1. A grade se alinha pelo verbete 'Opção A Limpa', que é mais longo."
+ },
+ {
+  "doc": "produto",
+  "pagina": 20,
+  "tipo": "caixa-quebrada",
+  "gravidade": "baixa",
+  "onde": "base, caixa EM PORTUGUÊS CLARO, entre 'receita aberta' e 'venda casada'",
+  "descricao": "A coluna da esquerda tem um vazio de cerca de 4 linhas abaixo de 'receita aberta'. A grade acompanha a altura do verbete 'ICP-Brasil'."
+ },
+ {
+  "doc": "produto",
+  "pagina": 21,
+  "tipo": "elemento-solto",
+  "gravidade": "baixa",
+  "onde": "meio, caixa laranja 'POR QUE NÃO TER INTELIGÊNCIA ARTIFICIAL PRÓPRIA AGORA', fim do texto",
+  "descricao": "A etiqueta 'DEC-011' quebrou e ficou sozinha numa linha, abaixo do fim da frase '...para 50 a 250 pacientes.'"
+ },
+ {
+  "doc": "produto",
+  "pagina": 22,
+  "tipo": "caixa-quebrada",
+  "gravidade": "baixa",
+  "onde": "meio, caixa EM PORTUGUÊS CLARO, abaixo de 'SNCR. Sistema Nacional...' e de 'Fase 1B'",
+  "descricao": "A grade de duas colunas deixa vazios de 2 a 3 linhas na coluna da esquerda, abaixo de 'Fase 1B' e de 'SNCR', porque os verbetes da direita (TRT, homologado) são mais longos."
+ },
+ {
+  "doc": "produto",
+  "pagina": 26,
+  "tipo": "caixa-quebrada",
+  "gravidade": "baixa",
+  "onde": "topo, caixa EM PORTUGUÊS CLARO, entre 'Pilares. No glossário: pilar.' e 'Diário de 30 segundos'",
+  "descricao": "A coluna da esquerda tem um vazio de cerca de 4 linhas abaixo do verbete 'Pilares'. A grade acompanha o verbete 'circuit breaker', que é mais longo."
+ },
+ {
+  "doc": "produto",
+  "pagina": 29,
+  "tipo": "caixa-quebrada",
+  "gravidade": "baixa",
+  "onde": "base da página, abaixo de 'Controle especial. No glossário: remédio controlado.'",
+  "descricao": "A caixa EM PORTUGUÊS CLARO no pé da página (perimenopausa, Anvisa, estradiol e progesterona, Controle especial) tem cerca de 70 px vazios dentro, abaixo das explicações. Ela continua na página 30 (TCLE, off-label, Apneia...) sem um rótulo de continuação. A cai"
+ },
+ {
+  "doc": "produto",
+  "pagina": 35,
+  "tipo": "outro",
+  "gravidade": "baixa",
+  "onde": "meio da página, cabeçalho da tabela logo abaixo da caixa sobre User Story Mapping e jornada",
+  "descricao": "No cabeçalho preto da tabela, os títulos 'SPRINT DE EVIDÊNCIA DE 14 DIAS' e 'V1' têm o sublinhado verde-limão de termo técnico. 'DIAS' quebra para a segunda linha com o sublinhado. No cabeçalho, a marcação fica estranha e destoa das outras tabelas."
+ },
+ {
+  "doc": "produto",
+  "pagina": 53,
+  "tipo": "caixa-quebrada",
+  "gravidade": "baixa",
+  "onde": "base, caixa EM PORTUGUÊS CLARO depois da tabela: vão vazio entre 'contrário do cancelamento.' e 'Conduta médica', e sobr",
+  "descricao": "A grade de duas colunas alinha as linhas pela explicação mais alta. Por isso ficam vãos brancos na coluna da esquerda e um rodapé vazio dentro da caixa."
+ },
+ {
+  "doc": "produto",
+  "pagina": 56,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "meio, mapa de calor: coluna 'CHANCE BAIXA' e a célula 'Médio' da coluna 'CHANCE MÉDIA'",
+  "descricao": "Algumas células trazem o nível em texto simples ('Alto', 'Médio') e outras em selo colorido ('CRÍTICO', 'ALTO', 'MÉDIO 15'), o que deixa o mapa de calor irregular. A coluna 'CHANCE BAIXA' também é estreita, e o título dela quebra em duas linhas."
+ },
+ {
+  "doc": "produto",
+  "pagina": 58,
+  "tipo": "caixa-quebrada",
+  "gravidade": "baixa",
+  "onde": "topo, continuação da caixa de explicações: vão entre 'pilar. Linha de cuidado...' e 'ANS. Agência Nacional...'",
+  "descricao": "Há um espaço vazio dentro da caixa de duas colunas, criado pelo alinhamento das linhas da grade."
+ },
+ {
+  "doc": "produto",
+  "pagina": 59,
+  "tipo": "caixa-quebrada",
+  "gravidade": "baixa",
+  "onde": "topo, caixa de explicações: vão grande abaixo de 'Co-Rosto Feminino...' antes de 'Fase 2.'",
+  "descricao": "Na coluna da esquerda sobram umas 4 linhas vazias, porque a explicação de GLP-1, à direita, é mais longa. O resultado é um buraco visível dentro da caixa."
+ },
+ {
+  "doc": "produto",
+  "pagina": 67,
+  "tipo": "outro",
+  "gravidade": "baixa",
+  "onde": "meio da coluna direita, verbete 'história de usuário', linha EXEMPLO: ''Como paciente, quero receber aviso 3 dias antes.",
+  "descricao": "O exemplo usa aspas simples, enquanto o resto do glossário usa aspas duplas (ex.: verbete RF, '\"O portal tem um botão...\"'). A pontuação fica inconsistente."
+ },
+ {
+  "doc": "produto",
+  "pagina": 76,
+  "tipo": "tabela-espremida",
+  "gravidade": "media",
+  "onde": "meio da página, tabela 'Onde as fontes ainda divergem', coluna 'O QUE FAZER' (ex.: 'Corrigir os demais documentos, inclu",
+  "descricao": "A última coluna, 'O QUE FAZER', é estreita demais. Fica com uma ou duas palavras por linha e chega a 9 linhas por célula, o que estica as linhas da tabela, enquanto as colunas 'UM DOCUMENTO DIZ' e 'OUTRO DIZ' sobram largas. O mesmo acontece nas páginas 77 e 78"
+ },
+ {
+  "doc": "produto",
+  "pagina": 77,
+  "tipo": "erro-de-portugues",
+  "gravidade": "baixa",
+  "onde": "base da tabela, coluna 'OUTRO DIZ', última linha: '(governanca 05 e Resumo Executivo, decisão 1)'",
+  "descricao": "Falta a cedilha em 'governanca' (o certo é 'governança'). Pode ser o nome de um arquivo, mas no texto corrido parece erro de digitação."
+ },
+ {
+  "doc": "produto",
+  "pagina": 78,
+  "tipo": "pagina-vazia",
+  "gravidade": "baixa",
+  "onde": "abaixo da última linha da tabela, 'Preço da consulta particular usado como comparação com a assinatura'",
+  "descricao": "A tabela de divergências continua da página anterior só com duas linhas, e o resto da página, mais de dois terços, fica em branco."
+ },
+ {
+  "doc": "produto",
+  "pagina": 78,
+  "tipo": "erro-de-portugues",
+  "gravidade": "baixa",
+  "onde": "topo da tabela, coluna 'O QUE FAZER', primeira linha: 'Decidir se contestação acima de 2,5% para as vendas ou só pede re",
+  "descricao": "A frase tem problema de concordância: falta o artigo ('se a contestação') e 'para' fica ambíguo, porque deveria ser 'para as vendas', do verbo parar. A leitura trava."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 6,
+  "tipo": "caixa-quebrada",
+  "gravidade": "baixa",
+  "onde": "base da página, caixa 'EM PORTUGUÊS CLARO' com 'Sprint de 14 dias', 'Perimenopausa', 'Protocolos clínicos'",
+  "descricao": "A caixa verde-clara termina perto do rodapé com uma faixa vazia de cerca de 50 px abaixo de 'na perimenopausa.' e de 'qualquer tratamento.'. A continuação ('Fase 1B', 'Fase 2') está na página 7."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 10,
+  "tipo": "outro",
+  "gravidade": "baixa",
+  "onde": "base da página, depois da caixa 'ICP. Ideal Customer Profile'",
+  "descricao": "Cerca de 1/3 da página fica em branco no meio da seção 'Um serviço, duas marcas'. Os cartões 'MARCA ELA / MARCA ELE', que continuam a mesma seção, foram inteiros para a página 11. Está no limite do aceitável, mas se nota."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 12,
+  "tipo": "caixa-quebrada",
+  "gravidade": "media",
+  "onde": "base da página, caixa 'EM PORTUGUÊS CLARO' com 'Pré-triagem clínica', 'ICP-Brasil', 'Receita digital aberta', 'Diário de",
+  "descricao": "A caixa verde-clara se estende até o rodapé com cerca de 90 px vazios dentro, abaixo de 'um médico.' e de 'sem depender da memória dela.', enquanto as explicações restantes ('Linha do tempo de exames' e as outras) foram para a página 13. O fundo verde vazio pa"
+ },
+ {
+  "doc": "vendas",
+  "pagina": 13,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "topo, coluna esquerda da caixa verde, entre 'baixo em março e subiu em junho, a tela mostra a melhora.' e 'Duas filas do",
+  "descricao": "Na coluna esquerda há um espaço vertical maior entre a primeira e a segunda explicação do que entre as outras. Por isso as duas colunas ficam com ritmos diferentes."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 13,
+  "tipo": "outro",
+  "gravidade": "baixa",
+  "onde": "base da página, abaixo dos números '31,7% / 20,2% / R$ 700–1.500' da seção 'Por que cada cliente escolheria'",
+  "descricao": "Cerca de 1/3 da página fica em branco no meio do capítulo 2, logo depois dos números da seção. O resto do conteúdo só vem na página seguinte."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 17,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "base da página, caixa \"EM PORTUGUÊS CLARO\" de duas colunas, entre \"V1. Versão 1\" e \"CAC\"",
+  "descricao": "Na coluna da direita sobra um vão grande depois da explicação de V1. As linhas da grade seguem a altura da coluna da esquerda (B2C), e por isso o CAC começa bem mais abaixo. Dá para ler, mas o espaçamento fica irregular."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 20,
+  "tipo": "elemento-solto",
+  "gravidade": "baixa",
+  "onde": "base da página, abaixo do passo 4 \"Proposta de piloto\" da linha do tempo de \"O caminho com academias\"",
+  "descricao": "A linha vertical da linha do tempo passa do passo 4 e termina solta no pé da página. Os passos 5 a 7 só aparecem na página 21. A divisão é aceitável, mas a ponta da linha fica sobrando."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 33,
+  "tipo": "caixa-quebrada",
+  "gravidade": "baixa",
+  "onde": "topo, caixa EM PORTUGUÊS CLARO de duas colunas, coluna esquerda entre \"CAC\" e \"Payback\" e entre \"Payback\" e \"Co-Rosto Cl",
+  "descricao": "A grade de linhas da caixa deixa vãos brancos entre as explicações da coluna esquerda, porque cada uma acompanha a altura da explicação ao lado. Os buracos dentro da caixa chamam atenção."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 35,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "topo, nos três cartões de modelo: \"MODELO C · COMBINAR COM O A\"",
+  "descricao": "O rótulo do cartão Modelo C quebra em duas linhas. Por isso o título \"Ciclo de 90 dias\" e a lista começam mais abaixo que nos cartões A e B, e os títulos dos três cartões ficam desalinhados."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 38,
+  "tipo": "caixa-quebrada",
+  "gravidade": "baixa",
+  "onde": "topo, caixa EM PORTUGUÊS CLARO, entre \"Pré-triagem clínica\" e \"CDC\"",
+  "descricao": "Na coluna esquerda sobra um vão grande entre \"Pré-triagem clínica\" e \"CDC\", porque a linha acompanha a explicação mais longa de \"Direito de arrependimento\" na coluna direita."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 43,
+  "tipo": "caixa-quebrada",
+  "gravidade": "baixa",
+  "onde": "base, caixa abaixo da tabela do painel dos sócios, entre 'Perimenopausa...' e 'Ponto de equilíbrio. Break-even'",
+  "descricao": "Na caixa 'EM PORTUGUÊS CLARO' em duas colunas, a grade alinha as linhas pela explicação mais alta. Por isso sobra um vão de umas 3 linhas na coluna da esquerda, entre 'Perimenopausa' e 'Ponto de equilíbrio'. A caixa também termina com uma faixa vazia no fundo."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 48,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "meio, cabeçalho da tabela 'Nº / O CONSULTOR NUNCA / O QUE FAZ NO LUGAR'",
+  "descricao": "No cabeçalho preto da tabela, a célula 'O CONSULTOR NUNCA' fica 1 ou 2 px mais baixa que a célula vizinha 'O QUE FAZ NO LUGAR'. Isso deixa um degrau visível na borda inferior do cabeçalho. O mesmo detalhe parece se repetir nos cabeçalhos das tabelas das página"
+ },
+ {
+  "doc": "vendas",
+  "pagina": 51,
+  "tipo": "caixa-quebrada",
+  "gravidade": "baixa",
+  "onde": "base, caixa com 'Receita digital aberta' e 'Guia Prático de Farmácia'",
+  "descricao": "A caixa 'EM PORTUGUÊS CLARO' no pé da página foi esticada até a margem inferior. O texto acaba bem antes, e fica uma faixa verde vazia de umas 3 a 4 linhas dentro da caixa. O mesmo acontece, em menor grau, no fim da caixa grande da página 50."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 52,
+  "tipo": "caixa-quebrada",
+  "gravidade": "baixa",
+  "onde": "base, última caixa 'EM PORTUGUÊS CLARO', entre 'Protocolos clínicos...' e 'CRM (sistema de vendas)'",
+  "descricao": "É o mesmo vão causado pelo alinhamento da grade em duas colunas: há um espaço vazio de umas 3 linhas na coluna da esquerda, entre 'Protocolos clínicos' e 'CRM (sistema de vendas)', porque a explicação de WABA ao lado é mais alta."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 55,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "topo, coluna direita: \"capital de giro\"",
+  "descricao": "O título do verbete \"capital de giro\" está todo em minúscula. Todos os outros títulos do glossário começam com maiúscula (\"Chargeback\", \"CDC\" etc.)."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 69,
+  "tipo": "tabela-espremida",
+  "gravidade": "baixa",
+  "onde": "meio e base, coluna 'O QUE FAZER', linhas 'Custo fixo por mês' e 'Planos e preços usados na conta de receita'",
+  "descricao": "A última coluna 'O QUE FAZER' da tabela de divergências é estreita. Em várias linhas fica uma ou duas palavras por linha, e algumas células chegam a 7 ou 8 linhas. Um exemplo é 'Atualizar o / documento / de / monetização / para os / valores da / tabela', enqua"
+ }
+]

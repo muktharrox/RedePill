@@ -41,7 +41,7 @@
         if (par) resto = maiuscula(par[1]);
         else if (resto) { cabeca = nome; resto = ""; }
       }
-      h = "<p><b>" + esc(cabeca) + ".</b>";
+      h = "<p><b>" + esc(maiuscula(cabeca)) + ".</b>";
       if (resto && nrm(resto) !== nT) h += ' <span class="ext">' + esc(ponto(resto)) + "</span>";
     }
     h += " " + esc(ponto(e.o_que_e));
@@ -110,7 +110,7 @@
       return '<li><a href="#' + h.id + '"><span>' + esc(h.textContent.trim()) + '</span></a><span class="num">' + pg(h.id) + "</span></li>";
     }).join("");
     var MAXC = 14;
-    var chips = novos.slice(0, MAXC).map(function (e) { return "<span>" + esc(e.termo) + "</span>"; }).join("");
+    var chips = novos.slice(0, MAXC).map(function (e) { return "<span>" + esc(maiuscula(e.termo)) + "</span>"; }).join("");
     if (novos.length > MAXC) chips += "<span>+" + (novos.length - MAXC) + "</span>";
     var ab = el("div", "abertura",
       '<div class="ab-img"><img src="img/' + DOC.prefixo + "-" + n2 + '.jpg" alt=""></div>' +
@@ -182,7 +182,7 @@
     if (!/[A-Z]/.test(L)) L = "#";
     if (L !== letra) { letra = L; html += '<div class="gl-letra">' + L + "</div>"; }
     var capsUso = usados[k].map(Number).sort(function (a, b) { return a - b; });
-    html += '<div class="gl-item"><div class="h4">' + esc(e.termo) + "</div>" +
+    html += '<div class="gl-item"><div class="h4">' + esc(maiuscula(e.termo)) + "</div>" +
       (e.nome && e.nome.toLowerCase() !== String(e.termo).toLowerCase() ? '<p class="ext">' + esc(e.nome) + "</p>" : "") +
       '<p><span class="rot">O que é</span>' + esc(ponto(e.o_que_e)) + "</p>" +
       (e.exemplo ? '<p><span class="rot">Exemplo</span>' + esc(ponto(e.exemplo)) + "</p>" : "") +
@@ -199,7 +199,7 @@
     fim.appendChild(el("section", "final",
       '<span class="kicker">Para acertar</span><h1 id="divergencias">Onde as fontes ainda divergem</h1>' +
       '<p class="lead">Os documentos de estratégia foram revisados, mas ainda trazem valores diferentes para o mesmo assunto em ' + divs.length + ' pontos. A tabela mostra cada caso, o valor que este consolidado usa e o que falta acertar.</p>' +
-      '<table class="tabela compacta zebra"><thead><tr><th>Assunto</th><th>Um documento diz</th><th>Outro diz</th><th>Este consolidado usa</th><th>O que fazer</th></tr></thead><tbody>' +
+      '<table class="tabela compacta zebra tab-div"><colgroup><col style="width:16%"><col style="width:22%"><col style="width:22%"><col style="width:20%"><col style="width:20%"></colgroup><thead><tr><th>Assunto</th><th>Um documento diz</th><th>Outro diz</th><th>Este consolidado usa</th><th>O que fazer</th></tr></thead><tbody>' +
       divs.map(function (d) { return "<tr><th>" + esc(d.tema) + "</th><td>" + esc(d.lado_a) + "</td><td>" + esc(d.lado_b) + "</td><td>" + esc(d.adotado) + "</td><td>" + esc(d.o_que_fazer) + "</td></tr>"; }).join("") +
       "</tbody></table>"));
   }
@@ -223,13 +223,47 @@
   window.RELATORIO = { doc: DOC.id, capitulos: total, termos: nTermos, semDefinicao: Object.keys(faltando), termosPorCapitulo: infoCaps.map(function (c) { return c.n + ":" + c.termos; }).join(" ") };
   function acabamento() {
     var MM = 96 / 25.4;
-    // R$ e o número na mesma linha
+    var NB = String.fromCharCode(160), ZW = String.fromCharCode(8203);
     var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null), nos = [], no;
     while ((no = w.nextNode())) nos.push(no);
     nos.forEach(function (t) {
-      if (t.parentNode && /^(SCRIPT|STYLE)$/.test(t.parentNode.nodeName)) return;
-      var v = t.nodeValue, r = v.replace(/(R\$|US\$|£|€) (?=\d)/g, "$1" + String.fromCharCode(160));
+      var pai = t.parentNode;
+      if (!pai || /^(SCRIPT|STYLE)$/.test(pai.nodeName)) return;
+      var v = t.nodeValue, r = v;
+      // R$ e o número na mesma linha; número curto preso à palavra anterior ("Onda 0", "Fase 2")
+      r = r.replace(/(R\$|US\$|£|€) (?=\d)/g, "$1" + NB);
+      r = r.replace(/(\S) (\d{1,2}[A-Z]?)(?=$|[\s.,;:)\]])/g, "$1" + NB + "$2");
+      // nomes de arquivo nos anexos: pode quebrar depois de _ e de /
+      if (pai.closest && pai.closest(".final")) r = r.replace(/([_\/])(?=[A-Za-z0-9])/g, "$1" + ZW);
       if (r !== v) t.nodeValue = r;
+      // nomes curtos com hífen ("ICP-Brasil", "Co-Rosto", "GLP-1") não quebram no hífen
+      if (pai.closest && pai.closest(".corpo, .glossario") && /[A-ZÀ-Ý][A-Za-zÀ-ÿ0-9]{0,10}-[A-Za-zÀ-ÿ0-9]{1,10}/.test(t.nodeValue)) {
+        var frag = document.createDocumentFragment(), resto = t.nodeValue, m, re = /[A-ZÀ-Ý][A-Za-zÀ-ÿ0-9]{0,10}-[A-Za-zÀ-ÿ0-9]{1,10}/;
+        while ((m = re.exec(resto))) {
+          frag.appendChild(document.createTextNode(resto.slice(0, m.index)));
+          var sp = document.createElement("span"); sp.className = "nq-hifen"; sp.textContent = m[0]; frag.appendChild(sp);
+          resto = resto.slice(m.index + m[0].length);
+        }
+        frag.appendChild(document.createTextNode(resto));
+        pai.replaceChild(frag, t);
+      }
+    });
+    // cartões lado a lado: rótulo e título com a mesma altura em toda a linha
+    [].slice.call(document.querySelectorAll(".corpo .cards")).forEach(function (g) {
+      var linhas = {};
+      [].slice.call(g.children).forEach(function (c) { var k = Math.round(c.getBoundingClientRect().top); (linhas[k] = linhas[k] || []).push(c); });
+      Object.keys(linhas).forEach(function (k) {
+        ["etiqueta", "h4"].forEach(function (cls) {
+          var els = linhas[k].map(function (c) { return c.querySelector(":scope > ." + cls); }).filter(Boolean);
+          if (els.length < 2) return;
+          var alt = Math.max.apply(null, els.map(function (e) { return e.getBoundingClientRect().height; }));
+          els.forEach(function (e) { e.style.minHeight = alt + "px"; });
+        });
+      });
+    });
+    [].slice.call(document.querySelectorAll(".corpo .ref")).forEach(function (r) {
+      var ant = r.previousSibling;
+      if (ant && ant.nodeType === 3 && / $/.test(ant.nodeValue)) ant.nodeValue = ant.nodeValue.replace(/ $/, String.fromCharCode(160));
     });
     [].slice.call(document.querySelectorAll(".corpo table.tabela, .final table.tabela")).forEach(function (tb) {
       var linhas = [].slice.call(tb.querySelectorAll("tbody > tr"));
@@ -237,7 +271,12 @@
       // coluna de números: o título acompanha o alinhamento à direita
       for (var c = 0; c < cab.length; c++) {
         var cel = linhas.map(function (l) { return l.children[c]; }).filter(Boolean);
-        if (cel.length && cel.every(function (x) { return x.classList.contains("num"); })) cab[c].classList.add("num");
+        var numCol = cel.filter(function (x) { return x.classList.contains("num"); });
+        if (!numCol.length) continue;
+        // valor curto com número ("15 min", "R$ 99,90") fica à direita; frase ("Até 3 meses: pausar") vira texto comum
+        var curto = numCol.every(function (x) { var t = x.textContent.trim(); return t.length <= 12 && /\d/.test(t); });
+        if (curto && numCol.length === cel.length) cab[c].classList.add("num");
+        if (!curto) numCol.forEach(function (x) { x.classList.remove("num"); });
       }
       // células curtas não quebram ("Onda 0", "4 a 10")
       [].slice.call(tb.querySelectorAll("tbody th, tbody td")).forEach(function (x) {

@@ -90,6 +90,8 @@ p, li, td { text-wrap: pretty; }
 .cards.c2 { grid-template-columns: 1fr 1fr; }
 .cards.c3 { grid-template-columns: 1fr 1fr 1fr; }
 .cards.c4 { grid-template-columns: 1fr 1fr 1fr 1fr; }
+.cards.partivel, .card.partivel { break-inside: auto; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.card.partivel > * { break-inside: avoid; }
 .card { background: #fff; border: .6pt solid var(--filete); border-radius: 2.5mm; padding: 4.4mm 4.8mm 3mm; font-size: 9pt; line-height: 1.42; break-inside: avoid; }
 .card p { margin-bottom: 2mm; }
 .card ul, .card ol { margin-bottom: 2mm; padding-left: 4.2mm; }
@@ -113,13 +115,13 @@ p, li, td { text-wrap: pretty; }
 .tabela { width: 100%; border-collapse: collapse; font-size: 8.6pt; line-height: 1.38; margin: 3mm 0 6mm; }
 .tabela thead { display: table-header-group; }
 .tabela thead tr { background: var(--tinta); }
-.tabela thead th { background: var(--tinta); color: #fff; font-size: 6.9pt; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; text-align: left; padding: 2.3mm 2.6mm 2.1mm; vertical-align: bottom; line-height: 1.25; }
-.tabela thead th:first-child { border-radius: 1.5mm 0 0 0; } .tabela thead th:last-child { border-radius: 0 1.5mm 0 0; }
+.tabela thead th { background: transparent; color: #fff; font-size: 6.9pt; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; text-align: left; padding: 2.3mm 2.6mm 2.1mm; vertical-align: bottom; line-height: 1.25; }
+
 .tabela td, .tabela tbody th { padding: 2.2mm 2.6mm; border-bottom: .5pt solid var(--filete); vertical-align: top; text-align: left; }
 .tabela tbody th { font-weight: 700; }
 .tabela tr { break-inside: avoid; }
 .tabela tbody tr:first-child, .tabela tbody tr:nth-last-child(2) { break-after: avoid; }
-.tabela .nq { white-space: nowrap; }
+.tabela .nq, .nq-hifen { white-space: nowrap; }
 .tabela.quebra-num td.num, .tabela.quebra-num th.num { white-space: normal; }
 .tabela thead th.num { text-align: right; }
 .tabela.zebra tbody tr:nth-child(even) { background: var(--nevoa); }
@@ -200,6 +202,7 @@ p, li, td { text-wrap: pretty; }
 .fala::before { content: attr(data-quem); display: block; font-size: 6.6pt; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; color: var(--acento); margin-bottom: 1.4mm; }
 .fala.cliente { background: #fff; border: .6pt solid var(--filete); border-radius: 3mm 3mm 0 3mm; margin-left: auto; }
 .fala.cliente::before { color: var(--cinza); }
+.fala.cliente:has(+ .fala:not(.cliente)) { break-after: avoid; }
 .fala p { margin-bottom: 1.6mm; }
 .card .fala, .tabela .fala { max-width: none; margin: 2mm 0; border-radius: 2mm; }
 
@@ -225,12 +228,12 @@ p, li, td { text-wrap: pretty; }
 .dic-rot { display: block; font-size: 6.4pt; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; color: var(--lima-escuro); margin-bottom: 1.5mm; }
 .dic p { margin: 0 0 1.5mm; break-inside: avoid; }
 .dic.multi { font-size: 8pt; line-height: 1.4; }
-.dic.multi .dic-cols { display: grid; grid-template-columns: 1fr 1fr; column-gap: 7mm; align-items: start; }
+.dic.multi .dic-cols { columns: 2; column-gap: 7mm; column-fill: balance; }
 .dic-cols { break-inside: avoid; }
 .dic-rot { break-after: avoid; }
 .dic.partivel { break-inside: auto; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 .dic.partivel .dic-cols { break-inside: auto; }
-.dic.solta { break-before: auto; }
+.dic.solta, .dic.multi { break-before: auto; }
 
 .dic b { font-weight: 800; }
 .dic .ext { font-weight: 600; }
@@ -325,6 +328,9 @@ p, li, td { text-wrap: pretty; }
 .final { break-before: page; page: anexos; }
 .final h1 { font-size: 22pt; line-height: 1.06; font-stretch: 87.5%; margin-bottom: 5mm; }
 .final .tabela { font-size: 8pt; }
+.final .tab-div { table-layout: fixed; }
+.final .tabela td, .final .tabela th { overflow-wrap: break-word; }
+.tabela td, .tabela th { overflow-wrap: break-word; }
 .final .duas { align-items: start; margin-bottom: 0; }
 .final .duas > div > :last-child { margin-bottom: 0; }
 .final .passos { margin: 2mm 0 4mm; font-size: 8.8pt; line-height: 1.42; }

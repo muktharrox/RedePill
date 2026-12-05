@@ -24,7 +24,7 @@ const SAIDA = path.resolve(process.argv[3]);
     await Promise.all(imgs.map(i => i.decode().catch(() => null)));
     const quebradas = imgs.filter(i => !i.naturalWidth).map(i => i.getAttribute('src'));
     const largos = [];
-    document.querySelectorAll('.corpo, section.frente, section.glossario').forEach(c => {
+    document.querySelectorAll('.corpo, section.frente, section.glossario, section.final').forEach(c => {
       const cr = c.getBoundingClientRect();
       c.querySelectorAll('*').forEach(e => {
         const r = e.getBoundingClientRect();
@@ -33,7 +33,19 @@ const SAIDA = path.resolve(process.argv[3]);
         }
       });
     });
-    return { ...window.RELATORIO, imagens: imgs.length, quebradas, largos: [...new Set(largos)].slice(0, 15), archivo: document.fonts.check('800 20px Archivo') };
+    // qualquer coisa mais larga que a página faz o Chrome reduzir o documento inteiro na impressão
+    const larguraPagina = document.documentElement.clientWidth;
+    let transborda = 0;
+    const culpados = [];
+    document.querySelectorAll('body *').forEach(e => {
+      if (e.closest('.capa, .abertura')) return;
+      const r = e.getBoundingClientRect();
+      if (r.width && r.right > larguraPagina + 1) {
+        transborda = Math.max(transborda, Math.round(r.right - larguraPagina));
+        culpados.push(e.tagName.toLowerCase() + '.' + String(e.className).split(' ').join('.') + ' +' + Math.round(r.right - larguraPagina) + 'px "' + (e.textContent || '').trim().slice(0, 50) + '"');
+      }
+    });
+    return { ...window.RELATORIO, imagens: imgs.length, quebradas, largos: [...new Set(largos)].slice(0, 15), transborda, culpados: [...new Set(culpados)].slice(0, 12), archivo: document.fonts.check('800 20px Archivo') };
   });
   await page.waitForTimeout(300);
   await page.pdf({ path: SAIDA, preferCSSPageSize: true, printBackground: true, displayHeaderFooter: false, outline: true, tagged: true });

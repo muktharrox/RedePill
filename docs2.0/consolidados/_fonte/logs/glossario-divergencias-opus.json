@@ -1,0 +1,159 @@
+{
+ "glossarios": [
+  {
+   "doc": "vendas",
+   "alteradas": 10,
+   "mesmas_chaves": true,
+   "mudancas": [
+    "cac.no_redepill: A entrada chamava a faixa antiga de R$ 65 a R$ 120 de teto, como se os valores de R$ 74 e R$ 108 coubessem dentro dela. A Tabela Canônica e os capítulos 1, 3 e 5 d",
+    "cohort.no_redepill: A entrada dava o plano anual como existente. A tabela só tem plano mensal e trimestral, e os sócios ainda decidem se haverá plano anual (divergência 'Planos e p",
+    "glosa.no_redepill: O critério do cap. 5 e de ESTRATEGIA_MONETIZACAO é que 3 de 5 convênios ou laboratórios aceitem o pedido. O número não é 'de 3 a 5' testados.",
+    "kpi.no_redepill: O cap. 6 corrigido diz que só os painéis do WhatsApp e dos sócios têm gatilho vermelho. O painel das academias tem trava legal ou operacional.",
+    "payback.no_redepill: A divergência sobre o prazo de retorno do gasto deixa em aberto se a regra vale pela média ou pela conta real. Os caps. 5 e 6 corrigidos já dizem isso (nota c6",
+    "pro-rata.no_redepill: A entrada afirmava que o plano anual existe. A Tabela Canônica não tem plano anual, e a nota 'Ainda em aberto' do cap. 5 diz que os sócios decidem se ele vai ",
+    "runway.no_redepill: O texto corrigido (caps. 1 e 6, nota c7) e a Tabela Canônica ligam R$ 160 mil a R$ 220 mil ao cenário base e explicam o cenário de estresse de caixa pelas duas ",
+    "teste-estresse.exemplo: No cap. 5 a reação a esse cenário tem duas opções: reajustar o Essencial para R$ 109 a R$ 119 ou exigir o ciclo trimestral. A entrada dava só o reajuste, e ",
+    "teste-estresse.no_redepill: A nota c7 (não aplicada) pede este ajuste. No cap. 1 a mesma marcação aparece em 'cenário de estresse de caixa', que não é nenhum dos cinco cenários do ",
+    "teste-fumaca.no_redepill: O cap. 5 corrigido (nota c5) mede o clique em 'quero esse plano', com 40% ou mais dos cliques no Plus+ na marca Ela. Não existe critério de 'plano vencedo"
+   ],
+   "conferidas": 10,
+   "corretas": 10,
+   "json_valido": true,
+   "revertidas_ou_reescritas": []
+  },
+  {
+   "doc": "marketing",
+   "alteradas": 22,
+   "mesmas_chaves": true,
+   "mudancas": [
+    "cac.no_redepill: Divergência 'Teto do custo' adotou R$ 74 e R$ 108 da Tabela Canônica. Os R$ 120 ficam só como limite de pausa por campanha, como dizem os caps. 1, 5 e 8 e a nota n",
+    "cac-blended.no_redepill: Cap. 8 (tabela dos sete indicadores) usa a meta 'Até R$ 74 no conservador e até R$ 108 no base'. O congelamento por 2 semanas vale para todo o anúncio pago",
+    "cdc.no_redepill: Correção c9 da caixa obrigatória do cap. 7: a pré-triagem vem antes do pagamento, então o reprovado não é cobrado. O reembolso pelo CDC vale para quem desiste em a",
+    "chargeback.no_redepill: Cap. 3 (Regras da separação) diz que a fatura mostra o nome da marca ou a razão social neutra, avisada no pagamento. O verbete cnpj-neutro também cita a fat",
+    "churn.no_redepill: Correção c15: o mês contado a partir da assinatura passou a ser 'primeiro mês de assinatura', para não confundir com o 'mês 1 do piloto'.",
+    "dossie-clinico.exemplo: Correção c15: o texto usa '5º mês de assinatura' (caps. 3, 5 e 6).",
+    "dossie-clinico.no_redepill: Correção c15: o mesmo ajuste do campo exemplo.",
+    "jornada.exemplo: Correção c15: a tabela 'Depois da venda' do cap. 6 diz '5º mês de assinatura'.",
+    "jornada.no_redepill: O resumo do cap. 6 diz 'do dia 0 ao 5º mês de assinatura' (correção c15).",
+    "nps.no_redepill: Correção c15: o texto diz 'Depois do 2º mês de assinatura' (caps. 5 e 6).",
+    "onda-0.no_redepill: A trava 1 do cap. 6 e a divergência 'Parecer jurídico exigido antes da fase de preparação' pedem o parecer contratado. A frase antiga dava a entender que o pare",
+    "payback.no_redepill: Divergência 'Tempo para recuperar o gasto' adotou 3,7 meses como conta real e deixou os 3 meses como meta. A correção c4 trata como decisão em aberto dos sócio",
+    "selo-transparencia.exemplo: Os caps. 1 e 3 limitam o cancelamento em 1 clique ao plano mensal. A entrada antiga prometia esse cancelamento em qualquer plano.",
+    "selo-transparencia.no_redepill: Divergência 'Itens do Selo de Transparência' sem valor adotado, e nota c7 do cap. 7: a entrada precisa dizer que a questão está em aberto. A página ",
+    "sprint-14d.no_redepill: Correção c1: a estreia em sequência já foi aprovada na arbitragem. Os sócios escolhem só qual marca abre primeiro, e a outra abre 45 dias depois. 'A ordem d",
+    "teste-ab.exemplo: Divergência 'Como o teste de preço é feito' sem valor adotado. O cap. 7 diz que falta decidir entre os três modelos em rodízio e um só. O exemplo deixou de afirma",
+    "teste-ab.no_redepill: Divergência 'Tamanho da amostra' adotou 400 visitas por marca, e o cap. 7 já usa esse número (correção c5). O formato do teste continua em aberto. A nota do c",
+    "trafego-frio.no_redepill: Correção c12: o cap. 1 separa os dois cenários, R$ 150 a R$ 350 para anúncio em escala e R$ 95 a R$ 160 no teste pequeno do piloto. A entrada antiga dava ",
+    "v1.no_redepill: Divergência 'Data do piloto' adotou março a abril de 2027 como cenário base (correção c8 nos caps. 1 e 6). A nota do corretor apontou esta entrada.",
+    "regra-180-dias.exemplo: Correção c15: o texto usa '5º mês de assinatura' para o dossiê.",
+    "amostra-minima.exemplo: O exemplo agora usa a amostra adotada de 400 visitas por marca, a mesma do campo no_redepill.",
+    "amostra-minima.no_redepill: Divergência 'Tamanho da amostra' adotou 400 visitas por marca. O texto do cap. 7 diz o mesmo e avisa que o roteiro ainda traz 300."
+   ],
+   "conferidas": 22,
+   "corretas": 22,
+   "json_valido": true,
+   "revertidas_ou_reescritas": []
+  },
+  {
+   "doc": "produto",
+   "alteradas": 21,
+   "mesmas_chaves": true,
+   "mudancas": [
+    "v1.no_redepill: A divergência de datas não tem valor adotado. O texto (cap. 1 e 6) mostra as duas versões, e a nota do corretor apontou esta entrada.",
+    "v1.exemplo: O texto diz que o escopo é proposta e ainda depende dos sócios e do parecer. A entrada não pode tratá-lo como certo.",
+    "opcao-a-limpa.no_redepill: Os cap. 1 e 3 dizem que o escopo é proposta e depende da aprovação formal dos sócios. A entrada dizia que a decisão já estava tomada.",
+    "opcao-a-limpa.exemplo: Pelo texto, a perimenopausa só entra se a pergunta 4 do parecer confirmar.",
+    "hard-gate.exemplo: O texto corrigido (trava 2 do cap. 6, cap. 4 e cap. 7) admite a ponte com empresa parceira, se o parecer aprovar.",
+    "circuit-breaker.nome: Nota do corretor: o texto trocou 'trava de fila' por 'pausa automática de fila', para não confundir com a trava entre etapas.",
+    "circuit-breaker.no_redepill: Os cap. 7 e 8 corrigidos dão as duas ações (pausar pagamentos e lista de espera, mais pausar anúncios), o segundo gatilho de 2,5% e a reabertura depois",
+    "lgpd.no_redepill: O texto passou a cortar os rastreadores a partir da tela de identidade e aceites, que vem antes do questionário.",
+    "cdc.no_redepill: A regra 3 do cap. 4 e a caixa de reembolso do cap. 7 limitam o reembolso integral a 7 dias ou a quem é barrado. 'Só antes da consulta' sugeria reembolso a qualquer",
+    "cac.no_redepill: O valor adotado na divergência e na Tabela Canônica é R$ 74 e R$ 108. A faixa de R$ 65 a R$ 120 vira só a meta antiga, como no cap. 7. A nota do corretor apontou e",
+    "pixel.no_redepill: O ponto de corte foi corrigido no texto (cap. 2, 3, 6 e 7) e o pagamento está no RNF de zero rastreador. A nota do corretor apontou esta entrada.",
+    "ancoragem.no_redepill: O cap. 7 diz que o preço final não está decidido e que três modelos vão a teste. O de dois ou três planos é só o recomendado.",
+    "epico.exemplo: O texto trocou 'trava de fila' por 'pausa automática de fila' (c15).",
+    "dor.exemplo: A regra de início da construção está em aberto (PRD contra roadmap). O novo exemplo vale para as duas regras.",
+    "dor.no_redepill: O cap. 4 e o cap. 6 corrigidos mostram as duas regras como decisão dos sócios. A entrada só trazia a do PRD, e a nota do corretor apontou isso.",
+    "dod.no_redepill: A lista 'Para liberar o primeiro pagante' do cap. 4 passou a admitir a ponte com empresa parceira.",
+    "fase-1b.no_redepill: A divergência de data e de condições não tem valor adotado. O cap. 6 mostra as duas listas e as duas datas. A nota do corretor apontou esta entrada.",
+    "crm-conselho.no_redepill: O texto corrigido (c10: trava 2, cap. 7 e risco 1) admite a ponte com empresa parceira se o parecer aprovar.",
+    "copiloto-ia.no_redepill: O critério de 300 assinantes é só da lista do roadmap. A lista de condições da Fase 1B está em aberto.",
+    "chargeback.no_redepill: A tabela de indicadores do cap. 7 corrigido pausa novos pagamentos e anúncios.",
+    "regra-180-dias.no_redepill: O cap. 7 e o modelo de negócio (seção 2.2) dão duas saídas, e a entrada só trazia uma."
+   ],
+   "conferidas": 21,
+   "corretas": 20,
+   "json_valido": true,
+   "revertidas_ou_reescritas": [
+    "dod / no_redepill: o conteúdo estava certo, porque o cap. 4 admite a ponte com empresa parceira na lista 'Para liberar o primeiro pagante'. O problema era a pontuação. A frase 'Quatro condições: registro..., ou ponte..., proteção..., sete testes... e equipe...' separava tudo por vírgulas, e um leigo contava cinco itens. Reescrevi com ponto e vírgula: 'Quatro condições: registro aprovado no conselho de medicina ou ponte com empresa parceira aprovada no parecer; proteção de dados comprovada; sete testes aprovados; e equipe médica treinada, com seguro ativo.'"
+   ]
+  }
+ ],
+ "divergencias": [
+  {
+   "doc": "vendas",
+   "acrescentadas": [
+    "Limite de atraso no atendimento a quem parou no pagamento. PROCESSO_COMERCIAL §4 diz: mais de 15% dos casos esperando mais de 4 horas úteis. INDICADORES_COMERCIAIS §2 diz: 1 em cada 10 casos (a medida chamada P90 acima de 4 horas úteis). O consolidado mostra os dois.",
+    "Fatia dos novos assinantes no plano Plus+. INDICADORES_COMERCIAIS §2 fixa a meta em 45% a 55% (65% ou mais na marca Ela), e ESTRATEGIA_MONETIZACAO §3 supõe 55%. A conta do cenário base em 06_MODELO_NEGOCIO §2.1 supõe 60%, e é dela que saem os R$ 102,62 e os R$ 47,22. O consolidado mostra os dois.",
+    "Receita por assinante usada na projeção do mês 12. 06_MODELO_NEGOCIO §3.3 equivale a R$ 89,70 no cenário conservador e R$ 98,75 no base. A tabela de 06_MODELO_NEGOCIO §2.1 dá R$ 89,98 e R$ 102,62. O consolidado mostra os dois e avisa da diferença."
+   ],
+   "descartadas": [
+    "c1, teto de gasto para trazer um assinante: já está na lista ('Teto de gasto para trazer um assinante').",
+    "c4, plano anual: já está na lista ('Planos e preços usados na conta de receita').",
+    "c6, regra de 3 meses: já está na lista ('Prazo para recuperar o gasto de trazer um assinante').",
+    "c2, marcos do pós-venda: o Playbook (linha 173) diz D+7 e PROCESSO_COMERCIAL §6 diz D+7 a D+10. A diferença é pequena e só afeta a operação. O ponto maior, a partir de quando se contam os marcos, não aparece com dois valores nas fontes. O consolidado já foi corrigido. Não é assunto para os sócios.",
+    "c9, receita de R$ 78 quando o Plus+ fica abaixo de 30%: a divergência entre INDICADORES §2 e a tabela existe, mas pesa pouco. É só um texto de alerta, e o consolidado já usa R$ 78,92, o valor da tabela.",
+    "c12, preço da consulta particular: as fontes mostram R$ 700 a R$ 1.500 (Playbook), R$ 800 a R$ 1.500 (06 §1, 02_MARKETING, PRD) e R$ 700 a R$ 2.000 (consulta em geral). O consolidado separou os rótulos. O impacto para os sócios é baixo.",
+    "c7 (palavra 'estresse'), c10 (sigla CRM), c11 (Lista Vermelha) e c13 (repetição): são problemas de redação ou de glossário do consolidado, não números diferentes entre fontes.",
+    "c5 e c8 entraram. A c8 compara duas seções do mesmo documento, como já faz a entrada sobre a seção 3.2. O valor conservador da projeção (R$ 89,70) é o mesmo dos documentos de vendas."
+   ],
+   "total_no_arquivo": 19,
+   "json_valido": true
+  },
+  {
+   "doc": "marketing",
+   "acrescentadas": [
+    "Ordem de estreia das duas marcas: o contrato (seção 2.1) e o PLANO_GTM (seção 2) dizem que isso ainda está em aberto, com 30 a 45 dias entre as marcas. O 04_WAR_ROOM (arbitragem, seção 2) e o Resumo Executivo (decisão 5) dizem que a estreia em sequência já foi decidida, com 45 dias.",
+    "Números das perguntas do parecer jurídico: o PLANO_GTM e o contrato citam a pergunta 9 para a lista de espera, a 12 para o aviso de compra enviado à Meta (Facebook e Instagram) e as perguntas 2, 3, 4 e 8. Na lista oficial de 32 perguntas, esses temas são as perguntas 22, 17, 4, 6, 5 e 12.",
+    "Custo exigido para aumentar a verba de anúncio: o PLANO_GTM (seção 4.1) libera a verba de R$ 8 mil a R$ 12 mil com custo por assinante de até R$ 120. A tabela de 06_MODELO_NEGOCIO (seção 2.1B) põe o teto em R$ 74 a R$ 108, e R$ 120 só como ponto de pausa.",
+    "Lista de espera antes do parecer jurídico: a página do teste de 14 dias (LANDING_PAGE_COPY, C1 e C3) mostra a faixa 'Lista de espera' e recolhe contato em dezembro. O contrato (tabela das fases) e o PLANO_GTM (seção 3.2) só deixam abrir a lista de espera depois do parecer."
+   ],
+   "descartadas": [
+    "Regra de pausa por custo (R$ 120 por campanha ou por 2 semanas): são duas regras de alcance diferente, e as fontes não se contradizem. O consolidado já explica as duas.",
+    "Pré-triagem antes do pagamento contra reembolso a quem não passa: as fontes são compatíveis ('nada é cobrado ou há reembolso integral'), e a lista oficial trata disso como a pergunta 13.",
+    "Espera de 48 a 72 horas úteis como meta (02_MARKETING, seção 5) e como alerta amarelo (PLANO_GTM, seção 4.1): a faixa aceitável e o alerta de atenção podem valer juntos. Não é uma regra diferente, e o consolidado já explica.",
+    "Custo do anúncio pago de R$ 150 a R$ 350 contra R$ 95 a R$ 160: são dois cenários do mesmo documento (02_MARKETING), não duas fontes que discordam.",
+    "Diária de gravação de R$ 150 contra R$ 1.500 a R$ 3.000: a fonte (PLANO_GTM, seção 3.2) separa a diária do custo total com cachês. Não há divergência.",
+    "Repetição das etapas de mídia paga e uso da expressão 'mês 2' em dois sentidos: são problemas de redação do consolidado, não divergências entre fontes.",
+    "Glossário com valores antigos: é erro do consolidado e fica fora deste arquivo.",
+    "Teto de custo, tempo para recuperar o gasto, amostra de 300 ou 400 visitas, modelo C, rodízio de preços, Selo de Transparência e data do piloto: já estavam na lista."
+   ],
+   "total_no_arquivo": 19,
+   "json_valido": true
+  },
+  {
+   "doc": "produto",
+   "acrescentadas": [
+    "Quando a construção do sistema pode começar. PRD_REDEPILL §8 exige o parecer das 32 perguntas aprovado e os protocolos assinados antes de construir. ROADMAP §2 (Onda 0) libera a construção logo que o parecer responder bem sobre o modelo de assinatura, e a linha do parecer em duas fases (governanca 05 e Resumo Executivo, decisão 1) vai no mesmo sentido. O consolidado mostra as duas regras.",
+    "O que fazer quando as contestações de cobrança no cartão passam de 2,5%. 01_PRODUTO_PO §3.2 manda só revisar o aviso e a tela de pagamento. MATRIZ_RISCOS §3, roteiro 5, manda pausar novos pagamentos e anúncios. O consolidado usa a regra da matriz de riscos.",
+    "Preço da consulta particular usado como comparação. 01_PRODUTO_PO §1.1 dá R$ 700 a R$ 2.000. 06_MODELO_NEGOCIO §1 e PRD_REDEPILL §2.1 dão R$ 800 a R$ 1.500, e CONTRATO_PRODUTO_GTM §4.1 usa R$ 800. O consolidado mostra as duas faixas (capítulos 1 e 2)."
+   ],
+   "descartadas": [
+    "c1, estreia das duas marcas: já está na lista (entrada 11).",
+    "c2, data da estreia: já está na lista (entrada 7).",
+    "c8, data e condições da Fase 1B: já está na lista (entrada 7).",
+    "c4, custo máximo por cliente: já está na lista (entrada 10).",
+    "c13, idade do público da marca Ela: já está na lista (entrada 12).",
+    "c6, ponto onde os rastreadores de anúncio são cortados: erro do consolidado, já corrigido. Quase todas as fontes dizem 'a partir da tela 1' (CONTRATO veto 7, ROADMAP, 01_PRODUTO_PO). Só a lista de conferência do CONTRATO §7 diz 'pós-quiz', que é abreviação e não uma regra diferente.",
+    "c7, devolução do dinheiro de quem é barrado: as fontes concordam (PRD RN-003, CONTRATO §4.2, 01_PRODUTO_PO). Era só redação do consolidado.",
+    "c10, atender o primeiro pagante por meio de empresa parceira: ROADMAP (trava 2), PRD §8, CONTRATO §1 e o plano de contingência de MATRIZ_RISCOS aceitam a parceira se o parecer aprovar. A falha era só do consolidado e já foi corrigida.",
+    "Ação da trava automática quando a espera pela consulta passa de 72 horas (pausar pagamentos ou pausar anúncios): PRD RF-013 e CONTRATO §6 se completam, e MATRIZ_RISCOS junta as duas ações. Não é contradição.",
+    "c12, descarte do lançamento em dezembro de 2026: ROADMAP e CONTRATO já tratam a data como inviável, e o Resumo só pede que os sócios aprovem o descarte. As fontes não se contradizem.",
+    "c5 e c15, palavras 'V1' e 'trava' com dois sentidos: são questões de vocabulário, sem número, data ou regra diferente entre fontes.",
+    "c14, tabela repetida: a própria checagem derrubou essa candidata."
+   ],
+   "total_no_arquivo": 15,
+   "json_valido": true
+  }
+ ]
+}

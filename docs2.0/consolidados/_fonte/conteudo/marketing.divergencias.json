@@ -1,135 +1,135 @@
 [
-  {
-    "tema": "Receita líquida e margem por assinante",
-    "lado_a": "R$ 89,70 de receita líquida e margem de R$ 31,70 a R$ 45,37 por mês no documento de marketing (02_MARKETING, seções 1.1 e 4). O contrato entre produto e marketing repete os R$ 89,70.",
-    "lado_b": "R$ 102,62 de receita líquida e margem de R$ 38 a R$ 47 por mês na tabela de números de 06_MODELO_NEGOCIO e no Resumo Executivo.",
-    "adotado": "R$ 102,62 e margem de R$ 38 a R$ 47, os valores da tabela.",
-    "o_que_fazer": "Atualizar o documento de marketing e o contrato para os valores da tabela."
-  },
-  {
-    "tema": "Dinheiro necessário para começar",
-    "lado_a": "R$ 120 mil a R$ 220 mil no documento de marketing (02_MARKETING, seções 0 e 4) e no plano de lançamento (PLANO_GTM, seção 2). O quadro final de 06_MODELO_NEGOCIO ainda fala em R$ 140 mil a R$ 245 mil.",
-    "lado_b": "R$ 160 mil a R$ 220 mil na tabela de números de 06_MODELO_NEGOCIO e no Resumo Executivo. No cenário ruim, R$ 260 mil a R$ 300 mil.",
-    "adotado": "R$ 160 mil a R$ 220 mil, o valor da tabela.",
-    "o_que_fazer": "Aprovar em ata o valor da tabela e corrigir os R$ 120 mil nos documentos de marketing."
-  },
-  {
-    "tema": "Tempo para recuperar o gasto com cada assinante",
-    "lado_a": "Até 3 meses, como regra, no documento de marketing (02_MARKETING, seções 0, 4 e 5). Acima de 3,5 meses, a mesma regra manda travar os anúncios pagos.",
-    "lado_b": "Cerca de 3,7 meses no plano Plus+, quando conquistar o assinante custa R$ 108, na tabela de números de 06_MODELO_NEGOCIO.",
-    "adotado": "3,7 meses como conta real do plano Plus+. Os 3 meses ficam como meta.",
-    "o_que_fazer": "Decidir se a meta de 3 meses continua e reservar caixa para os 3 primeiros meses."
-  },
-  {
-    "tema": "Preços dos modelos B e C do teste de preço",
-    "lado_a": "Em Campanhas, o modelo B custa R$ 89 de avaliação mais R$ 59 por mês. O modelo C custa R$ 279 por 90 dias, em 3 vezes de R$ 93.",
-    "lado_b": "Na página de teste (LANDING_PAGE_COPY, parte C), o modelo B custa R$ 89 mais R$ 79 por mês. O modelo C sai em 3 vezes de R$ 89,67 ou de R$ 134,90. O contrato só traz faixas: R$ 79 a R$ 99 mais R$ 49 a R$ 59 por mês, e R$ 249 a R$ 299 por 90 dias.",
-    "adotado": "No modelo C, 3 vezes de R$ 89,91 ou de R$ 134,91, como na tabela. No modelo B a tabela não cobre. A revisão mais recente usa R$ 89 mais R$ 79 por mês e descartou os R$ 59 por dar prejuízo.",
-    "o_que_fazer": "Corrigir Campanhas e a página de teste para um único valor antes de publicar o teste."
-  },
-  {
-    "tema": "Tamanho da amostra do teste de 14 dias",
-    "lado_a": "Pelo menos 300 visitantes por marca, 100 para cada modelo de preço, em Campanhas (bloco 1, teste de preço).",
-    "lado_b": "Pelo menos 400 visitas por marca no Resumo Executivo (decisão 2).",
-    "adotado": "A tabela não cobre. A revisão mais recente, do Resumo Executivo, pede 400 visitas por marca.",
-    "o_que_fazer": "Usar 400 visitas por marca como meta e corrigir Campanhas."
-  },
-  {
-    "tema": "Como o teste de preço é feito",
-    "lado_a": "Três modelos de preço em rodízio na mesma página, um para cada visitante (Campanhas, bloco 1; PLANO_GTM, seção 2; LANDING_PAGE_COPY, parte C).",
-    "lado_b": "Uma página por marca, sem dividir os visitantes entre preços. O preço é afinado em 15 a 20 entrevistas (ESTRATEGIA_MONETIZACAO, seção 7.1, ajuste feito depois da auditoria).",
-    "adotado": "Nenhum dos dois foi adotado. A tabela não trata do desenho do teste.",
-    "o_que_fazer": "Decidir antes do teste se a página mostra um modelo de preço ou os três."
-  },
-  {
-    "tema": "Data do piloto",
-    "lado_a": "Fevereiro a março de 2027 no plano de lançamento (PLANO_GTM, seções 1 e 4).",
-    "lado_b": "Fevereiro de 2027 só no cenário otimista. O cenário base é março a abril de 2027 no Resumo Executivo (decisão 6).",
-    "adotado": "A tabela não cobre datas. Vale o Resumo Executivo: março a abril de 2027 como cenário base.",
-    "o_que_fazer": "Aprovar o cronograma em ata e ajustar o plano de lançamento para a data aprovada."
-  },
-  {
-    "tema": "Início do piloto com a rede de academias Cellfit",
-    "lado_a": "Mês 2 do piloto na lista de experimentos de Campanhas (bloco 3, experimento 7).",
-    "lado_b": "Meses 3 e 4 no plano de lançamento (PLANO_GTM, seção 4.1), e só depois de parecer jurídico favorável.",
-    "adotado": "Meses 3 e 4, como ficou decidido entre as áreas na rodada de arbitragem.",
-    "o_que_fazer": "Corrigir a lista de experimentos de Campanhas para os meses 3 e 4."
-  },
-  {
-    "tema": "Parecer jurídico exigido antes da fase de preparação",
-    "lado_a": "Basta o parecer estar contratado, segundo o plano de lançamento (PLANO_GTM, seção 2).",
-    "lado_b": "O parecer precisa estar concluído, segundo o contrato entre produto e marketing (CONTRATO_PRODUTO_GTM, tabela das fases).",
-    "adotado": "A tabela não trata desse ponto. O consolidado repete o plano de lançamento: parecer contratado.",
-    "o_que_fazer": "Decidir em ata se a preparação começa com o parecer contratado ou só com ele pronto."
-  },
-  {
-    "tema": "Perguntas frequentes da marca Ele",
-    "lado_a": "O título da seção anuncia 8 perguntas (LANDING_PAGE_COPY, seção B7).",
-    "lado_b": "A mesma seção lista 9 perguntas. A nona fala de cansaço e exame de testosterona.",
-    "adotado": "9 perguntas, que é o que a página realmente traz.",
-    "o_que_fazer": "Corrigir o título da seção para 9 perguntas."
-  },
-  {
-    "tema": "Itens do Selo de Transparência",
-    "lado_a": "4 itens no Posicionamento (POSICIONAMENTO_MARCA, seção 4): receita aberta, privacidade, cobrança limpa e acompanhamento contínuo com dossiê.",
-    "lado_b": "3 compromissos na página da marca Ela (LANDING_PAGE_COPY, seção A8). Falta o acompanhamento contínuo com dossiê.",
-    "adotado": "Nenhum dos dois foi adotado. A tabela não trata do selo.",
-    "o_que_fazer": "Definir se o selo tem 3 ou 4 itens e usar a mesma lista em todo material."
-  },
-  {
-    "tema": "Palavra \"gratuita\" nas respostas prontas",
-    "lado_a": "A matriz de mensagens manda evitar até a palavra \"gratuita\" (MATRIZ_MENSAGENS, seção 2.1).",
-    "lado_b": "A resposta pronta número 3 da mesma matriz diz \"pré-triagem gratuita de elegibilidade\" (seção 5).",
-    "adotado": "A regra de não usar a palavra \"gratuita\".",
-    "o_que_fazer": "Trocar o trecho da resposta 3 por \"pré-triagem de elegibilidade\"."
-  },
-  {
-    "tema": "Teto do custo para conquistar cada assinante",
-    "lado_a": "R$ 65 a R$ 120 no documento de marketing (02_MARKETING, seções 0, 4 e 5) e no plano de lançamento (PLANO_GTM).",
-    "lado_b": "R$ 74 no cenário conservador e R$ 108 no cenário base, na tabela de números de 06_MODELO_NEGOCIO. Acima de R$ 120, os anúncios pagos param.",
-    "adotado": "R$ 74 a R$ 108, os valores da tabela. Os R$ 120 ficam como limite para pausar anúncios.",
-    "o_que_fazer": "Trocar o teto de R$ 65 a R$ 120 por R$ 74 a R$ 108 nos documentos de marketing."
-  },
-  {
-    "tema": "Preço do futuro plano com nutrição e treino",
-    "lado_a": "R$ 199,90 em Campanhas, que mostra esse valor no teste de preço como plano \"em breve\" (bloco 1, variante A).",
-    "lado_b": "R$ 229 a R$ 249, ainda como hipótese, em 06_MODELO_NEGOCIO (seção 1, fontes de receita). A página de teste diz só \"faixa a definir\".",
-    "adotado": "Nenhum dos dois foi adotado. A tabela não cobre esse plano e a revisão mais recente manda não mostrar preço ainda.",
-    "o_que_fazer": "Tirar os R$ 199,90 do teste de preço até a faixa ser decidida."
-  },
-  {
-    "tema": "Número de assinantes para a operação se pagar",
-    "lado_a": "600 a 1.500 assinantes ativos na lista de pendências (04_PENDENCIAS_VALIDACAO, decisão sobre o orçamento).",
-    "lado_b": "340 a 466 assinantes na operação enxuta. 614 a 845 com a médica que dá rosto à marca Ela. Está na tabela de números de 06_MODELO_NEGOCIO.",
-    "adotado": "340 a 466 assinantes, ou 614 a 845 com a médica, os valores da tabela.",
-    "o_que_fazer": "Corrigir a lista de pendências antes de os sócios votarem o orçamento."
-  },
-  {
-    "tema": "Ordem de estreia das duas marcas",
-    "lado_a": "Ainda em aberto. Os dados do teste de 14 dias decidem se as marcas estreiam juntas ou uma depois da outra, com 30 a 45 dias entre elas (CONTRATO_PRODUTO_GTM, seção 2.1, nota de lançamento; PLANO_GTM, seção 2, dias 13 e 14).",
-    "lado_b": "Já decidido. Estreia em sequência obrigatória, com a segunda marca 45 dias depois da primeira (04_WAR_ROOM, seção 2, rodada de arbitragem entre as áreas; Resumo Executivo, decisão 5).",
-    "adotado": "Estreia em sequência, aprovada na arbitragem. No dia 14 os sócios escolhem só qual marca vem primeiro. A outra abre 45 dias depois.",
-    "o_que_fazer": "Confirmar em ata a estreia em sequência e corrigir o contrato e o plano de lançamento."
-  },
-  {
-    "tema": "Números das perguntas do parecer jurídico",
-    "lado_a": "Os documentos de marketing citam a pergunta 9 para liberar a lista de espera e a pergunta 12 para o aviso de compra enviado ao Facebook e ao Instagram (PLANO_GTM, seções 3.2 e 7; CONTRATO_PRODUTO_GTM, tabela das fases e seção 2.2). O contrato também cita as perguntas 2, 3, 4 e 8 para outros temas.",
-    "lado_b": "Na lista oficial de 32 perguntas, a 9 trata do pagamento dos médicos. A lista de espera é a 22, o aviso de compra é a 17, a regra dos 180 dias é a 4, o vídeo na 1ª consulta é a 6, a perimenopausa é a 5 e o cancelamento é a 12 (governanca, 05_LISTA_32_PERGUNTAS_PARECER_JURIDICO).",
-    "adotado": "O consolidado repete a numeração do marketing: pergunta 9 para a lista de espera.",
-    "o_que_fazer": "Usar a numeração da lista oficial e corrigir as referências no contrato e no plano de lançamento."
-  },
-  {
-    "tema": "Custo exigido para aumentar a verba de anúncio",
-    "lado_a": "A verba sobe de R$ 3 mil a R$ 5 mil para R$ 8 mil a R$ 12 mil por mês se o custo para conquistar cada assinante ficar em até R$ 120 (PLANO_GTM, seção 4.1, mês 2).",
-    "lado_b": "O teto desse custo é R$ 74 no cenário conservador e R$ 108 no cenário base. R$ 120 é o ponto em que o anúncio é pausado (06_MODELO_NEGOCIO, seção 2.1B, tabela de números).",
-    "adotado": "O consolidado mantém a condição de até R$ 120 para aumentar a verba, ao lado do teto de R$ 74 a R$ 108.",
-    "o_que_fazer": "Decidir se a verba maior exige custo de até R$ 108 ou se continua valendo até R$ 120."
-  },
-  {
-    "tema": "Lista de espera antes do parecer jurídico",
-    "lado_a": "A página do teste de 14 dias, que roda em dezembro, traz no topo a faixa \"Lista de espera · serviço ainda não disponível\" e recolhe e-mail ou WhatsApp (LANDING_PAGE_COPY, parte C, seções C1 e C3).",
-    "lado_b": "A lista de espera só pode abrir depois que o parecer jurídico liberar (CONTRATO_PRODUTO_GTM, tabela das fases, fase de preparação; PLANO_GTM, seção 3.2, semanas 5 a 10).",
-    "adotado": "O consolidado trata o cadastro da página do teste como lista de interesse, só para avisar da abertura. A lista de espera da fase de preparação continua dependendo do parecer.",
-    "o_que_fazer": "Trocar o nome da faixa para \"Lista de interesse\" ou obter aval do jurídico antes de publicar a página."
-  }
+ {
+  "tema": "Receita líquida e margem por assinante",
+  "lado_a": "R$ 89,70 de receita líquida e margem de R$ 31,70 a R$ 45,37 por mês no documento de marketing (02_MARKETING, seções 1.1 e 4). O contrato entre produto e marketing repete os R$ 89,70.",
+  "lado_b": "R$ 102,62 de receita líquida e margem de R$ 38 a R$ 47 por mês na tabela de números de 06_MODELO_NEGOCIO e no Resumo Executivo.",
+  "adotado": "R$ 102,62 e margem de R$ 38 a R$ 47, os valores da tabela.",
+  "o_que_fazer": "Atualizar o documento de marketing e o contrato para os valores da tabela."
+ },
+ {
+  "tema": "Dinheiro necessário para começar",
+  "lado_a": "R$ 120 mil a R$ 220 mil no documento de marketing (02_MARKETING, seções 0 e 4) e no plano de lançamento (PLANO_GTM, seção 2). O quadro final de 06_MODELO_NEGOCIO ainda fala em R$ 140 mil a R$ 245 mil.",
+  "lado_b": "R$ 160 mil a R$ 220 mil na tabela de números de 06_MODELO_NEGOCIO e no Resumo Executivo. No cenário ruim, R$ 260 mil a R$ 300 mil.",
+  "adotado": "R$ 160 mil a R$ 220 mil, o valor da tabela.",
+  "o_que_fazer": "Aprovar em ata o valor da tabela e corrigir os R$ 120 mil nos documentos de marketing."
+ },
+ {
+  "tema": "Tempo para recuperar o gasto com cada assinante",
+  "lado_a": "Até 3 meses, como regra, no documento de marketing (02_MARKETING, seções 0, 4 e 5). Acima de 3,5 meses, a mesma regra manda travar os anúncios pagos.",
+  "lado_b": "Cerca de 3,7 meses no plano Plus+, quando conquistar o assinante custa R$ 108, na tabela de números de 06_MODELO_NEGOCIO.",
+  "adotado": "3,7 meses como conta real do plano Plus+. Os 3 meses ficam como meta.",
+  "o_que_fazer": "Decidir se a meta de 3 meses continua e reservar caixa para os 3 primeiros meses."
+ },
+ {
+  "tema": "Preços dos modelos B e C do teste de preço",
+  "lado_a": "Em Campanhas, o modelo B custa R$ 89 de avaliação mais R$ 59 por mês. O modelo C custa R$ 279 por 90 dias, em 3 vezes de R$ 93.",
+  "lado_b": "Na página de teste (LANDING_PAGE_COPY, parte C), o modelo B custa R$ 89 mais R$ 79 por mês. O modelo C sai em 3 vezes de R$ 89,67 ou de R$ 134,90. O contrato só traz faixas: R$ 79 a R$ 99 mais R$ 49 a R$ 59 por mês, e R$ 249 a R$ 299 por 90 dias.",
+  "adotado": "No modelo C, 3 vezes de R$ 89,91 ou de R$ 134,91, como na tabela. No modelo B a tabela não cobre. A revisão mais recente usa R$ 89 mais R$ 79 por mês e descartou os R$ 59 por dar prejuízo.",
+  "o_que_fazer": "Corrigir Campanhas e a página de teste para um único valor antes de publicar o teste."
+ },
+ {
+  "tema": "Tamanho da amostra do teste de 14 dias",
+  "lado_a": "Pelo menos 300 visitantes por marca, 100 para cada modelo de preço, em Campanhas (bloco 1, teste de preço).",
+  "lado_b": "Pelo menos 400 visitas por marca no Resumo Executivo (decisão 2).",
+  "adotado": "A tabela não cobre. A revisão mais recente, do Resumo Executivo, pede 400 visitas por marca.",
+  "o_que_fazer": "Usar 400 visitas por marca como meta e corrigir Campanhas."
+ },
+ {
+  "tema": "Como o teste de preço é feito",
+  "lado_a": "Três modelos de preço em rodízio na mesma página, um para cada visitante (Campanhas, bloco 1 · PLANO_GTM, seção 2 · LANDING_PAGE_COPY, parte C).",
+  "lado_b": "Uma página por marca, sem dividir os visitantes entre preços. O preço é afinado em 15 a 20 entrevistas (ESTRATEGIA_MONETIZACAO, seção 7.1, ajuste feito depois da auditoria).",
+  "adotado": "Nenhum dos dois foi adotado. A tabela não trata do desenho do teste.",
+  "o_que_fazer": "Decidir antes do teste se a página mostra um modelo de preço ou os três."
+ },
+ {
+  "tema": "Data do piloto",
+  "lado_a": "Fevereiro a março de 2027 no plano de lançamento (PLANO_GTM, seções 1 e 4).",
+  "lado_b": "Fevereiro de 2027 só no cenário otimista. O cenário base é março a abril de 2027 no Resumo Executivo (decisão 6).",
+  "adotado": "A tabela não cobre datas. Vale o Resumo Executivo: março a abril de 2027 como cenário base.",
+  "o_que_fazer": "Aprovar o cronograma em ata e ajustar o plano de lançamento para a data aprovada."
+ },
+ {
+  "tema": "Início do piloto com a rede de academias Cellfit",
+  "lado_a": "Mês 2 do piloto na lista de experimentos de Campanhas (bloco 3, experimento 7).",
+  "lado_b": "Meses 3 e 4 no plano de lançamento (PLANO_GTM, seção 4.1), e só depois de parecer jurídico favorável.",
+  "adotado": "Meses 3 e 4, como ficou decidido entre as áreas na rodada de arbitragem.",
+  "o_que_fazer": "Corrigir a lista de experimentos de Campanhas para os meses 3 e 4."
+ },
+ {
+  "tema": "Parecer jurídico exigido antes da fase de preparação",
+  "lado_a": "Basta o parecer estar contratado, segundo o plano de lançamento (PLANO_GTM, seção 2).",
+  "lado_b": "O parecer precisa estar concluído, segundo o contrato entre produto e marketing (CONTRATO_PRODUTO_GTM, tabela das fases).",
+  "adotado": "A tabela não trata desse ponto. O consolidado repete o plano de lançamento: parecer contratado.",
+  "o_que_fazer": "Decidir em ata se a preparação começa com o parecer contratado ou só com ele pronto."
+ },
+ {
+  "tema": "Perguntas frequentes da marca Ele",
+  "lado_a": "O título da seção anuncia 8 perguntas (LANDING_PAGE_COPY, seção B7).",
+  "lado_b": "A mesma seção lista 9 perguntas. A nona fala de cansaço e exame de testosterona.",
+  "adotado": "9 perguntas, que é o que a página realmente traz.",
+  "o_que_fazer": "Corrigir o título da seção para 9 perguntas."
+ },
+ {
+  "tema": "Itens do Selo de Transparência",
+  "lado_a": "4 itens no Posicionamento (POSICIONAMENTO_MARCA, seção 4): receita aberta, privacidade, cobrança limpa e acompanhamento contínuo com dossiê.",
+  "lado_b": "3 compromissos na página da marca Ela (LANDING_PAGE_COPY, seção A8). Falta o acompanhamento contínuo com dossiê.",
+  "adotado": "Nenhum dos dois foi adotado. A tabela não trata do selo.",
+  "o_que_fazer": "Definir se o selo tem 3 ou 4 itens e usar a mesma lista em todo material."
+ },
+ {
+  "tema": "Palavra \"gratuita\" nas respostas prontas",
+  "lado_a": "A matriz de mensagens manda evitar até a palavra \"gratuita\" (MATRIZ_MENSAGENS, seção 2.1).",
+  "lado_b": "A resposta pronta número 3 da mesma matriz diz \"pré-triagem gratuita de elegibilidade\" (seção 5).",
+  "adotado": "A regra de não usar a palavra \"gratuita\".",
+  "o_que_fazer": "Trocar o trecho da resposta 3 por \"pré-triagem de elegibilidade\"."
+ },
+ {
+  "tema": "Teto do custo para conquistar cada assinante",
+  "lado_a": "R$ 65 a R$ 120 no documento de marketing (02_MARKETING, seções 0, 4 e 5) e no plano de lançamento (PLANO_GTM).",
+  "lado_b": "R$ 74 no cenário conservador e R$ 108 no cenário base, na tabela de números de 06_MODELO_NEGOCIO. Acima de R$ 120, os anúncios pagos param.",
+  "adotado": "R$ 74 a R$ 108, os valores da tabela. Os R$ 120 ficam como limite para pausar anúncios.",
+  "o_que_fazer": "Trocar o teto de R$ 65 a R$ 120 por R$ 74 a R$ 108 nos documentos de marketing."
+ },
+ {
+  "tema": "Preço do futuro plano com nutrição e treino",
+  "lado_a": "R$ 199,90 em Campanhas, que mostra esse valor no teste de preço como plano \"em breve\" (bloco 1, variante A).",
+  "lado_b": "R$ 229 a R$ 249, ainda como hipótese, em 06_MODELO_NEGOCIO (seção 1, fontes de receita). A página de teste diz só \"faixa a definir\".",
+  "adotado": "Nenhum dos dois foi adotado. A tabela não cobre esse plano e a revisão mais recente manda não mostrar preço ainda.",
+  "o_que_fazer": "Tirar os R$ 199,90 do teste de preço até a faixa ser decidida."
+ },
+ {
+  "tema": "Número de assinantes para a operação se pagar",
+  "lado_a": "600 a 1.500 assinantes ativos na lista de pendências (04_PENDENCIAS_VALIDACAO, decisão sobre o orçamento).",
+  "lado_b": "340 a 466 assinantes na operação enxuta. 614 a 845 com a médica que dá rosto à marca Ela. Está na tabela de números de 06_MODELO_NEGOCIO.",
+  "adotado": "340 a 466 assinantes, ou 614 a 845 com a médica, os valores da tabela.",
+  "o_que_fazer": "Corrigir a lista de pendências antes de os sócios votarem o orçamento."
+ },
+ {
+  "tema": "Ordem de estreia das duas marcas",
+  "lado_a": "Ainda em aberto. Os dados do teste de 14 dias decidem se as marcas estreiam juntas ou uma depois da outra, com 30 a 45 dias entre elas (CONTRATO_PRODUTO_GTM, seção 2.1, nota de lançamento · PLANO_GTM, seção 2, dias 13 e 14).",
+  "lado_b": "Já decidido. Estreia em sequência obrigatória, com a segunda marca 45 dias depois da primeira (04_WAR_ROOM, seção 2, rodada de arbitragem entre as áreas · Resumo Executivo, decisão 5).",
+  "adotado": "Estreia em sequência, aprovada na arbitragem. No dia 14 os sócios escolhem só qual marca vem primeiro. A outra abre 45 dias depois.",
+  "o_que_fazer": "Confirmar em ata a estreia em sequência e corrigir o contrato e o plano de lançamento."
+ },
+ {
+  "tema": "Números das perguntas do parecer jurídico",
+  "lado_a": "Os documentos de marketing citam a pergunta 9 para liberar a lista de espera e a pergunta 12 para o aviso de compra enviado ao Facebook e ao Instagram (PLANO_GTM, seções 3.2 e 7 · CONTRATO_PRODUTO_GTM, tabela das fases e seção 2.2). O contrato também cita as perguntas 2, 3, 4 e 8 para outros temas.",
+  "lado_b": "Na lista oficial de 32 perguntas, a 9 trata do pagamento dos médicos. A lista de espera é a 22, o aviso de compra é a 17, a regra dos 180 dias é a 4, o vídeo na 1ª consulta é a 6, a perimenopausa é a 5 e o cancelamento é a 12 (governanca, 05_LISTA_32_PERGUNTAS_PARECER_JURIDICO).",
+  "adotado": "O consolidado repete a numeração do marketing: pergunta 9 para a lista de espera.",
+  "o_que_fazer": "Usar a numeração da lista oficial e corrigir as referências no contrato e no plano de lançamento."
+ },
+ {
+  "tema": "Custo exigido para aumentar a verba de anúncio",
+  "lado_a": "A verba sobe de R$ 3 mil a R$ 5 mil para R$ 8 mil a R$ 12 mil por mês se o custo para conquistar cada assinante ficar em até R$ 120 (PLANO_GTM, seção 4.1, mês 2).",
+  "lado_b": "O teto desse custo é R$ 74 no cenário conservador e R$ 108 no cenário base. R$ 120 é o ponto em que o anúncio é pausado (06_MODELO_NEGOCIO, seção 2.1B, tabela de números).",
+  "adotado": "O consolidado mantém a condição de até R$ 120 para aumentar a verba, ao lado do teto de R$ 74 a R$ 108.",
+  "o_que_fazer": "Decidir se a verba maior exige custo de até R$ 108 ou se continua valendo até R$ 120."
+ },
+ {
+  "tema": "Lista de espera antes do parecer jurídico",
+  "lado_a": "A página do teste de 14 dias, que roda em dezembro, traz no topo a faixa \"Lista de espera · serviço ainda não disponível\" e recolhe e-mail ou WhatsApp (LANDING_PAGE_COPY, parte C, seções C1 e C3).",
+  "lado_b": "A lista de espera só pode abrir depois que o parecer jurídico liberar (CONTRATO_PRODUTO_GTM, tabela das fases, fase de preparação · PLANO_GTM, seção 3.2, semanas 5 a 10).",
+  "adotado": "O consolidado trata o cadastro da página do teste como lista de interesse, só para avisar da abertura. A lista de espera da fase de preparação continua dependendo do parecer.",
+  "o_que_fazer": "Trocar o nome da faixa para \"Lista de interesse\" ou obter aval do jurídico antes de publicar a página."
+ }
 ]

@@ -35,6 +35,6 @@ python -X utf8 -c "
 import json,sys
 d=json.load(open(sys.argv[1],encoding='utf-8'))
 print('  termos:',d.get('termos'),'· por capítulo:',d.get('termosPorCapitulo'),'· Archivo:',d.get('archivo'),'· imagens:',d.get('imagens'))
-for k in ('semDefinicao','quebradas','largos','erros'):
+for k in ('semDefinicao','quebradas','largos','transborda','culpados','erros'):
     if d.get(k): print('  AVISO',k+':',d[k])
 " "$(W "$LOG/$DOC-imprimir-2.json")"

@@ -77,6 +77,19 @@ def conferir(arq):
             rotulo_solto.append(i + 1)
         if 0 < i and sum(len(l) for l in corpo) < 120 and len(linhas) < 8:
             vazias.append(i + 1)
+    reduzidas = []
+    for i in range(len(doc)):
+        if i > 0 and len(doc[i].get_textpage().get_text_range()) > 2500:
+            continue                                   # página de texto: não é capa nem abertura
+        im = doc[i].render(scale=0.2).to_pil().convert("L")
+        w, h = im.size
+        cantos = [im.getpixel((w - 2, h - 2)), im.getpixel((w - 2, 2)), im.getpixel((2, h - 2))]
+        # página escura de ponta a ponta (capa ou abertura): o meio da borda esquerda e o centro são escuros
+        pagina_escura = im.getpixel((w // 2, h // 3)) < 60 and im.getpixel((6, h // 2)) < 60
+        if pagina_escura and max(cantos) > 200:
+            reduzidas.append(i + 1)
+    if reduzidas:
+        print("  AVISO: página escura sem encostar na borda (documento reduzido pelo Chrome):", reduzidas)
     if rotulo_solto:
         print("  AVISO: caixa de termos partida (rótulo sozinho no fim) nas páginas", rotulo_solto)
     if vazias:

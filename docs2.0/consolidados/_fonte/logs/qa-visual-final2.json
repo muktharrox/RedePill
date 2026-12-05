@@ -1,0 +1,298 @@
+[
+ {
+  "doc": "marketing",
+  "pagina": 26,
+  "tipo": "caixa-quebrada",
+  "gravidade": "alta",
+  "onde": "base da página, último cartão \"SEGUIDOR\" logo abaixo da \"RESPOSTA APROVADA\" (\"...e hábitos baseados em evidência.\")",
+  "descricao": "O segundo cartão \"SEGUIDOR\" começa no pé da página e é cortado pelo limite da página. Só aparecem o rótulo e um cartão vazio, sem a pergunta, que vai para a página seguinte. O cartão parece em branco e o par pergunta e resposta fica partido."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 30,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "meio-base, cabeçalho da tabela PASSAGEM / META MARCA ELA / META MARCA ELE",
+  "descricao": "No cabeçalho preto da tabela, o fundo da célula do meio está deslocado cerca de 1 px em relação às outras. Aparece um degrau fino nas bordas de cima e de baixo, na divisa das colunas."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 33,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "meio-base, cabeçalho da tabela ETAPA DA MÍDIA PAGA / VERBA MENSAL / CONDIÇÃO PARA ABRIR",
+  "descricao": "No cabeçalho preto da tabela, o fundo da célula 'VERBA MENSAL' fica levemente deslocado em relação às vizinhas. Aparece um degrau fino nas bordas de cima e de baixo."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 37,
+  "tipo": "tabela-espremida",
+  "gravidade": "baixa",
+  "onde": "topo, tabela TRAVA / O QUE PRECISA ESTAR CUMPRIDO, linha '1. Do teste para a Onda 0'",
+  "descricao": "A primeira coluna da tabela de travas é estreita. Em '1. Do teste para a Onda 0', o '0' fica sozinho na terceira linha da célula."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 49,
+  "tipo": "elemento-solto",
+  "gravidade": "baixa",
+  "onde": "topo da página, caixa vermelha \"PROIBIDO NO FORMULÁRIO – Perguntar doenças, sintomas pessoais...\"",
+  "descricao": "A caixa vermelha do item \"Formulário curto\" (p. 48) foi sozinha para a p. 49, e o resto da página ficou em branco. A página fica antes da abertura do capítulo 8, então o vazio é aceitável. Mas a caixa ficou longe do passo 3 a que se refere, e parece que caberi"
+ },
+ {
+  "doc": "marketing",
+  "pagina": 54,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "meio da página, caixa cinza \"LEMBRETE PERMITIDO\" (\"Sua avaliação na marca Ela continua disponível...\")",
+  "descricao": "A caixa cinza \"LEMBRETE PERMITIDO\" termina bem antes da margem direita. A caixa vermelha \"LEMBRETE PROIBIDO\" logo abaixo e as caixas verdes ocupam a largura inteira, então a borda direita das caixas empilhadas fica desencontrada."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 65,
+  "tipo": "outro",
+  "gravidade": "baixa",
+  "onde": "meio da coluna direita, verbete \"Receita aberta\", linha \"NO REDEPILL É assinada com o certificado digital oficial ICP-\"",
+  "descricao": "O nome \"ICP-Brasil\" quebra no hífen, com \"ICP-\" no fim de uma linha e \"Brasil\" no começo da seguinte. O nome fica separado no meio."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 70,
+  "tipo": "texto-cortado",
+  "gravidade": "baixa",
+  "onde": "base da tabela, linha 'Como o teste de preço é feito', coluna 'OUTRO DIZ'",
+  "descricao": "O nome 'ESTRATEGIA_MONETIZA / CAO' quebra no meio da palavra, sem hífen."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 71,
+  "tipo": "texto-cortado",
+  "gravidade": "baixa",
+  "onde": "meio da tabela, linhas 'Parecer jurídico...', 'Itens do Selo de Transparência' e 'Número de assinantes...'",
+  "descricao": "Nomes de documento quebrados no meio da palavra, sem hífen: 'CONTRATO_PRODUTO_G / TM', 'POSICIONAMENTO_MAR / CA' e '04_PENDENCIAS_VALIDA / CAO'."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 71,
+  "tipo": "tabela-espremida",
+  "gravidade": "baixa",
+  "onde": "meio, coluna ASSUNTO, linha 'Itens do Selo de Transparência'",
+  "descricao": "O título da linha fica uma palavra por linha ('Itens do Selo' / 'de' / 'Transparência'), com o 'de' sozinho."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 72,
+  "tipo": "texto-cortado",
+  "gravidade": "baixa",
+  "onde": "tabela, linhas 'Ordem de estreia', 'Números das perguntas' e 'Lista de espera'",
+  "descricao": "Nomes de documento quebrados no meio: 'CONTRATO_PRODUTO_G / TM' (três vezes) e '05_LISTA_32_PERGUNTAS / _PARECER_JURIDICO'. Na mesma linha, '7 ·' ficou sozinho numa linha."
+ },
+ {
+  "doc": "marketing",
+  "pagina": 73,
+  "tipo": "texto-cortado",
+  "gravidade": "media",
+  "onde": "topo, coluna esquerda, lista 'Documentos da área'",
+  "descricao": "Nomes de arquivo quebrados no meio, sem hífen: 'POSICIONAMENTO_MARCA.m' com o 'd' sozinho na linha de baixo, e 'CAMPANHAS_E_EXPERIMENT' com 'OS.md' na linha seguinte."
+ },
+ {
+  "doc": "produto",
+  "pagina": 18,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "meio da página, cabeçalho preto da tabela, coluna \"AS MARCAS DIVIDEM?\"",
+  "descricao": "A célula do meio do cabeçalho passa um pouco acima da faixa preta e tem cantos retos. Isso cria um degrau visível no topo arredondado do cabeçalho, entre \"PARTE DO PRODUTO\" e \"REGRA QUE NÃO SE QUEBRA\"."
+ },
+ {
+  "doc": "produto",
+  "pagina": 25,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "base da página, cabeçalho preto da tabela \"MÓDULO / O QUE FAZ / FUNÇÕES\"",
+  "descricao": "Aparecem emendas verticais finas entre as células do cabeçalho, sobretudo antes de \"FUNÇÕES\". A faixa preta parece feita de blocos separados. A mesma emenda se repete no cabeçalho da tabela que continua no topo da página 26."
+ },
+ {
+  "doc": "produto",
+  "pagina": 28,
+  "tipo": "outro",
+  "gravidade": "baixa",
+  "onde": "base da página, depois da caixa 'EM PORTUGUÊS CLARO' sobre 'Protocolo clínico', abaixo do título 'Seis protocolos clínic",
+  "descricao": "Cerca de um quarto da página fica em branco no pé. O título 'Seis protocolos clínicos mínimos', a frase de abertura e a caixa de glossário ficam nesta página, mas os seis cartões de protocolo só começam na página 29. A seção parece separada do próprio conteúdo"
+ },
+ {
+  "doc": "produto",
+  "pagina": 29,
+  "tipo": "caixa-quebrada",
+  "gravidade": "baixa",
+  "onde": "base da página, caixa 'EM PORTUGUÊS CLARO' com Perimenopausa, Estradiol e progesterona, Anvisa e Controle especial",
+  "descricao": "A caixa verde termina com um vazio interno de cerca de 60 px abaixo das duas colunas, antes da borda inferior. A caixa continua na página 30."
+ },
+ {
+  "doc": "produto",
+  "pagina": 50,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "base, cartões 'Preço em teste, reembolso e cancelamento': o título do MODELO B, 'Entrada e mensalidade leve', ocupa duas",
+  "descricao": "O título do cartão do Modelo B quebra em duas linhas, enquanto os dos Modelos A e C ocupam uma só. Por isso o texto do Modelo B começa mais abaixo que o dos cartões vizinhos."
+ },
+ {
+  "doc": "produto",
+  "pagina": 56,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "meio da página, cabeçalho da tabela do mapa de calor",
+  "descricao": "No cabeçalho preto da tabela, só a coluna \"CHANCE BAIXA\" quebra em duas linhas. As outras colunas ficam em uma linha só, então a faixa do cabeçalho fica irregular. A coluna está estreita demais para o rótulo."
+ },
+ {
+  "doc": "produto",
+  "pagina": 56,
+  "tipo": "outro",
+  "gravidade": "baixa",
+  "onde": "meio da página, tabela do mapa de calor, células \"Alto\" (linha Existencial, chance baixa) e \"Médio\" (linha Alto, chance ",
+  "descricao": "As células sem risco mostram o nível em texto simples (\"Alto\", \"Médio\"), sem a etiqueta colorida. As células com riscos usam etiquetas (CRÍTICO, ALTO, MÉDIO). Assim, \"Alto\" e \"Médio\" sem número parecem dados faltando, e a leitura do mapa fica confusa."
+ },
+ {
+  "doc": "produto",
+  "pagina": 56,
+  "tipo": "erro-de-portugues",
+  "gravidade": "baixa",
+  "onde": "meio da página, tabela do mapa de calor, linha \"Crítico: multa severa...\", coluna Chance alta: \"CRÍTICO 5, 6 e 7.\"",
+  "descricao": "Há um ponto final solto em \"5, 6 e 7.\". As outras células da tabela não terminam com ponto, então a pontuação fica inconsistente."
+ },
+ {
+  "doc": "produto",
+  "pagina": 76,
+  "tipo": "texto-cortado",
+  "gravidade": "media",
+  "onde": "topo e meio da tabela, linhas 'Receita líquida por assinante' e 'Custo fixo mensal'",
+  "descricao": "O nome de arquivo 'CONTRATO_PRODUTO_GTM' quebra no meio da palavra, em 'CONTRATO_PRODUTO_G' / 'TM §4.1)'. Acontece na coluna 'UM DOCUMENTO DIZ' das linhas 'Receita líquida por assinante' e 'Custo fixo mensal'."
+ },
+ {
+  "doc": "produto",
+  "pagina": 77,
+  "tipo": "texto-cortado",
+  "gravidade": "media",
+  "onde": "meio da página, linha 'Estreia das duas marcas: juntas ou uma por vez'",
+  "descricao": "A mesma quebra de 'CONTRATO_PRODUTO_GTM' no meio da palavra ('CONTRATO_PRODUTO_G' / 'TM §2.1)'). Fica na coluna 'UM DOCUMENTO DIZ'."
+ },
+ {
+  "doc": "produto",
+  "pagina": 78,
+  "tipo": "texto-cortado",
+  "gravidade": "media",
+  "onde": "topo da página, linha 'Preço da consulta particular usado como comparação com a assinatura'",
+  "descricao": "A mesma quebra de 'CONTRATO_PRODUTO_GTM' no meio da palavra ('CONTRATO_PRODUTO_G' / 'TM §4.1).'). Fica na coluna 'OUTRO DIZ'."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 6,
+  "tipo": "caixa-quebrada",
+  "gravidade": "baixa",
+  "onde": "base da página, abaixo de 'com academias e em que termos.' e 'checar o coração antes de indicar qualquer tratamento.'",
+  "descricao": "A caixa 'EM PORTUGUÊS CLARO' de duas colunas tem um vazio interno de cerca de 50 px abaixo do último verbete. A barra verde da esquerda continua até o rodapé sem texto ao lado."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 7,
+  "tipo": "pagina-vazia",
+  "gravidade": "baixa",
+  "onde": "base da página, abaixo de 'R$ 74–108 / Teto de custo por assinante novo'",
+  "descricao": "A seção 'O que os sócios precisam decidir' termina nos três números e deixa cerca de 25% da página em branco. A caixa preta 'Decisão dos sócios', que o texto anuncia como 'logo depois', foi para a página 8, embora coubesse no espaço que sobrou."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 10,
+  "tipo": "pagina-vazia",
+  "gravidade": "media",
+  "onde": "base da página, abaixo da caixa 'ICP. Ideal Customer Profile...'",
+  "descricao": "Cerca de um terço da página fica em branco no meio da seção 'Um serviço, duas marcas', que continua na página 11 com os cartões Marca Ela e Marca Ele. O vazio não vem antes de um título novo."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 13,
+  "tipo": "pagina-vazia",
+  "gravidade": "baixa",
+  "onde": "base da página, abaixo de 'R$ 700–1.500 / Consulta particular de saúde feminina'",
+  "descricao": "Depois dos três números de 'Por que cada cliente escolheria', cerca de 35% da página fica em branco, um pouco mais que o terço aceito."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 14,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "topo, três cartões de perfil: o rótulo \"PERFIL 3 · A PARTIR DA FASE 1B\" quebra em duas linhas",
+  "descricao": "O rótulo do terceiro cartão ocupa duas linhas, então o título \"Dono de academia ou RH de empresa\" fica mais baixo que os títulos \"Mulher de 35 a 55 anos\" e \"Homem de 28 a 50 anos ou mais\". Os três cartões ficam com os títulos e as listas desalinhados."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 15,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "meio, cartões de \"Os três argumentos vencedores\": o rótulo \"DIANTE DA MEDLEVE E DA OMENS\" quebra em duas linhas",
+  "descricao": "O rótulo do cartão do meio ocupa duas linhas, então o título \"Acompanhamento contínuo\" fica mais baixo que \"Médico independente\" e \"Marca Ela e transparência\". Os títulos dos três cartões ficam desalinhados."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 35,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "topo da página, nos três cartões MODELO A / MODELO B / MODELO C",
+  "descricao": "No cartão C, o rótulo \"MODELO C · COMBINAR COM O A\" ocupa duas linhas. Com isso o título \"Ciclo de 90 dias\" e a lista ficam mais baixos que \"Dois planos mensais\" (cartão A). O título do cartão B também tem duas linhas, então as listas dos três cartões começam "
+ },
+ {
+  "doc": "vendas",
+  "pagina": 42,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "meio, cabeçalho preto da tabela do painel das academias (INDICADOR / META DO PILOTO / TRAVA)",
+  "descricao": "A célula do cabeçalho 'META DO PILOTO' tem altura um pouco diferente das vizinhas: sobra um degrau fino na borda de cima e na de baixo, e a faixa preta não fica uniforme."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 47,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "meio, cabeçalho da tabela 'Nº / O CONSULTOR NUNCA / O QUE FAZ NO LUGAR'",
+  "descricao": "A célula 'O CONSULTOR NUNCA' desce um pouco abaixo das outras células do cabeçalho e deixa um degrau visível na borda de baixo da faixa preta."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 50,
+  "tipo": "desalinhamento",
+  "gravidade": "baixa",
+  "onde": "meio, cabeçalho da tabela 'ITEM / PRAZO REAL / TRAVA'",
+  "descricao": "A célula 'PRAZO REAL' tem altura diferente das vizinhas e deixa degraus finos no topo e na base da faixa preta do cabeçalho. É o mesmo problema das páginas 42 e 47."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 67,
+  "tipo": "tabela-espremida",
+  "gravidade": "media",
+  "onde": "meio da página, coluna 'UM DOCUMENTO DIZ' e 'ESTE CONSOLIDADO USA', linhas 'Receita líquida', 'Ponto de equilíbrio', 'Ca",
+  "descricao": "Os nomes de arquivo longos quebram no meio da palavra, sem hífen: 'ESTRATEGIA_MONETIZA / CAO', 'INDICADORES_COMERCI / AIS', 'ESTRATEGIA_MONETIZAC / AO' e '06_MODELO_NEGOCI / O'. A coluna é estreita demais para esses nomes."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 68,
+  "tipo": "tabela-espremida",
+  "gravidade": "media",
+  "onde": "topo e meio da página, linhas 'Receita mensal prevista para o mês 12', 'Patrocínio mensal', 'Teto de gasto', 'Custo fixo",
+  "descricao": "Os nomes de arquivo também quebram no meio da palavra aqui: '06_MODELO_NEGOCI / O.' (a letra O fica sozinha numa linha), 'INDICADORES_COMERCI / AIS', 'ESTRATEGIA_MONETIZAC / AO' e '04_PENDENCIAS_VALIDA / CAO'."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 69,
+  "tipo": "tabela-espremida",
+  "gravidade": "baixa",
+  "onde": "topo da página, linhas 'Limite de atraso no atendimento' e 'Fatia dos novos assinantes no plano Plus+'",
+  "descricao": "Os nomes de arquivo quebram no meio da palavra ('INDICADORES_COMERCI / AIS', 'ESTRATEGIA_MONETIZA / CAO'). Em '(PROCESSO_COMERCIAL / , §4' a vírgula começa a linha seguinte sozinha."
+ },
+ {
+  "doc": "vendas",
+  "pagina": 69,
+  "tipo": "pagina-vazia",
+  "gravidade": "baixa",
+  "onde": "metade de baixo da página, depois da última linha da tabela ('Receita por assinante usada na projeção do mês 12')",
+  "descricao": "A tabela de divergências acaba antes da metade da página e o resto fica em branco. A seção seguinte, 'Fontes e método', começa só na página 70. O vazio passa de metade da página, mais que o terço aceito antes de um título novo."
+ }
+]

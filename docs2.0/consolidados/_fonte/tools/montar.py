@@ -68,7 +68,7 @@ def ler_glossario(doc):
                 juntos[k] = {c: (e.get(c) or "").strip() if isinstance(e.get(c), str) else (e.get(c) or "") for c in ("k", "termo", "nome", "o_que_e", "exemplo", "no_redepill")}
                 origem[k] = d
     # aspas simples usadas como citação viram aspas duplas, para ficar igual ao resto do documento
-    cit = re.compile("(?<![0-9A-Za-zÀ-ÿ])'([^']{2,80})'(?![0-9A-Za-zÀ-ÿ])")
+    cit = re.compile("(?<![0-9A-Za-zÀ-ÿ])'([^']{2,240})'(?![0-9A-Za-zÀ-ÿ])")
     for e in juntos.values():
         for c in ("nome", "o_que_e", "exemplo", "no_redepill"):
             if isinstance(e.get(c), str):

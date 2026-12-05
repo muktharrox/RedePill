@@ -365,7 +365,7 @@
   "nome": "Definition of Done (definição de pronto para entregar)",
   "o_que_e": "A lista de condições que precisam estar cumpridas para considerar o trabalho concluído e liberar o uso.",
   "exemplo": "O primeiro paciente pagante só entra depois de sete testes aprovados, como o bloqueio de menor de 18 anos.",
-  "no_redepill": "Quatro condições: registro aprovado no conselho de medicina, ou ponte com empresa parceira aprovada no parecer, proteção de dados comprovada, sete testes aprovados e equipe médica treinada, com seguro ativo."
+  "no_redepill": "Quatro condições. Um: registro aprovado no conselho de medicina, ou ponte com empresa parceira aprovada no parecer. Dois: proteção de dados comprovada. Três: sete testes aprovados. Quatro: equipe médica treinada, com seguro ativo."
  },
  {
   "k": "onda-0",
